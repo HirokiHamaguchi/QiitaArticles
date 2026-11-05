@@ -21,6 +21,7 @@
     - [Basic Linear Algebra Subprograms](#basic-linear-algebra-subprograms)
     - [Bayesian Network](#bayesian-network)
     - [Bellman Equation](#bellman-equation)
+    - [Blaschke’s Inclusion Theorem](#blaschkes-inclusion-theorem)
     - [Carathéodory's Extension Theorem](#carathéodorys-extension-theorem)
     - [Carathéodory's Theorem (Convex Hull)](#carathéodorys-theorem-convex-hull)
     - [Cheeger Constant](#cheeger-constant)
@@ -257,6 +258,28 @@ https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%AB%E3%83%9E%E3%83%B3%E6%96%B9%E7%A
 | $F(x,a)$ | 状態 $x$ で行動 $a$ を取った際の即時報酬 |
 | $\beta$ | 将来価値の割引係数（$0<\beta<1$） |
 | $V(T(x,a))$ | 次の状態 $T(x,a)$ における最適な将来価値 (再帰的定義) |
+
+### Blaschke’s Inclusion Theorem
+
+文献:
+
+https://arxiv.org/html/1512.08161v1
+
+https://escholarship.org/content/qt4dn4d2z1/qt4dn4d2z1.pdf
+
+https://link.springer.com/article/10.1007/s12220-026-02436-7
+
+(下画像の出典)
+
+![Blaschke’sInclusionTheorem_The-Blaschke-Rolling-Theorem-in-Riemannian-Manifolds-of-Bounded-Curvature-Thm](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/Blaschke%E2%80%99sInclusionTheorem/The-Blaschke-Rolling-Theorem-in-Riemannian-Manifolds-of-Bounded-Curvature-Thm.png)
+
+![Blaschke’sInclusionTheorem_The-Blaschke-Rolling-Theorem-in-Riemannian-Manifolds-of-Bounded-Curvature-Fig1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/Blaschke%E2%80%99sInclusionTheorem/The-Blaschke-Rolling-Theorem-in-Riemannian-Manifolds-of-Bounded-Curvature-Fig1.png)
+
+解説:
+
+平面上の2つの凸領域について、境界の曲率を法線方向ごとに比較すれば、接点で位置を合わせたときの領域全体の包含関係が分かる、という定理。
+
+狭義凸であるのならば、任意の方向に大して、その方向を内向き法線に持つ境界上の点が一意に定まるので、比較が可能となる。これの証明には、支持関数と包含の大小関係を用いる([こちら](https://math.jp/glossaries/Fh0ZLVkrX1BAz6UWCXA5)の定理3)
 
 ### Carathéodory's Extension Theorem
 
