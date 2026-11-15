@@ -4,6 +4,8 @@
 
 https://nttdocomo-developers.jp/entry/2025/12/17/090000_0
 
+![NTT-Docomo-RandD](NTT-Docomo-RandD.png)
+
 解説:
 
 記事先の画像にある通りだが、予測誤差の最小化ではなく、意思決定の質の最適化をしましょうという話。
