@@ -181,8 +181,8 @@ $$
 
 $$
 \begin{align*}
-\hat{\mu}_1 = \frac{1}{n}\sum_{i=1}^{n}X_i,\\
-\hat{\mu}_k = \frac{1}{n}\sum_{i=1}^{n}(X_i-\hat{\mu}_1)^k,\quad k=2,\ldots,K.
+\hat{\mu}_1 &= \frac{1}{n}\sum_{i=1}^{n}X_i,\\
+\hat{\mu}_k &= \frac{1}{n}\sum_{i=1}^{n}(X_i-\hat{\mu}_1)^k,\quad k=2,\ldots,K.
 \end{align*}
 $$
 
@@ -267,7 +267,7 @@ Akaike Information Criterion。統計モデルの当てはまりの良さを評�
 モデルの最大対数尤度を $\ln(\hat{L})$、モデルのパラメータの自由度を $k$ とすると、AIC は次の式で定義される:
 
 $$
-\mathrm{AIC} = - 2\ln(\hat{L}) + 2k
+\mathrm{AIC} = - 2\ln(\hat{L}) + 2k.
 $$
 
 これを最小化するモデルが、良いモデルとされる。
@@ -318,13 +318,13 @@ $$
 
 確率変数の漸近分布を導出する方法の一つ。
 
-$g(\theta)$ は真のパラメータ $\theta^*$ で微分可能で、$g'(\theta^*) \neq 0$ とする。このとき、
+$g(\theta)$ は真のパラメータ $\theta^\star$ で微分可能で、$g'(\theta^\star) \neq 0$ とする。このとき、
 $$
-\sqrt{n}(\hat{\theta}_n - \theta^*) \xrightarrow{d} \mathcal{N}(0, \sigma^2)
+\sqrt{n}(\hat{\theta}_n - \theta^\star) \xrightarrow{d} \mathcal{N}(0, \sigma^2)
 $$
 ならば、
 $$
-\sqrt{n}(g(\hat{\theta}_n) - g(\theta^*)) \xrightarrow{d} \mathcal{N}(0, \sigma^2 (g'(\theta^*))^2)
+\sqrt{n}(g(\hat{\theta}_n) - g(\theta^\star)) \xrightarrow{d} \mathcal{N}(0, \sigma^2 (g'(\theta^\star))^2)
 $$
 となる。
 
@@ -352,7 +352,7 @@ $$
 
 帰無仮説が誤りのときに棄却しない: 第2種の過誤、確率を $\beta$ とし検出力は $1-\beta$。
 
-![検出力](https://bellcurve.jp/statistics/wp-content/uploads/2017/05/795316b92fc766b0181f6fef074f03fa-1.png)
+![検出力](検出力.png)
 
 #### 検出力
 
@@ -382,13 +382,13 @@ $$
 
 統計学 p. 93
 
-2つの仮説 $H_0: \theta=\theta_0$ と $H_1: \theta=\theta_1$ の間で仮説検定を行う際に、$H_1$ を支持し $H_0$ を排除するような、次に示す尤度比による尤度比検定:
+2つの仮説 $H_0: \theta=\theta_0$ と $H_1: \theta=\theta_1$ の間で仮説検定を行う際に、$H_1$ を支持し $H_0$ を排除するような、次に示す尤度比による尤度比検定
 
 $$
 \Lambda (x)={\frac {L(x\mid \theta_{0})}{L(x\mid \theta_{1})}}\leq k
 $$
 
-（ただしここで $\mathrm{Pr}(\Lambda (X)\leq k|H_{0})=\alpha$ とする）が、危険率 $\alpha$ の仮説検定の中で最も検出力 $1-\beta$ が大きい。
+が、危険率 $\alpha$ の仮説検定の中で最も検出力 $1-\beta$ が大きい（ただし、$\mathrm{Pr}(\Lambda (X)\leq k|H_{0})=\alpha$ とする）。
 
 #### 不偏検定
 
@@ -459,16 +459,16 @@ $$
 
 ある母集団から抽出された無作為標本に含まれる $n$ 個の観測値が、互いに排反な $k$ 個のカテゴリーに分類されるとする。第 $i$ カテゴリー（$i=1,2,\ldots,k$）に属する観測値の個数を $x_i$ とし、帰無仮説によって、1つの観測値が第 $i$ カテゴリーに属する確率 $p_i$ が与えられているとする。
 
-このとき、各カテゴリーの期待度数 $m_i$ は $m_i=np_i$ で与えられ、次の関係が成り立つ。
+このとき、各カテゴリーの期待度数 $m_i$ は $m_i=np_i$ で与えられ、次の関係が成り立つ:
 
 $$
-\sum_{i=1}^{k}p_i=1,\quad \sum_{i=1}^{k}m_i=n
+\sum_{i=1}^{k}p_i=1,\quad \sum_{i=1}^{k}m_i=n.
 $$
 
 このとき、$n\to\infty$ の極限において、統計量 $\chi^2$ は自由度 $k-1$ のカイ二乗分布に従う:
 
 $$
-\chi^2=\sum_{i=1}^{k}\frac{(x_i-m_i)^2}{m_i}
+\chi^2=\sum_{i=1}^{k}\frac{(x_i-m_i)^2}{m_i}.
 $$
 
 これは中心極限定理を基にすると理解しやすい。
@@ -517,7 +517,7 @@ $$
 | $x_1$ | $a$ | $b$ |
 | $x_2$ | $c$ | $d$ |
 
-Yatesの連続補正を含む検定統計量は、次の式で求められる。
+Yatesの連続補正を含む検定統計量は、次の式で求められる:
 
 $$
 \chi_0^2=\frac{(|b-c|-1)^2}{b+c}.
@@ -674,7 +674,7 @@ $\sigma_y^2$ は合計スコア $y=\sum_{i=1}^k y_i$ の分散である。
 Autoregressive model of order 2。自己回帰モデル。
 
 $$
-x_t = \phi_1 x_{t-1} + \phi_2 x_{t-2} + \epsilon_t
+x_t = \phi_1 x_{t-1} + \phi_2 x_{t-2} + \epsilon_t.
 $$
 
 #### 弱定常
@@ -706,7 +706,7 @@ $$
 where
 
 $$
-\mathrm{Cov}(x_t,x_{t-k}) = \mathbb{E}[(x_t-\mathbb{E}[x_t])(x_{t-k}-\mathbb{E}[x_{t-k}])]
+\mathrm{Cov}(x_t,x_{t-k}) = \mathbb{E}[(x_t-\mathbb{E}[x_t])(x_{t-k}-\mathbb{E}[x_{t-k}])].
 $$
 
 #### ユール・ウォーカー推定量
@@ -746,7 +746,7 @@ $$
 1. $\mathbb{E}_X[X] = \mathbb{E}_Y[\mathbb{E}_X[X\mid Y]]$
 2. $\mathrm{Var}_X[X] = \mathbb{E}_Y[\mathrm{Var}_X[X\mid Y]] + \mathrm{Var}_Y[\mathbb{E}_X[X\mid Y]]$
 
-「$X$ の分散 = $X\mid Y$ の分散の期待値 + $X\mid Y$ の期待値の分散」
+「$X$ の分散 = $X\mid Y$ の分散の期待値 + $X\mid Y$ の期待値の分散」となる。
 
 $$
 \begin{align*}
@@ -754,7 +754,7 @@ $$
     &= \mathbb{E}_Y[\mathbb{E}_X[X^2\mid Y]]-\mathbb{E}_Y[\mathbb{E}_X[X\mid Y]]^2 && (\text{条件付き期待値の公式})\\
     &= \mathbb{E}_Y[\mathrm{Var}_X[X\mid Y]+\mathbb{E}_X[X\mid Y]^2]-\mathbb{E}_Y[\mathbb{E}_X[X\mid Y]]^2 &&(\text{分散の公式})\\
     &= \mathbb{E}_Y[\mathrm{Var}_X[X\mid Y]] +\mathbb{E}_Y[\mathbb{E}_X[X\mid Y]^2] -\mathbb{E}_Y[\mathbb{E}_X[X\mid Y]]^2&& (\text{期待値の線形性})\\
-    &= \mathbb{E}_Y[\mathrm{Var}_X[X\mid Y]] +\mathrm{Var}_Y[\mathbb{E}_X[X\mid Y]] && (\text{分散の公式})
+    &= \mathbb{E}_Y[\mathrm{Var}_X[X\mid Y]] +\mathrm{Var}_Y[\mathbb{E}_X[X\mid Y]]. && (\text{分散の公式})
 \end{align*}
 $$
 
@@ -772,7 +772,7 @@ $$
 
 $X_1,\ldots,X_n$ を独立同分布に従う確率変数とする。このとき、経験分布関数は次のように定義される:
 $$
-\mathbb{F}_n(x) \coloneqq \frac{1}{n}\sum_{i=1}^n \mathbf{1}_{\{X_i \leq x\}}
+\mathbb{F}_n(x) \coloneqq \frac{1}{n}\sum_{i=1}^n \mathbf{1}_{\{X_i \leq x\}}.
 $$
 
 つまり、グラフにすると、横軸が得られた値、縦軸がその値以下のデータの割合を表す階段状の関数となる。
