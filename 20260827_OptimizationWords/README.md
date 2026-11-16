@@ -24,17 +24,21 @@
     - [Blaschke’s Inclusion Theorem](#blaschkes-inclusion-theorem)
     - [Carathéodory's Extension Theorem](#carathéodorys-extension-theorem)
     - [Carathéodory's Theorem (Convex Hull)](#carathéodorys-theorem-convex-hull)
+    - [Cesàro Summation](#cesàro-summation)
     - [Cheeger Constant](#cheeger-constant)
     - [Clarke Regularity](#clarke-regularity)
     - [Copositive Matrix](#copositive-matrix)
     - [Cosmic Closure](#cosmic-closure)
+    - [Cyclical Monotonicity](#cyclical-monotonicity)
     - [Danskin's Theorem](#danskins-theorem)
     - [Decision-Focused Learning](#decision-focused-learning)
     - [Dini Derivative](#dini-derivative)
     - [Eckart–Young–Mirsky Theorem](#eckartyoungmirsky-theorem)
     - [Epi-Convergence](#epi-convergence)
     - [Euclidean Bottleneck Steiner Tree Problem](#euclidean-bottleneck-steiner-tree-problem)
+    - [Factored Gradient Descent](#factored-gradient-descent)
     - [Fixed Point](#fixed-point)
+    - [Frank–Wolfe Theorem](#frankwolfe-theorem)
     - [Fredholm Alternative](#fredholm-alternative)
     - [Fully Composite](#fully-composite)
     - [Generalized Cauchy Point](#generalized-cauchy-point)
@@ -60,6 +64,7 @@
     - [Minimax Theorem](#minimax-theorem)
     - [Minkowski Functional](#minkowski-functional)
     - [Minkowski–Weyl Theorem](#minkowskiweyl-theorem)
+    - [Morse Theory](#morse-theory)
     - [Motzkin's Transposition Theorem](#motzkins-transposition-theorem)
     - [Motzkin–Straus Formulation](#motzkinstraus-formulation)
     - [Moving Balls Approximation](#moving-balls-approximation)
@@ -74,6 +79,7 @@
     - [Radon's Theorem](#radons-theorem)
     - [Radon–Nikodym Derivative](#radonnikodym-derivative)
     - [ResNet](#resnet)
+    - [Rockafellar's Cyclic Monotonicity Theorem](#rockafellars-cyclic-monotonicity-theorem)
     - [Satisfiability Modulo Theories](#satisfiability-modulo-theories)
     - [Set-Valued Function](#set-valued-function)
     - [Sturm's Theorem](#sturms-theorem)
@@ -332,6 +338,24 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 
 ちなみに Carathéodory's Extension Theorem の[Carathéodory](https://en.wikipedia.org/wiki/Constantin_Carath%C3%A9odory)さんと同一人物。
 
+### Cesàro Summation
+
+文献:
+
+https://arxiv.org/abs/2611.14829
+
+https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%A7%E3%82%B6%E3%83%AD%E5%92%8C
+
+解説:
+
+通常の意味では収束しない数列でも、最初の $N$ 項の平均を取ると収束することがあるが、この平均を Cesàro平均 (チェザロ平均)と呼ぶ。
+
+級数の部分和にCesàro平均を適用して、その極限を級数の値とする方法をCesàro総和法 (チェザロ総和法)とも呼ぶ。
+
+代表例は、[グランディ級数](https://ja.wikipedia.org/wiki/グランディ級数) $1-1+1-1+\cdots$ など。
+
+最適化では、反復点 $(x_n)$ の他に、平均を取ることで振動が打ち消される場合があるため、平均反復点 $\bar{x}_N$ の収束を調べることもあるよう。
+
 ### Cheeger Constant
 
 文献:
@@ -456,6 +480,40 @@ https://link.springer.com/chapter/10.1007/978-3-642-02431-3_3
 (上記の本、Variational Analysis より引用、celestial sphere は天球のこと)
 
 より汲み取れる。命名がやたら格好良い。
+
+### Cyclical Monotonicity
+
+文献:
+
+https://en.wikipedia.org/wiki/Cyclical_monotonicity
+
+解説:
+
+ある関数 $f\colon U\subseteq\mathbb R^n \to \mathbb R^n$ が巡回単調であるとは、任意の $x_1,\ldots,x_m\in U$ ($x_{m+1}=x_1$) に対し、
+
+$$
+\sum_{i=1}^m\langle f(x_i),x_i-x_{i+1}\rangle\ge0
+$$
+
+が成立すること。$m=2$ は通常の単調性に一致する。
+
+1次元では通常の意味のmonotonicity、つまり、単調非減少性と同値である。$\Rightarrow$ は $m=2$ より直ちに従う。 $\Leftarrow$ は、$f$ が単調非減少なら、$x_i$ と $f(x_i)$ は同順に並び、並べ替え不等式より、
+$$
+\sum_i f(x_i)x_i\ge\sum_i f(x_i)x_{i+1},
+$$
+となるため、$f$ は巡回単調である。
+
+また、凸関数の勾配は巡回単調である。微分可能な凸関数 $F$ について、
+$$
+F(x_{i+1})\ge F(x_i)+\langle\nabla F(x_i),x_{i+1}-x_i\rangle
+$$
+であり、$i$ について総和を取ると、左辺と右辺の関数値が相殺され、
+$$
+\sum_i\langle\nabla F(x_i),x_i-x_{i+1}\rangle\ge0.
+$$
+となる為である。
+
+この逆が、Rockafellar の定理であり、本記事の別場所にて述べる。
 
 ### Danskin's Theorem
 
@@ -611,6 +669,20 @@ https://arxiv.org/abs/2611.05733
 
 端点以外に高々 $k$ 個の節点しか追加できないという制約がつく。もし無限に節点を追加できるのなら、答えは0になるからである。
 
+### Factored Gradient Descent
+
+文献:
+
+https://arxiv.org/abs/2610.19477
+
+https://proceedings.mlr.press/v49/bhojanapalli16.pdf
+
+![FactoredGradientDescent_Dropping-Convexity-for-Faster-Semi-definite-Optimization](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FactoredGradientDescent/Dropping-Convexity-for-Faster-Semi-definite-Optimization.png)
+
+解説:
+
+低ランク行列 $X$ を直接最適化する代わりに、小さな行列の積として表現し、その因子に対して勾配降下法を適用する手法を主に指しているようである。
+
 ### Fixed Point
 
 文献:
@@ -642,6 +714,25 @@ https://www.ism.ac.jp/~mirai/sscoke/2021/
 例として $n=2$ かつ $T$ を30度回転とした場合の、各反復法の挙動を比較する。([実装](https://github.com/HirokiHamaguchi/QiitaArticles/tree/main/20260827_OptimizationWords/FixedPoint/rotation.py))
 
 ![FixedPoint_rotation](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedPoint/rotation.png)
+
+### Frank–Wolfe Theorem
+
+文献:
+
+https://onlinelibrary.wiley.com/doi/10.1002/nav.3800030109
+
+(東大のシステムからでも結局見られなかったが、これが起源らしい)
+<br>
+
+https://pubsonline.informs.org/doi/abs/10.1287/opre.20.1.165
+
+解説:
+
+Frank–Wolfe法と混同しやすいが、別物。
+
+二次関数を空でない多面体上で最小化するとき、目的関数が下に有界なら最小値が実際に達成されるという主張。
+
+論文になるくらいなので、割と証明は面倒らしい。
 
 ### Fredholm Alternative
 
@@ -1248,6 +1339,16 @@ https://link.springer.com/book/10.1007/978-3-642-02431-3
 
 [Stack Exchange](https://math.stackexchange.com/questions/1335176/what-is-the-weyl-minkowski-theorem)でも言及されている。
 
+### Morse Theory
+
+文献:
+
+https://en.wikipedia.org/wiki/Morse_theory
+
+解説:
+
+多様体の位相的性質を、その上の微分可能関数(の臨界点)を調べることで解析する理論。最適化ともそう遠くはない関係性を感じるが、詳細は不明。
+
 ### Motzkin's Transposition Theorem
 
 文献:
@@ -1532,6 +1633,28 @@ https://ja.wikipedia.org/wiki/%E6%AE%8B%E5%B7%AE%E3%83%8D%E3%83%83%E3%83%88%E3%8
 
 現代では古典的手法なのかも知れない。
 2018年には、ImageNetで学習したCNN（ResNet-50を含む）が、大域的な形状よりも局所的な情報(texture)に引っ張られやすい傾向が指摘されている。
+
+### Rockafellar's Cyclic Monotonicity Theorem
+
+文献:
+
+https://arxiv.org/abs/2610.20542
+
+解説:
+
+Rockafellarの名を冠する定理は複数あるため、ここでは内容が分かるように「Rockafellar's Cyclic Monotonicity Theorem」と表記する。
+
+簡単な結果に絞って記す。cyclic monotone (巡回単調) な $f\colon \mathbb{R}^n \to \mathbb{R}$ に対し、凸関数 $F$ が存在して $f(x)\in\partial F(x)$ となる。さらに $f$ が連続なら、$f=\nabla F$。
+
+概略としては、$x_0\in\mathbb R^n$ を固定して、
+$$
+F(x)=\sup_{\substack{m\ge0\\x_1,\ldots,x_m\in\mathbb R^n}}
+\left\{
+\sum_{i=0}^{m-1}\langle f(x_i),x_{i+1}-x_i\rangle
++\langle f(x_m),x-x_m\rangle
+\right\}
+$$
+とすると、実際に主張が証明できる。
 
 ### Satisfiability Modulo Theories
 

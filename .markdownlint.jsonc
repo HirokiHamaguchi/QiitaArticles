@@ -1,0 +1,6 @@
+{
+  // Shared by VS Code and the CLI: https://github.com/DavidAnson/vscode-markdownlint#configure
+  "MD013": false,
+  "MD033": false,
+  "MD034": false
+}

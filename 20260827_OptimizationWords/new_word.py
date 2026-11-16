@@ -12,7 +12,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-from update_readme import default_directory_name
+from update_readme import default_directory_name, title_case
 
 
 WINDOWS_FORBIDDEN_RE = re.compile(r'[<>:"/\\|?*\x00-\x1f]')
@@ -244,6 +244,8 @@ def main() -> int:
     except (EOFError, KeyboardInterrupt):
         print("\n中断しました。ファイルは作成していません。")
         return 130
+    # 更新側と同じ命名規則を適用し、作成直後の検証失敗を防ぐ。
+    title = title_case(title)
     directory_name = args.directory or default_directory_name(title)
     try:
         directory_name = validate_windows_name(directory_name, "ディレクトリ")
