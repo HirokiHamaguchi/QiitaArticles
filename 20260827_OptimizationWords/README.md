@@ -413,8 +413,8 @@ $C$ が $\bar{x}$ でClarke regularであるとは、$C$ がそこで局所閉�
 
 $$
 \begin{align*}
-    \widehat{N_C}(\bar{x}) & \coloneqq \left\{ v\in\mathbb R^n \, \middle| \, \langle v,x-\bar{x} \rangle \le o(\| x - \bar{x}\|) \, \forall x \in C \right\}, \\
-    N_C(\bar{x})           & \coloneqq \left\{ v\in\mathbb R^n \, \middle| \, \exists (x_k)_{k\ge1} \subset C,\, \exists v_k\in\widehat N_C(x_k),\, x_k\to\bar{x},\, v_k\to v \right\}.
+    \widehat{N_C}(\bar{x}) & \coloneqq \left\{ v\in\mathbb R^n \  \middle| \  \langle v,x-\bar{x} \rangle \le o(\| x - \bar{x}\|) \  \forall x \in C \right\}, \\
+    N_C(\bar{x})           & \coloneqq \left\{ v\in\mathbb R^n \  \middle| \  \exists (x_k)_{k\ge1} \subset C,\  \exists v_k\in\widehat N_C(x_k),\  x_k\to\bar{x},\  v_k\to v \right\}.
 \end{align*}
 $$
 
