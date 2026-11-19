@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/f8wBHOLMqb/ZkkLN+jksVIHDN5Y</id>
+  <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202506010000 TO 202506302359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
+  <updated>2026-11-19T23:01:10Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202506010000+TO+202506302359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
+  <opensearch:totalResults>509</opensearch:totalResults>
+  <opensearch:startIndex>500</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2506.23895v1</id>
+    <title>Topology optimization of actively moving rigid bodies in unsteady flows</title>
+    <updated>2025-06-30T14:26:45Z</updated>
+    <link href="https://arxiv.org/abs/2506.23895v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.23895v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study proposes a novel topology optimization method for unsteady fluid flows induced by actively moving rigid bodies. The key idea of the proposed method is to decouple the design and analysis domains by using separate grids. The design grid undergoes rigid body motion and is then overlapped onto the analysis grid. After the overlap, key quantities such as the Brinkman coefficient are transferred between the grids. This approach provides a direct and efficient means of representing object motion and facilitates the handling of more general and complex movements in unsteady flow conditions. Since the computational cost of solving unsteady fluid problems is substantial, we employ a solver based on the lattice kinetic scheme, which is the extended version of the lattice Boltzmann method, to evaluate the design sensitivity. The fundamental equations are derived, and the accuracy of the design sensitivity calculations is validated through comparison with finite difference approximations. The effectiveness of the method is demonstrated through numerical examples in two-dimensional and three-dimensional settings.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-30T14:26:45Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Yuta Tanabe</name>
+    </author>
+    <author>
+      <name>Kentaro Yaji</name>
+    </author>
+    <author>
+      <name>Kuniharu Ushijima</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.23996v1</id>
+    <title>The Jacobian and Hessian of the Kullback-Leibler Divergence between Multivariate Gaussian Distributions (Technical Report)</title>
+    <updated>2025-06-30T15:58:25Z</updated>
+    <link href="https://arxiv.org/abs/2506.23996v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.23996v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This document shows how to obtain the Jacobian and Hessian matrices of the Kullback-Leibler divergence between two multivariate Gaussian distributions, using the first and second-order differentials. The presented derivations are based on the theory presented by \cite{magnus99}. I've also got great inspiration from some of the derivations in \cite{minka}.
+  Since I pretend to be at most didactic, the document is split into a summary of results and detailed derivations on each of the elements involved, with specific references to the tricks used in the derivations, and to many of the underlying concepts.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-30T15:58:25Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Juan Maroñas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.24048v2</id>
+    <title>Consensus-based optimization for closed-box adversarial attacks and a connection to evolution strategies</title>
+    <updated>2026-09-16T13:22:27Z</updated>
+    <link href="https://arxiv.org/abs/2506.24048v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.24048v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Consensus-based optimization (CBO) has established itself as an efficient gradient-free optimization scheme, with attractive mathematical properties, such as mean-field convergence results for non-convex loss functions. In this work, we study CBO in the context of closed-box adversarial attacks, which are imperceptible input perturbations that aim to fool a classifier, without accessing its gradient. Our contribution is to establish a connection between the so-called consensus hopping as introduced by Riedl et al. and natural evolution strategies (NES) commonly applied in the context of adversarial attacks and to rigorously relate both methods to gradient-based optimization schemes. Beyond that, we provide a comprehensive experimental study that shows that despite the conceptual similarities, CBO can outperform NES and other evolutionary strategies in certain scenarios.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-30T16:54:44Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Tim Roith</name>
+    </author>
+    <author>
+      <name>Leon Bungert</name>
+    </author>
+    <author>
+      <name>Philipp Wacker</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.24076v2</id>
+    <title>The AutoLyap software suite for computer-assisted Lyapunov analyses of first-order methods</title>
+    <updated>2026-03-02T17:47:28Z</updated>
+    <link href="https://arxiv.org/abs/2506.24076v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.24076v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce AutoLyap, a software suite that assists with Lyapunov analyses of a wide class of first-order methods for structured optimization and inclusion problems. Lyapunov analyses are structured proof patterns, with historical roots in the study of dynamical systems, commonly used to establish convergence results for first-order methods. Building on previous work, the core idea behind AutoLyap is to recast the verification of the existence of a Lyapunov analysis as a semidefinite program (SDP), which can then be solved numerically using standard SDP solvers. Users of the package specify (i) the class of optimization or inclusion problems, (ii) the first-order method in question, and (iii) the type of Lyapunov analysis they wish to test. Once these inputs are provided, AutoLyap handles the SDP modeling and proceeds to solve the SDP numerically. We use the package to numerically verify and extend several convergence results. AutoLyap is currently available in Python and Julia.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-30T17:31:12Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Manu Upadhyaya</name>
+    </author>
+    <author>
+      <name>Shuvomoy Das Gupta</name>
+    </author>
+    <author>
+      <name>Adrien B. Taylor</name>
+    </author>
+    <author>
+      <name>Sebastian Banert</name>
+    </author>
+    <author>
+      <name>Pontus Giselsson</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.24120v2</id>
+    <title>Data Uniformity Improves Training Efficiency and More, with a Convergence Framework Beyond the NTK Regime</title>
+    <updated>2025-09-29T17:59:02Z</updated>
+    <link href="https://arxiv.org/abs/2506.24120v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.24120v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Data selection plays a crucial role in data-driven decision-making, including in large language models (LLMs), and is typically task-dependent. Properties such as data quality and diversity have been extensively studied and are known to enhance model performance. However, it remains unclear whether there exist other quantitative and general principles of data selection that can consistently improve performance, especially for complicated tasks. In this paper, we demonstrate that selecting more uniformly distributed data can improve training efficiency while enhancing performance. Specifically, we establish that more uniform (less biased) distribution leads to a larger minimum pairwise distance between data points, denoted by $h_{\min}$, and prove that a smaller $h_{\min}$ can slow down the training dynamics of gradient descent (GD). Moreover, we theoretically show that the approximation error of neural networks decreases as $h_{\min}$ increases. Our analysis introduces a convergence framework for GD beyond the Neural Tangent Kernel (NTK) regime, applicable to a broad class of architectures, including transformers, without requiring Lipschitz smoothness. This framework further provides theoretical justification for the use of residual connection and function composition in deep neural architectures. In the end, we conduct comprehensive experiments for supervised fine-tuning across various settings, including different optimization strategies, model sizes, and training datasets. The results consistently demonstrate that selecting data by maximizing pairwise distance significantly accelerates training and achieves comparable or better performance in LLMs across diverse datasets. Code and Datasets are available at the link: https://github.com/SafeRL-Lab/data-uniformity.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-30T17:58:30Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yuqing Wang</name>
+    </author>
+    <author>
+      <name>Shangding Gu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.00195v1</id>
+    <title>What Makes Local Updates Effective: The Role of Data Heterogeneity and Smoothness</title>
+    <updated>2025-06-30T19:06:02Z</updated>
+    <link href="https://arxiv.org/abs/2507.00195v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.00195v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This thesis contributes to the theoretical understanding of local update algorithms, especially Local SGD, in distributed and federated optimization under realistic models of data heterogeneity. A central focus is on the bounded second-order heterogeneity assumption, which is shown to be both necessary and sufficient for local updates to outperform centralized or mini-batch methods in convex and non-convex settings. The thesis establishes tight upper and lower bounds in several regimes for various local update algorithms and characterizes the min-max complexity of multiple problem classes. At its core is a fine-grained consensus-error-based analysis framework that yields sharper finite-time convergence bounds under third-order smoothness and relaxed heterogeneity assumptions. The thesis also extends to online federated learning, providing fundamental regret bounds under both first-order and bandit feedback. Together, these results clarify when and why local updates offer provable advantages, and the thesis serves as a self-contained guide for analyzing Local SGD in heterogeneous environments.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-30T19:06:02Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Kumar Kshitij Patel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.00218v1</id>
+    <title>Learning for routing: A guided review of recent developments and future directions</title>
+    <updated>2025-06-30T19:39:11Z</updated>
+    <link href="https://arxiv.org/abs/2507.00218v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.00218v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper reviews the current progress in applying machine learning (ML) tools to solve NP-hard combinatorial optimization problems, with a focus on routing problems such as the traveling salesman problem (TSP) and the vehicle routing problem (VRP). Due to the inherent complexity of these problems, exact algorithms often require excessive computational time to find optimal solutions, while heuristics can only provide approximate solutions without guaranteeing optimality. With the recent success of machine learning models, there is a growing trend in proposing and implementing diverse ML techniques to enhance the resolution of these challenging routing problems. We propose a taxonomy categorizing ML-based routing methods into construction-based and improvement-based approaches, highlighting their applicability to various problem characteristics. This review aims to integrate traditional OR methods with state-of-the-art ML techniques, providing a structured framework to guide future research and address emerging VRP variants.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-30T19:39:11Z</published>
+    <arxiv:comment>Accepted for publication in Transportation Research Part E: Logistics and Transportation Review</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <arxiv:journal_ref>Transportation Research Part E: Logistics and Transportation Review, Vol. 202, 2025, 104278</arxiv:journal_ref>
+    <author>
+      <name>Fangting Zhou</name>
+    </author>
+    <author>
+      <name>Attila Lischka</name>
+    </author>
+    <author>
+      <name>Balazs Kulcsar</name>
+    </author>
+    <author>
+      <name>Jiaming Wu</name>
+    </author>
+    <author>
+      <name>Morteza Haghir Chehreghani</name>
+    </author>
+    <author>
+      <name>Gilbert Laporte</name>
+    </author>
+    <arxiv:doi>10.1016/j.tre.2025.104278</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.tre.2025.104278" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.00240v2</id>
+    <title>Omega-Limit Sets and Input-to-State Stability in Power Grids With Switching Equilibria</title>
+    <updated>2026-09-23T03:58:56Z</updated>
+    <link href="https://arxiv.org/abs/2507.00240v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.00240v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper studies a power transmission system with both conventional generators (CGs) and distributed energy assets (DEAs) providing frequency control. We consider an operating condition with demand aggregating two dynamic components: one that switches between different values on a finite set, and one that varies smoothly over time. Such dynamic operating conditions may result from protection scheme activations, external cyber-attacks, or due to the integration of dynamic loads, such as data centers. Mathematically, the dynamics of the resulting system are captured by a system that switches between a finite number of vector fields -- or modes--, with each mode having a distinct equilibrium point induced by the demand aggregation. To analyze the stability properties of the resulting switching system, we leverage tools from hybrid dynamic inclusions and the concept of $Ω$-limit sets from sets. Specifically, we characterize a compact set that is semi-globally practically asymptotically stable under the assumption that the switching frequency and load variation rate are sufficiently slow. For arbitrarily fast variations of the load, we use a level-set argument with multiple Lyapunov functions to establish input-to-state stability of a larger set and with respect to the rate of change of the loads. The theoretical results are illustrated via numerical simulations on the IEEE 39-bus test system.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-30T20:14:14Z</published>
+    <arxiv:comment>Revised version with corrections to Theorem 1</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Mahmoud Abdelgalil</name>
+    </author>
+    <author>
+      <name>Vishal Shenoy</name>
+    </author>
+    <author>
+      <name>Guido Cavraro</name>
+    </author>
+    <author>
+      <name>Emiliano Dall'Anese</name>
+    </author>
+    <author>
+      <name>Jorge I. Poveda</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.00250v1</id>
+    <title>Explicit formulas for extremals in sub-Lorentzian and Finsler problems on 2- and 3-dimensional Lie groups</title>
+    <updated>2025-06-30T20:36:30Z</updated>
+    <link href="https://arxiv.org/abs/2507.00250v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.00250v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we consider the problem of finding geodesics in a series of left-invariant problems endowed with sub-Lorentzian and Finsler structures. Explicit formulas for extremals are obtained in terms of convex trigonometric functions. In the sub-Lorentzian setting, the new trigonometric functions $\cosh_Ω$ and $\sinh_Ω$, developed here, prove especially useful; they generalize the classical $\cosh$ and $\sinh$ to the case of an unbounded convex set $Ω\subset\mathbb{R}^2$.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-30T20:36:30Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>E. A. Ladeishchikov</name>
+    </author>
+    <author>
+      <name>L. V. Lokutsievskiy</name>
+    </author>
+    <author>
+      <name>N. V. Prilepin</name>
+    </author>
+  </entry>
+</feed>

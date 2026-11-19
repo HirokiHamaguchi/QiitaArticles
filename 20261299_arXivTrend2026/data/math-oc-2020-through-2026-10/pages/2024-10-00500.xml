@@ -1,0 +1,2110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/6Kl8xVinG6tr82fcUQnA4OQOAKA</id>
+  <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202410010000 TO 202410312359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
+  <updated>2026-11-19T22:46:44Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202410010000+TO+202410312359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
+  <opensearch:totalResults>592</opensearch:totalResults>
+  <opensearch:startIndex>500</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2411.07253v1</id>
+    <title>Scaled Proximal Gradient Methods for Multiobjective Optimization: Improved Linear Convergence and Nesterov's Acceleration</title>
+    <updated>2024-10-28T15:22:21Z</updated>
+    <link href="https://arxiv.org/abs/2411.07253v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.07253v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Over the past two decades, descent methods have received substantial attention within the multiobjective optimization field. Nonetheless, both theoretical analyses and empirical evidence reveal that existing first-order methods for multiobjective optimization converge slowly, even for well-conditioned problems, due to the objective imbalances. To address this limitation, we incorporate curvature information to scale each objective within the direction-finding subproblem, introducing a scaled proximal gradient method for multiobjective optimization (SPGMO). We demonstrate that the proposed method achieves improved linear convergence, exhibiting rapid convergence in well-conditioned scenarios. Furthermore, by applying small scaling to linear objectives, we prove that the SPGMO attains improved linear convergence for problems with multiple linear objectives. Additionally, integrating Nesterov's acceleration technique further enhances the linear convergence of SPGMO. To the best of our knowledge, this advancement in linear convergence is the first theoretical result that directly addresses objective imbalances in multiobjective first-order methods. Finally, we provide numerical experiments to validate the efficiency of the proposed methods and confirm the theoretical findings.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-28T15:22:21Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Jian Chen</name>
+    </author>
+    <author>
+      <name>Liping Tang</name>
+    </author>
+    <author>
+      <name>Xinmin Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21123v1</id>
+    <title>Identification of source terms in the Schrödinger equation with dynamic boundary conditions from final data</title>
+    <updated>2024-10-28T15:27:45Z</updated>
+    <link href="https://arxiv.org/abs/2410.21123v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21123v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we study an inverse problem of identifying two spatial-temporal source terms in the Schrödinger equation with dynamic boundary conditions from the final time overdetermination. We adopt a weak solution approach to solve the inverse source problem. By analyzing the associated Tikhonov functional, we prove a gradient formula of the functional in terms of the solution to a suitable adjoint system, allowing us to obtain the Lipschitz continuity of the gradient. Next, the existence and uniqueness of a quasi-solution are also investigated. Finally, our theoretical results are validated by numerical experiments in one dimension using the Landweber iteration method.</summary>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-28T15:27:45Z</published>
+    <arxiv:primary_category term="math.AP"/>
+    <author>
+      <name>Salah-Eddine Chorfi</name>
+    </author>
+    <author>
+      <name>Alemdar Hasanov</name>
+    </author>
+    <author>
+      <name>Roberto Morales</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21140v4</id>
+    <title>A robust optimization approach to flow decomposition</title>
+    <updated>2026-06-04T14:51:34Z</updated>
+    <link href="https://arxiv.org/abs/2410.21140v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21140v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we generalize the minimum flow decomposition problem (MFD) to incorporate uncertain edge capacities and tackle it from the perspective of robust optimization. In the classical flow decomposition problem, a network flow is decomposed into a set of weighted paths from a fixed source node to a fixed sink node that precisely represents the flow distribution across all edges. MFD problems permeate multiple important applications, including reconstructing genomic sequences to representing the flow of goods or passengers in distribution networks. Inspired by these applications, we generalize the MFD to an inexact case with bounded flow values, provide a detailed analysis, and explore different variants that are solvable in polynomial time. Moreover, we introduce the concept of robust flow decomposition by incorporating uncertain bounds and applying different robustness concepts to handle the uncertainty. Finally, we present two different adjustably robust problem formulations and perform computational experiments illustrating the benefit of adjustability.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-28T15:42:50Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Moritz Stinzendörfer</name>
+    </author>
+    <author>
+      <name>Philine Schiewe</name>
+    </author>
+    <author>
+      <name>Fabricio Oliveira</name>
+    </author>
+    <arxiv:doi>10.1007/s43069-026-00649-8</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s43069-026-00649-8" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21231v2</id>
+    <title>$\texttt{skwdro}$: a library for Wasserstein distributionally robust machine learning</title>
+    <updated>2026-01-09T15:45:40Z</updated>
+    <link href="https://arxiv.org/abs/2410.21231v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21231v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present skwdro, a Python library for training robust machine learning models. The library is based on distributionally robust optimization using Wasserstein distances, popular in optimal transport and machine learnings. The goal of the library is to make the training of robust models easier for a wide audience by proposing a wrapper for PyTorch modules, enabling model loss' robustification with minimal code changes. It comes along with scikit-learn compatible estimators for some popular objectives. The core of the implementation relies on an entropic smoothing of the original robust objective, in order to ensure maximal model flexibility. The library is available at https://github.com/iutzeler/skwdro and the documentation at https://skwdro.readthedocs.io.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-28T17:16:00Z</published>
+    <arxiv:comment>7 pages 2 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Florian Vincent</name>
+    </author>
+    <author>
+      <name>Waïss Azizian</name>
+    </author>
+    <author>
+      <name>Franck Iutzeler</name>
+    </author>
+    <author>
+      <name>Jérôme Malick</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21274v1</id>
+    <title>High-level hybridization of heuristics and metaheuristics to solve symmetric TSP: a comparative study</title>
+    <updated>2024-10-28T17:59:30Z</updated>
+    <link href="https://arxiv.org/abs/2410.21274v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21274v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Travelling Salesman Problem - TSP is one of the most explored problems in the scientific literature to solve real problems regarding the economy, transportation, and logistics, to cite a few cases. Adapting TSP to solve different problems has originated several variants of the optimization problem with more complex objectives and different restrictions. Metaheuristics have been used to solve the problem in polynomial time. Several studies have tried hybridising metaheuristics with specialised heuristics to improve the quality of the solutions. However, we have found no study to evaluate whether the searching mechanism of a particular metaheuristic is more adequate for exploring hybridization. This paper focuses on the solution of the classical TSP using high-level hybridisations, experimenting with eight metaheuristics and heuristics derived from k-OPT, SISR, and segment intersection search, resulting in twenty-four combinations. Some combinations allow more than one set of searching parameters. Problems with 50 to 280 cities are solved. Parameter tuning of the metaheuristics is not carried out, exploiting the different searching patterns of the eight metaheuristics instead. The solutions' quality is compared to those presented in the literature.</summary>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-28T17:59:30Z</published>
+    <arxiv:primary_category term="cs.NE"/>
+    <author>
+      <name>Carlos Alberto da Silva Junior</name>
+    </author>
+    <author>
+      <name>Roberto Yuji Tanaka</name>
+    </author>
+    <author>
+      <name>Luiz Carlos Farias da Silva</name>
+    </author>
+    <author>
+      <name>Angelo Passaro</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21398v1</id>
+    <title>Splitting Algorithms for Distributionally Robust Optimization</title>
+    <updated>2024-10-28T18:02:47Z</updated>
+    <link href="https://arxiv.org/abs/2410.21398v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21398v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we provide different splitting methods for solving distributionally robust optimization problems in cases where the uncertainties are described by discrete distributions. The first method involves computing the proximity operator of the supremum function that appears in the optimization problem. The second method solves an equivalent monotone inclusion formulation derived from the first-order optimality conditions, where the resolvents of the monotone operators involved in the inclusion are computable. The proposed methods are applied to solve the Couette inverse problem with uncertainty and the denoising problem with uncertainty. We present numerical results to compare the efficiency of the algorithms.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-28T18:02:47Z</published>
+    <arxiv:comment>25 pages</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Luis Briceño-Arias</name>
+    </author>
+    <author>
+      <name>Sergio López-Rivera</name>
+    </author>
+    <author>
+      <name>Emilio Vilches</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21466v1</id>
+    <title>Uniqueness for the Schrödinger equation with an inverse square potential and application to controllability and inverse problems</title>
+    <updated>2024-10-28T19:12:01Z</updated>
+    <link href="https://arxiv.org/abs/2410.21466v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21466v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we prove a sharp uniqueness result for the singular Schrödinger equation with an inverse square potential. This will be done without assuming geometrical restrictions on the observation region. The proof relies on a recent technique transforming the Schrödinger equation into an elliptic equation. We show that this technique is still applicable for singular equations. In our case, substantial difficulties arise when dealing with singular potentials of cylindrical type. Using the uniqueness result, we show the approximate controllability of the equation using a distributed control. The uniqueness result is also applied to prove the uniqueness for an inverse source problem.</summary>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-28T19:12:01Z</published>
+    <arxiv:comment>Dedicated to the memory of Professor Hammadi Bouslous</arxiv:comment>
+    <arxiv:primary_category term="math.AP"/>
+    <author>
+      <name>S. E. Chorfi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21467v2</id>
+    <title>Generator Subadditive Functions for Mixed-Integer Programs</title>
+    <updated>2024-10-31T06:32:26Z</updated>
+    <link href="https://arxiv.org/abs/2410.21467v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21467v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For equality-constrained linear mixed-integer programs (MIP) defined by rational data, it is known that the subadditive dual is a strong dual and that there exists an optimal solution of a particular form, termed generator subadditive function. Motivated by these results, we explore the connection between Lagrangian duality, subadditive duality and generator subadditive functions for general equality-constrained MIPs where the vector of variables is constrained to be in a monoid. We show that strong duality holds via generator subadditive functions under certain conditions. For the case when the monoid is defined by the set of all mixed-integer points contained in a convex cone, we show that strong duality holds under milder conditions and over a more restrictive set of dual functions. Finally, we provide some examples of applications of our results.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-28T19:13:03Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Gustavo Ivan Angulo Olivares</name>
+    </author>
+    <author>
+      <name>Burak Kocuk</name>
+    </author>
+    <author>
+      <name>Diego Moran Ramirez</name>
+    </author>
+    <arxiv:doi>10.1007/s11590-025-02211-7</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11590-025-02211-7" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21570v3</id>
+    <title>A novel switched systems approach to nonconvex optimisation</title>
+    <updated>2026-01-31T14:21:28Z</updated>
+    <link href="https://arxiv.org/abs/2410.21570v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21570v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop a novel switching dynamics that converges to the Karush-Kuhn-Tucker (KKT) point of a nonlinear optimisation problem. This new approach is particularly notable for its lower dimensionality compared to conventional primal-dual dynamics, as it focuses exclusively on estimating the primal variable. Our method is successfully illustrated on general quadratic optimisation problems, the minimisation of the classical Rosenbrock function, and a nonconvex optimisation problem stemming from the control of energy-efficient buildings.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-28T22:05:43Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Joel Ferguson</name>
+    </author>
+    <author>
+      <name>Saeed Ahmed</name>
+    </author>
+    <author>
+      <name>Juan E. Machado</name>
+    </author>
+    <author>
+      <name>Michele Cucuzzella</name>
+    </author>
+    <author>
+      <name>Jacquelien M. A. Scherpen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21586v1</id>
+    <title>Multiple-beam Interference Spectroscopy: Instrument Analysis and Spectrum Reconstruction</title>
+    <updated>2024-10-28T22:40:39Z</updated>
+    <link href="https://arxiv.org/abs/2410.21586v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21586v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hyperspectral imaging systems based on multiple-beam interference (MBI), such as Fabry-Perot interferometry, are attracting interest due to their compact design, high throughput, and fine resolution. Unlike dispersive devices, which measure spectra directly, the desired spectra in interferometric systems are reconstructed from measured interferograms. Although the response of MBI devices is modeled by the Airy function, existing reconstruction techniques are often limited to Fourier-transform spectroscopy, which is tailored for two-beam interference (TBI). These methods impose limitations for MBI and are susceptible to non-idealities like irregular sampling and noise, highlighting the need for an in-depth numerical framework. To fill this gap, we propose a rigorous taxonomy of the TBI and MBI instrument description and propose a unified Bayesian formulation which both embeds the description of existing literature works and adds some of the real-world non-idealities of the acquisition process. Under this framework, we provide a comprehensive review of spectroscopy forward and inverse models. In the forward model, we propose a thorough analysis of the discretization of the continuous model and the ill-posedness of the problem. In the inverse model, we extend the range of existing solutions for spectrum reconstruction, framing them as an optimization problem. Specifically, we provide a progressive comparative analysis of reconstruction methods from more specific to more general scenarios, up to employing the proposed Bayesian framework with prior knowledge, such as sparsity constraints. Experiments on simulated and real data demonstrate the framework's flexibility and noise robustness. The code is available at https://github.com/mhmdjouni/inverspyctrometry.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-28T22:40:39Z</published>
+    <arxiv:comment>Preprent, 15 pages, 13 figures, full article</arxiv:comment>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Mohamad Jouni</name>
+    </author>
+    <author>
+      <name>Daniele Picone</name>
+    </author>
+    <author>
+      <name>Mauro Dalla Mura</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21655v1</id>
+    <title>Optimization of a lattice spring model with elastoplastic conducting springs: A case study</title>
+    <updated>2024-10-29T01:46:44Z</updated>
+    <link href="https://arxiv.org/abs/2410.21655v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21655v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider a simple lattice spring model in which every spring is elastoplastic and is capable to conduct current. The elasticity bounds of spring $i$ are taken as $[-c_i,c_i]$ and the resistance of spring $i$ is taken as $1/c_i$, which allows us to compute the resistance of the system. The model is further subjected to a gradual stretching and, due to plasticity, the response force increases until a certain terminal value. We demonstrate that the recently developed sweeping process theory can be used to optimize the interplay between the terminal response force and the resistance on a physical domain of parameters $c_i.$ The proposed methodology can be used by practitioners for the design of multi-functional materials as an alternative to topological optimization.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.mtrl-sci" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T01:46:44Z</published>
+    <arxiv:comment>21 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Sakshi Malhotra</name>
+    </author>
+    <author>
+      <name>Yang Jiao</name>
+    </author>
+    <author>
+      <name>Oleg Makarenkov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21676v4</id>
+    <title>How Does Critical Batch Size Scale in Pre-training?</title>
+    <updated>2025-04-21T04:19:56Z</updated>
+    <link href="https://arxiv.org/abs/2410.21676v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21676v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Training large-scale models under given resources requires careful design of parallelism strategies. In particular, the efficiency notion of critical batch size (CBS), concerning the compromise between time and compute, marks the threshold beyond which greater data parallelism leads to diminishing returns. To operationalize it, we propose a measure of CBS and pre-train a series of auto-regressive language models, ranging from 85 million to 1.2 billion parameters, on the C4 dataset. Through extensive hyper-parameter sweeps and careful control of factors such as batch size, momentum, and learning rate along with its scheduling, we systematically investigate the impact of scale on CBS. Then we fit scaling laws with respect to model and data sizes to decouple their effects. Overall, our results demonstrate that CBS scales primarily with data size rather than model size, a finding we justify theoretically through the analysis of infinite-width limits of neural networks and infinite-dimensional least squares regression. Of independent interest, we highlight the importance of common hyper-parameter choices and strategies for studying large-scale pre-training beyond fixed training durations.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T02:54:06Z</published>
+    <arxiv:comment>ICLR 2025, Blog post: https://kempnerinstitute.harvard.edu/research/deeper-learning/how-does-critical-batch-size-scale-in-pre-training-decoupling-data-and-model-size</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Hanlin Zhang</name>
+    </author>
+    <author>
+      <name>Depen Morwani</name>
+    </author>
+    <author>
+      <name>Nikhil Vyas</name>
+    </author>
+    <author>
+      <name>Jingfeng Wu</name>
+    </author>
+    <author>
+      <name>Difan Zou</name>
+    </author>
+    <author>
+      <name>Udaya Ghai</name>
+    </author>
+    <author>
+      <name>Dean Foster</name>
+    </author>
+    <author>
+      <name>Sham Kakade</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21704v2</id>
+    <title>Stochastic Approximation with Unbounded Markovian Noise: A General-Purpose Theorem</title>
+    <updated>2025-11-07T16:35:19Z</updated>
+    <link href="https://arxiv.org/abs/2410.21704v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21704v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Motivated by engineering applications such as resource allocation in networks and inventory systems, we consider average-reward Reinforcement Learning with unbounded state space and reward function. Recent works studied this problem in the actor-critic framework and established finite sample bounds assuming access to a critic with certain error guarantees. We complement their work by studying Temporal Difference (TD) learning with linear function approximation and establishing finite-time bounds with the optimal $\mathcal{O}\left(1/ε^2\right)$ sample complexity. These results are obtained using the following general-purpose theorem for non-linear Stochastic Approximation (SA).
+  Suppose that one constructs a Lyapunov function for a non-linear SA with certain drift condition. Then, our theorem establishes finite-time bounds when this SA is driven by unbounded Markovian noise under suitable conditions. It serves as a black box tool to generalize sample guarantees on SA from i.i.d. or martingale difference case to potentially unbounded Markovian noise. The generality and the mild assumption of the setup enables broad applicability of our theorem. We illustrate its power by studying two more systems: (i) We improve upon the finite-time bounds of $Q$-learning by tightening the error bounds and also allowing for a larger class of behavior policies. (ii) We establish the first ever finite-time bounds for distributed stochastic optimization of high-dimensional smooth strongly convex function using cyclic block coordinate descent.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T03:40:53Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Shaan Ul Haque</name>
+    </author>
+    <author>
+      <name>Siva Theja Maguluri</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21770v2</id>
+    <title>Tensor-based empirical interpolation method and its application in model reduction</title>
+    <updated>2026-05-07T05:16:40Z</updated>
+    <link href="https://arxiv.org/abs/2410.21770v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21770v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In general, matrix or tensor-valued functions are approximated using the method developed for vector-valued functions by transforming the matrix-valued function into vector form. This paper proposes a tensor-based interpolation method to approximate a matrix-valued function without transforming it into the vector form. The tensor-based technique has the advantage of reducing offline and online computation without sacrificing much accuracy. The proposed method is an extension of the empirical interpolation method (EIM) for tensor bases. This paper presents a necessary theoretical framework to understand the method's functioning and limitations. Our mathematical analysis establishes a key characteristic of the proposed method: it consistently generates interpolation points in the form of a rectangular grid. This observation underscores a fundamental limitation that applies to any matrix-based approach relying on widely used techniques like EIM or DEIM method. It has also been theoretically shown that the proposed method is equivalent to the DEIM method applied in each direction due to the rectangular grid structure of the interpolation points. The application of the proposed method is shown in the model reduction of the semi-linear matrix differential equation. We have compared the approximation result of our proposed method with the DEIM method used to approximate a vector-valued function. The comparison result shows that the proposed method takes less time, albeit with a minor compromise with accuracy.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T06:12:43Z</published>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Brij Nandan Tripathi</name>
+    </author>
+    <author>
+      <name>Hanumant Singh Shekhawat</name>
+    </author>
+    <author>
+      <name>Seip Weiland</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21810v3</id>
+    <title>Univariate representations of solutions to generic polynomial complementarity problems</title>
+    <updated>2025-06-29T04:02:39Z</updated>
+    <link href="https://arxiv.org/abs/2410.21810v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21810v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>By using the squared slack variables technique, we demonstrate that the solution set of a general polynomial complementarity problem is the image, under a specific projection, of the set of real zeroes of a system of polynomials. This paper points out that, generically, this polynomial system has finitely many complex zeroes. In such a case, we use symbolic computation techniques to compute a univariate representation of the solution set. Consequently, univariate representations of special solutions, such as least-norm and sparse solutions, are obtained. After that, enumerating solutions boils down to solving problems governed by univariate polynomials. We also provide some experiments on small-scale problems with worst-case scenarios. At the end of the paper, we propose a method for computing approximate solutions to copositive polynomial complementarity problems that may have infinitely many solutions.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T07:28:10Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Vu Trung Hieu</name>
+    </author>
+    <author>
+      <name>Alfredo Noel Iusem</name>
+    </author>
+    <author>
+      <name>Paul Hugo Schmölling</name>
+    </author>
+    <author>
+      <name>Akiko Takeda</name>
+    </author>
+    <arxiv:doi>10.1007/s10957-025-02788-0</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10957-025-02788-0" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21821v1</id>
+    <title>Stability criteria of linear delay differential systems based on fundamental matrix</title>
+    <updated>2024-10-29T07:43:11Z</updated>
+    <link href="https://arxiv.org/abs/2410.21821v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21821v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate stability of linear delay differential systems. Stability criteria of the systems are derived based on integrals of the fundamental matrix. They are necessary and sufficient conditions for delay-dependent stability of the systems. Numerical examples are given to illustrate the main results.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T07:43:11Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Guang-Da Hu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21844v2</id>
+    <title>Optimizing Perishable and Non-Perishable Product Assignment to Packaging Lines in a Sustainable Manufacturing System: An AUGMECON2VIKOR Algorithm</title>
+    <updated>2025-05-29T11:57:31Z</updated>
+    <link href="https://arxiv.org/abs/2410.21844v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21844v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Identifying appropriate manufacturing systems for products can be considered a pivotal manufacturing task contributing to the optimization of operational and planning activities. It has gained importance in the food industry due to the distinct constraints and considerations posed by perishable and non-perishable items in this problem. Hence, this study proposes a new mathematical model according to knowledge discovery as well as an assignment model to optimize manufacturing systems for perishable, non-perishable, and hybrid products tailored to meet their unique characteristics. In the presented model, three objective functions are taken into account: (1) minimizing production costs by assigning the products to the right set of manufacturing systems, (2) maximizing the product quality by assigning the products to the systems, and (3) minimizing total CO2 emissions of the machines. A numerical example is utilized to evaluate the performance of AUGMECON2VIKOR compared to AUGMECON2. The results show that AUGMECON2VIKOR obtains superior Pareto solutions across all objective functions. Furthermore, the sensitivity analysis explores the positive green impacts, influencing both cost and quality.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T08:11:03Z</published>
+    <arxiv:comment>18th IFAC Symposium on Information Control Problems in Manufacturing (INCOM 2024)</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Reza Shahabi-Shahmiri</name>
+    </author>
+    <author>
+      <name>Reza Tavakkoli-Moghaddam</name>
+    </author>
+    <author>
+      <name>Zdenek Hanzalek</name>
+    </author>
+    <author>
+      <name>Mohammad Ghasemi</name>
+    </author>
+    <author>
+      <name>Seyed-Ali Mirnezami</name>
+    </author>
+    <author>
+      <name>Mohammad Rohaninejad</name>
+    </author>
+    <arxiv:doi>10.1016/j.ifacol.2024.09.068</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.ifacol.2024.09.068" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21863v6</id>
+    <title>On invariance of observability for BSDEs and its applications to stochastic control systems</title>
+    <updated>2025-05-06T00:29:27Z</updated>
+    <link href="https://arxiv.org/abs/2410.21863v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21863v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we establish the invariance of observability for the observed backward stochastic differential equations (BSDEs) with constant coefficients, relative to the filtered probability space. This signifies that the observability of these observed BSDEs with constant coefficients remains unaffected by the selection of the filtered probability space. As an illustrative application, we demonstrate that for stochastic control systems with constant coefficients, weak observability, approximate null controllability with cost, and stabilizability are equivalent across some or any filtered probability spaces.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T08:56:34Z</published>
+    <arxiv:comment>27 Pages</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Bao-Zhu Guo</name>
+    </author>
+    <author>
+      <name>Huaiqiang Yu</name>
+    </author>
+    <author>
+      <name>Meixuan Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21886v1</id>
+    <title>Bayesian Optimization for Hyperparameters Tuning in Neural Networks</title>
+    <updated>2024-10-29T09:23:24Z</updated>
+    <link href="https://arxiv.org/abs/2410.21886v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21886v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study investigates the application of Bayesian Optimization (BO) for the hyperparameter tuning of neural networks, specifically targeting the enhancement of Convolutional Neural Networks (CNN) for image classification tasks. Bayesian Optimization is a derivative-free global optimization method suitable for expensive black-box functions with continuous inputs and limited evaluation budgets. The BO algorithm leverages Gaussian Process regression and acquisition functions like Upper Confidence Bound (UCB) and Expected Improvement (EI) to identify optimal configurations effectively. Using the Ax and BOTorch frameworks, this work demonstrates the efficiency of BO in reducing the number of hyperparameter tuning trials while achieving competitive model performance. Experimental outcomes reveal that BO effectively balances exploration and exploitation, converging rapidly towards optimal settings for CNN architectures. This approach underlines the potential of BO in automating neural network tuning, contributing to improved accuracy and computational efficiency in machine learning pipelines.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T09:23:24Z</published>
+    <arxiv:comment>Bachelor Thesis in Optimization for Machine Learning, 57 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Gabriele Onorato</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21890v1</id>
+    <title>Numerical Boundary Control of Multi-Dimensional Hyperbolic Equations</title>
+    <updated>2024-10-29T09:32:10Z</updated>
+    <link href="https://arxiv.org/abs/2410.21890v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21890v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Existing theoretical stabilization results for linear, hyperbolic multi-dimensional problems are extended to the discretized multi-dimensional problems. In contrast to existing theoretical and numerical analysis in the spatially one-dimensional case the effect of the numerical dissipation is analyzed and explicitly quantified. Further, using dimensional splitting, the numerical analysis is extended to the multi-dimensional case. The findings are confirmed by numerical simulations for low-order and high-order DG schemes both in the one-dimensional and two-dimensional case.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T09:32:10Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Michael Herty</name>
+    </author>
+    <author>
+      <name>Kai Hinzmann</name>
+    </author>
+    <author>
+      <name>Siegfried Müller</name>
+    </author>
+    <author>
+      <name>Ferdinand Thein</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22001v1</id>
+    <title>Markov Stochastic Choice</title>
+    <updated>2024-10-29T12:44:27Z</updated>
+    <link href="https://arxiv.org/abs/2410.22001v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22001v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We examine the effect of item arrangement on choices using a novel decision-making model based on the Markovian exploration of choice sets. This model is inspired by experimental evidence suggesting that the decision-making process involves sequential search through rapid stochastic pairwise comparisons. Our findings show that decision-makers following a reversible process are unaffected by item rearrangements, and further demonstrate that this property can be inferred from their choice behavior. Additionally, we provide a characterization of the class of Markovian models in which the agent makes all possible pairwise comparisons with positive probability. The intersection of reversible models and those allowing all pairwise comparisons is observationally equivalent to the well-known Luce model. Finally, we characterize the class of Markovian models for which the initial fixation does not impact the final choice and show that choice data reveals the existence and composition of consideration sets.</summary>
+    <category term="econ.TH" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T12:44:27Z</published>
+    <arxiv:primary_category term="econ.TH"/>
+    <author>
+      <name>Kremena Valkanova</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22009v4</id>
+    <title>On uniqueness in structured model learning</title>
+    <updated>2026-02-16T10:34:03Z</updated>
+    <link href="https://arxiv.org/abs/2410.22009v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22009v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper addresses the problem of uniqueness in learning physical laws for systems of partial differential equations (PDEs). Contrary to most existing approaches, it considers a framework of structured model learning, where existing, approximately correct physical models are augmented with components that are learned from data. The main results of the paper are a uniqueness and a convergence result that cover a large class of PDEs and a suitable class of neural networks used for approximating the unknown model components. The uniqueness result shows that, in the limit of full, noiseless measurements, a unique identification of the unknown model components as functions is possible as classical regularization-minimizing solutions of the PDE system. This result is complemented by a convergence result showing that model components learned as parameterized neural networks from incomplete, noisy measurements approximate the regularization-minimizing solutions of the PDE system in the limit. These results are possible under specific properties of the approximating neural networks and due to a dedicated choice of regularization. With this, a practical contribution of this analytic paper is to provide a class of model learning frameworks different to standard settings where uniqueness can be expected in the limit of full measurements.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T12:56:39Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Martin Holler</name>
+    </author>
+    <author>
+      <name>Erion Morina</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22067v1</id>
+    <title>Backstepping Control of Continua of Linear Hyperbolic PDEs and Application to Stabilization of Large-Scale $n+m$ Coupled Hyperbolic PDE Systems</title>
+    <updated>2024-10-29T14:27:47Z</updated>
+    <link href="https://arxiv.org/abs/2410.22067v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22067v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop a backstepping control design for a class of continuum systems of linear hyperbolic PDEs, described by a coupled system of an ensemble of rightward transporting PDEs and a (finite) system of $m$ leftward transporting PDEs. The key analysis challenge of the design is to establish well-posedness of the resulting ensemble of kernel equations, since they evolve on a prismatic (3-D) domain and inherit the potential discontinuities of the kernels for the case of $n+m$ hyperbolic systems. We resolve this challenge generalizing the well-posedness analysis of Hu, Di Meglio, Vazquez, and Krstic to continua of general, heterodirectional hyperbolic PDE systems, while also constructing a proper Lyapunov functional.
+  Since the motivation for addressing such PDE systems continua comes from the objective to develop computationally tractable control designs for large-scale PDE systems, we then introduce a methodology for stabilization of general $n+m$ hyperbolic systems, constructing stabilizing backstepping control kernels based on the continuum kernels derived from the continuum system counterpart. This control design procedure is enabled by establishing that, as $n$ grows, the continuum backstepping control kernels can approximate (in certain sense) the exact kernels, and thus, they remain stabilizing (as formally proven). This approach guarantees that complexity of computation of stabilizing kernels does not grow with the number $n$ of PDE systems components. We further establish that the solutions to the $n+m$ PDE system converge, as $n\to\infty$, to the solutions of the corresponding continuum PDE system.
+  We also provide a numerical example in which the continuum kernels can be obtained in closed form (in contrast to the large-scale kernels), thus resulting in minimum complexity of control kernels computation, which illustrates the potential computational benefits of our approach.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T14:27:47Z</published>
+    <arxiv:comment>17 pages, 3 figures, submitted to Automatica</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Jukka-Pekka Humaloja</name>
+    </author>
+    <author>
+      <name>Nikolaos Bekiaris-Liberis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22068v3</id>
+    <title>A Riemannian gradient descent method for optimization on the indefinite Stiefel manifold</title>
+    <updated>2026-05-23T07:42:14Z</updated>
+    <link href="https://arxiv.org/abs/2410.22068v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22068v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the optimization problem with a generally quadratic matrix constraint of the form $X^TAX = J$, where $A$ is a given nonsingular, symmetric $n\times n$ matrix and $J$ is a given $k\times k$ symmetric matrix, with $k\leq n$, satisfying $J^2 = I_k$. Since the feasible set constitutes a differentiable manifold, called the indefinite Stiefel manifold, we approach this problem within the framework of Riemannian optimization. Namely, we first equip the manifold with a Riemannian metric and construct the associated geometric structure, then propose a retraction based on the Cayley transform, and finally suggest a Riemannian gradient descent method using the attained materials, whose global convergence is guaranteed. Our results not only cover the known cases, the orthogonal and generalized Stiefel manifolds, but also provide a Riemannian optimization solution for other constrained problems which has not been investigated. As applications, we consider, via trace minimization, several eigenvalue problems of symmetric positive definite matrix pencils, including the linear response eigenvalue problem, and a matrix least square problem, a general framework for the Procrustes problem and constrained matrix equations. The presented numerical results justify the theoretical findings.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T14:27:52Z</published>
+    <arxiv:comment>30 pages, 20 figures</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>Numerical Linear Algebra with Applications 33 (2), e70077, 2026</arxiv:journal_ref>
+    <author>
+      <name>Dinh Van Tiep</name>
+    </author>
+    <author>
+      <name>Nguyen Thanh Son</name>
+    </author>
+    <arxiv:doi>10.1002/nla.70077</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1002/nla.70077" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.00834v1</id>
+    <title>A Flight-Mechanics Solver for Aircraft Inverse Simulations and Application to 3D Mirage-III Maneuver</title>
+    <updated>2024-10-29T14:34:44Z</updated>
+    <link href="https://arxiv.org/abs/2411.00834v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.00834v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The main objective of this paper is to present a general mathematical model and an associated numerical algorithm applicable to an arbitrary fixed-wing fixed-mass aircraft undergoing an arbitrary maneuver, based on the 3D nonlinear coupled differential-algebraic equations of motion, including force, moment, kinematic and constraint equations. The model is formulated to address the inverse simulation problem where a target maneuver is prescribed and the corresponding time dependent patterns of the control variables are solved for to meet this maneuver. The model utilizes two different moving frames of references, namely the body axes and the wind axes. The numerical algorithm features sequential solution of equations in a fully explicit manner. It is straightforward to use the model in a reverse mode, namely the direct simulation problem. The inverse problem may be summarized as follows: Inputs: Time history of desired-trajectory rectangular coordinates relative to the ground-fixed axes. A constraint should be specified, which we arbitrarily chose it to be the bank angle. Also, certain geometric and aerodynamic aircraft data are needed. Outputs: Time history of the control variables (thrust magnitude, elevator angle, rudder angle, ailerons angle), which will satisfy the aimed trajectory. The paper finally applies the presented numerical algorithm to a roll maneuver for the Mirage-III fighter.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T14:34:44Z</published>
+    <arxiv:comment>13 pages, 15 figures, journal paper</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>Global Journal of Control Engineering and Technology, vol. 1, pp. 14-26, 2015</arxiv:journal_ref>
+    <author>
+      <name>Osama A. Marzouk</name>
+    </author>
+    <arxiv:doi>10.5281/zenodo.1346086</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.5281/zenodo.1346086" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22141v3</id>
+    <title>Singular Perturbations of Nonlocal HJB Equations in Multiscale Stochastic Control</title>
+    <updated>2025-11-10T09:49:14Z</updated>
+    <link href="https://arxiv.org/abs/2410.22141v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22141v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper investigates a class of multiscale stochastic control problems driven by $α$-stable Lévy noises, where the controlled dynamics evolve across separate slow and fast time scales. The associated value functions are governed by a family of nonlocal Hamilton-Jacobi-Bellman (HJB) equations subject to singular perturbations. By employing the perturbed test function method, we carefully analyze this singular perturbation problem and derive a limiting effective equation as the time-scale separation parameter $\varepsilon$ approaches zero. This limiting equation characterizes the value function of the averaged control problem, thereby establishing a rigorous averaging principle for the original multiscale system. The effective Hamiltonian-along with the corresponding averaged control problem is obtained by averaging with respect to the invariant measure of the fast process. Moreover, we provide a probabilistic proof of convergence and establish an explicit convergence rate for the value functions.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T15:39:29Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Qi Zhang</name>
+    </author>
+    <author>
+      <name>Yanjie Zhang</name>
+    </author>
+    <author>
+      <name>Ao Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22147v1</id>
+    <title>Exact Decomposition Branching exploiting Lattice Structures</title>
+    <updated>2024-10-29T15:46:07Z</updated>
+    <link href="https://arxiv.org/abs/2410.22147v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22147v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Strict inequalities in mixed-integer linear optimization can cause difficulties in guaranteeing convergence and exactness. Utilizing that optimal vertex solutions follow a lattice structure we propose a rounding rule for strict inequalities that guaranties exactness. The lattice used is generated by $Δ$-regularity of the constraint matrix belonging to the continuous variables. We apply this rounding rule to Decomposition Branching by Yildiz et al., which uses strict inequalities in its branching rule. We prove that the enhanced algorithm terminates after finite many steps with an exact solution. To validate our approach, we conduct computational experiments for two different models for which $Δ$-regularity is easily detectable. The results confirm the exactness of our enhanced algorithm and demonstrate that it typically generates smaller branch-and-bound trees.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T15:46:07Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Katrin Halbig</name>
+    </author>
+    <author>
+      <name>Timm Oertel</name>
+    </author>
+    <author>
+      <name>Dieter Weninger</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22266v1</id>
+    <title>Event-triggered boundary control of the linearized FitzHugh-Nagumo equation</title>
+    <updated>2024-10-29T17:27:10Z</updated>
+    <link href="https://arxiv.org/abs/2410.22266v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22266v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we address the exponential stabilization of the linearized FitzHugh-Nagumo system using an event-triggered boundary control strategy. Employing the backstepping method, we derive a feedback control law that updates based on specific triggering rules while ensuring the exponential stability of the closed-loop system. We establish the well-posedness of the system and analyze its input-to-state stability in relation to the deviations introduced by the event-triggered control. Numerical simulations demonstrate the effectiveness of this approach, showing that it stabilizes the system with fewer control updates compared to continuous feedback strategies while maintaining similar stabilization performance.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T17:27:10Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Víctor Hernández-Santamaría</name>
+    </author>
+    <author>
+      <name>Subrata Majumdar</name>
+    </author>
+    <author>
+      <name>Luz de Teresa</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22291v1</id>
+    <title>Computing Solutions to the Polynomial-Polynomial Regulator Problem</title>
+    <updated>2024-10-29T17:41:53Z</updated>
+    <link href="https://arxiv.org/abs/2410.22291v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22291v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the optimal regulation problem for nonlinear control-affine dynamical systems. Whereas the linear-quadratic regulator (LQR) considers optimal control of a linear system with quadratic cost function, we study polynomial systems with polynomial cost functions; we call this problem the polynomial-polynomial regulator (PPR). The resulting polynomial feedback laws provide two potential improvements over linear feedback laws: 1) they more accurately approximate the optimal control law, resulting in lower control costs, and 2) for some problems they can provide a larger region of stabilization. We derive explicit formulas -- and a scalable, general purpose software implementation -- for computing the polynomial approximation to the value function that solves the optimal control problem. The method is illustrated first on a low-dimensional aircraft stall stabilization example, for which PPR control recovers the aircraft from more severe stall conditions than LQR control. Then we demonstrate the scalability of the approach on a semidiscretization of dimension $n=129$ of a partial differential equation, for which the PPR control reduces the control cost by approximately 75% compared to LQR for the initial condition of interest.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T17:41:53Z</published>
+    <arxiv:comment>8 pages, 4 figures; accepted to 63rd IEEE Conference on Decision and Control</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Nicholas A. Corbin</name>
+    </author>
+    <author>
+      <name>Boris Kramer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22297v1</id>
+    <title>Shuffling Gradient-Based Methods for Nonconvex-Concave Minimax Optimization</title>
+    <updated>2024-10-29T17:47:22Z</updated>
+    <link href="https://arxiv.org/abs/2410.22297v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22297v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper aims at developing novel shuffling gradient-based methods for tackling two classes of minimax problems: nonconvex-linear and nonconvex-strongly concave settings. The first algorithm addresses the nonconvex-linear minimax model and achieves the state-of-the-art oracle complexity typically observed in nonconvex optimization. It also employs a new shuffling estimator for the "hyper-gradient", departing from standard shuffling techniques in optimization. The second method consists of two variants: semi-shuffling and full-shuffling schemes. These variants tackle the nonconvex-strongly concave minimax setting. We establish their oracle complexity bounds under standard assumptions, which, to our best knowledge, are the best-known for this specific setting. Numerical examples demonstrate the performance of our algorithms and compare them with two other methods. Our results show that the new methods achieve comparable performance with SGD, supporting the potential of incorporating shuffling strategies into minimax algorithms.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T17:47:22Z</published>
+    <arxiv:comment>45 pages, 5 figures (38th Conference on Neural Information Processing Systems (NeurIPS 2024))</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>38th Conference on Neural Information Processing Systems (NeurIPS 2024</arxiv:journal_ref>
+    <author>
+      <name>Quoc Tran-Dinh</name>
+    </author>
+    <author>
+      <name>Trang H. Tran</name>
+    </author>
+    <author>
+      <name>Lam M. Nguyen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22311v2</id>
+    <title>Convex Formulations for Training Two-Layer ReLU Neural Networks</title>
+    <updated>2025-03-17T09:56:35Z</updated>
+    <link href="https://arxiv.org/abs/2410.22311v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22311v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Solving non-convex, NP-hard optimization problems is crucial for training machine learning models, including neural networks. However, non-convexity often leads to black-box machine learning models with unclear inner workings. While convex formulations have been used for verifying neural network robustness, their application to training neural networks remains less explored. In response to this challenge, we reformulate the problem of training infinite-width two-layer ReLU networks as a convex completely positive program in a finite-dimensional (lifted) space. Despite the convexity, solving this problem remains NP-hard due to the complete positivity constraint. To overcome this challenge, we introduce a semidefinite relaxation that can be solved in polynomial time. We then experimentally evaluate the tightness of this relaxation, demonstrating its competitive performance in test accuracy across a range of classification tasks.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T17:53:15Z</published>
+    <arxiv:comment>Published as a conference paper at ICLR 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Karthik Prakhya</name>
+    </author>
+    <author>
+      <name>Tolga Birdal</name>
+    </author>
+    <author>
+      <name>Alp Yurtsever</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22322v4</id>
+    <title>Optimizing Posterior Samples for Bayesian Optimization via Rootfinding</title>
+    <updated>2025-04-01T15:53:30Z</updated>
+    <link href="https://arxiv.org/abs/2410.22322v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22322v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Bayesian optimization devolves the global optimization of a costly objective function to the global optimization of a sequence of acquisition functions. This inner-loop optimization can be catastrophically difficult if it involves posterior sample paths, especially in higher dimensions. We introduce an efficient global optimization strategy for posterior samples based on global rootfinding. It provides gradient-based optimizers with two sets of judiciously selected starting points, designed to combine exploration and exploitation. The number of starting points can be kept small without sacrificing optimization quality. Remarkably, even with just one point from each set, the global optimum is discovered most of the time. The algorithm scales practically linearly to high dimensions, breaking the curse of dimensionality. For Gaussian process Thompson sampling (GP-TS), we demonstrate remarkable improvement in both inner- and outer-loop optimization, surprisingly outperforming alternatives like EI and GP-UCB in most cases. Our approach also improves the performance of other posterior sample-based acquisition functions, such as variants of entropy search. Furthermore, we propose a sample-average formulation of GP-TS, which has a parameter to explicitly control exploitation and can be computed at the cost of one posterior sample. Our implementation is available at https://github.com/UQUH/TSRoots .</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T17:57:16Z</published>
+    <arxiv:comment>Published at the Thirteenth International Conference on Learning Representations (ICLR 2025)</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Taiwo A. Adebiyi</name>
+    </author>
+    <author>
+      <name>Bach Do</name>
+    </author>
+    <author>
+      <name>Ruda Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22435v1</id>
+    <title>Scalable computation of input-normal/output-diagonal balanced realization for control-affine polynomial systems</title>
+    <updated>2024-10-29T18:22:19Z</updated>
+    <link href="https://arxiv.org/abs/2410.22435v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22435v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a scalable tensor-based approach to computing input-normal/output-diagonal nonlinear balancing transformations for control-affine systems with polynomial nonlinearities. This transformation is necessary to determine the states that can be truncated when forming a reduced-order model. Given a polynomial representation for the controllability and observability energy functions, we derive the explicit equations to compute a polynomial transformation to induce input-normal/output-diagonal structure in the energy functions in the transformed coordinates. The transformation is computed degree-by-degree, similar to previous Taylor-series approaches in the literature. However, unlike previous works, we provide a detailed analysis of the transformation equations in Kronecker product form to enable a scalable implementation. We derive the explicit algebraic structure for the equations, present rigorous analyses for the solvability and algorithmic complexity of those equations, and provide general purpose open-source software implementations for the proposed algorithms to stimulate broader use of nonlinear balanced truncation model. We demonstrate that with our efficient implementation, computing the nonlinear transformation is approximately as expensive as computing the energy functions.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T18:22:19Z</published>
+    <arxiv:comment>11 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Nicholas A. Corbin</name>
+    </author>
+    <author>
+      <name>Arijit Sarkar</name>
+    </author>
+    <author>
+      <name>Jacquelien M. A. Scherpen</name>
+    </author>
+    <author>
+      <name>Boris Kramer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22521v1</id>
+    <title>Lyapunov Characterization for ISS of Impulsive Switched Systems</title>
+    <updated>2024-10-29T20:23:50Z</updated>
+    <link href="https://arxiv.org/abs/2410.22521v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22521v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this study, we investigate the ISS of impulsive switched systems that have modes with both stable and unstable flows. We assume that the switching signal satisfies mode-dependent average dwell and leave time conditions. To establish ISS conditions, we propose two types of time-varying ISS-Lyapunov functions: one that is non-decreasing and another one that is decreasing. Our research proves that the existence of either of these ISS-Lyapunov functions is a necessary and sufficient condition for ISS. We also present a technique for constructing a decreasing ISS-Lyapunov function from a non-decreasing one, which is useful for its own sake. Our findings also have added value to previous research that only studied sufficient conditions for ISS, as our results apply to a broader class of systems. This is because we impose less restrictive dwell and leave time constraints on the switching signal and our ISS-Lyapunov functions are time-varying with general nonlinear conditions imposed on them. Moreover, we provide a method to guarantee the ISS of a particular class of impulsive switched systems when the switching signal is unknown.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T20:23:50Z</published>
+    <arxiv:primary_category term="eess.SY"/>
+    <author>
+      <name>Saeed Ahmed</name>
+    </author>
+    <author>
+      <name>Patrick Bachmann</name>
+    </author>
+    <author>
+      <name>Stephan Trenn</name>
+    </author>
+    <arxiv:doi>10.1109/tac.2025.3648514</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/tac.2025.3648514" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22564v3</id>
+    <title>Vertical Federated Learning with Missing Features During Training and Inference</title>
+    <updated>2025-04-22T02:55:45Z</updated>
+    <link href="https://arxiv.org/abs/2410.22564v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22564v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vertical federated learning trains models from feature-partitioned datasets across multiple clients, who collaborate without sharing their local data. Standard approaches assume that all feature partitions are available during both training and inference. Yet, in practice, this assumption rarely holds, as for many samples only a subset of the clients observe their partition. However, not utilizing incomplete samples during training harms generalization, and not supporting them during inference limits the utility of the model. Moreover, if any client leaves the federation after training, its partition becomes unavailable, rendering the learned model unusable. Missing feature blocks are therefore a key challenge limiting the applicability of vertical federated learning in real-world scenarios. To address this, we propose LASER-VFL, a vertical federated learning method for efficient training and inference of split neural network-based models that is capable of handling arbitrary sets of partitions. Our approach is simple yet effective, relying on the sharing of model parameters and on task-sampling to train a family of predictors. We show that LASER-VFL achieves a $\mathcal{O}({1}/{\sqrt{T}})$ convergence rate for nonconvex objectives and, under the Polyak-Łojasiewicz inequality, it achieves linear convergence to a neighborhood of the optimum. Numerical experiments show improved performance of LASER-VFL over the baselines. Remarkably, this is the case even in the absence of missing features. For example, for CIFAR-100, we see an improvement in accuracy of $19.3\%$ when each of four feature blocks is observed with a probability of 0.5 and of $9.5\%$ when all features are observed. The code for this work is available at https://github.com/Valdeira/LASER-VFL.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T22:09:31Z</published>
+    <arxiv:comment>Accepted to ICLR 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Pedro Valdeira</name>
+    </author>
+    <author>
+      <name>Shiqiang Wang</name>
+    </author>
+    <author>
+      <name>Yuejie Chi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22596v2</id>
+    <title>Continuous-Time Line-of-Sight Constrained Trajectory Planning for 6-Degree of Freedom Systems</title>
+    <updated>2025-02-20T18:10:06Z</updated>
+    <link href="https://arxiv.org/abs/2410.22596v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22596v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Perception algorithms are ubiquitous in modern autonomy stacks, providing necessary environmental information to operate in the real world. Many of these algorithms depend on the visibility of keypoints, which must remain within the robot's line-of-sight (LoS), for reliable operation. This paper tackles the challenge of maintaining LoS on such keypoints during robot movement. We propose a novel method that addresses these issues by ensuring applicability to various sensor footprints, adaptability to arbitrary nonlinear system dynamics, and constant enforcement of LoS throughout the robot's path. Our experiments show that the proposed approach achieves significantly reduced LoS violation and runtime compared to existing state-of-the-art methods in several representative and challenging scenarios.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T23:20:07Z</published>
+    <arxiv:comment>This paper is accepted for the IEEE Robotics and Automation Letters (RA-L)</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Christopher R. Hayner</name>
+    </author>
+    <author>
+      <name>John M. Carson</name>
+    </author>
+    <author>
+      <name>Behçet Açıkmeşe</name>
+    </author>
+    <author>
+      <name>Karen Leung</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22600v1</id>
+    <title>Solving Minimum-Cost Reach Avoid using Reinforcement Learning</title>
+    <updated>2024-10-29T23:45:29Z</updated>
+    <link href="https://arxiv.org/abs/2410.22600v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22600v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Current reinforcement-learning methods are unable to directly learn policies that solve the minimum cost reach-avoid problem to minimize cumulative costs subject to the constraints of reaching the goal and avoiding unsafe states, as the structure of this new optimization problem is incompatible with current methods. Instead, a surrogate problem is solved where all objectives are combined with a weighted sum. However, this surrogate objective results in suboptimal policies that do not directly minimize the cumulative cost. In this work, we propose RC-PPO, a reinforcement-learning-based method for solving the minimum-cost reach-avoid problem by using connections to Hamilton-Jacobi reachability. Empirical results demonstrate that RC-PPO learns policies with comparable goal-reaching rates to while achieving up to 57% lower cumulative costs compared to existing methods on a suite of minimum-cost reach-avoid benchmarks on the Mujoco simulator. The project page can be found at https://oswinso.xyz/rcppo.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T23:45:29Z</published>
+    <arxiv:comment>Accepted to NeurIPS 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Oswin So</name>
+    </author>
+    <author>
+      <name>Cheng Ge</name>
+    </author>
+    <author>
+      <name>Chuchu Fan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22653v2</id>
+    <title>Inverse of the Gomory Corner Relaxation of Integer Programs</title>
+    <updated>2025-07-20T18:32:56Z</updated>
+    <link href="https://arxiv.org/abs/2410.22653v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22653v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We explore the inverse of integer programs (IPs) by studying the inverse of their Gomory corner relaxations (GCRs). We show that solving a set of inverse GCR problems always yields an upper bound on the optimal value of the inverse IP that is at least as tight as the optimal value of the inverse of the linear program (LP) relaxation. We provide conditions under which solving a set of inverse GCR problems exactly solves the inverse IP. We propose an LP formulation for solving the inverse GCR under the $L_1$ and $L_\infty$ norms by reformulating the inverse GCR as the inverse of a shortest path problem.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T02:46:13Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>George Lyu</name>
+    </author>
+    <author>
+      <name>Fatemeh Nosrat</name>
+    </author>
+    <author>
+      <name>Andrew J. Schaefer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22683v1</id>
+    <title>Inexact Augmented Lagrangian Methods for Conic Programs: Quadratic Growth and Linear Convergence</title>
+    <updated>2024-10-30T04:39:10Z</updated>
+    <link href="https://arxiv.org/abs/2410.22683v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22683v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Augmented Lagrangian Methods (ALMs) are widely employed in solving constrained optimizations, and some efficient solvers are developed based on this framework. Under the quadratic growth assumption, it is known that the dual iterates and the Karush-Kuhn-Tucker (KKT) residuals of ALMs applied to semidefinite programs (SDPs) converge linearly. In contrast, the convergence rate of the primal iterates has remained elusive. In this paper, we resolve this challenge by establishing new $\textit{quadratic growth}$ and $\textit{error bound}$ properties for primal and dual SDPs under the strict complementarity condition. Our main results reveal that both primal and dual iterates of the ALMs converge linearly contingent solely upon the assumption of strict complementarity and a bounded solution set. This finding provides a positive answer to an open question regarding the asymptotically linear convergence of the primal iterates of ALMs applied to semidefinite optimization.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T04:39:10Z</published>
+    <arxiv:comment>32 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Feng-Yi Liao</name>
+    </author>
+    <author>
+      <name>Lijun Ding</name>
+    </author>
+    <author>
+      <name>Yang Zheng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22698v1</id>
+    <title>An Iterative Algorithm for Regularized Non-negative Matrix Factorizations</title>
+    <updated>2024-10-30T05:12:06Z</updated>
+    <link href="https://arxiv.org/abs/2410.22698v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22698v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We generalize the non-negative matrix factorization algorithm of Lee and Seung to accept a weighted norm, and to support ridge and Lasso regularization. We recast the Lee and Seung multiplicative update as an additive update which does not get stuck on zero values. We apply the companion R package rnnmf to the problem of finding a reduced rank representation of a database of cocktails.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T05:12:06Z</published>
+    <arxiv:comment>6 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Steven E. Pav</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22826v5</id>
+    <title>Distributionally Robust Linear Quadratic Gaussian Regulator with Stationary Distributions</title>
+    <updated>2026-06-25T12:46:30Z</updated>
+    <link href="https://arxiv.org/abs/2410.22826v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22826v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the Linear Quadratic Gaussian regulation problem in the face of worst-case noise distributions when these are mutually independent, zero-mean, stationary, and within a radius (as measured by the Wasserstein distance) of some reference Gaussian noise distributions. Compared with nonstationary ambiguity models, our stationary modeling choice reduces conservatism when the disturbances are stationary, as is often the case in practice. We first show optimality of linear output-feedback policies via the existence of a Nash equilibrium in an equivalent zero-sum game between a control engineer and a fictitious adversary that compete to minimize and maximize the control cost. Additionally, we show that Nash equilibria may fail to exist when the distributions are not restricted to have zero mean. We then propose an iterated best-response algorithm to compute Nash equilibria and thereby the optimal feedback policies. Our computational framework unifies two seemingly different viewpoints: game-theoretic iterated best response and Frank-Wolfe approaches. Finally, we illustrate the robustness of the proposed controller to unknown noise distributions on an inverted pendulum with physical parameters, a canonical control benchmark.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T09:07:16Z</published>
+    <arxiv:comment>Accepted for publication in the IEEE Control Systems Letters (L-CSS)</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Alain Schöbi</name>
+    </author>
+    <author>
+      <name>Nicolas Lanzetti</name>
+    </author>
+    <author>
+      <name>Florian Dörfler</name>
+    </author>
+    <author>
+      <name>Raffaello D'Andrea</name>
+    </author>
+    <author>
+      <name>Antonio Terpin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22885v1</id>
+    <title>Necessary conditions for a minimum in variational problems with delay in the presence of degeneracies</title>
+    <updated>2024-10-30T10:31:31Z</updated>
+    <link href="https://arxiv.org/abs/2410.22885v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22885v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This article explores minimum of an extremal in the variational problem with delay under the degeneracy of the Weierstrass condition. Here for study the minimality of extremal, variations of the Weierstrass type are used in two forms: in the form of variations on the right with respect to the given point, and in the form of variations on the left with respect to the same point. Further, using these variations, formulas for the increments of the functional are obtained. The exploring of the minimality of the extremal with the help of these formulas is conducted under the assumption that the Weierstrass condition degenerates. As a result, considering different forms of degenerations (degeneracy of the Weieristrass condition at a single point and at points of a certain interval), we obtain the necessary conditions of the inequality type and the equality type for a strong and weak local minimum. A specific example is given to demonstrate the effectiveness of the results obtained in this article.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T10:31:31Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>M. J. Mardanov</name>
+    </author>
+    <author>
+      <name>T. K. Melikov</name>
+    </author>
+    <author>
+      <name>G. V. Hajiyeva</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.22992v2</id>
+    <title>Dynamic Matching with Post-allocation Service and its Application to Refugee Resettlement</title>
+    <updated>2025-07-02T00:39:19Z</updated>
+    <link href="https://arxiv.org/abs/2410.22992v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22992v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Motivated by our collaboration with a major refugee resettlement agency in the U.S., we study a dynamic matching problem where each new arrival (a refugee case) must be matched immediately and irrevocably to one of the static resources (a location with a fixed annual quota). In addition to consuming the static resource, each case requires post-allocation services from a server, such as a translator. Given the uncertainty in service time, a server may not be available at a given time, thus we refer to it as a dynamic resource. Upon matching, the case will wait to avail service in a first-come-first-serve manner. Bursty matching to a location may result in undesirable congestion at its corresponding server. Consequently, the central planner (the agency) faces a dynamic matching problem with an objective that combines the matching reward (captured by pair-specific employment outcomes) with the cost for congestion for dynamic resources and over-allocation for the static ones. Motivated by the observed fluctuations in the composition of refugee pools across the years, we aim to design algorithms that do not rely on distributional knowledge. We develop learning-based algorithms that are asymptotically optimal in certain regimes, easy to interpret, and computationally fast. Our design is based on learning the dual variables of the underlying optimization problem; however, the main challenge lies in the time-varying nature of the dual variables associated with dynamic resources. Our theoretical development brings together techniques from Lyapunov analysis, adversarial online learning, and stochastic optimization. On the application side, when tested on real data from our partner agency and incorporating practical considerations, our method outperforms existing ones making it a viable candidate for replacing the current practice upon experimentation.</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T13:17:38Z</published>
+    <arxiv:comment>Preliminary conference version appeared in ACM Economics and Computation (EC 2024)</arxiv:comment>
+    <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Kirk Bansak</name>
+    </author>
+    <author>
+      <name>Soonbong Lee</name>
+    </author>
+    <author>
+      <name>Vahideh Manshadi</name>
+    </author>
+    <author>
+      <name>Rad Niazadeh</name>
+    </author>
+    <author>
+      <name>Elisabeth Paulson</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23016v2</id>
+    <title>Regularity and stability for the Gibbs conditioning principle on path space via McKean-Vlasov control</title>
+    <updated>2025-01-07T09:39:51Z</updated>
+    <link href="https://arxiv.org/abs/2410.23016v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23016v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider a system of diffusion processes interacting through their empirical distribution. Assuming that the empirical average of a given observable can be observed at any time, we derive regularity and quantitative stability results for the optimal solutions in the associated version of the Gibbs conditioning principle. The proofs rely on the analysis of a McKean-Vlasov control problem with distributional constraints. Some new estimates are derived for Hamilton-Jacobi-Bellman equations and the Hessian of the log-density of diffusion processes, which are of independent interest.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T13:46:07Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Louis-Pierre Chaintron</name>
+      <arxiv:affiliation>DMA</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Giovanni Conforti</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23037v1</id>
+    <title>Accurate Solutions to Optimal Control Problems via a Flexible Mesh and Integrated Residual Transcription</title>
+    <updated>2024-10-30T14:04:32Z</updated>
+    <link href="https://arxiv.org/abs/2410.23037v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23037v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose joining a flexible mesh design with an integrated residual transcription in order to improve the accuracy of numerical solutions to optimal control problems. This approach is particularly useful when state or input trajectories are non-smooth, but it may also be beneficial when dynamics constraints are stiff. Additionally, we implement an initial phase that will ensure a feasible solution is found and can be implemented immediately in real-time controllers. Subsequent iterations with warm-starting will improve the solution until optimality is achieved. Optimizing over the mesh node locations allows for discontinuities to be captured exactly, while integrated residuals account for the approximation error in-between the nodal points. First, we numerically show the improved convergence order for the flexible mesh. We then present the feasibility-driven approach to solve control problems and show how flexible meshing and integrated residual methods can be used in practice. The presented numerical examples demonstrate for the first time the numerical implementation of a flexible mesh for an integrated residual transcription. The results show that our proposed method can be more than two times more accurate than conventional fixed mesh collocation for the same computational time and more than three times more accurate for the same problem size.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T14:04:32Z</published>
+    <arxiv:primary_category term="eess.SY"/>
+    <author>
+      <name>Lucian Nita</name>
+    </author>
+    <author>
+      <name>Eric C. Kerrigan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23045v2</id>
+    <title>Beyond hypergraph acyclicity: limits of tractability for pseudo-Boolean optimization</title>
+    <updated>2025-01-31T18:53:56Z</updated>
+    <link href="https://arxiv.org/abs/2410.23045v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23045v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we study the problem of minimizing a polynomial function with literals over all binary points, often referred to as pseudo-Boolean optimization. We investigate the fundamental limits of computation for this problem by providing new necessary conditions and sufficient conditions for tractability. On the one hand, we obtain the first intractability results, in the best-case sense, for pseudo-Boolean optimization problems on signed hypergraphs with bounded rank, in terms of the treewidth of the intersection graph. Namely, first, under some mild assumptions, we show that for every sequence of hypergraphs indexed by the treewidth and with bounded rank, the complexity of solving the associated pseudo-Boolean optimization problem grows super-polynomially in the treewidth. Second, we show that any hypergraph of bounded rank is the underlying hypergraph of some signed hypergraph for which the corresponding pseudo-Boolean polytope has an exponential extension complexity in the treewidth. On the other hand, we introduce the nest-set gap, a new hypergraph-theoretic notion that enables us to define a notion of "distance" from the hypergaph acyclicity. We prove that if this distance is bounded, the pseudo-Boolean polytope admits a polynomial-size extended formulation. This in turn enables us to obtain a polynomial-time algorithm for a large class of pseudo-Boolean optimization problems whose underlying hypergraphs contain beta-cycles.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T14:11:22Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Alberto Del Pia</name>
+    </author>
+    <author>
+      <name>Aida Khajavirad</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23055v1</id>
+    <title>Strongly quasiconvex functions: what we know (so far)</title>
+    <updated>2024-10-30T14:24:09Z</updated>
+    <link href="https://arxiv.org/abs/2410.23055v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23055v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Introduced by Polyak in 1966, the class of strongly quasiconvex functions includes some interesting nonconvex members, like the square root of the Euclidean norm or ratios with a nonnegative strongly convex numerator and a concave and positive denominator. This survey collects the vast majority of the results involving strongly quasiconvex functions available in the literature at the moment, presenting, in particular, algorithms for minimizing such functions, and suggests some directions where additional investigations would be welcome.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T14:24:09Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Sorin-Mihai Grad</name>
+    </author>
+    <author>
+      <name>Felipe Lara</name>
+    </author>
+    <author>
+      <name>Raúl T. Marcavillaca</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23135v1</id>
+    <title>A template for gradient norm minimization</title>
+    <updated>2024-10-30T15:47:43Z</updated>
+    <link href="https://arxiv.org/abs/2410.23135v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23135v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The gradient mapping norm is a strong and easily verifiable stopping criterion for first-order methods on composite problems. When the objective exhibits the quadratic growth property, the gradient mapping norm minimization problem can be solved by online parameter-free and adaptive first-order schemes with near-optimal worst-case rates. In this work we address problems where quadratic growth is absent, a class for which no methods with all the aforementioned properties are known to exist. We formulate a template whose instantiation recovers the existing Performance Estimation derived approaches. Our framework provides a simple human-readable interpretation along with runtime convergence rates for these algorithms. Moreover, our template can be used to construct a quasi-online parameter-free method applicable to the entire class of composite problems while retaining the optimal worst-case rates with the best known proportionality constant. The analysis also allows for adaptivity. Preliminary simulation results suggest that our scheme is highly competitive in practice with the existing approaches, either obtained via Performance Estimation or employing Accumulative Regularization.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T15:47:43Z</published>
+    <arxiv:comment>42 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Mihai I. Florea</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23146v4</id>
+    <title>Identifiability and Exact Reconstruction of the Optimal Transport Cost on Finite Spaces</title>
+    <updated>2026-08-06T07:19:53Z</updated>
+    <link href="https://arxiv.org/abs/2410.23146v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23146v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The goal of optimal transport (OT) is to find optimal assignments or matchings between data sets which minimize the total cost for a given cost function. However, sometimes the cost function is unknown but we have access to (parts of) the solution to the OT problem, e.g.\ the OT plan or the value of the objective function. Recovering the cost from such information is called inverse OT and has become recently of certain interest triggered by novel applications, e.g.\ in social science and economics. This raises the issue under which circumstances such cost is identifiable, i.e., it can be uniquely recovered from other OT quantities. In this work we provide sufficient and necessary conditions for the identifiability of the cost function on finite ground spaces. We find that such conditions correspond to the combinatorial structure of the corresponding linear program and discuss its computational complexity and implications for cost estimation in statistical linear models.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T16:03:13Z</published>
+    <arxiv:comment>30 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>Discrete Applied Mathematics 394 (2026) 352-371</arxiv:journal_ref>
+    <author>
+      <name>Alberto González-Sanz</name>
+    </author>
+    <author>
+      <name>Michel Groppe</name>
+    </author>
+    <author>
+      <name>Axel Munk</name>
+    </author>
+    <arxiv:doi>10.1016/j.dam.2026.08.012</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.dam.2026.08.012" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23220v2</id>
+    <title>Method of Moments for Estimation of Noisy Curves</title>
+    <updated>2025-11-17T01:53:35Z</updated>
+    <link href="https://arxiv.org/abs/2410.23220v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23220v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we study the problem of recovering a ground truth high dimensional piecewise linear curve $C^*(t):[0, 1]\to\mathbb{R}^d$ from a high noise Gaussian point cloud with covariance $σ^2I$ centered around the curve. We establish that the sample complexity of recovering $C^*$ from data scales with order at least $σ^6$. We then show that recovery of a piecewise linear curve from the third moment is locally well-posed, and hence $O(σ^6)$ samples is also sufficient for recovery. We propose methods to recover a curve from data based on a fitting to the third moment tensor with a careful initialization strategy and conduct some numerical experiments verifying the ability of our methods to recover curves. All code for our numerical experiments is publicly available on GitHub.</summary>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T17:11:16Z</published>
+    <arxiv:comment>To appear in SIAM Journal on Mathematics of Data Science</arxiv:comment>
+    <arxiv:primary_category term="math.ST"/>
+    <author>
+      <name>Phillip Lo</name>
+    </author>
+    <author>
+      <name>Yuehaw Khoo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23251v1</id>
+    <title>Performative Control for Linear Dynamical Systems</title>
+    <updated>2024-10-30T17:35:37Z</updated>
+    <link href="https://arxiv.org/abs/2410.23251v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23251v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce the framework of performative control, where the policy chosen by the controller affects the underlying dynamics of the control system. This results in a sequence of policy-dependent system state data with policy-dependent temporal correlations. Following the recent literature on performative prediction [21], we introduce the concept of a performatively stable control (PSC) solution. We first propose a sufficient condition for the performative control problem to admit a unique PSC solution with a problem-specific structure of distributional sensitivity propagation and aggregation. We further analyze the impacts of system stability on the existence of the PSC solution. Specifically, for almost surely strongly stable policy-dependent dynamics, the PSC solution exists if the sum of the distributional sensitivities is small enough. However, for almost surely unstable policy-dependent dynamics, the existence of the PSC solution will necessitate a temporally backward decaying of the distributional sensitivities. We finally provide a repeated stochastic gradient descent scheme that converges to the PSC solution and analyze its non-asymptotic convergence rate. Numerical results validate our theoretical analysis.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T17:35:37Z</published>
+    <arxiv:comment>34 pages, 2 figures, NeurIPS 2024</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Songfu Cai</name>
+    </author>
+    <author>
+      <name>Fei Han</name>
+    </author>
+    <author>
+      <name>Xuanyu Cao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23270v2</id>
+    <title>Generalized Short Path Algorithms: Towards Super-Quadratic Speedup over Markov Chain Search for Combinatorial Optimization</title>
+    <updated>2025-12-01T16:19:12Z</updated>
+    <link href="https://arxiv.org/abs/2410.23270v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23270v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We analyze generalizations of quantum algorithms based on the short path framework first proposed by Hastings~[\textit{Quantum} 2, 78 (2018)], which has been extended and shown by Dalzell~et~al.~[STOC~'23] to achieve super-Grover speedups for certain binary optimization problems. We demonstrate that, under some commonly satisfied technical conditions, an appropriate generalization can achieve super-quadratic speedups not only over unstructured search but also over a classical optimization algorithm that searches for the optimum by drawing samples from the stationary distribution of a Markov chain. We employ this framework to obtain algorithms for problems including variants of Max Bisection, Max Independent Set, and finding the ground states of the Antiferromagnetic Ising Model and the Sherrington-Kirkpatrick Model, whose runtimes are asymptotically faster than those obtainable with previous short path techniques. In certain cases, our algorithms achieve super-quadratic speedups compared to the best known classical algorithms with rigorously established runtimes.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T17:52:56Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Shouvanik Chakrabarti</name>
+    </author>
+    <author>
+      <name>Dylan Herman</name>
+    </author>
+    <author>
+      <name>Guneykan Ozgul</name>
+    </author>
+    <author>
+      <name>Shuchen Zhu</name>
+    </author>
+    <author>
+      <name>Brandon Augustino</name>
+    </author>
+    <author>
+      <name>Tianyi Hao</name>
+    </author>
+    <author>
+      <name>Zichang He</name>
+    </author>
+    <author>
+      <name>Ruslan Shaydulin</name>
+    </author>
+    <author>
+      <name>Marco Pistoia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23285v3</id>
+    <title>Provable Acceleration for Diffusion Models under Minimal Assumptions</title>
+    <updated>2025-02-26T17:35:05Z</updated>
+    <link href="https://arxiv.org/abs/2410.23285v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23285v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Score-based diffusion models, while achieving minimax optimality for sampling, are often hampered by slow sampling speeds due to the high computational burden of score function evaluations. Despite the recent remarkable empirical advances in speeding up the score-based samplers, theoretical understanding of acceleration techniques remains largely limited. To bridge this gap, we propose a novel training-free acceleration scheme for stochastic samplers. Under minimal assumptions -- namely, $L^2$-accurate score estimates and a finite second-moment condition on the target distribution -- our accelerated sampler provably achieves $\varepsilon$-accuracy in total variation within $\widetilde{O}(d^{5/4}/\sqrt{\varepsilon})$ iterations, thereby significantly improving upon the $\widetilde{O}(d/\varepsilon)$ iteration complexity of standard score-based samplers for $\varepsilon\leq 1/\sqrt{d}$. Notably, our convergence theory does not rely on restrictive assumptions on the target distribution or higher-order score estimation guarantees.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T17:59:06Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Gen Li</name>
+    </author>
+    <author>
+      <name>Changxiao Cai</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23362v2</id>
+    <title>Tightening convex relaxations of trained neural networks: a unified approach for convex and S-shaped activations</title>
+    <updated>2026-03-30T21:29:24Z</updated>
+    <link href="https://arxiv.org/abs/2410.23362v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23362v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The non-convex nature of trained neural networks has created significant obstacles in their incorporation into optimization models. In this context, Anderson et al. (2020) provided a framework to obtain the convex hull of the graph of a piecewise linear convex activation function composed with an affine function; this effectively convexifies activations such as the ReLU together with the affine transformation that precedes it. In this article, we contribute to this line of work by developing a recursive formula that yields a tight convexification for the composition of an activation with an affine function for a wide scope of activation functions, namely, convex or ``S-shaped". Our approach can be used to efficiently compute separating hyperplanes or determine that none exists in various settings, including non-polyhedral cases.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T18:09:53Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Pablo Carrasco</name>
+    </author>
+    <author>
+      <name>Gonzalo Muñoz</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23385v1</id>
+    <title>A Framework for the Solution of Tree-Coupled Saddle-Point Systems</title>
+    <updated>2024-10-30T18:40:24Z</updated>
+    <link href="https://arxiv.org/abs/2410.23385v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23385v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the solution of saddle-point systems with a tree-based block structure, introducing a parallelizable direct method for their solution. As our key contribution, we then propose several structure-exploiting preconditioners to be used during applications of the MINRES and GMRES algorithms and analyze their properties. We adapt several concepts originating in the field of multigrid methods, obtaining a variety of problem-adapted multi-level methods. We analyze the complexity of all algorithms, and derive a number of results on eigenvalues of the preconditioned system and convergence of iterative methods. We validate our theoretical findings through a range of numerical experiments.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T18:40:24Z</published>
+    <arxiv:comment>37 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Christoph Hansknecht</name>
+    </author>
+    <author>
+      <name>Bernhard Heinzelreiter</name>
+    </author>
+    <author>
+      <name>John W. Pearson</name>
+    </author>
+    <author>
+      <name>Andreas Potschka</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23387v1</id>
+    <title>A Dynamic Strategic Plan for the Transition to a Clean Bus Fleet using Multi-Stage Stochastic Programming with a Case Study in Istanbul</title>
+    <updated>2024-10-30T18:41:43Z</updated>
+    <link href="https://arxiv.org/abs/2410.23387v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23387v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In recent years, the transition to clean bus fleets has accelerated. Although this transition might bring environmental and economic benefits, it requires a long-term strategic plan due to the large investment costs involved. This paper proposes a multi-stage stochastic program to optimize strategic plans for the clean bus fleet transition that explicitly considers the uncertainty scenarios in the cost and efficiency improvements of clean buses. Our optimization model minimizes the total expected cost subject to emission targets, budget restrictions and several other operational considerations. We propose a new forecasting approach that captures the correlation between these improvements to obtain realistic future pathways for Battery Electric Buses (BEBs) and Hydrogen Fuel Cell Buses (HFCBs), which are then given to the multi-stage stochastic program as scenarios. We also utilize a physics-based model for BEBs to accurately capture their energy consumption and recharging needs. As a case study, we focus on the complex public bus network of Istanbul, which aims to transition to a clean bus fleet by 2050. Utilizing real datasets, we solve a five-stage stochastic program spanning a 25-year planning horizon that involves 256 scenarios to obtain dynamic strategic plans that can be used by the policy makers. Our results suggest that BEBs are more advantageous than HFCBs, even in slow BEB but fast HFCB development scenarios. We also conduct several sensitivity analyses to understand the effects of the intermediate emission targets, budget limitations and energy prices.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T18:41:43Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Neman Karimi</name>
+    </author>
+    <author>
+      <name>Burak Kocuk</name>
+    </author>
+    <author>
+      <name>Tugce Yuksel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23401v2</id>
+    <title>Plug-and-play superiorization</title>
+    <updated>2025-06-10T20:14:20Z</updated>
+    <link href="https://arxiv.org/abs/2410.23401v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23401v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The superiorization methodology (SM) is an optimization heuristic in which an iterative algorithm, which aims to solve a particular problem, is ``superiorized'' to promote solutions that are improved with respect to some secondary criterion. This superiorization is achieved by perturbing iterates of the algorithm in nonascending directions of a prescribed function that penalizes undesirable characteristics in the solution; the solution produced by the superiorized algorithm should therefore be improved with respect to the value of this function. In this paper, we broaden the SM to allow for the perturbations to be introduced by an arbitrary procedure instead, using a plug-and-play approach. This allows for operations such as image denoisers or deep neural networks, which have applications to a broad class of problems, to be incorporated within the superiorization methodology. As proof of concept, we perform numerical simulations involving low-dose and sparse-view computed tomography image reconstruction, comparing the plug-and-play approach to two conventionally superiorized algorithms, as well as a post-processing approach. The plug-and-play approach provides comparable or better image quality in most cases, while also providing advantages in terms of computing time, and data fidelity of the solutions.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.med-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T19:06:47Z</published>
+    <arxiv:comment>20 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Jon Henshaw</name>
+    </author>
+    <author>
+      <name>Aviv Gibali</name>
+    </author>
+    <author>
+      <name>Thomas Humphries</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23449v1</id>
+    <title>Heterogeneous Min-Max Multi-Vehicle Multi-Depot Traveling Salesman Problem: Heuristics and Computational Results</title>
+    <updated>2024-10-30T20:42:07Z</updated>
+    <link href="https://arxiv.org/abs/2410.23449v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23449v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, a heuristic for a heterogeneous min-max multi-vehicle multi-depot traveling salesman problem is proposed, wherein heterogeneous vehicles start from given depot locations and need to cover a given set of targets. In the considered problem, vehicles can be structurally heterogeneous due to different vehicle speeds and/or functionally heterogeneous due to different vehicle-target assignments originating from different sensing capabilities of vehicles. The proposed heuristic for the considered problem has three stages: an initialization stage to generate an initial feasible solution, a local search stage to improve the incumbent solution by searching through different neighborhoods, and a perturbation/shaking stage, wherein the incumbent solution is perturbed to break from a local minimum. In this study, three types of neighborhood searches are employed. Furthermore, two different methods for constructing the initial feasible solution are considered, and multiple variations in the neighborhoods considered are explored in this study. The considered variations and construction methods are evaluated on a total of 128 instances generated with varying vehicle-to-target ratios, distribution for generating the targets, and vehicle-target assignment and are benchmarked against the best-known heuristic for this problem. Two heuristics were finally proposed based on the importance provided to objective value or computation time through extensive computational studies.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T20:42:07Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Deepak Prakash Kumar</name>
+    </author>
+    <author>
+      <name>Sivakumar Rathinam</name>
+    </author>
+    <author>
+      <name>Swaroop Darbha</name>
+    </author>
+    <author>
+      <name>Trevor Bihl</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23480v2</id>
+    <title>A graph-based heuristic for the non-stationary stochastic lot-sizing problem under penalty costs</title>
+    <updated>2026-06-23T13:42:59Z</updated>
+    <link href="https://arxiv.org/abs/2410.23480v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23480v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper introduces a graph-based algorithm for solving single-item, single-location inventory lot-sizing problems under non-stationary stochastic demand using the $(R_t, S_t)$ policy and a penalty cost scheme. The proposed method relaxes the original mixed-integer linear programming (MILP) model by eliminating non-negative order quantity constraints and formulating it as a shortest-path problem on a weighted directed acyclic graph. A repetitive augmentation procedure is proposed to resolve any infeasibility in the solution. This procedure consists of three stages: (1) filtration, (2) repeated augmentation by redirecting, reconnecting, and duplicating between newly introduced and existing nodes to adjust the graph and eliminate negative replenishment orders, and (3) re-optimising. The effectiveness and computational efficiency of the proposed approach are assessed through extensive experiments on 1,620 test instances across various demand patterns and parameter settings. The results show that 195 instances required augmentation, mainly those with high penalty costs, low fixed ordering costs, large demand variability, and extended planning horizons. The efficiency of the algorithm for instances with extended planning horizon scenarios demonstrates its suitability for use in real-world scenarios.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T22:12:19Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>International Journal of Production Economics, Volume 299, 2026, 110112, ISSN 0925-5273</arxiv:journal_ref>
+    <author>
+      <name>Xiyuan Ma</name>
+    </author>
+    <author>
+      <name>Roberto Rossi</name>
+    </author>
+    <author>
+      <name>Thomas Welsh Archibald</name>
+    </author>
+    <arxiv:doi>10.1016/j.ijpe.2026.110112</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.ijpe.2026.110112" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23482v1</id>
+    <title>Multi-fidelity Machine Learning for Uncertainty Quantification and Optimization</title>
+    <updated>2024-10-30T22:22:07Z</updated>
+    <link href="https://arxiv.org/abs/2410.23482v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23482v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In system analysis and design optimization, multiple computational models are typically available to represent a given physical system. These models can be broadly classified as high-fidelity models, which provide highly accurate predictions but require significant computational resources, and low-fidelity models, which are computationally efficient but less accurate. Multi-fidelity methods integrate high- and low-fidelity models to balance computational cost and predictive accuracy. This perspective paper provides an in-depth overview of the emerging field of machine learning-based multi-fidelity methods, with a particular emphasis on uncertainty quantification and optimization. For uncertainty quantification, a particular focus is on multi-fidelity graph neural networks, compared with multi-fidelity polynomial chaos expansion. For optimization, our emphasis is on multi-fidelity Bayesian optimization, offering a unified perspective on multi-fidelity priors and proposing an application strategy when the objective function is an integral or a weighted sum. We highlight the current state of the art, identify critical gaps in the literature, and outline key research opportunities in this evolving field.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T22:22:07Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>Journal of Machine Learning for Modeling and Computing, Vol. 5, No. 4, pp. 77--94, (2024)</arxiv:journal_ref>
+    <author>
+      <name>Ruda Zhang</name>
+    </author>
+    <author>
+      <name>Negin Alemazkoor</name>
+    </author>
+    <arxiv:doi>10.1615/JMachLearnModelComput.2024055786</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1615/JMachLearnModelComput.2024055786" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23536v1</id>
+    <title>On Cost-Sensitive Distributionally Robust Log-Optimal Portfolio</title>
+    <updated>2024-10-31T00:56:47Z</updated>
+    <link href="https://arxiv.org/abs/2410.23536v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23536v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper addresses a novel \emph{cost-sensitive} distributionally robust log-optimal portfolio problem, where the investor faces \emph{ambiguous} return distributions, and a general convex transaction cost model is incorporated. The uncertainty in the return distribution is quantified using the \emph{Wasserstein} metric, which captures distributional ambiguity. We establish conditions that ensure robustly survivable trades for all distributions in the Wasserstein ball under convex transaction costs. By leveraging duality theory, we approximate the infinite-dimensional distributionally robust optimization problem with a finite convex program, enabling computational tractability for mid-sized portfolios. Empirical studies using S\&amp;P 500 data validate our theoretical framework: without transaction costs, the optimal portfolio converges to an equal-weighted allocation, while with transaction costs, the portfolio shifts slightly towards the risk-free asset, reflecting the trade-off between cost considerations and optimal allocation.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.CP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T00:56:47Z</published>
+    <arxiv:comment>Submitted for possible publication</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Chung-Han Hsieh</name>
+    </author>
+    <author>
+      <name>Xiao-Rou Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23542v1</id>
+    <title>Coach Reservation for Groups Requests</title>
+    <updated>2024-10-31T01:06:17Z</updated>
+    <link href="https://arxiv.org/abs/2410.23542v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23542v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Passenger transportation is a core aspect of a railway company's business, with ticket sales playing a central role in generating revenue. Profitable operations in this context rely heavily on the effectiveness of reject-or-assign policies for coach reservations. As in traditional revenue management, uncertainty in demand presents a significant challenge, particularly when seat availability is limited and passengers have varying itineraries. We extend traditional models from the literature by addressing both offline and online versions of the coach reservation problem for group requests, where two or more passengers must be seated in the same coach. For the offline case, in which all requests are known in advance, we propose an exact mathematical programming formulation that incorporates a first-come, first-served fairness condition, ensuring compliance with transportation regulations. We also propose algorithms for online models of the problem, in which requests are only revealed upon arrival, and the reject-or-assign decisions must be made in real-time. Our analysis for one of these models overcomes known barriers in the packing literature, yielding strong competitive ratio guarantees when group sizes are relatively small compared to coach capacity - a common scenario in practice. Using data from Shinkansen Tokyo-Shin-Osaka line, our numerical experiments demonstrate the practical effectiveness of the proposed policies. Our work provides compelling evidence supporting the adoption of fairness constraints, as revenue losses are minimal, and simple algorithms are sufficient for real-time decision-making. Moreover, our findings provide a strong support for the adoption of fairness in the railway industry and highlight the financial viability of a regulatory framework that allows railway companies to delay coach assignments if they adhere to stricter rules regarding request rejections.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T01:06:17Z</published>
+    <arxiv:comment>24 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Carlos H. Cardonha</name>
+    </author>
+    <author>
+      <name>Arvind U. Raghunathan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23574v3</id>
+    <title>Online Convex Optimization with Memory and Limited Predictions</title>
+    <updated>2025-12-25T01:43:07Z</updated>
+    <link href="https://arxiv.org/abs/2410.23574v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23574v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper addresses an online convex optimization problem where the cost function at each step depends on a history of past decisions (i.e., memory), and the decision maker has access to limited predictions of future cost values within a finite window. The goal is to design an algorithm that minimizes the dynamic regret against the optimal sequence of decisions in hindsight. To this end, we propose a novel predictive algorithm and establish strong theoretical guarantees for its performance. We show that the algorithm's dynamic regret decays exponentially with the length of the prediction window. Our algorithm comprises two general subroutines of independent interest. The first subroutine solves online convex optimization with memory and bandit feedback, achieving a $\sqrt{TV_T}$-dynamic regret, where $V_T$ measures the variation of the optimal decision sequence. The second is a zeroth-order method that attains a linear convergence rate for general convex optimization, matching the best achievable rate of first-order methods. The key to our algorithm is a novel truncated Gaussian smoothing technique when querying the decision points to obtain the predictions. We validate our theoretical results with numerical experiments.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T02:33:47Z</published>
+    <arxiv:comment>35 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Zhengmiao Wang</name>
+    </author>
+    <author>
+      <name>Zhi-Wei Liu</name>
+    </author>
+    <author>
+      <name>Ming Chi</name>
+    </author>
+    <author>
+      <name>Xiaoling Wang</name>
+    </author>
+    <author>
+      <name>Housheng Su</name>
+    </author>
+    <author>
+      <name>Lintao Ye</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23632v1</id>
+    <title>Sample-Efficient Agnostic Boosting</title>
+    <updated>2024-10-31T04:50:29Z</updated>
+    <link href="https://arxiv.org/abs/2410.23632v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23632v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The theory of boosting provides a computational framework for aggregating approximate weak learning algorithms, which perform marginally better than a random predictor, into an accurate strong learner. In the realizable case, the success of the boosting approach is underscored by a remarkable fact that the resultant sample complexity matches that of a computationally demanding alternative, namely Empirical Risk Minimization (ERM). This in particular implies that the realizable boosting methodology has the potential to offer computational relief without compromising on sample efficiency.
+  Despite recent progress, in agnostic boosting, where assumptions on the conditional distribution of labels given feature descriptions are absent, ERM outstrips the agnostic boosting methodology in being quadratically more sample efficient than all known agnostic boosting algorithms. In this paper, we make progress on closing this gap, and give a substantially more sample efficient agnostic boosting algorithm than those known, without compromising on the computational (or oracle) complexity. A key feature of our algorithm is that it leverages the ability to reuse samples across multiple rounds of boosting, while guaranteeing a generalization error strictly better than those obtained by blackbox applications of uniform convergence arguments. We also apply our approach to other previously studied learning problems, including boosting for reinforcement learning, and demonstrate improved results.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T04:50:29Z</published>
+    <arxiv:comment>NeurIPS 2024 camera ready version</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Udaya Ghai</name>
+    </author>
+    <author>
+      <name>Karan Singh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23700v1</id>
+    <title>Edges' Riemannian energy analysis for synchronization of multi-agent nonlinear systems over undirected weighted graphs</title>
+    <updated>2024-10-31T07:44:50Z</updated>
+    <link href="https://arxiv.org/abs/2410.23700v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23700v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this note we investigate the problem of global exponential synchronization of multi-agent systems described by nonlinear input affine dynamics. We consider the case of networks described by undirected connected graphs possibly without leader. We present a set of sufficient conditions based on a Riemannian metric approach in order to design a state-feedback distributed control law. Then, we study the convergence properties of the overall network. By exploiting the properties of the edge Laplacian we construct a Lyapunov function that allows to conclude global exponential synchronization of the overall network.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T07:44:50Z</published>
+    <arxiv:comment>Automatica, In press</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Vincent Andrieu</name>
+      <arxiv:affiliation>CNRS, LAGEPP</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Daniele Astolfi</name>
+      <arxiv:affiliation>CNRS, LAGEPP</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Alexandre Cellier-Devaux</name>
+      <arxiv:affiliation>LAGEPP</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1016/j.automatica.2024.111950</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.automatica.2024.111950" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23849v2</id>
+    <title>Exploring chordal sparsity in semidefinite programming with sparse plus low-rank data matrices</title>
+    <updated>2026-10-20T02:18:36Z</updated>
+    <link href="https://arxiv.org/abs/2410.23849v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23849v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Semidefinite programming (SDP) problems are challenging to solve because of their high dimensionality. However, solving sparse SDP problems with small tree-width are known to be relatively easier because: (1) they can be decomposed into smaller multi-block SDP problems through chordal conversion; (2) they have low-rank optimal solutions. In this paper, we study more general SDP problems whose coefficient matrices have sparse plus low-rank (SPLR) structure. We develop a unified framework to convert such problems into sparse SDP problems with bounded tree-width. Based on this, we derive rank bounds for SDP problems with SPLR structure, which are tight in the worst case.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T12:00:43Z</published>
+    <arxiv:comment>31 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Tianyun Tang</name>
+    </author>
+    <author>
+      <name>Kim-Chuan Toh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23862v1</id>
+    <title>$ψ$DAG: Projected Stochastic Approximation Iteration for DAG Structure Learning</title>
+    <updated>2024-10-31T12:13:11Z</updated>
+    <link href="https://arxiv.org/abs/2410.23862v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23862v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Learning the structure of Directed Acyclic Graphs (DAGs) presents a significant challenge due to the vast combinatorial search space of possible graphs, which scales exponentially with the number of nodes. Recent advancements have redefined this problem as a continuous optimization task by incorporating differentiable acyclicity constraints. These methods commonly rely on algebraic characterizations of DAGs, such as matrix exponentials, to enable the use of gradient-based optimization techniques. Despite these innovations, existing methods often face optimization difficulties due to the highly non-convex nature of DAG constraints and the per-iteration computational complexity. In this work, we present a novel framework for learning DAGs, employing a Stochastic Approximation approach integrated with Stochastic Gradient Descent (SGD)-based optimization techniques. Our framework introduces new projection methods tailored to efficiently enforce DAG constraints, ensuring that the algorithm converges to a feasible local minimum. With its low iteration complexity, the proposed method is well-suited for handling large-scale problems with improved computational efficiency. We demonstrate the effectiveness and scalability of our framework through comprehensive experimental evaluations, which confirm its superior performance across various settings.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T12:13:11Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Klea Ziu</name>
+    </author>
+    <author>
+      <name>Slavomír Hanzely</name>
+    </author>
+    <author>
+      <name>Loka Li</name>
+    </author>
+    <author>
+      <name>Kun Zhang</name>
+    </author>
+    <author>
+      <name>Martin Takáč</name>
+    </author>
+    <author>
+      <name>Dmitry Kamzolov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23869v1</id>
+    <title>New Combinatorial Insights for Monotone Apportionment</title>
+    <updated>2024-10-31T12:21:26Z</updated>
+    <link href="https://arxiv.org/abs/2410.23869v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23869v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The apportionment problem constitutes a fundamental problem in democratic societies: How to distribute a fixed number of seats among a set of states in proportion to the states' populations? This--seemingly simple--task has led to a rich literature and has become well known in the context of the US House of Representatives. In this paper, we connect the design of monotone apportionment methods to classic problems from discrete geometry and combinatorial optimization and explore the extent to which randomization can enhance proportionality.
+  We first focus on the well-studied family of stationary divisor methods, which satisfy the strong population monotonicity property, and show that this family produces only a slightly superlinear number of different outputs as a function of the number of states. While our upper and lower bounds leave a small gap, we show that--surprisingly--closing this gap would solve a long-standing open problem from discrete geometry, known as the complexity of $k$-levels in line arrangements. The main downside of divisor methods is their violation of the quota axiom, i.e., every state should receive $\lfloor q_i\rfloor$ or $\lceil q_i\rceil$ seats, where $q_i$ is the proportional share of the state. As we show that randomizing over divisor methods can only partially overcome this issue, we propose a relaxed version of divisor methods in which the total number of seats may slightly deviate from the house size. By randomizing over them, we can simultaneously satisfy population monotonicity, quota, and ex-ante proportionality.
+  Finally, we turn our attention to quota-compliant methods that are house-monotone, i.e., no state may lose a seat when the house size is increased. We provide a polyhedral characterization based on network flows, which implies a simple description of all ex-ante proportional randomized methods that are house-monotone and quota-compliant.</summary>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="econ.TH" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T12:21:26Z</published>
+    <arxiv:primary_category term="cs.GT"/>
+    <author>
+      <name>Javier Cembrano</name>
+    </author>
+    <author>
+      <name>José Correa</name>
+    </author>
+    <author>
+      <name>Ulrike Schmidt-Kraepelin</name>
+    </author>
+    <author>
+      <name>Alexandros Tsigonias-Dimitriadis</name>
+    </author>
+    <author>
+      <name>Victor Verdugo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23871v1</id>
+    <title>On semismooth$^*$ path-following method and uniformity of strong metric subregularity at/around the reference point</title>
+    <updated>2024-10-31T12:28:01Z</updated>
+    <link href="https://arxiv.org/abs/2410.23871v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23871v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper investigates a path-following method inspired by the semismooth$^*$ approach for solving algebraic inclusions, with a primary emphasis on the role of uniform subregularity. Uniform subregularity is crucial for ensuring the robustness and stability of path-following methods, as it provides a framework to uniformly control the distance between the input and the solution set across a continuous path. We explore the problem of finding a mapping $ x: \mathbb{R} \longrightarrow \mathbb{R}^n $ that satisfies $ 0 \in F(t, x(t)) $ for each $ t \in [0, T] $, where $ F $ is a set-valued mapping from $ \mathbb{R} \times \mathbb{R}^n $ to $ \mathbb{R}^n $. The paper discusses two approaches: the first considers mappings with uniform semismooth$^*$ properties along continuous paths, leading to a consistent grid error throughout the interval, while the second examines mappings exhibiting pointwise semismooth$^*$ properties at individual points along the path. The uniform strong subregularity framework is integrated into these approaches to strengthen the stability of solution trajectories and improve algorithmic convergence.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T12:28:01Z</published>
+    <arxiv:comment>27 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Tomáš Roubal</name>
+    </author>
+    <author>
+      <name>Jan Valdman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23874v1</id>
+    <title>Optimization over convex polyhedra via Hadamard parametrizations</title>
+    <updated>2024-10-31T12:34:59Z</updated>
+    <link href="https://arxiv.org/abs/2410.23874v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23874v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we study linearly constrained optimization problems (LCP). After applying Hadamard parametrization, the feasible set of the parametrized problem (LCPH) becomes an algebraic variety, with conducive geometric properties which we explore in depth. We derive explicit formulas for the tangent cones and second-order tangent sets associated with the parametrized polyhedra. Based on these formulas, we develop a procedure to recover the Lagrangian multipliers associated with the constraints to verify the optimality conditions of the given primal variable without requiring additional constraint qualifications. Moreover, we develop a systematic way to stratify the variety into a disjoint union of finitely many Riemannian manifolds. This leads us to develop a hybrid algorithm combining Riemannian optimization and projected gradient to solve (LCP) with convergence guarantees. Numerical experiments are conducted to verify the effectiveness of our method compared with various state-of-the-art algorithms.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T12:34:59Z</published>
+    <arxiv:comment>36 pages, 0 figure</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Tianyun Tang</name>
+    </author>
+    <author>
+      <name>Kim-Chuan Toh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23916v1</id>
+    <title>Transformer-based Model Predictive Control: Trajectory Optimization via Sequence Modeling</title>
+    <updated>2024-10-31T13:23:10Z</updated>
+    <link href="https://arxiv.org/abs/2410.23916v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23916v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Model predictive control (MPC) has established itself as the primary methodology for constrained control, enabling general-purpose robot autonomy in diverse real-world scenarios. However, for most problems of interest, MPC relies on the recursive solution of highly non-convex trajectory optimization problems, leading to high computational complexity and strong dependency on initialization. In this work, we present a unified framework to combine the main strengths of optimization-based and learning-based methods for MPC. Our approach entails embedding high-capacity, transformer-based neural network models within the optimization process for trajectory generation, whereby the transformer provides a near-optimal initial guess, or target plan, to a non-convex optimization problem. Our experiments, performed in simulation and the real world onboard a free flyer platform, demonstrate the capabilities of our framework to improve MPC convergence and runtime. Compared to purely optimization-based approaches, results show that our approach can improve trajectory generation performance by up to 75%, reduce the number of solver iterations by up to 45%, and improve overall MPC runtime by 7x without loss in performance.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T13:23:10Z</published>
+    <arxiv:comment>8 pages, 7 figures. Datasets, videos and code available at: https://transformermpc.github.io</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <arxiv:journal_ref>IEEE Robotics and Automation Letters, vol. 9, n. 11, pp. 9820-9827, Nov. 2024</arxiv:journal_ref>
+    <author>
+      <name>Davide Celestini</name>
+    </author>
+    <author>
+      <name>Daniele Gammelli</name>
+    </author>
+    <author>
+      <name>Tommaso Guffanti</name>
+    </author>
+    <author>
+      <name>Simone D'Amico</name>
+    </author>
+    <author>
+      <name>Elisa Capello</name>
+    </author>
+    <author>
+      <name>Marco Pavone</name>
+    </author>
+    <arxiv:doi>10.1109/LRA.2024.3466069</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/LRA.2024.3466069" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23927v1</id>
+    <title>A dynamic programming principle for multiperiod control problems with bicausal constraints</title>
+    <updated>2024-10-31T13:35:33Z</updated>
+    <link href="https://arxiv.org/abs/2410.23927v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23927v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider multiperiod stochastic control problems with non-parametric uncertainty on the underlying probabilistic model. We derive a new metric on the space of probability measures, called the adapted $(p, \infty)$--Wasserstein distance $\mathcal{AW}_p^\infty$ with the following properties: (1) the adapted $(p, \infty)$--Wasserstein distance generates a topology that guarantees continuity of stochastic control problems and (2) the corresponding $\mathcal{AW}_p^\infty$-distributionally robust optimization (DRO) problem can be computed via a dynamic programming principle involving one-step Wasserstein-DRO problems. If the cost function is semi-separable, then we further show that a minimax theorem holds, even though balls with respect to $\mathcal{AW}_p^\infty$ are neither convex nor compact in general. We also derive first-order sensitivity results.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T13:35:33Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Ruslan Mirmominov</name>
+    </author>
+    <author>
+      <name>Johannes Wiesel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23952v1</id>
+    <title>Scalable Kernel Inverse Optimization</title>
+    <updated>2024-10-31T14:06:43Z</updated>
+    <link href="https://arxiv.org/abs/2410.23952v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23952v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Inverse Optimization (IO) is a framework for learning the unknown objective function of an expert decision-maker from a past dataset. In this paper, we extend the hypothesis class of IO objective functions to a reproducing kernel Hilbert space (RKHS), thereby enhancing feature representation to an infinite-dimensional space. We demonstrate that a variant of the representer theorem holds for a specific training loss, allowing the reformulation of the problem as a finite-dimensional convex optimization program. To address scalability issues commonly associated with kernel methods, we propose the Sequential Selection Optimization (SSO) algorithm to efficiently train the proposed Kernel Inverse Optimization (KIO) model. Finally, we validate the generalization capabilities of the proposed KIO model and the effectiveness of the SSO algorithm through learning-from-demonstration tasks on the MuJoCo benchmark.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T14:06:43Z</published>
+    <arxiv:comment>NeurIPS 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Youyuan Long</name>
+    </author>
+    <author>
+      <name>Tolga Ok</name>
+    </author>
+    <author>
+      <name>Pedro Zattoni Scroccaro</name>
+    </author>
+    <author>
+      <name>Peyman Mohajerin Esfahani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23990v3</id>
+    <title>Sparse Approximation in Lattices and Semigroups</title>
+    <updated>2026-02-11T14:43:36Z</updated>
+    <link href="https://arxiv.org/abs/2410.23990v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23990v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper deals with the following question: Suppose that there exist an integer or a non-negative integer solution $x$ to a system $Ax = b$, where the number of non-zero components of $x$ is $n$. The target is, for a given natural number $k &lt; n$, to approximate $b$ with $Ay$ where $y$ is an integer or non-negative integer solution with at most $k$ non-zero components. We establish upper bounds for this question in general. In specific cases, these bounds are tight. If we view the approximation quality as a function of the parameter $k$, then the paper explains why the quality of the approximation increases exponentially as $k$ goes to $n$. This paper is a complete version of an extended abstract that appeared at the 26th International Conference on Integer Programming and Combinatorial Optimization (IPCO).</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T14:45:52Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Stefan Kuhlmann</name>
+    </author>
+    <author>
+      <name>Timm Oertel</name>
+    </author>
+    <author>
+      <name>Robert Weismantel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.24000v1</id>
+    <title>Optimal control problems driven by nonlinear degenerate Fokker-Planck equations</title>
+    <updated>2024-10-31T15:01:28Z</updated>
+    <link href="https://arxiv.org/abs/2410.24000v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.24000v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The well-posedness of a class of optimal control problems is analysed, where the state equation couples a nonlinear degenerate Fokker-Planck equation with a system of Ordinary Differential Equations (ODEs). Such problems naturally arise as mean-field limits of Stochastic Differential models for multipopulation dynamics, where a large number of agents (followers) is steered through parsimonious intervention on a selected class of leaders. The proposed approach combines stability estimates for measure solutions of nonlinear degenerate Fokker-Planck equations with a general framework of assumptions on the cost functional, ensuring compactness and lower semicontinuity properties. The Lie structure of the state equations allows one for considering non-Lipschitz nonlinearities, provided some suitable dissipativity assumptions are considered in addition to non-Euclidean Hölder and sublinearity conditions.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T15:01:28Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Francesca Anceschi</name>
+    </author>
+    <author>
+      <name>Giacomo Ascione</name>
+    </author>
+    <author>
+      <name>Daniele Castorina</name>
+    </author>
+    <author>
+      <name>Francesco Solombrino</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.24013v3</id>
+    <title>Distributing Intelligence in 6G Programmable Data Planes for Effective In-Network Intrusion Prevention</title>
+    <updated>2025-05-14T10:18:44Z</updated>
+    <link href="https://arxiv.org/abs/2410.24013v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.24013v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The problem of attacks on new generation network infrastructures is becoming increasingly relevant, given the widening of the attack surface of these networks resulting from the greater number of devices that will access them in the future (sensors, actuators, vehicles, household appliances, etc.). Approaches to the design of intrusion detection systems must evolve and go beyond the traditional concept of perimeter control to build on new paradigms that exploit the typical characteristics of future 5G and 6G networks, such as in-network computing and intelligent programmable data planes. The aim of this research is to propose a disruptive paradigm in which devices in a typical data plane of a future programmable network have anomaly detection capabilities and cooperate in a fully distributed fashion to act as an ML-enabled Intrusion Prevention System ``embedded" into the network. The reported proof-of-concept experiments demonstrate that the proposed paradigm allows working effectively and with a good level of precision while occupying overall less CPU and RAM resources of the devices involved.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T15:14:15Z</published>
+    <arxiv:comment>This work has been submitted and accepted to the IEEE for publication</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <arxiv:journal_ref>IEEE Network, vol. 39, no. 3, 26 Feb. 2025, pp. 319-25</arxiv:journal_ref>
+    <author>
+      <name>Mattia G. Spina</name>
+    </author>
+    <author>
+      <name>Floriano De Rango</name>
+    </author>
+    <author>
+      <name>Edoardo Scalzo</name>
+    </author>
+    <author>
+      <name>Francesca Guerriero</name>
+    </author>
+    <author>
+      <name>Antonio Iera</name>
+    </author>
+    <arxiv:doi>10.1109/MNET.2025.3544828</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/MNET.2025.3544828" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.24052v1</id>
+    <title>Attention is All You Need to Optimize Wind Farm Operations and Maintenance</title>
+    <updated>2024-10-31T15:47:50Z</updated>
+    <link href="https://arxiv.org/abs/2410.24052v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.24052v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Operations and maintenance (O&amp;M) is a fundamental problem in wind energy systems with far reaching implications for reliability and profitability. Optimizing O&amp;M is a multi-faceted decision optimization problem that requires a careful balancing act across turbine level failure risks, operational revenues, and maintenance crew logistics. The resulting O&amp;M problems are typically solved using large-scale mixed integer programming (MIP) models, which yield computationally challenging problems that require either long-solution times, or heuristics to reach a solution. To address this problem, we introduce a novel decision-making framework for wind farm O&amp;M that builds on a multi-head attention (MHA) models, an emerging artificial intelligence methods that are specifically designed to learn in rich and complex problem settings. The development of proposed MHA framework incorporates a number of modeling innovations that allows explicit embedding of MIP models within an MHA structure. The proposed MHA model (i) significantly reduces the solution time from hours to seconds, (ii) guarantees feasibility of the proposed solutions considering complex constraints that are omnipresent in wind farm O&amp;M, (iii) results in significant solution quality compared to the conventional MIP formulations, and (iv) exhibits significant transfer learning capability across different problem settings.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T15:47:50Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Iman Kazemian</name>
+    </author>
+    <author>
+      <name>Murat Yildirim</name>
+    </author>
+    <author>
+      <name>Paritosh Ramanan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.24058v2</id>
+    <title>Natural gradient and parameter estimation for quantum Boltzmann machines</title>
+    <updated>2025-11-10T19:22:37Z</updated>
+    <link href="https://arxiv.org/abs/2410.24058v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.24058v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Thermal states play a fundamental role in various areas of physics, and they are becoming increasingly important in quantum information science, with applications related to semi-definite programming, quantum Boltzmann machine learning, Hamiltonian learning, and the related task of estimating the parameters of a Hamiltonian. Here we establish formulas underlying the basic geometry of parameterized thermal states, and we delineate quantum algorithms for estimating the values of these formulas. More specifically, we establish formulas for the Fisher--Bures and Kubo--Mori information matrices of parameterized thermal states, and our quantum algorithms for estimating their matrix elements involve a combination of classical sampling, Hamiltonian simulation, and the Hadamard test. These results have applications in developing a natural gradient descent algorithm for quantum Boltzmann machine learning, which takes into account the geometry of thermal states, and in establishing fundamental limitations on the ability to estimate the parameters of a Hamiltonian, when given access to thermal-state samples. For the latter task, and for the special case of estimating a single parameter, we sketch an algorithm that realizes a measurement that is asymptotically optimal for the estimation task. We finally stress that the natural gradient descent algorithm developed here can be used for any machine learning problem that employs the quantum Boltzmann machine ansatz.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.stat-mech" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T15:56:06Z</published>
+    <arxiv:comment>v2: 24 pages, 4 figures, final version accepted for publication in Physical Review A</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Physical Review A vol. 112, no. 5, page 052421, November 2025</arxiv:journal_ref>
+    <author>
+      <name>Dhrumil Patel</name>
+    </author>
+    <author>
+      <name>Mark M. Wilde</name>
+    </author>
+    <arxiv:doi>10.1103/j8nb-by4l</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/j8nb-by4l" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.24081v2</id>
+    <title>An Efficient Dynamic Resource Allocation Framework for Evolutionary Bilevel Optimization</title>
+    <updated>2024-11-06T08:09:23Z</updated>
+    <link href="https://arxiv.org/abs/2410.24081v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.24081v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Bilevel optimization problems are characterized by an interactive hierarchical structure, where the upper level seeks to optimize its strategy while simultaneously considering the response of the lower level. Evolutionary algorithms are commonly used to solve complex bilevel problems in practical scenarios, but they face significant resource consumption challenges due to the nested structure imposed by the implicit lower-level optimality condition. This challenge becomes even more pronounced as problem dimensions increase. Although recent methods have enhanced bilevel convergence through task-level knowledge sharing, further efficiency improvements are still hindered by redundant lower-level iterations that consume excessive resources while generating unpromising solutions. To overcome this challenge, this paper proposes an efficient dynamic resource allocation framework for evolutionary bilevel optimization, named DRC-BLEA. Compared to existing approaches, DRC-BLEA introduces a novel competitive quasi-parallel paradigm, in which multiple lower-level optimization tasks, derived from different upper-level individuals, compete for resources. A continuously updated selection probability is used to prioritize execution opportunities to promising tasks. Additionally, a cooperation mechanism is integrated within the competitive framework to further enhance efficiency and prevent premature convergence. Experimental results compared with chosen state-of-the-art algorithms demonstrate the effectiveness of the proposed method. Specifically, DRC-BLEA achieves competitive accuracy across diverse problem sets and real-world scenarios, while significantly reducing the number of function evaluations and overall running time.</summary>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T16:17:11Z</published>
+    <arxiv:comment>This work has been submitted to the IEEE for possible publication</arxiv:comment>
+    <arxiv:primary_category term="cs.NE"/>
+    <author>
+      <name>Dejun Xu</name>
+    </author>
+    <author>
+      <name>Kai Ye</name>
+    </author>
+    <author>
+      <name>Zimo Zheng</name>
+    </author>
+    <author>
+      <name>Tao Zhou</name>
+    </author>
+    <author>
+      <name>Gary G. Yen</name>
+    </author>
+    <author>
+      <name>Min Jiang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.24092v2</id>
+    <title>Satellite Safe Margin: Fast solutions for Conjunction Analysis</title>
+    <updated>2025-02-02T22:07:14Z</updated>
+    <link href="https://arxiv.org/abs/2410.24092v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.24092v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The amount of debris in orbit has increased significantly over the years. With the recent growth of interest in space exploration, conjunction assessment has become a central issue. One important metric to evaluate conjunction risk is the miss distance. However, this metric does not intrinsically take into account uncertainty distributions. Some work has been developed to consider the uncertainty associated with the position of the orbiting objects, in particular, to know if these uncertainty distributions overlap (e.g., ellipsoids when considering Gaussian distributions). With this work, we present fast solutions to not only check if the ellipsoids overlap but to compute the distance between them, which we call margin. We present two fast solution methods for two different paradigms: when the best-known data from both objects can be centralized (e.g., debris-satellite conjunctions) and when the most precise covariances cannot be shared (conjunctions of satellites owned by different operators). Our methods are both accurate and fast, being able to process 15,000 conjunctions per minute with the centralized solution and approximately 490 conjunctions per minute with the distributed solution.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T16:24:40Z</published>
+    <arxiv:primary_category term="eess.SY"/>
+    <author>
+      <name>Ricardo N. Ferreira</name>
+    </author>
+    <author>
+      <name>Marta Guimarães</name>
+    </author>
+    <author>
+      <name>Cláudia Soares</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.24111v2</id>
+    <title>Lagrangian Reformulation for Nonconvex Optimization: Tailoring Problems to Specialized Solvers</title>
+    <updated>2026-01-14T16:14:31Z</updated>
+    <link href="https://arxiv.org/abs/2410.24111v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.24111v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In recent years, there has been a surge of interest in studying different ways to reformulate nonconvex optimization problems, especially those that involve binary variables. This interest surge is due to advancements in computing technologies, such as quantum and Ising devices, as well as improvements in quantum and classical optimization solvers that take advantage of particular formulations of nonconvex problems to tackle their solutions. Our research characterizes the equivalence between equality-constrained nonconvex optimization problems and their Lagrangian relaxation, enabling the aforementioned new technologies to solve these problems. In addition to filling a crucial gap in the literature, our results are readily applicable to many important situations in practice. To obtain these results, we bridge between specific optimization problem characteristics and broader, classical results on Lagrangian duality for general nonconvex problems. Further, our approach takes a comprehensive approach to the question of equivalence between problem formulations. We consider this question not only from the perspective of the problem's objective but also from the viewpoint of its solution. This perspective, often overlooked in existing literature, is particularly relevant for problems featuring continuous and binary variables.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T16:41:05Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Rodolfo A. Quintero</name>
+    </author>
+    <author>
+      <name>Juan C. Vera</name>
+    </author>
+    <author>
+      <name>Luis F. Zuluaga</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.24154v1</id>
+    <title>Data-Driven Learning of Two-Stage Beamformers in Passive IRS-Assisted Systems with Inexact Oracles</title>
+    <updated>2024-10-31T17:11:17Z</updated>
+    <link href="https://arxiv.org/abs/2410.24154v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.24154v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop an efficient data-driven and model-free unsupervised learning algorithm for achieving fully passive intelligent reflective surface (IRS)-assisted optimal short/long-term beamforming in wireless communication networks. The proposed algorithm is based on a zeroth-order stochastic gradient ascent methodology, suitable for tackling two-stage stochastic nonconvex optimization problems with continuous uncertainty and unknown (or "black-box") terms present in the objective function, via the utilization of inexact evaluation oracles. We showcase that the algorithm can operate under realistic and general assumptions, and establish its convergence rate close to some stationary point of the associated two-stage (i.e., short/long-term) problem, particularly in cases where the second-stage (i.e., short-term) beamforming problem (e.g., transmit precoding) is solved inexactly using an arbitrary (inexact) oracle. The proposed algorithm is applicable on a wide variety of IRS-assisted optimal beamforming settings, while also being able to operate without (cascaded) channel model assumptions or knowledge of channel statistics, and over arbitrary IRS physical configurations; thus, no active sensing capability at the IRS(s) is needed. Our algorithm is numerically demonstrated to be very effective in a range of experiments pertaining to a well-studied MISO downlink model, including scenarios demanding physical IRS tuning (e.g., directly through varactor capacitances), even in large-scale regimes.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T17:11:17Z</published>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>Spyridon Pougkakiotis</name>
+    </author>
+    <author>
+      <name>Hassaan Hashmi</name>
+    </author>
+    <author>
+      <name>Dionysis Kalogerias</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.24158v2</id>
+    <title>Convex optimization with $p$-norm oracles</title>
+    <updated>2026-01-15T18:32:59Z</updated>
+    <link href="https://arxiv.org/abs/2410.24158v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.24158v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In recent years, there have been significant advances in efficiently solving $\ell_s$-regression using linear system solvers and $\ell_2$-regression [Adil-Kyng-Peng-Sachdeva, J. ACM'24]. Would efficient smoothed $\ell_p$-norm solvers lead to even faster rates for solving $\ell_s$-regression when $2 \leq p &lt; s$? In this paper, we give an affirmative answer to this question and show how to solve $\ell_s$-regression using $\tilde{O}(n^{\fracν{1+ν}})$ iterations of solving smoothed $\ell_p$ regression problems, where $ν:= \frac{1}{p} - \frac{1}{s}$. To obtain this result, we provide improved accelerated rates for convex optimization problems when given access to an $\ell_p^s(λ)$-proximal oracle, which, for a point $c$, returns the solution of the regularized problem $\min_{x} f(x) + λ||x-c||_p^s$. Additionally, we show that these rates for the $\ell_p^s(λ)$-proximal oracle are optimal for algorithms that query in the span of the outputs of the oracle, and we further apply our techniques to settings of high-order and quasi-self-concordant optimization.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T17:17:42Z</published>
+    <arxiv:comment>34 pages</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Deeksha Adil</name>
+    </author>
+    <author>
+      <name>Brian Bullins</name>
+    </author>
+    <author>
+      <name>Arun Jambulapati</name>
+    </author>
+    <author>
+      <name>Aaron Sidford</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.24167v1</id>
+    <title>Derivative-Free Data-Driven Control of Continuous-Time Linear Time-Invariant Systems</title>
+    <updated>2024-10-31T17:31:53Z</updated>
+    <link href="https://arxiv.org/abs/2410.24167v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.24167v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper develops a data-driven stabilization method for continuous-time linear time-invariant systems with theoretical guarantees and no need for signal derivatives. The framework, based on linear matrix inequalities (LMIs), is illustrated in the state-feedback and single-input single-output output-feedback scenarios. Similar to discrete-time approaches, we rely solely on input and state/output measurements. To avoid differentiation, we employ low-pass filters of the available signals that, rather than approximating the derivatives, reconstruct a non-minimal realization of the plant. With access to the filter states and their derivatives, we can solve LMIs derived from sample batches of the available signals to compute a dynamic controller that stabilizes the plant. The effectiveness of the framework is showcased through numerical examples.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T17:31:53Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Alessandro Bosso</name>
+    </author>
+    <author>
+      <name>Marco Borghesi</name>
+    </author>
+    <author>
+      <name>Andrea Iannelli</name>
+    </author>
+    <author>
+      <name>Giuseppe Notarstefano</name>
+    </author>
+    <author>
+      <name>Andrew R. Teel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.24206v2</id>
+    <title>Understanding Optimization in Deep Learning with Central Flows</title>
+    <updated>2025-09-25T14:29:29Z</updated>
+    <link href="https://arxiv.org/abs/2410.24206v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.24206v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Traditional theories of optimization cannot describe the dynamics of optimization in deep learning, even in the simple setting of deterministic training. The challenge is that optimizers typically operate in a complex, oscillatory regime called the "edge of stability." In this paper, we develop theory that can describe the dynamics of optimization in this regime. Our key insight is that while the *exact* trajectory of an oscillatory optimizer may be challenging to analyze, the *time-averaged* (i.e. smoothed) trajectory is often much more tractable. To analyze an optimizer, we derive a differential equation called a "central flow" that characterizes this time-averaged trajectory. We empirically show that these central flows can predict long-term optimization trajectories for generic neural networks with a high degree of numerical accuracy. By interpreting these central flows, we are able to understand how gradient descent makes progress even as the loss sometimes goes up; how adaptive optimizers "adapt" to the local loss landscape; and how adaptive optimizers implicitly navigate towards regions where they can take larger steps. Our results suggest that central flows can be a valuable theoretical tool for reasoning about optimization in deep learning.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T17:58:13Z</published>
+    <arxiv:comment>First two authors contributed equally; author order determined by coin flip. This is the full version of a paper published at ICLR 2025. We encourage readers to explore the blog version of this paper, with animated optimization trajectories, at https://centralflows.github.io. Our code can be found at https://github.com/centralflows/centralflows</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Jeremy M. Cohen</name>
+    </author>
+    <author>
+      <name>Alex Damian</name>
+    </author>
+    <author>
+      <name>Ameet Talwalkar</name>
+    </author>
+    <author>
+      <name>J. Zico Kolter</name>
+    </author>
+    <author>
+      <name>Jason D. Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.24222v2</id>
+    <title>Robust Gaussian Processes via Relevance Pursuit</title>
+    <updated>2025-01-07T13:04:51Z</updated>
+    <link href="https://arxiv.org/abs/2410.24222v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.24222v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Gaussian processes (GPs) are non-parametric probabilistic regression models that are popular due to their flexibility, data efficiency, and well-calibrated uncertainty estimates. However, standard GP models assume homoskedastic Gaussian noise, while many real-world applications are subject to non-Gaussian corruptions. Variants of GPs that are more robust to alternative noise models have been proposed, and entail significant trade-offs between accuracy and robustness, and between computational requirements and theoretical guarantees. In this work, we propose and study a GP model that achieves robustness against sparse outliers by inferring data-point-specific noise levels with a sequential selection procedure maximizing the log marginal likelihood that we refer to as relevance pursuit. We show, surprisingly, that the model can be parameterized such that the associated log marginal likelihood is strongly concave in the data-point-specific noise variances, a property rarely found in either robust regression objectives or GP marginal likelihoods. This in turn implies the weak submodularity of the corresponding subset selection problem, and thereby proves approximation guarantees for the proposed algorithm. We compare the model's performance relative to other approaches on diverse regression and Bayesian optimization tasks, including the challenging but common setting of sparse corruptions of the labels within or close to the function range.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T17:59:56Z</published>
+    <arxiv:comment>NeurIPS 2024 Article (https://openreview.net/forum?id=5FATPIlWUJ)</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Sebastian Ament</name>
+    </author>
+    <author>
+      <name>Elizabeth Santorella</name>
+    </author>
+    <author>
+      <name>David Eriksson</name>
+    </author>
+    <author>
+      <name>Ben Letham</name>
+    </author>
+    <author>
+      <name>Maximilian Balandat</name>
+    </author>
+    <author>
+      <name>Eytan Bakshy</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.00112v2</id>
+    <title>Derivative-Free Optimization via Finite Difference Approximation: An Experimental Study</title>
+    <updated>2025-02-18T01:29:21Z</updated>
+    <link href="https://arxiv.org/abs/2411.00112v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.00112v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Derivative-free optimization (DFO) is vital in solving complex optimization problems where only noisy function evaluations are available through an oracle. Within this domain, DFO via finite difference (FD) approximation has emerged as a powerful method. Two classical approaches are the Kiefer-Wolfowitz (KW) and simultaneous perturbation stochastic approximation (SPSA) algorithms, which estimate gradients using just two samples in each iteration to conserve samples. However, this approach yields imprecise gradient estimators, necessitating diminishing step sizes to ensure convergence, often resulting in slow optimization progress. In contrast, FD estimators constructed from batch samples approximate gradients more accurately. While gradient descent algorithms using batch-based FD estimators achieve more precise results in each iteration, they require more samples and permit fewer iterations. This raises a fundamental question: which approach is more effective -- KW-style methods or DFO with batch-based FD estimators? This paper conducts a comprehensive experimental comparison among these approaches, examining the fundamental trade-off between gradient estimation accuracy and iteration steps. Through extensive experiments in both low-dimensional and high-dimensional settings, we demonstrate a surprising finding: when an efficient batch-based FD estimator is applied, its corresponding gradient descent algorithm generally shows better performance compared to classical KW and SPSA algorithms in our tested scenarios.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T18:07:44Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Wang Du-Yi</name>
+    </author>
+    <author>
+      <name>Liang Guo</name>
+    </author>
+    <author>
+      <name>Liu Guangwu</name>
+    </author>
+    <author>
+      <name>Zhang Kun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.00135v1</id>
+    <title>Iterative Belief Propagation for Sparse Combinatorial Optimization</title>
+    <updated>2024-10-31T18:34:35Z</updated>
+    <link href="https://arxiv.org/abs/2411.00135v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.00135v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this note we study an iterative belief propagation (IBP) algorithm and demonstrate it's ability to solve sparse combinatorial optimization problems. Similar to simulated annealing (SA), our IBP algorithm attempts to sample from the Boltzmann distribution of the objective function but also uses belief propagation (BP) to improve convergence.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T18:34:35Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Sam Reifenstein</name>
+    </author>
+    <author>
+      <name>Timothée Leleu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.00165v3</id>
+    <title>Accurate and Efficient Cardiac Digital Twin from surface ECGs: Insights into Identifiability of Ventricular Conduction System</title>
+    <updated>2025-05-02T14:14:59Z</updated>
+    <link href="https://arxiv.org/abs/2411.00165v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.00165v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Digital twins for cardiac electrophysiology are an enabling technology for precision cardiology. Current forward models are advanced enough to simulate the cardiac electric activity under different pathophysiological conditions and accurately replicate clinical signals like torso electrocardiograms (ECGs). In this work, we address the challenge of matching subject-specific QRS complexes using anatomically accurate, physiologically grounded cardiac digital twins. By fitting the initial conditions of a cardiac propagation model, our non-invasive method predicts activation patterns during sinus rhythm. For the first time, we demonstrate that distinct activation maps can generate identical surface ECGs. To address this non-uniqueness, we introduce a physiological prior based on the distribution of Purkinje-muscle junctions. Additionally, we develop a digital twin ensemble for probabilistic inference of cardiac activation. Our approach marks a significant advancement in the calibration of cardiac digital twins and enhances their credibility for clinical application.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.med-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T19:16:00Z</published>
+    <arxiv:comment>27 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Thomas Grandits</name>
+    </author>
+    <author>
+      <name>Karli Gillette</name>
+    </author>
+    <author>
+      <name>Gernot Plank</name>
+    </author>
+    <author>
+      <name>Simone Pezzuto</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.00166v3</id>
+    <title>A Three-Operator Splitting Scheme Derived from Three-Block ADMM</title>
+    <updated>2025-10-02T00:23:11Z</updated>
+    <link href="https://arxiv.org/abs/2411.00166v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.00166v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This work presents a new three-operator splitting method to handle monotone inclusion and convex optimization problems. The proposed splitting serves as another natural extension of the Douglas-Rachford splitting technique to problems involving three operators. For solving a composite convex minimization of a sum of three functions, its formula resembles but is different from Davis-Yin splitting and the dual formulation of the classical three-block ADMM. Numerical tests suggest that such a splitting scheme is robust in the sense of allowing larger step sizes. When two functions have orthogonal domains, the splitting operator can be proven 1/2-averaged, which implies convergence of the iteration scheme using any positive step size.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T19:19:20Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Anshika Anshika</name>
+    </author>
+    <author>
+      <name>Jiaxing Li</name>
+    </author>
+    <author>
+      <name>Debdas Ghosh</name>
+    </author>
+    <author>
+      <name>Xiangxiong Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.00171v2</id>
+    <title>EARL-BO: Reinforcement Learning for Multi-Step Lookahead, High-Dimensional Bayesian Optimization</title>
+    <updated>2026-04-23T13:38:09Z</updated>
+    <link href="https://arxiv.org/abs/2411.00171v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.00171v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>To avoid myopic behavior, multi-step lookahead Bayesian optimization (BO) algorithms consider the sequential nature of BO and have demonstrated promising results in recent years. However, owing to the curse of dimensionality, most of these methods make significant approximations or suffer scalability issues. This paper presents a novel reinforcement learning (RL)-based framework for multi-step lookahead BO in high-dimensional black-box optimization problems. The proposed method enhances the scalability and decision-making quality of multi-step lookahead BO by efficiently solving the sequential dynamic program of the BO process in a near-optimal manner using RL. We first introduce an Attention-DeepSets encoder to represent the state of knowledge to the RL agent and subsequently propose a multi-task, fine-tuning procedure based on end-to-end (encoder-RL) on-policy learning. We evaluate the proposed method, EARL-BO (Encoder Augmented RL for BO), on synthetic benchmark functions and hyperparameter tuning problems, finding significantly improved performance compared to existing multi-step lookahead and high-dimensional BO methods.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T19:33:21Z</published>
+    <arxiv:comment>2025 International Conference on Machine Learning (ICML). 17 pages, 10 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Mujin Cheon</name>
+    </author>
+    <author>
+      <name>Jay H. Lee</name>
+    </author>
+    <author>
+      <name>Dong-Yeun Koh</name>
+    </author>
+    <author>
+      <name>Calvin Tsay</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.00214v2</id>
+    <title>Inclusive KL Gradient Flows: Otto-Wasserstein, Fisher-Rao-Gaussian, and Local-Estimator Dynamics</title>
+    <updated>2026-07-05T16:24:24Z</updated>
+    <link href="https://arxiv.org/abs/2411.00214v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.00214v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Otto's Wasserstein gradient flow of the inclusive (forward) Kullback--Leibler (KL) divergence offers a principled framework for analyzing statistical inference algorithms, yet algorithms targeting the exclusive (reverse) KL divergence are rarely studied with such tools. We establish a unified gradient-flow and PDF framework for inclusive KL inference. We show that maximum mean discrepancy minimization can be viewed as inclusive KL inference with an approximate gradient estimator, and we develop the Fisher--Rao and Wasserstein--Fisher--Rao gradient flows that directly target the inclusive KL divergence. Restricting these flows to the manifold of Gaussian distributions yields explicit gradient-flow ODEs, providing a foundation for Gaussian variational inference. Building on this viewpoint, we further introduce a local-estimator Wasserstein gradient flow whose velocity is obtained by local nonparametric regression, free of density-ratio evaluation or kernel gradients, improving the algorithmic performance over the MMD-based particle method.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-31T21:25:47Z</published>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Jia-Jie Zhu</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/LJLLn8YRkCZtYE/PDJSHBEHK5ks</id>
+  <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202203010000 TO 202203312359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
+  <updated>2026-11-19T22:42:14Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202203010000+TO+202203312359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
+  <opensearch:totalResults>501</opensearch:totalResults>
+  <opensearch:startIndex>500</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2204.00138v1</id>
+    <title>Distributionally Robust Decision Making Leveraging Conditional Distributions</title>
+    <updated>2022-03-31T23:54:16Z</updated>
+    <link href="https://arxiv.org/abs/2204.00138v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2204.00138v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Distributionally robust optimization (DRO) is a powerful tool for decision making under uncertainty. It is particularly appealing because of its ability to leverage existing data. However, many practical problems call for decision-making with some auxiliary information, and DRO in the context of conditional distribution is not straightforward. We propose a conditional kernel distributionally robust optimization (CKDRO) method that enables robust decision making under conditional distributions through kernel DRO and the conditional mean operator in the reproducing kernel Hilbert space (RKHS). In particular, we consider problems where there is a correlation between the unknown variable y and an auxiliary observable variable x. Given past data of the two variables and a queried auxiliary variable, CKDRO represents the conditional distribution P(y|x) as the conditional mean operator in the RKHS space and quantifies the ambiguity set in the RKHS as well, which depends on the size of the dataset as well as the query point. To justify the use of RKHS, we demonstrate that the ambiguity set defined in RKHS can be viewed as a ball under a metric that is similar to the Wasserstein metric. The DRO is then dualized and solved via a finite dimensional convex program. The proposed CKDRO approach is applied to a generation scheduling problem and shows that the result of CKDRO is superior to common benchmarks in terms of quality and robustness.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-03-31T23:54:16Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Yuxiao Chen</name>
+    </author>
+    <author>
+      <name>Jip Kim</name>
+    </author>
+    <author>
+      <name>James Anderson</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,278 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/nSGZ49IAA0PJTCBoCtCv8gyHxtM</id>
+  <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202409010000 TO 202409302359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
+  <updated>2026-11-19T22:46:34Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202409010000+TO+202409302359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
+  <opensearch:totalResults>512</opensearch:totalResults>
+  <opensearch:startIndex>500</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2409.20325v2</id>
+    <title>Old Optimizer, New Norm: An Anthology</title>
+    <updated>2024-12-06T14:09:22Z</updated>
+    <link href="https://arxiv.org/abs/2409.20325v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.20325v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep learning optimizers are often motivated through a mix of convex and approximate second-order theory. We select three such methods -- Adam, Shampoo and Prodigy -- and argue that each method can instead be understood as a squarely first-order method without convexity assumptions. In fact, after switching off exponential moving averages, each method is equivalent to steepest descent under a particular norm. By generalizing this observation, we chart a new design space for training algorithms. Different operator norms should be assigned to different tensors based on the role that the tensor plays within the network. For example, while linear and embedding layers may have the same weight space of $\mathbb{R}^{m\times n}$, these layers play different roles and should be assigned different norms. We hope that this idea of carefully metrizing the neural architecture might lead to more stable, scalable and indeed faster training.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-30T14:26:12Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Jeremy Bernstein</name>
+    </author>
+    <author>
+      <name>Laker Newhouse</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.20345v1</id>
+    <title>Identification of minimal number of measurements allowing synchronization of a nodal observer for the wave equation</title>
+    <updated>2024-09-30T14:47:19Z</updated>
+    <link href="https://arxiv.org/abs/2409.20345v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.20345v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study a state estimation problem for a $2\times 2$ linear hyperbolic system on networks with eigenvalues with opposite signs. The system can be seen as a simplified model for gas flow through gas networks. For this system we construct an observer system based on nodal measurements and investigate the convergence of the state of the observer system towards the original system state. We assume that measurements are available at the boundary nodes of the network and identify the minimal number of additional measurements in the network that are needed to guarantee synchronization of the observer state towards the original system state. It turns out that for tree-shaped networks boundary measurements suffice to guarantee exponential synchronization, while for networks that contain cycles synchronization can be guaranteed if and only if at least one measurement point is added in each cycle. This is shown for a system without source term and for a system with linear friction term.</summary>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-30T14:47:19Z</published>
+    <arxiv:primary_category term="math.AP"/>
+    <author>
+      <name>Jan Giesselmann</name>
+    </author>
+    <author>
+      <name>Teresa Kunkel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.20347v2</id>
+    <title>A mean field Jacobi process for modeling sustainable tourism</title>
+    <updated>2024-12-21T03:32:29Z</updated>
+    <link href="https://arxiv.org/abs/2409.20347v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.20347v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A mean field Jacobi process governing the dynamics of the travel demand of agents is formulated and its application to sustainable tourism is investigated both mathematically and computationally. The bounded nature of the Jacobi diffusion process enables the categorization of tourism state with sustainable tourism state corresponding to an internal solution and overtourism state to a boundary solution. A stochastic control framework is introduced to design sustainable tourism under uncertainty, incorporating model distortion conditions owing to misspecification. The control problem is reduced to solving the optimality system of a stationary mean field game whose closed-form solution is derived under certain conditions. The optimality system can be computed numerically using the finite difference method under more general conditions. We present demonstrative examples of the mean field Jacobi process for different parameter values, illustrating both sustainable tourism and overtourism cases. Our findings suggest that the sustainable tourism state cannot be realized if the fluctuation or model misspecification is large.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-30T14:49:26Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Hidekazu Yoshioka</name>
+    </author>
+    <arxiv:doi>10.1007/s13235-025-00633-7</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s13235-025-00633-7" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.20355v1</id>
+    <title>Finding quadratic underestimators for optimal value functions of nonconvex all-quadratic problems via copositive optimization</title>
+    <updated>2024-09-30T14:51:59Z</updated>
+    <link href="https://arxiv.org/abs/2409.20355v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.20355v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modeling parts of an optimization problem as an optimal value function that depends on a top-level decision variable is a regular occurrence in optimization and an essential ingredient for methods such as Benders Decomposition. It often allows for the disentanglement of computational complexity and exploitation of special structures in the lower-level problem that define the optimal value functions. If this problem is convex, duality theory can be used to build piecewise affine models of the optimal value function over which the top-level problem can be optimized efficiently. In this text, we are interested in the optimal value function of an all-quadratic problem (also called quadratically constrained quadratic problem, QCQP) which is not necessarily convex, so that duality theory can not be applied without introducing a generally unquantifiable relaxation error. This issue can be bypassed by employing copositive reformulations of the underlying QCQP. We investigate two ways to parametrize these by the top-level variable. The first one leads to a copositive characterization of an underestimator that is sandwiched between the convex envelope of the optimal value function and that envelope's lower-semicontinuous hull. The dual of that characterization allows us to derive affine underestimators. The second parametrization yields an alternative characterization of the optimal value function itself, which other than the original version has an exact dual counterpart. From the latter, we can derive convex and nonconvex quadratic underestimators of the optimal value function. In fact, we can show that any quadratic underestimator is associated with a dual feasible solution in a certain sense.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-30T14:51:59Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Markus Gabl</name>
+    </author>
+    <author>
+      <name>Immanuel Bomze</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.20404v1</id>
+    <title>Well-posedness and Stability of Discrete Approximations for Controlled Sweeping Processes with Time Delay</title>
+    <updated>2024-09-30T15:33:49Z</updated>
+    <link href="https://arxiv.org/abs/2409.20404v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.20404v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper addresses, for the first time in the literature, optimal control problems for dynamic systems governed by a novel class of sweeping processes with time delay. We establish well-posedness of such processes, in the sense of the existence and uniqueness of feasible trajectories corresponding to feasible controls under fairly unrestrictive assumptions. Then we construct a well-posed family of discrete approximations and find efficient conditions under the discretized time-delayed sweeping process exhibits stability with respect to strong convergence of feasible and optimal solutions. This creates a bridge between optimization of continuous-time and discrete-time sweeping control systems and justifies the effective use of discrete approximations in deriving optimality conditions and numerical techniques to solve the original time-delayed sweeping control problems via discrete approximations.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-30T15:33:49Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Boris Mordukhovich</name>
+    </author>
+    <author>
+      <name>Dao Nguyen</name>
+    </author>
+    <author>
+      <name>Trang Nguyen</name>
+    </author>
+    <author>
+      <name>Norma Ortiz-Robinson</name>
+    </author>
+    <author>
+      <name>Vinicio Ríos</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.20528v1</id>
+    <title>Formally Verified Physics-Informed Neural Control Lyapunov Functions</title>
+    <updated>2024-09-30T17:27:56Z</updated>
+    <link href="https://arxiv.org/abs/2409.20528v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.20528v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Control Lyapunov functions are a central tool in the design and analysis of stabilizing controllers for nonlinear systems. Constructing such functions, however, remains a significant challenge. In this paper, we investigate physics-informed learning and formal verification of neural network control Lyapunov functions. These neural networks solve a transformed Hamilton-Jacobi-Bellman equation, augmented by data generated using Pontryagin's maximum principle. Similar to how Zubov's equation characterizes the domain of attraction for autonomous systems, this equation characterizes the null-controllability set of a controlled system. This principled learning of neural network control Lyapunov functions outperforms alternative approaches, such as sum-of-squares and rational control Lyapunov functions, as demonstrated by numerical examples. As an intermediate step, we also present results on the formal verification of quadratic control Lyapunov functions, which, aided by satisfiability modulo theories solvers, can perform surprisingly well compared to more sophisticated approaches and efficiently produce global certificates of null-controllability.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-30T17:27:56Z</published>
+    <arxiv:primary_category term="eess.SY"/>
+    <arxiv:journal_ref>2025 American Control Conference (ACC)</arxiv:journal_ref>
+    <author>
+      <name>Jun Liu</name>
+    </author>
+    <author>
+      <name>Maxwell Fitzsimmons</name>
+    </author>
+    <author>
+      <name>Ruikun Zhou</name>
+    </author>
+    <author>
+      <name>Yiming Meng</name>
+    </author>
+    <arxiv:doi>10.23919/ACC63710.2025.11107648</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.23919/ACC63710.2025.11107648" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.20534v2</id>
+    <title>End-to-End Conformal Calibration for Optimization Under Uncertainty</title>
+    <updated>2026-02-01T22:11:52Z</updated>
+    <link href="https://arxiv.org/abs/2409.20534v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.20534v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Machine learning can significantly improve performance for decision-making under uncertainty across a wide range of domains. However, ensuring robustness guarantees requires well-calibrated uncertainty estimates, which can be difficult to achieve with neural networks. Moreover, in high-dimensional settings, there may be many valid uncertainty estimates, each with its own performance profile - i.e., not all uncertainty is equally valuable for downstream decision-making. To address this problem, this paper develops an end-to-end framework to learn uncertainty sets for conditional robust optimization in a way that is informed by the downstream decision-making loss, with robustness and calibration guarantees provided by conformal prediction. In addition, we propose to represent general convex uncertainty sets with partially input-convex neural networks, which are learned as part of our framework. Our approach consistently improves upon two-stage estimate-then-optimize baselines on concrete applications in energy storage arbitrage and portfolio optimization.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-30T17:38:27Z</published>
+    <arxiv:comment>29 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>Transactions on Machine Learning Research, December 2025</arxiv:journal_ref>
+    <author>
+      <name>Christopher Yeh</name>
+    </author>
+    <author>
+      <name>Nicolas Christianson</name>
+    </author>
+    <author>
+      <name>Alan Wu</name>
+    </author>
+    <author>
+      <name>Adam Wierman</name>
+    </author>
+    <author>
+      <name>Yisong Yue</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.00126v2</id>
+    <title>Spectrum Optimization of Dynamic Networks for Reduction of Vulnerability Against Adversarial Resonance Attacks</title>
+    <updated>2025-01-29T14:53:55Z</updated>
+    <link href="https://arxiv.org/abs/2410.00126v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.00126v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Resonance is a well-known phenomenon that happens in systems with second order dynamics. In this paper we address the fundamental question of making a network robust to signal being periodically pumped into it at or near a resonant frequency by an adversarial agent with the aim of saturating the network with the signal. Towards this goal, we develop the notion of network vulnerability, which is measured by the expected resonance amplitude on the network under a stochastically modeled adversarial attack. Assuming a second order dynamics model based on the network graph Laplacian matrix and a known stochastic model for the adversarial attack, we propose two methods for minimizing the network vulnerability through optimization of the spectrum of the network graph. We provide extensive numerical results analyzing the effects of both methods.</summary>
+    <category term="cs.SI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-30T18:07:18Z</published>
+    <arxiv:comment>13 pages, 18 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.SI"/>
+    <author>
+      <name>Alp Sahin</name>
+    </author>
+    <author>
+      <name>Nicolas Kozachuk</name>
+    </author>
+    <author>
+      <name>Rick S. Blum</name>
+    </author>
+    <author>
+      <name>Subhrajit Bhattacharya</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.00169v1</id>
+    <title>(Almost) Smooth Sailing: Towards Numerical Stability of Neural Networks Through Differentiable Regularization of the Condition Number</title>
+    <updated>2024-09-30T19:18:15Z</updated>
+    <link href="https://arxiv.org/abs/2410.00169v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.00169v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Maintaining numerical stability in machine learning models is crucial for their reliability and performance. One approach to maintain stability of a network layer is to integrate the condition number of the weight matrix as a regularizing term into the optimization algorithm. However, due to its discontinuous nature and lack of differentiability the condition number is not suitable for a gradient descent approach. This paper introduces a novel regularizer that is provably differentiable almost everywhere and promotes matrices with low condition numbers. In particular, we derive a formula for the gradient of this regularizer which can be easily implemented and integrated into existing optimization algorithms. We show the advantages of this approach for noisy classification and denoising of MNIST images.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-30T19:18:15Z</published>
+    <arxiv:comment>Accepted at ICML24 Workshop: Differentiable Almost Everything: Differentiable Relaxations, Algorithms, Operators, and Simulators</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Rossen Nenov</name>
+    </author>
+    <author>
+      <name>Daniel Haider</name>
+    </author>
+    <author>
+      <name>Peter Balazs</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.00208v2</id>
+    <title>A Data-Driven Approach To Preserve Safety and Reference Tracking for Constrained Cyber-Physical Systems Under Network Attacks</title>
+    <updated>2026-06-24T15:50:35Z</updated>
+    <link href="https://arxiv.org/abs/2410.00208v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.00208v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper proposes a worst-case data-driven control architecture capable of ensuring the safety of constrained Cyber-Physical Systems under cyber-attacks while minimizing, whenever possible, potential degradation in tracking performance. To this end, a data-driven robust anomaly detector is designed to detect cyber-attack occurrences. Moreover, an add-on tracking supervisor module allows safe open-loop tracking control operations in case of unreliable measurements. On the plant side, a safety verification module and a local emergency controller are designed to manage severe attack scenarios that cannot be handled on the controller's side. These two modules resort to worst-case reachability and controllability data-driven arguments to detect potential unsafe scenarios and replace, whenever strictly needed, the tracking controller with emergency actions whose objective is to steer the plant's state trajectory in a predefined set of admissible and safe robust control invariant region until an attack-free scenario is restored. The effectiveness of the proposed solution has been shown through a simulation example.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-30T20:09:07Z</published>
+    <arxiv:comment>Preprint of a journal manuscript submitted to the European Journal of Control</arxiv:comment>
+    <arxiv:primary_category term="eess.SY"/>
+    <author>
+      <name>Mehran Attar</name>
+    </author>
+    <author>
+      <name>Walter Lucia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.00229v2</id>
+    <title>Stochastic Inverse Problem: stability, regularization and Wasserstein gradient flow</title>
+    <updated>2026-10-23T15:02:12Z</updated>
+    <link href="https://arxiv.org/abs/2410.00229v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.00229v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Inverse problems in physical or biological sciences often involve recovering an unknown parameter that is random. The sought-after quantity is a probability distribution of the unknown parameter, that produces data that aligns with measurements. Consequently, these problems are naturally framed as stochastic inverse problems. In this paper, we explore three aspects of this problem: direct inversion, variational formulation with regularization, and optimization via gradient flows, drawing parallels with deterministic inverse problems. A key difference from the deterministic case is the space in which we operate. Here, we work within a probability space rather than Euclidean or Sobolev spaces, making tools from measure transport theory necessary for the study. Our findings reveal that the choice of metric---both in the design of the loss function and in the optimization process---significantly impacts the stability and properties of the optimizer.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-30T20:56:34Z</published>
+    <arxiv:comment>22 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Qin Li</name>
+    </author>
+    <author>
+      <name>Maria Oprea</name>
+    </author>
+    <author>
+      <name>Li Wang</name>
+    </author>
+    <author>
+      <name>Yunan Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.00242v1</id>
+    <title>Quantized and Asynchronous Federated Learning</title>
+    <updated>2024-09-30T21:22:41Z</updated>
+    <link href="https://arxiv.org/abs/2410.00242v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.00242v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advances in federated learning have shown that asynchronous variants can be faster and more scalable than their synchronous counterparts. However, their design does not include quantization, which is necessary in practice to deal with the communication bottleneck. To bridge this gap, we develop a novel algorithm, Quantized Asynchronous Federated Learning (QAFeL), which introduces a hidden-state quantization scheme to avoid the error propagation caused by direct quantization. QAFeL also includes a buffer to aggregate client updates, ensuring scalability and compatibility with techniques such as secure aggregation. Furthermore, we prove that QAFeL achieves an $\mathcal{O}(1/\sqrt{T})$ ergodic convergence rate for stochastic gradient descent on non-convex objectives, which is the optimal order of complexity, without requiring bounded gradients or uniform client arrivals. We also prove that the cross-term error between staleness and quantization only affects the higher-order error terms. We validate our theoretical findings on standard benchmarks.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-30T21:22:41Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Tomas Ortega</name>
+    </author>
+    <author>
+      <name>Hamid Jafarkhani</name>
+    </author>
+    <arxiv:doi>10.1109/TCOMM.2024.3471996</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TCOMM.2024.3471996" title="doi"/>
+  </entry>
+</feed>

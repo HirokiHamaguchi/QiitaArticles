@@ -1,0 +1,343 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api//P+U95CZqyHNr89+JM4zjNkKLoU</id>
+  <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202501010000 TO 202501312359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
+  <updated>2026-11-19T22:47:11Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202501010000+TO+202501312359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
+  <opensearch:totalResults>515</opensearch:totalResults>
+  <opensearch:startIndex>500</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2501.18988v1</id>
+    <title>A two-stage stochastic MINLP model to design and operate a multi-energy microgrid by addressing carbon emission regulatory policies uncertainty</title>
+    <updated>2025-01-31T09:38:17Z</updated>
+    <link href="https://arxiv.org/abs/2501.18988v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.18988v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study suggests a novel two-stage Mixed-Integer Nonlinear Programming model considering uncertainty related to implementation of carbon dioxide emission regulatory policies, which are carbon trading and emission taxing and can change over the years, for the purpose of optimal equipment selection from candidate equipment to design, size and operate a multi-energy microgrid. The uncertain sources are air temperature, wind speed, solar radiation, carbon dioxide trading price or tax, and natural gas price. Candidate equipment are wind turbines, PV arrays, a biomass-fired generator, biomass combined cycles, combined heat and power generators, conventional generators, an electricity storage unit, integrated gasification combined cycles, a heat pump, and a power-to-synthetic natural gas (P2G) system. Three case studies are investigated. In the first case, the model selects the optimal equipment for meeting the electricity and heat demands only. In the second case, the optimal equipment selections are determined to couple with the P2G system to meet the electricity, heat, and natural gas demands. In the third case, the model selects the optimal equipment to run with sustainable energy generators: wind turbines and solar panels. The optimal selections are compared between deterministic and stochastic forms of the optimization models.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-31T09:38:17Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Handan Akülker</name>
+    </author>
+    <author>
+      <name>Burak Alakent</name>
+    </author>
+    <author>
+      <name>Erdal Aydin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.18999v1</id>
+    <title>Assessing the effectiveness of park-and-ride facilities on multimodal networks in smart cities</title>
+    <updated>2025-01-31T10:08:45Z</updated>
+    <link href="https://arxiv.org/abs/2501.18999v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.18999v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents an optimization procedure to choose a parking facility according to different criteria: total travel time including transfers, parking fee and a factor depending on the risk of not having an available spot in the parking facility at the arrival time. An integer programming formulation is proposed to determine an optimal strategy of minimum cost considering the available information, different scenarios, and each user profile. To evaluate the performance, a computational experience has been carried out on Seville (Spain), where a historical city center restricts the traffic of private vehicles and encourages the use of parking facilities.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-31T10:08:45Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>Journal of the Operational Research Society 2022</arxiv:journal_ref>
+    <author>
+      <name>Juan A Mesa</name>
+    </author>
+    <author>
+      <name>Francisco A Ortega</name>
+    </author>
+    <author>
+      <name>Miguel A Pozo</name>
+    </author>
+    <author>
+      <name>Ramón Piedra-de-la-Cuadra</name>
+    </author>
+    <arxiv:doi>10.1080/01605682.2020.1854628</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/01605682.2020.1854628" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.19000v1</id>
+    <title>Bilevel optimization for the deployment of refuelling stations for electric vehicles on road networks</title>
+    <updated>2025-01-31T10:09:27Z</updated>
+    <link href="https://arxiv.org/abs/2501.19000v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.19000v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This work consists of a procedure to optimally select, among a group of candidate sites where gas stations were already located, a sufficient number of charging points in order to guarantee that an electric vehicle can make its journey without a problem of energy autonomy and that each selected charging station has another one that serves as useful support in case of failure (reinforced coverage service). For this purpose, we propose a bilevel model that, in a former level, minimizes the number of refuelling points necessary to guarantee a reinforced service coverage for all users who transit from their origin to destination and, as a second level, maximize the volume of demand that can be satisfied subject to budgetary restrictions. With the first of the objectives we are addressing the typical requirement of the administration, which consists of guaranteeing the viability of the solutions, and the second of the objectives is a criterion typically used by the private sector initiative, compatible with the profit maximization.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-31T10:09:27Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>Computers &amp; Operations Research 2024</arxiv:journal_ref>
+    <author>
+      <name>Ramón Piedra-de-la-Cuadra</name>
+    </author>
+    <author>
+      <name>Francisco Ortega</name>
+    </author>
+    <arxiv:doi>10.1016/j.cor.2023.106460</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.cor.2023.106460" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.19007v1</id>
+    <title>A heuristic for the deployment of collecting routes for urban recycle stations (eco-points)</title>
+    <updated>2025-01-31T10:19:12Z</updated>
+    <link href="https://arxiv.org/abs/2501.19007v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.19007v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The rapid and constant increase in urban population has led to a drastic rise in urban solid waste production with worrying consequences for the environment and society. In many cities, an efficient waste management combined with a suitable design of vehicle routes (VR) can lead to benefits in the environmental, economic, and social impacts. The general population is becoming increasingly aware of the need for the separation of the various categories of municipal solid waste. The numerous materials collected include glass, PET or batteries, and electric components, which are sorted at the eco-points. The management of eco-points gives rise to several problems that can be formulated analytically. The location and number of eco-point containers, the determination of the fleet size for picking up the collected waste, and the design of itineraries are all intertwined, and present computationally difficult problems, and therefore must be solved in a sequential way. In this paper, a mathematical model has been formulated, based on the Bin Packing (BP) and VR schemes, for the deployment of routes of mobile containers in the selective collection of urban solid waste. A heuristic algorithm has also been developed, which considers two different configurations of the containers to solve the proposed mathematical programming model. The results obtained from the numerical simulations show the validation of the proposed methodology carried out for the benchmark of the Sioux Falls network and the specific real case study.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-31T10:19:12Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>Socio-Economic Planning Sciences 2022</arxiv:journal_ref>
+    <author>
+      <name>Guido Marseglia</name>
+    </author>
+    <author>
+      <name>Juan Antonio Mesa</name>
+    </author>
+    <author>
+      <name>Francisco A Ortega</name>
+    </author>
+    <author>
+      <name>Ramón Piedra-de-la-Cuadra</name>
+    </author>
+    <arxiv:doi>10.1016/j.seps.2021.101222</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.seps.2021.101222" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.19028v2</id>
+    <title>Epi-Consistent Approximation of Stochastic Dynamic Programs</title>
+    <updated>2025-08-24T05:48:08Z</updated>
+    <link href="https://arxiv.org/abs/2501.19028v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.19028v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the consistency of stochastic dynamic programs under converging probability distributions and other approximations. Utilizing results on the epi-convergence of expectation functions with varying measures and integrands, and the Attouch--Wets distance, we show that appropriate equi-semicontinuity assumptions assure epi-consistency. A number of examples illustrate the approach. In particular, we permit both unbounded and simultaneously approximated stage-cost functions, and treat an example with approximated constraints.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-31T10:51:59Z</published>
+    <arxiv:comment>22 pages, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Dominic S. T. Keehan</name>
+    </author>
+    <author>
+      <name>Johannes O. Royset</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.19082v2</id>
+    <title>A Bias-Correction Decentralized Stochastic Gradient Algorithm with Momentum Acceleration</title>
+    <updated>2025-02-13T16:14:34Z</updated>
+    <link href="https://arxiv.org/abs/2501.19082v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.19082v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Distributed stochastic optimization algorithms can simultaneously process large-scale datasets, significantly accelerating model training. However, their effectiveness is often hindered by the sparsity of distributed networks and data heterogeneity. In this paper, we propose a momentum-accelerated distributed stochastic gradient algorithm, termed Exact-Diffusion with Momentum (EDM), which mitigates the bias from data heterogeneity and incorporates momentum techniques commonly used in deep learning to enhance convergence rate. Our theoretical analysis demonstrates that the EDM algorithm converges sub-linearly to the neighborhood of the optimal solution, the radius of which is irrespective of data heterogeneity, when applied to non-convex objective functions; under the Polyak-Lojasiewicz condition, which is a weaker assumption than strong convexity, it converges linearly to the target region. Our analysis techniques employed to handle momentum in complex distributed parameter update structures yield a sufficiently tight convergence upper bound, offering a new perspective for the theoretical analysis of other momentum-based distributed algorithms.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-31T12:15:58Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Yuchen Hu</name>
+    </author>
+    <author>
+      <name>Xi Chen</name>
+    </author>
+    <author>
+      <name>Weidong Liu</name>
+    </author>
+    <author>
+      <name>Xiaojun Mao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.19199v2</id>
+    <title>On the Computation of the Efficient Frontier in Advanced Sparse Portfolio Optimization</title>
+    <updated>2025-06-20T13:56:08Z</updated>
+    <link href="https://arxiv.org/abs/2501.19199v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.19199v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work, we deal with the problem of computing a comprehensive front of efficient solutions in multi-objective portfolio optimization problems in presence of sparsity constraints. We start the discussion pointing out some weaknesses of the classical linear scalarization approach when applied to the considered class of problems. We are then motivated to propose a suitable algorithmic framework that is designed to overcome these limitations: the novel algorithm combines a gradient-based exploration-refinement strategy with a tailored initialization scheme based on memetic or multi-start descent procedures. Thorough computational experiments highlight how the proposed method is far superior to both linear scalarization and popular genetic algorithms.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-31T15:07:13Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>4OR, 2025</arxiv:journal_ref>
+    <author>
+      <name>Arturo Annunziata</name>
+    </author>
+    <author>
+      <name>Matteo Lapucci</name>
+    </author>
+    <author>
+      <name>Pieluigi Mansueto</name>
+    </author>
+    <author>
+      <name>Davide Pucci</name>
+    </author>
+    <arxiv:doi>10.1007/s10288-025-00600-3</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10288-025-00600-3" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.19208v2</id>
+    <title>Spatial Supply Repositioning with Censored Demand Data</title>
+    <updated>2025-10-17T02:54:36Z</updated>
+    <link href="https://arxiv.org/abs/2501.19208v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.19208v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider a network inventory system motivated by one-way, on-demand vehicle sharing services. Under uncertain and correlated network demand, the service operator periodically repositions vehicles to match a fixed supply with spatial customer demand while minimizing costs. Finding an optimal repositioning policy in such a general inventory network is analytically and computationally challenging. We introduce a base-stock repositioning policy as a multidimensional generalization of the classical inventory rule to $n$ locations, and we establish its asymptotic optimality under two practically relevant regimes. We present exact reformulations that enable efficient computation of the best base-stock policy in an offline setting with historical data. In the online setting, we illustrate the challenges of learning with censored data in networked systems through a regret lower bound analysis and by demonstrating the suboptimality of alternative algorithmic approaches. We propose a Surrogate Optimization and Adaptive Repositioning algorithm and prove that it attains an optimal regret of $O(n^{2.5} \sqrt{T})$, which matches the regret lower bound in $T$ with polynomial dependence on $n$. Our work highlights the critical role of inventory repositioning in the viability of shared mobility businesses and illuminates the inherent challenges posed by data and network complexity. Our results demonstrate that simple, interpretable policies, such as the state-independent base-stock policies we analyze, can provide significant practical value and achieve near-optimal performance.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-31T15:16:02Z</published>
+    <arxiv:comment>Paper split: part of v1 (mainly Appendix F) is now superseded by another standalone paper</arxiv:comment>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Hansheng Jiang</name>
+    </author>
+    <author>
+      <name>Chunlin Sun</name>
+    </author>
+    <author>
+      <name>Zuo-Jun Max Shen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.19214v3</id>
+    <title>A SPIDER-type stochastic subgradient method for expectation-constrained nonconvex nonsmooth optimization</title>
+    <updated>2026-11-02T15:54:32Z</updated>
+    <link href="https://arxiv.org/abs/2501.19214v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.19214v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many real-world problems, such as those with fairness constraints, involve complex expectation constraints and large datasets, necessitating the design of efficient stochastic methods to solve them. Most existing research focuses on cases with no {constraint} or easy-to-project constraints or deterministic constraints. In this paper, we consider nonconvex nonsmooth stochastic optimization problems with expectation constraints, for which we build a novel exact penalty model. We first show the relationship between the penalty model and the original problem. Then on solving the penalty problem, we present a single-loop SPIDER-type stochastic subgradient method, which utilizes the subgradients of both the objective and constraint functions, as well as the constraint function value at each iteration. Under certain regularity conditions (weaker than Slater-type constraint qualification or strong feasibility assumed in existing works), we establish an iteration complexity result of $O(ε^{-4})$ to reach a near-$ε$ stationary point of the penalized problem in expectation, matching the lower bound for such tasks. Building on the exact penalization, an $(ε,ε)$-KKT point of the original problem is obtained. For a few scenarios, our complexity of either the {objective} sample subgradient or the constraint sample function values can be lower than the state-of-the-art results by a factor of $ε^{-2}$. Moreover, on solving two fairness-constrained problems and a multi-class Neyman-Pearson classification problem, our method is significantly (up to 466 times) faster than the state-of-the-art algorithms, including switching subgradient method and inexact proximal point methods.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-31T15:18:52Z</published>
+    <arxiv:comment>accepted by SIAMOPT</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Wei Liu</name>
+    </author>
+    <author>
+      <name>Yangyang Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.00084v3</id>
+    <title>A uniform rate of convergence for the entropic potentials in the quadratic Euclidean setting</title>
+    <updated>2026-02-20T00:54:42Z</updated>
+    <link href="https://arxiv.org/abs/2502.00084v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.00084v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We bound the rate of uniform convergence in compact sets for both entropic potentials and their gradients towards the Brenier potential and its gradient, respectively. Both results hold in the quadratic Euclidean setting for absolutely continuous measures satisfying some convexity assumptions.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-31T16:00:45Z</published>
+    <arxiv:comment>To appear in ESAIM COCV</arxiv:comment>
+    <arxiv:primary_category term="math.CA"/>
+    <author>
+      <name>Pablo López-Rivera</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.19310v1</id>
+    <title>How to project onto SL($n$)</title>
+    <updated>2025-01-31T17:10:08Z</updated>
+    <link href="https://arxiv.org/abs/2501.19310v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.19310v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the closest-point projection with respect to the Frobenius norm of a general real square matrix to the set SL($n$) of matrices with unit determinant. As it turns out, it is sufficient to consider diagonal matrices only. We investigate the structure of the problem both in Euclidean coordinates and in an $n$-dimensional generalization of the classical hyperbolic coordinates of the positive quadrant. Using symmetry arguments we show that the global minimizer is contained in a particular cone. Based on different views of the problem, we propose four different iterative algorithms, and we give convergence results for all of them. Numerical tests show that computing the projection costs essentially as much as a singular value decomposition. Finally, we give an explicit formula for the first derivative of the projection.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-31T17:10:08Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Patrick Jaap</name>
+    </author>
+    <author>
+      <name>Oliver Sander</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.19315v2</id>
+    <title>Differentially Private Linear Programming: Reduced Sub-Optimality and Guaranteed Constraint Satisfaction</title>
+    <updated>2025-11-10T16:40:21Z</updated>
+    <link href="https://arxiv.org/abs/2501.19315v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.19315v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Linear programming is a fundamental tool in a wide range of decision systems. However, without privacy protections, sharing the solution to a linear program may reveal information about the underlying data used to formulate it, which may be sensitive. Therefore, in this paper we introduce an approach for protecting sensitive data while formulating and solving a linear program. First, we prove that this method perturbs objectives and constraints in a way that makes them differentially private. Then, we show that (i) privatized problems always have solutions, and (ii) their solutions satisfy the constraints in their corresponding original, non-private problems. The latter result solves an open problem in the literature. Next, we analytically bound the expected sub-optimality of solutions that is induced by privacy. Numerical simulations show that, under a typical privacy setup, the solution produced by our method yields a $65\%$ reduction in sub-optimality compared to the state of the art.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-31T17:11:56Z</published>
+    <arxiv:comment>20 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Alexander Benvenuti</name>
+    </author>
+    <author>
+      <name>Brendan Bialy</name>
+    </author>
+    <author>
+      <name>Miriam Dennis</name>
+    </author>
+    <author>
+      <name>Matthew Hale</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.19372v1</id>
+    <title>Global and local approaches for the minimization of a sum of pointwise minima of convex functions</title>
+    <updated>2025-01-31T18:23:08Z</updated>
+    <link href="https://arxiv.org/abs/2501.19372v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.19372v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Numerous machine learning and industrial problems can be modeled as the minimization of a sum of $N$ so-called clipped convex functions (SCC), i.e. each term of the sum stems as the pointwise minimum between a constant and a convex function. In this work, we extend this framework to capture more problems of interest. Specifically, we allow each term of the sum to be a pointwise minimum of an arbitrary number of convex functions, called components, turning the objective into a sum of pointwise minima of convex functions (SMC).
+  Problem (SCC) is NP-hard, highlighting an appeal for scalable local heuristics. In this spirit, one can express (SMC) objectives as the difference between two convex functions to leverage the possibility to apply (DC) algorithms to compute critical points of the problem. Our approach relies on a bi-convex reformulation of the problem. From there, we derive a family of local methods, dubbed as relaxed alternating minimization (r-AM) methods, that include classical alternating minimization (AM) as a special case. We prove that every accumulation point of r-AM is critical. In addition, we show the empirical superiority of r-AM, compared to traditional AM and (DC) approaches, on piecewise-linear regression and restricted facility location problems.
+  Under mild assumptions, (SCC) can be cast as a mixed-integer convex program (MICP) using perspective functions. This approach can be generalized to (SMC) but introduces many copies of the primal variable. In contrast, we suggest a compact big-M based (MICP) equivalent formulation of (SMC), free of these extra variables. Finally, we showcase practical examples where solving our (MICP), restricted to a neighbourhood of a given candidate (i.e. output iterate of a local method), will either certify the candidate's optimality on that neighbourhood or providing a new point, strictly better, to restart the local method.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-31T18:23:08Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Guillaume Van Dessel</name>
+    </author>
+    <author>
+      <name>François Glineur</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.19390v2</id>
+    <title>From a Frequency-Domain Willems' Lemma to Data-Driven Predictive Control</title>
+    <updated>2026-02-06T15:11:30Z</updated>
+    <link href="https://arxiv.org/abs/2501.19390v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.19390v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Willems' fundamental lemma has recently received an impressive amount of attention from the data-driven control community. In this paper, we formulate a version of this celebrated result based on frequency-domain data. In doing so, we bridge the gap between recent developments in data-driven control, and the readily-available techniques and expertise for non-parametric frequency-domain identification. We also generalize our results to combine multiple frequency-domain data sets to form a sufficiently rich data set. Building on these results, we propose a data-driven predictive control scheme based on measured frequency-domain data of the plant. This novel scheme provides a frequency-domain counterpart of the well-known data-enabled predictive control scheme DeePC based on time-domain data. Under appropriate conditions, the new frequency-domain data-driven predictive control (FreePC) scheme is equivalent to the corresponding DeePC scheme. We demonstrate the benefits of FreePC and the use of frequency-domain data in several examples and a numerical case study, including the ability to collect data in closed loop, computational benefits, and intuitive visualization of the data.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-31T18:47:18Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>T. J. Meijer</name>
+    </author>
+    <author>
+      <name>K. J. A. Scheres</name>
+    </author>
+    <author>
+      <name>S. A. N. Nouwens</name>
+    </author>
+    <author>
+      <name>V. S. Dolk</name>
+    </author>
+    <author>
+      <name>W. P. M. H. Heemels</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.00119v2</id>
+    <title>A Lyapunov analysis of Korpelevich's extragradient method with fast and flexible extensions</title>
+    <updated>2026-01-19T17:29:59Z</updated>
+    <link href="https://arxiv.org/abs/2502.00119v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.00119v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop a Lyapunov-based analysis of Korpelevich's extragradient method and show that it achieves an $o(1/k)$ last-iterate convergence rate of the constructed Lyapunov function. This Lyapunov function simultaneously upper bounds several standard measures of optimality, which allows our analysis to sharpen existing last-iterate convergence guarantees for these measures. Moreover, the same analysis enables the design of a class of flexible extensions of the extragradient method in which extragradient steps are adaptively blended with user-specified directions via a Lyapunov-guided line-search procedure. These extensions retain global convergence under practical assumptions and can attain superlinear rates when the directions are chosen appropriately. Numerical experiments confirm the simplicity and efficiency of the proposed framework.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-31T19:09:22Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Manu Upadhyaya</name>
+    </author>
+    <author>
+      <name>Puya Latafat</name>
+    </author>
+    <author>
+      <name>Pontus Giselsson</name>
+    </author>
+    <arxiv:doi>10.1007/s10107-025-02322-0</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10107-025-02322-0" title="doi"/>
+  </entry>
+</feed>

@@ -1,0 +1,757 @@
+{
+  "status": "complete",
+  "endpoint": "https://export.arxiv.org/api/query",
+  "start_year": 2020,
+  "end_month": "2026-10",
+  "started_at_utc": "2026-11-19T22:59:52.581130+00:00",
+  "completed_at_utc": "2026-11-19T23:12:38.569952+00:00",
+  "snapshot_sha256": "c3616ad39cf7c39178552a38e8dd95a3ad14c09327a658a5ffb0a1f02cb099f3",
+  "monthly_audit": [
+    {
+      "month": "2020-01",
+      "api_total_including_crosslists": 357,
+      "primary_math_oc": 238,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2020-02",
+      "api_total_including_crosslists": 473,
+      "primary_math_oc": 267,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2020-03",
+      "api_total_including_crosslists": 472,
+      "primary_math_oc": 270,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2020-04",
+      "api_total_including_crosslists": 448,
+      "primary_math_oc": 260,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2020-05",
+      "api_total_including_crosslists": 413,
+      "primary_math_oc": 234,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2020-06",
+      "api_total_including_crosslists": 567,
+      "primary_math_oc": 299,
+      "reused_pages": 2,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2020-07",
+      "api_total_including_crosslists": 461,
+      "primary_math_oc": 263,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2020-08",
+      "api_total_including_crosslists": 351,
+      "primary_math_oc": 198,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2020-09",
+      "api_total_including_crosslists": 430,
+      "primary_math_oc": 265,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2020-10",
+      "api_total_including_crosslists": 477,
+      "primary_math_oc": 248,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2020-11",
+      "api_total_including_crosslists": 445,
+      "primary_math_oc": 264,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2020-12",
+      "api_total_including_crosslists": 442,
+      "primary_math_oc": 268,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2021-01",
+      "api_total_including_crosslists": 402,
+      "primary_math_oc": 260,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2021-02",
+      "api_total_including_crosslists": 439,
+      "primary_math_oc": 238,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2021-03",
+      "api_total_including_crosslists": 527,
+      "primary_math_oc": 338,
+      "reused_pages": 2,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2021-04",
+      "api_total_including_crosslists": 420,
+      "primary_math_oc": 272,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2021-05",
+      "api_total_including_crosslists": 419,
+      "primary_math_oc": 271,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2021-06",
+      "api_total_including_crosslists": 535,
+      "primary_math_oc": 324,
+      "reused_pages": 2,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2021-07",
+      "api_total_including_crosslists": 433,
+      "primary_math_oc": 273,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2021-08",
+      "api_total_including_crosslists": 332,
+      "primary_math_oc": 202,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2021-09",
+      "api_total_including_crosslists": 433,
+      "primary_math_oc": 292,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2021-10",
+      "api_total_including_crosslists": 494,
+      "primary_math_oc": 279,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2021-11",
+      "api_total_including_crosslists": 430,
+      "primary_math_oc": 250,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2021-12",
+      "api_total_including_crosslists": 402,
+      "primary_math_oc": 242,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2022-01",
+      "api_total_including_crosslists": 393,
+      "primary_math_oc": 239,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2022-02",
+      "api_total_including_crosslists": 415,
+      "primary_math_oc": 246,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2022-03",
+      "api_total_including_crosslists": 501,
+      "primary_math_oc": 291,
+      "reused_pages": 2,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2022-04",
+      "api_total_including_crosslists": 432,
+      "primary_math_oc": 283,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2022-05",
+      "api_total_including_crosslists": 437,
+      "primary_math_oc": 269,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2022-06",
+      "api_total_including_crosslists": 477,
+      "primary_math_oc": 277,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2022-07",
+      "api_total_including_crosslists": 441,
+      "primary_math_oc": 272,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2022-08",
+      "api_total_including_crosslists": 377,
+      "primary_math_oc": 246,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2022-09",
+      "api_total_including_crosslists": 443,
+      "primary_math_oc": 293,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2022-10",
+      "api_total_including_crosslists": 496,
+      "primary_math_oc": 299,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2022-11",
+      "api_total_including_crosslists": 489,
+      "primary_math_oc": 302,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2022-12",
+      "api_total_including_crosslists": 393,
+      "primary_math_oc": 260,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2023-01",
+      "api_total_including_crosslists": 380,
+      "primary_math_oc": 229,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2023-02",
+      "api_total_including_crosslists": 497,
+      "primary_math_oc": 302,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2023-03",
+      "api_total_including_crosslists": 560,
+      "primary_math_oc": 356,
+      "reused_pages": 2,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2023-04",
+      "api_total_including_crosslists": 460,
+      "primary_math_oc": 275,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2023-05",
+      "api_total_including_crosslists": 497,
+      "primary_math_oc": 290,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2023-06",
+      "api_total_including_crosslists": 439,
+      "primary_math_oc": 257,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2023-07",
+      "api_total_including_crosslists": 450,
+      "primary_math_oc": 282,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2023-08",
+      "api_total_including_crosslists": 399,
+      "primary_math_oc": 257,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2023-09",
+      "api_total_including_crosslists": 447,
+      "primary_math_oc": 277,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2023-10",
+      "api_total_including_crosslists": 527,
+      "primary_math_oc": 311,
+      "reused_pages": 2,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2023-11",
+      "api_total_including_crosslists": 557,
+      "primary_math_oc": 357,
+      "reused_pages": 2,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2023-12",
+      "api_total_including_crosslists": 475,
+      "primary_math_oc": 307,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2024-01",
+      "api_total_including_crosslists": 491,
+      "primary_math_oc": 325,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2024-02",
+      "api_total_including_crosslists": 537,
+      "primary_math_oc": 319,
+      "reused_pages": 2,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2024-03",
+      "api_total_including_crosslists": 670,
+      "primary_math_oc": 414,
+      "reused_pages": 2,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2024-04",
+      "api_total_including_crosslists": 458,
+      "primary_math_oc": 319,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2024-05",
+      "api_total_including_crosslists": 536,
+      "primary_math_oc": 311,
+      "reused_pages": 2,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2024-06",
+      "api_total_including_crosslists": 493,
+      "primary_math_oc": 310,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2024-07",
+      "api_total_including_crosslists": 480,
+      "primary_math_oc": 310,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2024-08",
+      "api_total_including_crosslists": 409,
+      "primary_math_oc": 255,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2024-09",
+      "api_total_including_crosslists": 512,
+      "primary_math_oc": 311,
+      "reused_pages": 2,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2024-10",
+      "api_total_including_crosslists": 592,
+      "primary_math_oc": 347,
+      "reused_pages": 2,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2024-11",
+      "api_total_including_crosslists": 464,
+      "primary_math_oc": 296,
+      "reused_pages": 1,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2024-12",
+      "api_total_including_crosslists": 546,
+      "primary_math_oc": 360,
+      "reused_pages": 2,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2025-01",
+      "api_total_including_crosslists": 515,
+      "primary_math_oc": 334,
+      "reused_pages": 2,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2025-02",
+      "api_total_including_crosslists": 515,
+      "primary_math_oc": 300,
+      "reused_pages": 2,
+      "downloaded_pages": 0,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2025-03",
+      "api_total_including_crosslists": 618,
+      "primary_math_oc": 428,
+      "reused_pages": 1,
+      "downloaded_pages": 1,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2025-04",
+      "api_total_including_crosslists": 563,
+      "primary_math_oc": 363,
+      "reused_pages": 0,
+      "downloaded_pages": 2,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2025-05",
+      "api_total_including_crosslists": 627,
+      "primary_math_oc": 374,
+      "reused_pages": 0,
+      "downloaded_pages": 2,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2025-06",
+      "api_total_including_crosslists": 509,
+      "primary_math_oc": 321,
+      "reused_pages": 0,
+      "downloaded_pages": 2,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2025-07",
+      "api_total_including_crosslists": 500,
+      "primary_math_oc": 328,
+      "reused_pages": 0,
+      "downloaded_pages": 1,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2025-08",
+      "api_total_including_crosslists": 454,
+      "primary_math_oc": 290,
+      "reused_pages": 0,
+      "downloaded_pages": 1,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2025-09",
+      "api_total_including_crosslists": 614,
+      "primary_math_oc": 385,
+      "reused_pages": 0,
+      "downloaded_pages": 2,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2025-10",
+      "api_total_including_crosslists": 670,
+      "primary_math_oc": 418,
+      "reused_pages": 0,
+      "downloaded_pages": 2,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2025-11",
+      "api_total_including_crosslists": 600,
+      "primary_math_oc": 383,
+      "reused_pages": 0,
+      "downloaded_pages": 2,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2025-12",
+      "api_total_including_crosslists": 548,
+      "primary_math_oc": 328,
+      "reused_pages": 0,
+      "downloaded_pages": 2,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2026-01",
+      "api_total_including_crosslists": 534,
+      "primary_math_oc": 333,
+      "reused_pages": 0,
+      "downloaded_pages": 2,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2026-02",
+      "api_total_including_crosslists": 591,
+      "primary_math_oc": 356,
+      "reused_pages": 0,
+      "downloaded_pages": 2,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2026-03",
+      "api_total_including_crosslists": 709,
+      "primary_math_oc": 451,
+      "reused_pages": 0,
+      "downloaded_pages": 2,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2026-04",
+      "api_total_including_crosslists": 752,
+      "primary_math_oc": 497,
+      "reused_pages": 0,
+      "downloaded_pages": 2,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2026-05",
+      "api_total_including_crosslists": 783,
+      "primary_math_oc": 469,
+      "reused_pages": 0,
+      "downloaded_pages": 2,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2026-06",
+      "api_total_including_crosslists": 676,
+      "primary_math_oc": 421,
+      "reused_pages": 0,
+      "downloaded_pages": 2,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2026-07",
+      "api_total_including_crosslists": 729,
+      "primary_math_oc": 465,
+      "reused_pages": 0,
+      "downloaded_pages": 2,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2026-08",
+      "api_total_including_crosslists": 698,
+      "primary_math_oc": 450,
+      "reused_pages": 0,
+      "downloaded_pages": 2,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2026-09",
+      "api_total_including_crosslists": 997,
+      "primary_math_oc": 630,
+      "reused_pages": 0,
+      "downloaded_pages": 2,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    },
+    {
+      "month": "2026-10",
+      "api_total_including_crosslists": 1115,
+      "primary_math_oc": 692,
+      "reused_pages": 0,
+      "downloaded_pages": 3,
+      "server_count_checked": false,
+      "refreshed_after_count_change": false
+    }
+  ],
+  "check_cached_counts": false,
+  "raw_page_time_range_utc": {
+    "oldest": "2026-11-19T22:38:51.285396+00:00",
+    "newest": "2026-11-19T23:12:38.462787+00:00"
+  },
+  "requests_version": "2.34.2",
+  "fetch_code_sha256": "5495f39ebbed162d051f062a2bd0d187267ae75073ee8341014a84855752bd26",
+  "coverage_note": "Pagination checked; publication/indexing lag still requires review."
+}
