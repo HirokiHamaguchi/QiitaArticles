@@ -8,7 +8,7 @@ import pytest
 import requests
 
 import fetch_metadata as fetch
-from trend_analysis import iter_snapshot
+from snapshot_io import iter_snapshot
 
 
 @pytest.fixture(autouse=True)

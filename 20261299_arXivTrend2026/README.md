@@ -1,28 +1,77 @@
-# math.OCの話題の変化を調べる準備
+# math.OCの2-gram件数TOP100
 
-2026年Advent Calendar向けの分析計画とコード。
-主分類がmath.OCの論文について、完成済みの直近12か月と直前12か月を比較する。
-2020年以降の推移を残し、abstractを主分析、titleを補助とする。
-詳しい判断とスナップショットの説明は [PLAN.md](PLAN.md) を参照。
+通常の成果物は[summary.md](results/2026-10-rolling12-math-oc/summary.md)と、その中のPNG2枚。
+summaryにはランキングの作成方法と図の読み方を記し、生のランキング表や文脈調査は載せない。
 
-今回行うのはコードと計画の準備、既存環境の軽い合成テストまで。
-データ取得、本分析、環境構築は実行しない。版別の文章復元も行わない。
+- `corpus_volume.png`: 2020年以降の月別の対象論文数だけ。
+- `selected_changes.png`: 直近12か月の件数TOP100。25語ずつ横に並べた縦棒グラフを4段にし、直前12か月からの件数差を重ねる。
 
-## 構成
+今回の期間は直近2025年11月〜2026年10月と、直前2024年11月〜2025年10月。
+割合、減少語ランキング、年間ランキング、文脈調査は通常処理から外した。
+
+## 実行
+
+既存環境を使い、リポジトリルートから実行する。通信・インストールはしない。
+
+```powershell
+uv run --offline --no-sync --no-python-downloads python 20261299_arXivTrend2026/run_analysis.py
+```
+
+設定は`run_analysis.py`の入力・出力・終了月、`compact_analysis.py`の`TOP=100`と`MIN_DOCUMENTS=20`。
+図とsummaryは毎回再生成するので、生成したsummaryに手書きのメモを保存しない。
+取得済みXML・JSONL・取得記録は変更しない。
+
+## 条件
+
+1. 主分類math.OC。副分類eess.SYなどによる追加除外はしない。
+2. 題名または要旨に`paper_filter.py`の指定語句があれば論文を除外する。この1条件で対象を選別する。
+   `control`・`system`・`stability`・`Lyapunov`単独は除外語にしない。
+3. 要旨から数式を除き、NFKC・小文字化、英字間ハイフンの空白化、単複形の統合を行う。
+   推定単数形が採用コーパスに存在するときだけ対応を作り、analysis・biasなどを保護する。
+   non-convexはnonconvexとして否定を保持する。同義語全般やstrongly convexとstrong convexityは統合しない。
+4. 隣接する2語を数え、同一論文内の反復と異表記はまとめて1件にする。
+   前処理で単語を削除して新しい隣接関係は作らない。
+5. `generic_expressions.py`の一般表現・定型句を除く。
+6. 直近12か月で20論文以上に出現した候補から、直近件数の降順でTOP100を採用する。同数は語句の辞書順。
+7. 同じ語の直前12か月の件数を引いて、棒に件数差を重ねる。増減の方向では選定しない。
+
+これらは編集可能な語句ルールで、完全な意味分類や形態素解析ではない。
+背景説明の制御系語句でも論文が落ち、指定語を書かない制御論文は残る。
+件数は論文全体の増加や文章の書き方にも影響される。
+
+## 構成と確認用データ
 
 | ファイル | 役割 |
 | --- | --- |
-| `fetch_metadata.py` | API取得、主分類確認、生応答と分析用スナップショットの保存 |
-| `text_features.py` | 数式除外、保守的な正規化、論文内で重複を除いたn-gram |
-| `trend_analysis.py` | SQLite集計、12か月比較、CSV出力、元論文の抽出 |
-| `table_labels.py` | CSVの日本語列名と読み込み |
-| `run_analysis.py` | 分析用の定数と`main()` |
-| `plot_trends.py` | 日本語のPNG・SVG |
-| `test_*.py` | 合成データと模擬API応答だけのテスト |
+| `run_analysis.py` | 入力・期間の設定と実行入口 |
+| `compact_analysis.py` | 対象選別、件数集計、TOP100、summaryと監査記録 |
+| `snapshot_io.py` | JSONL読込、初回投稿日、比較する12か月の定義 |
+| `paper_filter.py` | 題名・要旨の制御系語句による除外 |
+| `text_features.py` / `term_normalization.py` | 基本前処理と表記統合 |
+| `generic_expressions.py` | 一般表現の除外 |
+| `plot_overview.py` | PNG2枚 |
+| `fetch_metadata.py` | API取得。通常の集計では実行しない |
 
-既存環境のPython、Requests、Matplotlib、pytestを使う。
-追加依存や環境構築は不要。スクリプトのimportだけでは通信や分析を開始しない。
-ネットワークアクセスするのは取得スクリプトの`main()`を実行した場合だけ。
+出力先は`results/2026-10-rolling12-math-oc/`。
+読み物はsummaryと図に絞り、再現・監査に必要な次のデータも残す。
+
+- `top100.csv`: 図と同じ100語、直近件数、直前件数、件数差。
+- `selection_audit.csv`: 最低出現数を満たす候補と、一般表現の除外理由・採否。
+- `excluded_papers.csv`: 除外した論文と一致した制御系語句。
+- `compact_manifest.json`: 入力・コードのハッシュ、条件、単複形辞書、月別件数。
+
+旧コード・旧計画・文脈調査・題名選別の試行結果は`legacy/`に退避した。
+旧コードは保管用であり、現在の実行・テスト対象ではない。通常のコードはlegacyをimportしない。
+
+## 検証
+
+```powershell
+New-Item -ItemType Directory -Path tmp -Force | Out-Null
+uv run --offline --no-sync --no-python-downloads pytest -q -p no:cacheprovider --basetemp tmp/arxivtrend-top100-tests 20261299_arXivTrend2026/test_compact_analysis.py 20261299_arXivTrend2026/test_snapshot_io.py 20261299_arXivTrend2026/test_paper_filter.py 20261299_arXivTrend2026/test_term_normalization.py 20261299_arXivTrend2026/test_fetch_metadata.py
+```
+
+件数差がマイナスでも件数上位なら採用すること、論文内の重複除外、表記統合、文章による除外を合成データで確認する。
+取得済みデータは保存API応答と照合する。独立した外部資料との収録件数の照合はしていない。
 
 ## 後日の取得手順
 
@@ -82,87 +131,3 @@ JSONLは保存済みXMLも含めて`.part`へ組み直し、全期間の完了�
 前回の正常完了記録があればそれも残るため、今回の完了は新しい完了時刻とハッシュで確認する。
 取得範囲やページサイズを変える場合は、別の保存先を使う。
 保存済みページの最古・最新のファイル更新時刻も記録するが、個々のAPI取得時刻の厳密な復元ではない。
-
-## 後日の集計手順
-
-1. 月別件数と提供状況を確認し、終了月までの収録が落ち着いているか判断する。
-   ページ取得の完了だけでは、公開・索引反映の遅れがないとは判定できない。
-2. `run_analysis.py`の`SOURCE`を作成した`snapshot.jsonl`に合わせる。
-   `OUTPUT`には未使用の出力先を指定する。
-3. `Settings`の`target_year`、`cutoff_month`を最終月に合わせる。
-   `complete_through`には収録を確認した日付、`source_note`には取得版・日時と確認根拠を記入する。
-   例えば10月末まで確認した場合は`complete_through=date(2026, 10, 31)`。
-   `date`を使う際は`from datetime import date`を追加する。
-4. `categories=("math.OC",)`、`category_mode="primary"`を維持して実行する。
-
-```powershell
-uv run --offline --no-sync --no-python-downloads python 20261299_arXivTrend2026/run_analysis.py
-```
-
-終了月が2026年10月なら、主比較は2025年11月〜2026年10月と2024年11月〜2025年10月。
-補助として、同じ直近期間と2023年11月〜2024年10月も比較する。
-2026年1月からの年途中比較は現在の主分析には含めない。
-
-## 出力
-
-CSVは日本語の列名で、表計算ソフトでも読みやすいBOM付きUTF-8。
-内部のSQLite列名とJSONの管理用キーは英語を使う。
-
-| 出力 | 内容 |
-| --- | --- |
-| `corpus.sqlite3` | 抽出論文、フィールド別月別分母、全n-gramの月別出現数 |
-| `comparisons.csv` | 直近12か月と1期前・2期前の比較表 |
-| `monthly_terms.csv` | 低頻度語も含む再検討用の月別集計 |
-| `denominators.csv` | 空欄を除いた要旨・題名別の月別論文数 |
-| `category_months.csv` | 主分類ごとの月別採用数。対象の監査用 |
-| `manifest.json` | 正常完了と再現用の入力・コード・設定・除外件数 |
-| `plots-.../` | PNG・SVG、選定した語句、使用フォントの記録 |
-
-`comparisons.csv`の「対象文章」「連続語数」「比較先(何期前)」で分けて読む。
-主分析は「要旨」、主比較は「1」。主な順位は「出現率の差(1万論文当たり)」。
-「割合の増減」と「件数の増減」は独立した列で、異なる方向になることもある。
-基準期間が0件の倍率は空欄。平滑化した倍率は別の補助列に置く。
-既定ではどちらかの比較期間で20論文以上に登場した語句を候補にする。
-少数語の独立したランキング、統計検定、同義語統合は実装しない。
-
-月別表に行がない語を0件と扱えるのは、その月の分母が存在する場合だけ。
-比較対象の36か月で非空欄論文がない月は停止する。本当に0件の月への対応は未実装。
-収録漏れの検出・解釈は月別表の有無だけで済ませない。
-
-元論文の例は、SQLite接続を渡して
-`matching_papers(db, "abstract", "convex optimization", "2025-11", "2026-10")`のように抽出できる。
-ID順の先頭例であり、無作為な代表標本ではない。
-
-## 後日の描画手順
-
-`plot_trends.py`の`RUN_DIRECTORY`、`FIELD`、`N_GRAM`を設定して実行する。
-既定は要旨の2-gramで、出現率の増加と減少の候補を各3件表示する。
-
-```powershell
-uv run --offline --no-sync --no-python-downloads python 20261299_arXivTrend2026/plot_trends.py
-```
-
-日本語フォントは既存のYu Gothic、Meiryoなどから選ぶ。
-見つからなければ停止するので、利用可能な日本語フォント名を`FONT_FAMILIES`に指定する。
-フォントのインストールや取得は自動では行わない。
-SVGは文字を輪郭で保存し、共有先のフォント依存を避ける。
-描画先が既に存在する場合も上書きせず停止する。
-
-## 軽い検証
-
-テストは合成論文と模擬Atom応答を使う。実際のAPI通信・データ取得は行わない。
-`--basetemp`配下はpytestが管理するため、ユーザーデータを置かない。
-
-```powershell
-New-Item -ItemType Directory -Path tmp -Force | Out-Null
-uv run --offline --no-sync --no-python-downloads pytest -q -p no:cacheprovider --basetemp tmp/arxivtrend-synthetic-tests 20261299_arXivTrend2026/test_trend_analysis.py 20261299_arXivTrend2026/test_fetch_metadata.py
-```
-
-実APIとの疎通、実データの品質、全期間の速度とディスク使用量は未検証。
-全語彙の月別計数をSQLiteへバッチ保存するため、メモリよりディスク容量に注意する。
-初期の11か月や欠測を含む窓は12か月率を計算せず、図の線を途切れさせる。
-
-公開APIの参考資料:
-[Python sqlite3](https://docs.python.org/3.14/library/sqlite3.html)、
-[Requests Session](https://requests.readthedocs.io/en/latest/user/advanced/#session-objects)、
-[Matplotlib font_manager](https://matplotlib.org/stable/api/font_manager_api.html)。
