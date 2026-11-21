@@ -89,7 +89,7 @@ chance constrained,25,25,0,,いいえ
 chance constraint,20,19,1,,いいえ
 closed convex,44,20,24,,いいえ
 closed form,133,71,62,,はい
-closed loop,57,34,23,,いいえ
+closed loop,57,34,23,,はい
 column generation,32,19,13,,いいえ
 combinatorial optimization,38,32,6,,いいえ
 common noise,21,10,11,,いいえ
@@ -141,9 +141,9 @@ control problem,73,59,14,一般表現の語: problem,いいえ
 converge linearly,23,16,7,,いいえ
 convergence analysis,95,96,-1,話題を特定しにくい定型句,いいえ
 convergence behavior,42,25,17,,いいえ
-convergence guarantee,174,126,48,,はい
+convergence guarantee,174,126,48,話題を特定しにくい定型句,いいえ
 convergence property,52,76,-24,話題を特定しにくい定型句,いいえ
-convergence rate,386,343,43,話題を特定しにくい定型句,いいえ
+convergence rate,386,343,43,,はい
 convergence result,87,79,8,一般表現の語: result,いいえ
 convergence theory,31,17,14,,いいえ
 convergence under,64,38,26,一般表現の語: under,いいえ
@@ -304,7 +304,7 @@ free optimization,36,37,-1,,いいえ
 function can,20,18,2,一般表現の語: can,いいえ
 function evaluation,33,37,-4,,いいえ
 function over,35,26,9,一般表現の語: over,いいえ
-function value,100,59,41,,はい
+function value,100,59,41,話題を特定しにくい定型句,いいえ
 function which,28,50,-22,一般表現の語: which,いいえ
 fundamental challenge,20,11,9,,いいえ
 further derive,21,3,18,"一般表現の語: derive, further",いいえ
@@ -323,7 +323,7 @@ general purpose,20,14,6,一般表現の語: general,いいえ
 generalized nash,23,10,13,,いいえ
 generated sequence,20,13,7,,いいえ
 geometric mean,22,3,19,,いいえ
-global convergence,136,111,25,話題を特定しにくい定型句,いいえ
+global convergence,136,111,25,,はい
 global linear,21,8,13,,いいえ
 global lipschitz,28,12,16,,いいえ
 global minimizer,50,42,8,,いいえ
@@ -336,7 +336,7 @@ gradient based,71,66,5,,はい
 gradient descent,223,226,-3,,はい
 gradient estimator,29,14,15,,いいえ
 gradient evaluation,36,28,8,,いいえ
-gradient flow,57,37,20,,いいえ
+gradient flow,57,37,20,,はい
 gradient information,25,21,4,,いいえ
 gradient method,152,130,22,一般表現の語: method,いいえ
 gradient noise,32,10,22,,いいえ
@@ -352,7 +352,7 @@ heavy tailed,38,19,19,,いいえ
 high accuracy,37,19,18,,いいえ
 high dimensional,92,86,6,,はい
 high order,23,25,-2,,いいえ
-high probability,84,32,52,話題を特定しにくい定型句,いいえ
+high probability,84,32,52,,はい
 high quality,49,52,-3,話題を特定しにくい定型句,いいえ
 higher order,55,27,28,,いいえ
 hilbert space,78,59,19,,はい
@@ -426,7 +426,7 @@ linearly constrained,37,14,23,,いいえ
 lipschitz constant,59,33,26,,はい
 lipschitz continuity,69,27,42,,はい
 lipschitz continuous,86,58,28,,はい
-local convergence,40,28,12,話題を特定しにくい定型句,いいえ
+local convergence,40,28,12,,いいえ
 local linear,21,14,7,,いいえ
 local minima,32,27,5,,いいえ
 local minimizer,22,19,3,,いいえ
@@ -454,7 +454,7 @@ many application,25,13,12,一般表現の語: many,いいえ
 markov chain,27,17,10,,いいえ
 markov decision,73,49,24,,はい
 master problem,23,14,9,一般表現の語: problem,いいえ
-matching lower,24,4,20,話題を特定しにくい定型句,いいえ
+matching lower,24,4,20,,いいえ
 mathematical program,25,14,11,,いいえ
 matrix factorization,27,14,13,,いいえ
 matrix vector,28,7,21,,いいえ
@@ -513,7 +513,7 @@ multiobjective optimization,25,29,-4,,いいえ
 multiplier admm,39,25,14,,いいえ
 nash equilibria,28,29,-1,,いいえ
 nash equilibrium,81,74,7,,はい
-near optimal,68,49,19,,はい
+near optimal,68,49,19,話題を特定しにくい定型句,いいえ
 necessary condition,22,25,-3,,いいえ
 need not,44,9,35,"一般表現の語: need, not",いいえ
 network design,31,20,11,,いいえ
@@ -563,7 +563,7 @@ only one,26,15,11,一般表現の語: only,いいえ
 only through,26,3,23,"一般表現の語: only, through",いいえ
 open problem,37,20,17,一般表現の語: problem,いいえ
 open question,36,17,19,話題を特定しにくい定型句,いいえ
-open source,58,51,7,,いいえ
+open source,58,51,7,,はい
 operation research,29,21,8,,いいえ
 operational constraint,20,8,12,,いいえ
 operational cost,21,15,6,,いいえ
@@ -576,10 +576,10 @@ optimal solution,185,205,-20,話題を特定しにくい定型句,いいえ
 optimal strategy,26,18,8,,いいえ
 optimal transport,115,86,29,,はい
 optimal value,80,54,26,,はい
-optimality condition,102,63,39,,はい
+optimality condition,102,63,39,話題を特定しにくい定型句,いいえ
 optimality gap,63,40,23,,はい
 optimisation problem,25,13,12,一般表現の語: problem,いいえ
-optimization algorithm,122,121,1,,はい
+optimization algorithm,122,121,1,話題を特定しにくい定型句,いいえ
 optimization based,23,28,-5,,いいえ
 optimization dro,23,25,-2,,いいえ
 optimization framework,97,81,16,一般表現の語: framework,いいえ
@@ -599,7 +599,7 @@ order information,29,29,0,,いいえ
 order method,165,108,57,一般表現の語: method,いいえ
 order optimality,35,16,19,,いいえ
 order optimization,36,38,-2,,いいえ
-order oracle,65,17,48,,はい
+order oracle,65,17,48,話題を特定しにくい定型句,いいえ
 order stationarity,24,5,19,,いいえ
 order stationary,44,31,13,,いいえ
 ordinary differential,26,24,2,,いいえ
@@ -623,7 +623,7 @@ parameter space,25,11,14,,いいえ
 pareto front,30,19,11,,いいえ
 partial differential,38,32,6,,いいえ
 penalty parameter,27,21,6,,いいえ
-per iteration,74,34,40,,はい
+per iteration,74,34,40,話題を特定しにくい定型句,いいえ
 performance guarantee,25,19,6,,いいえ
 piecewise linear,42,26,16,,いいえ
 point algorithm,32,35,-3,,いいえ
@@ -712,7 +712,7 @@ real data,32,24,8,,いいえ
 real hilbert,20,19,1,,いいえ
 real time,81,56,25,,はい
 real valued,20,13,7,,いいえ
-real world,174,196,-22,話題を特定しにくい定型句,いいえ
+real world,174,196,-22,,はい
 recent advance,28,24,4,一般表現の語: recent,いいえ
 recent work,43,27,16,一般表現の語: recent,いいえ
 recently introduced,21,7,14,"一般表現の語: introduced, recently",いいえ
@@ -724,7 +724,7 @@ regret bound,20,15,5,,いいえ
 regularity assumption,34,17,17,話題を特定しにくい定型句,いいえ
 regularity condition,48,23,25,,いいえ
 regularization parameter,37,30,7,,いいえ
-reinforcement learning,58,35,23,,いいえ
+reinforcement learning,58,35,23,,はい
 relationship between,46,42,4,一般表現の語: between,いいえ
 remain challenging,28,13,15,,いいえ
 require no,23,7,16,一般表現の語: require,いいえ
@@ -834,7 +834,7 @@ subgradient method,38,25,13,一般表現の語: method,いいえ
 sublevel set,28,7,21,,いいえ
 sublinear convergence,23,31,-8,,いいえ
 such problem,45,49,-4,"一般表現の語: problem, such",いいえ
-sufficient condition,170,123,47,,はい
+sufficient condition,170,123,47,話題を特定しにくい定型句,いいえ
 sufficiently large,28,9,19,一般表現の語: sufficiently,いいえ
 sufficiently small,32,14,18,一般表現の語: sufficiently,いいえ
 suitable assumption,27,19,8,一般表現の語: suitable,いいえ
@@ -882,7 +882,7 @@ together these,32,7,25,"一般表現の語: these, together",いいえ
 topology optimization,20,35,-15,,いいえ
 total cost,28,16,12,,いいえ
 total number,22,9,13,話題を特定しにくい定型句,いいえ
-trade off,111,88,23,,はい
+trade off,111,88,23,話題を特定しにくい定型句,いいえ
 transport problem,34,27,7,一般表現の語: problem,いいえ
 travel time,33,21,12,,いいえ
 trust region,62,37,25,,はい
@@ -961,4 +961,4 @@ world application,26,26,0,,いいえ
 world data,26,25,1,,いいえ
 worst case,208,108,100,,はい
 zero sum,36,20,16,,いいえ
-zeroth order,57,41,16,,いいえ
+zeroth order,57,41,16,,はい

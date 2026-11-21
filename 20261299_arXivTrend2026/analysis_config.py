@@ -49,115 +49,119 @@ IRREGULAR = {"analyses": "analysis", "hypotheses": "hypothesis", "matrices": "ma
 # Filtering after n-gram extraction preserves adjacency and document counts.
 # Do not exclude technical words such as bound, convexity, control or learning.
 GENERIC_WORDS = frozenset("""
-    allow allows allowing us et also although another any approach approaches because been being between both
-    broad but can cannot certain class classes demonstrate demonstrated demonstrates
-    derive derived derives develop developed develops do does each either establish
-    established establishes every existing experiment experiments extensive few
-    findings first framework frameworks further furthermore general given has have
-    hence here however illustrate illustrated illustrates improve improved improves
-    include included includes including introduce introduced introduces investigate
-    investigated investigates its itself main many may method methods moreover most
-    much need neither new next non novel not numerical only other otherwise over own
-    paper papers particularly present presented presents previous previously problem
-    problems propose proposed proposes prove proved proves provide provided provides
-    rather recent recently require required requires requiring result results retain
-    retaining same several show shown shows significant significantly simulations
-    some standard studies study such sufficiently suitable than then there therefore
-    these they those through thus together two under unlike various very where
-    whereas whether which while whose will without would yet
+    allow allowing allows also although another any approach approaches because been being between
+    both broad but can cannot certain class classes demonstrate demonstrated demonstrates derive
+    derived derives develop developed develops do does each either establish established establishes
+    et every existing experiment experiments extensive few findings first framework frameworks
+    further furthermore general given has have hence here however illustrate illustrated illustrates
+    improve improved improves include included includes including introduce introduced introduces
+    investigate investigated investigates its itself main many may method methods moreover most much
+    need neither new next non not novel numerical only other otherwise over own paper papers
+    particularly present presented presents previous previously problem problems propose proposed
+    proposes prove proved proves provide provided provides rather recent recently require required
+    requires requiring result results retain retaining same several show shown shows significant
+    significantly simulations some standard studies study such sufficiently suitable than then there
+    therefore these they those through thus together two under unlike us various very where whereas
+    whether which while whose will without would yet
 """.split())
 
 # Match topic-neutral phrases and incomplete n-grams, not technical tokens.
 # Keep lower bound, polynomial time, running time and specific algorithm classes.
+# Also retain the selected convergence/probability concepts and named models.
 GENERIC_PHRASES = frozenset({
-    "computational efficiency",
+    "across all",
+    "algorithm achieve",
+    "algorithm achieving",
+    "algorithm based",
+    "algorithm must",
+    "algorithm parameterized",
+    "algorithm run",
+    "algorithm running",
+    "algorithm use",
+    "all vertex",
+    "based algorithm",
+    "based optimization",
+    "best known",
+    "best possible",
+    "bound hold",
+    "bound showing",
+    "bound up",
+    "case time",
     "computational complexity",
     "computational cost",
     "computational costs",
+    "computational efficiency",
+    "convergence analysis",
+    "convergence guarantee",
+    "convergence properties",
     "cost function",
     "cost functions",
+    "efficient algorithm",
+    "et al",
+    "even when",
+    "extensively studied",
+    "finite number",
+    "finitely many",
+    "function value",
+    "hard even",
+    "hard when",
+    "high quality",
+    "hold even",
+    "improving upon",
+    "independent interest",
+    "input graph",
+    "known algorithm",
+    "known bound",
+    "known lower",
+    "known upper",
+    "large scale",
+    "least one",
+    "logarithmic factors",
+    "long standing",
+    "maximum number",
+    "mild assumption",
+    "minimum number",
+    "more generally",
+    "near optimal",
+    "no polynomial",
+    "o n",
     "objective function",
     "objective functions",
     "objective value",
     "objective values",
+    "open question",
     "optimal solution",
     "optimal solutions",
-    "convergence analysis",
-    "convergence properties",
-    "convergence rate",
-    "convergence rates",
-    "global convergence",
-    "local convergence",
-    "high probability",
-    "finitely many",
-    "finite number",
-    "logarithmic factors",
-    "uniformly bounded",
-    "uniformly over",
-    "regularity assumptions",
-    "weak assumptions",
-    "wide range",
-    "widely used",
-    "et al",
-    "well known",
-    "large scale",
-    "best known",
-    "special case",
-    "even when",
-    "mild assumption",
-    "sequence generated",
-    "open question",
+    "optimal up",
+    "optimality condition",
+    "optimization algorithm",
+    "order oracle",
+    "per iteration",
     "prior work",
-    "independent interest",
-    "well studied",
-    "extensively studied",
-    "long standing",
+    "programming algorithm",
+    "regularity assumptions",
     "remained open",
-    "best possible",
-    "technical contribution",
-    "more generally",
-    "improving upon",
     "rule out",
-    "efficient algorithm",
-    "known algorithm",
-    "input graph",
-    "known bound",
-    "known lower",
-    "known upper",
+    "sequence generated",
+    "solution quality",
+    "special case",
+    "sufficient condition",
+    "technical contribution",
     "theoretical analysis",
     "theoretical guarantee",
-    "solution quality",
-    "high quality",
-    "minimum number",
-    "maximum number",
-    "total number",
-    "least one",
-    "across all",
-    "all vertex",
     "time algorithm",
     "time approximation",
-    "algorithm achieve",
-    "algorithm achieving",
-    "algorithm run",
-    "algorithm running",
-    "algorithm use",
-    "algorithm must",
-    "algorithm based",
-    "based algorithm",
-    "based optimization",
-    "programming algorithm",
-    "when parameterized",
-    "algorithm parameterized",
-    "no polynomial",
-    "hard even",
-    "hard when",
-    "hold even",
-    "bound hold",
-    "bound showing",
-    "time when",
+    "time bound",
     "time per",
-    "case time",
-    "optimal up",
-    "bound up",
-    "o n",
+    "time when",
+    "total number",
+    "trade off",
+    "uniformly bounded",
+    "uniformly over",
+    "weak assumptions",
+    "well known",
+    "well studied",
+    "when parameterized",
+    "wide range",
+    "widely used",
 })

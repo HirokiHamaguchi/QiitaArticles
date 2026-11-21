@@ -51,7 +51,7 @@ approximation guarantee,73,42,31,,はい
 approximation ratio,119,72,47,,はい
 approximation scheme,65,28,37,,はい
 ask whether,63,24,39,一般表現の語: whether,いいえ
-asymptotically optimal,29,13,16,,はい
+asymptotically optimal,29,13,16,,いいえ
 average case,25,17,8,,いいえ
 based algorithm,35,29,6,話題を特定しにくい定型句,いいえ
 based approach,29,17,12,一般表現の語: approach,いいえ
@@ -88,7 +88,7 @@ complete graph,20,16,4,,いいえ
 completion time,35,15,20,,はい
 complexity bound,20,5,15,,いいえ
 computational complexity,47,31,16,話題を特定しにくい定型句,いいえ
-computer science,29,32,-3,,はい
+computer science,29,32,-3,,いいえ
 conditional lower,21,16,5,,いいえ
 connected component,42,24,18,,はい
 connected graph,28,15,13,,いいえ
@@ -107,7 +107,7 @@ dense graph,30,20,10,,はい
 depend only,24,6,18,一般表現の語: only,いいえ
 determine whether,21,16,5,一般表現の語: whether,いいえ
 deterministic algorithm,137,52,85,,はい
-deterministic polynomial,39,2,37,話題を特定しにくい定型句,いいえ
+deterministic polynomial,39,2,37,,はい
 difference between,25,21,4,一般表現の語: between,いいえ
 differential privacy,36,30,6,,はい
 differentially private,27,28,-1,,いいえ
@@ -160,7 +160,7 @@ fixed constant,21,11,10,,いいえ
 fixed number,26,3,23,,いいえ
 fixed parameter,93,47,46,,はい
 fpt algorithm,39,37,2,,はい
-free graph,39,18,21,話題を特定しにくい定型句,いいえ
+free graph,39,18,21,,はい
 fully dynamic,40,23,17,,はい
 fundamental problem,56,49,7,一般表現の語: problem,いいえ
 further show,35,14,21,"一般表現の語: further, show",いいえ
@@ -190,7 +190,7 @@ hard when,29,16,13,話題を特定しにくい定型句,いいえ
 hardness result,55,43,12,一般表現の語: result,いいえ
 has remained,40,17,23,一般表現の語: has,いいえ
 high dimensional,35,32,3,,はい
-high probability,104,52,52,話題を特定しにくい定型句,いいえ
+high probability,104,52,52,,はい
 hold even,29,6,23,話題を特定しにくい定型句,いいえ
 if one,20,9,11,,いいえ
 improve upon,79,56,23,一般表現の語: improve,いいえ
@@ -198,7 +198,7 @@ improvement over,42,40,2,一般表現の語: over,いいえ
 improving upon,43,25,18,話題を特定しにくい定型句,いいえ
 independent interest,77,62,15,話題を特定しにくい定型句,いいえ
 independent set,88,47,41,,はい
-induced subgraph,29,14,15,,はい
+induced subgraph,29,14,15,,いいえ
 information about,20,20,0,,いいえ
 information theoretic,30,11,19,,はい
 input graph,74,75,-1,話題を特定しにくい定型句,いいえ
@@ -232,7 +232,7 @@ main contribution,62,35,27,一般表現の語: main,いいえ
 main result,133,63,70,"一般表現の語: main, result",いいえ
 main technical,47,26,21,一般表現の語: main,いいえ
 markov chain,27,14,13,,いいえ
-matching lower,54,24,30,話題を特定しにくい定型句,いいえ
+matching lower,54,24,30,,はい
 matching problem,40,41,-1,一般表現の語: problem,いいえ
 matrix multiplication,49,40,9,,はい
 matroid constraint,21,10,11,,いいえ
@@ -256,7 +256,7 @@ more than,57,25,32,一般表現の語: than,いいえ
 most one,35,10,25,一般表現の語: most,いいえ
 most two,31,6,25,"一般表現の語: most, two",いいえ
 near linear,62,55,7,,はい
-near optimal,72,54,18,,はい
+near optimal,72,54,18,話題を特定しにくい定型句,いいえ
 nearest neighbor,28,23,5,,いいえ
 nearly linear,20,10,10,,いいえ
 nearly optimal,20,20,0,,いいえ
@@ -338,7 +338,7 @@ random variable,20,14,6,,いいえ
 random walk,22,13,9,,いいえ
 randomized algorithm,155,56,99,,はい
 rather than,77,25,52,"一般表現の語: rather, than",いいえ
-real world,108,125,-17,話題を特定しにくい定型句,いいえ
+real world,108,125,-17,,はい
 recent work,61,47,14,一般表現の語: recent,いいえ
 recent year,20,19,1,一般表現の語: recent,いいえ
 recently introduced,25,8,17,"一般表現の語: introduced, recently",いいえ
@@ -394,7 +394,7 @@ these two,29,17,12,"一般表現の語: these, two",いいえ
 tight bound,30,24,6,,はい
 time algorithm,326,192,134,話題を特定しにくい定型句,いいえ
 time approximation,62,31,31,話題を特定しにくい定型句,いいえ
-time bound,39,24,15,,はい
+time bound,39,24,15,話題を特定しにくい定型句,いいえ
 time complexity,66,62,4,,はい
 time hypothesis,32,24,8,,はい
 time per,26,16,10,話題を特定しにくい定型句,いいえ
@@ -406,7 +406,7 @@ total cost,21,12,9,,いいえ
 total number,31,21,10,話題を特定しにくい定型句,いいえ
 total variation,29,12,17,,いいえ
 total weight,31,18,13,,はい
-trade off,72,46,26,,はい
+trade off,72,46,26,話題を特定しにくい定型句,いいえ
 tradeoff between,26,14,12,一般表現の語: between,いいえ
 tree decomposition,29,14,15,,いいえ
 tree problem,20,13,7,一般表現の語: problem,いいえ
@@ -420,7 +420,7 @@ upper bound,229,121,108,,はい
 variation distance,21,9,12,,いいえ
 vertex cover,79,41,38,,はい
 vertex deletion,21,7,14,,いいえ
-vertex graph,37,30,7,話題を特定しにくい定型句,いいえ
+vertex graph,37,30,7,,はい
 vertex set,68,37,31,,はい
 w 1,45,17,28,数値だけの構成語,いいえ
 weighted graph,65,43,22,,はい
