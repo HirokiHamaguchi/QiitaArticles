@@ -1,4 +1,4 @@
-"""Prepare a local math.OC snapshot. Network access occurs only in main().
+"""Prepare a local primary-category snapshot. Network access occurs only in main().
 
 API contract: https://info.arxiv.org/help/api/user-manual.html
 Rate policy: https://info.arxiv.org/help/api/tou.html
@@ -21,11 +21,9 @@ import xml.etree.ElementTree as ET
 import requests
 
 
-ROOT = Path(__file__).resolve().parent
+from analysis_config import CATEGORIES, DATA_DIRS, END_MONTH, START_YEAR
 
-OUTPUT = ROOT / "data" / "math-oc-2020-through-2026-10"
-START_YEAR = 2020
-END_MONTH = "2026-10"  # Provisional: choose the last settled, complete month later.
+
 USER_AGENT = "arXivTrend2026/0.1 (mailto:hari64boli64@gmail.com)"
 API_URL = "https://export.arxiv.org/api/query"
 PAGE_SIZE = 500
@@ -85,10 +83,10 @@ def parse_feed(content: bytes) -> FeedPage:
     return FeedPage(total, start, records)
 
 
-def query_parameters(month: str, start: int) -> dict[str, str | int]:
+def query_parameters(category: str, month: str, start: int) -> dict[str, str | int]:
     first = date.fromisoformat(month + "-01")
     last = calendar.monthrange(first.year, first.month)[1]
-    query = (f"cat:math.OC AND submittedDate:[{first:%Y%m}010000 "
+    query = (f"cat:{category} AND submittedDate:[{first:%Y%m}010000 "
              f"TO {first:%Y%m}{last:02d}2359]")
     return {"search_query": query, "start": start, "max_results": PAGE_SIZE,
             "sortBy": "submittedDate", "sortOrder": "ascending"}
@@ -133,7 +131,7 @@ def archive_pages(raw: Path, paths: list[Path]) -> None:
         path.replace(destination / path.name)
 
 
-def read_month(raw: Path, month: str, fetch_page: Callable[[dict[str, str | int]], bytes],
+def read_month(category: str, raw: Path, month: str, fetch_page: Callable[[dict[str, str | int]], bytes],
                check_cached_counts: bool) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     paths = sorted(raw.glob(f"{month}-[0-9][0-9][0-9][0-9][0-9].xml"))
     expected = None
@@ -141,7 +139,7 @@ def read_month(raw: Path, month: str, fetch_page: Callable[[dict[str, str | int]
     refreshed = False
     if paths and check_cached_counts:
         print(f"{month}: APIの総件数を確認", flush=True)
-        params = query_parameters(month, 0)
+        params = query_parameters(category, month, 0)
         params["max_results"] = 1
         expected = parse_feed(fetch_page(params)).total
         count_checked = True
@@ -173,7 +171,7 @@ def read_month(raw: Path, month: str, fetch_page: Callable[[dict[str, str | int]
         is_cached = page is not None
         if page is None:
             print(f"{month}: {offset}件目から取得", flush=True)
-            content = fetch_page(query_parameters(month, offset))
+            content = fetch_page(query_parameters(category, month, offset))
             page = parse_feed(content)
         if expected is None:
             expected = page.total
@@ -205,16 +203,16 @@ def read_month(raw: Path, month: str, fetch_page: Callable[[dict[str, str | int]
         offset += len(page.records)
         if offset == expected:
             break
-    kept = sum(r["categories"].split()[0] == "math.OC" for r in records)
-    print(f"{month}: 完了 / 保存済み{reused}ページ / 新規{downloaded}ページ / math.OC {kept}件",
+    kept = sum(r["categories"].split()[0] == category for r in records)
+    print(f"{month}: 完了 / 保存済み{reused}ページ / 新規{downloaded}ページ / {category} {kept}件",
           flush=True)
     return records, {"month": month, "api_total_including_crosslists": expected,
-                     "primary_math_oc": kept, "reused_pages": reused,
+                     "primary_count": kept, "reused_pages": reused,
                      "downloaded_pages": downloaded, "server_count_checked": count_checked,
                      "refreshed_after_count_change": refreshed}
 
 
-def collect_snapshot(output: Path, start_year: int, end_month: str,
+def collect_snapshot(category: str, output: Path, start_year: int, end_month: str,
                      fetch_page: Callable[[dict[str, str | int]], bytes],
                      check_cached_counts: bool = False) -> None:
     """Resume from raw pages and rebuild JSONL without appending duplicate records."""
@@ -227,15 +225,17 @@ def collect_snapshot(output: Path, start_year: int, end_month: str,
     raw = output / "pages"
     raw.mkdir(exist_ok=True)
     config = {"endpoint": API_URL, "start_year": start_year, "end_month": end_month,
-              "page_size": PAGE_SIZE, "primary_category": "math.OC"}
+              "page_size": PAGE_SIZE, "primary_category": category}
     config_path = output / "download_config.json"
     if config_path.is_file():
         if json.loads(config_path.read_text(encoding="utf-8")) != config:
-            raise ValueError("Download settings differ from the saved run; use another OUTPUT")
+            raise ValueError("Download settings differ from the saved run; use another data directory")
     else:
-        # Older interrupted downloads have no config file. Adopt their existing pages.
+        # Only legacy math.OC downloads may lack a category record.
+        if category != "math.OC" and any(raw.glob("*.xml")):
+            raise ValueError("Cached pages have no category record; use another data directory")
         if any(p.name[:7] not in months for p in raw.glob("*.xml")):
-            raise ValueError("Cached pages are outside the requested range; check OUTPUT")
+            raise ValueError("Cached pages are outside the requested range; check the data directory")
         atomic_write(config_path, (json.dumps(config, indent=2) + "\n").encode("utf-8"))
     audit = []
     seen: set[str] = set()
@@ -244,19 +244,20 @@ def collect_snapshot(output: Path, start_year: int, end_month: str,
     temporary_source = output / "snapshot.jsonl.part"
     with temporary_source.open("w", encoding="utf-8") as stream:
         for month in months:
-            records, month_audit = read_month(raw, month, fetch_page, check_cached_counts)
+            records, month_audit = read_month(category, raw, month, fetch_page, check_cached_counts)
             for record in records:
                 paper_id = record["id"]
                 if paper_id in seen:
                     raise ValueError(f"Duplicate API record: {paper_id}")
                 seen.add(paper_id)
-                if record["categories"].split()[0] == "math.OC":
+                if record["categories"].split()[0] == category:
                     stream.write(json.dumps(record, ensure_ascii=False) + "\n")
             audit.append(month_audit)
     with temporary_source.open("rb") as stream:
         digest = hashlib.file_digest(stream, "sha256").hexdigest()
     manifest = {"status": "complete", "endpoint": API_URL, "start_year": start_year,
-                "end_month": end_month, "started_at_utc": started,
+                "end_month": end_month, "primary_category": category,
+                "started_at_utc": started,
                 "completed_at_utc": datetime.now(timezone.utc).isoformat(),
                 "snapshot_sha256": digest, "monthly_audit": audit,
                 "check_cached_counts": check_cached_counts,
@@ -280,8 +281,10 @@ def main() -> None:
         raise ValueError("Set USER_AGENT to your project name and a real contact address")
     with requests.Session() as session:
         session.headers["User-Agent"] = USER_AGENT
-        collect_snapshot(OUTPUT, START_YEAR, END_MONTH,
-                         lambda params: request_page(session, params), CHECK_CACHED_COUNTS)
+        for category in CATEGORIES:
+            print(f"=== {category} ===", flush=True)
+            collect_snapshot(category, DATA_DIRS[category], START_YEAR, END_MONTH,
+                             lambda params: request_page(session, params), CHECK_CACHED_COUNTS)
 
 
 if __name__ == "__main__":

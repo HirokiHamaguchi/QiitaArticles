@@ -1,77 +1,89 @@
-# math.OCの2-gram件数TOP100
+# arXivの分類別2-gram件数TOP100
 
-通常の成果物は[summary.md](results/2026-10-rolling12-math-oc/summary.md)と、その中のPNG2枚。
+対象は**主分類math.OCとcs.DS、2020年1月〜2026年10月**。設定を切り替えず、両分類を順番に処理する。
+取得はユーザーが実行し、完了の連絡後に解析する。
+
+取得コマンド (リポジトリルートから):
+
+```powershell
+uv run --offline --no-sync --no-python-downloads python 20261299_arXivTrend2026/fetch_metadata.py
+```
+
+この1回の実行でmath.OC、cs.DSの順に取得する。API通信は並列にしない。
+保存済みmath.OCのページは再利用し、不足するページだけ取得する。
+
+| 分類 | データ保存先 | 解析結果保存先 |
+| --- | --- | --- |
+| math.OC | `data/math-oc-2020-through-2026-10/` | `results/2026-10-rolling12-math-oc/` |
+| cs.DS | `data/cs-ds-2020-through-2026-10/` | `results/2026-10-rolling12-cs-ds/` |
+
+既存のmath.OC成果物は[summary.md](results/2026-10-rolling12-math-oc/summary.md)を参照。
+通常の成果物は分類ごとのsummary.mdと、その中のPNG2枚。
 summaryにはランキングの作成方法と図の読み方を記し、生のランキング表や文脈調査は載せない。
 
 - `corpus_volume.png`: 2020年以降の月別の対象論文数だけ。
 - `selected_changes.png`: 直近12か月の件数TOP100。25語ずつ横に並べた縦棒グラフを4段にし、直前12か月からの件数差を重ねる。
+  全段で1件あたりの縦幅を揃え、件数の少ない段は高さを縮める。
 
 今回の期間は直近2025年11月〜2026年10月と、直前2024年11月〜2025年10月。
 割合、減少語ランキング、年間ランキング、文脈調査は通常処理から外した。
 
-## 実行
+## 取得完了後の解析
 
 既存環境を使い、リポジトリルートから実行する。通信・インストールはしない。
+1回の実行で両分類をそれぞれ集計し、両方の図・summary・CSVを毎回再生成する。
+どちらかの取得ファイルが欠けている場合は、結果を書き換える前に停止する。
 
 ```powershell
 uv run --offline --no-sync --no-python-downloads python 20261299_arXivTrend2026/run_analysis.py
 ```
 
-設定は`run_analysis.py`の入力・出力・終了月、`compact_analysis.py`の`TOP=100`と`MIN_DOCUMENTS=20`。
+集計の設定は`analysis_config.py`にまとめている。入力・出力・期間・採用数・最低出現数、
+制御系の除外語句、一般表現、単複形の例外をここで編集する。色やフォントは`plot_overview.py`に置く。
 図とsummaryは毎回再生成するので、生成したsummaryに手書きのメモを保存しない。
 取得済みXML・JSONL・取得記録は変更しない。
 
 ## 条件
 
-1. 主分類math.OC。副分類eess.SYなどによる追加除外はしない。
-2. 題名または要旨に`paper_filter.py`の指定語句があれば論文を除外する。この1条件で対象を選別する。
+1. 指定分類が主分類の論文だけを使う。cross-listだけの論文は含めず、副分類による追加除外もしない。
+2. cs.DSではキーワードによる論文の採用・除外を行わない。math.OCでは題名または要旨に`analysis_config.py`の制御系語句があれば除外する。
    `control`・`system`・`stability`・`Lyapunov`単独は除外語にしない。
 3. 要旨から数式を除き、NFKC・小文字化、英字間ハイフンの空白化、単複形の統合を行う。
    推定単数形が採用コーパスに存在するときだけ対応を作り、analysis・biasなどを保護する。
    non-convexはnonconvexとして否定を保持する。同義語全般やstrongly convexとstrong convexityは統合しない。
 4. 隣接する2語を数え、同一論文内の反復と異表記はまとめて1件にする。
    前処理で単語を削除して新しい隣接関係は作らない。
-5. `generic_expressions.py`の一般表現・定型句を除く。
+5. `analysis_config.py`の一般表現・定型句を除く。
+   両分類共通でopen question・prior workなどの文章表現やtime algorithm・algorithm achieveなどの不完全な語句を除外する。
+   lower bound・polynomial time・running timeなどの技術用語は残す。論文自体や元の単語列は削除しない。
 6. 直近12か月で20論文以上に出現した候補から、直近件数の降順でTOP100を採用する。同数は語句の辞書順。
 7. 同じ語の直前12か月の件数を引いて、棒に件数差を重ねる。増減の方向では選定しない。
 
 これらは編集可能な語句ルールで、完全な意味分類や形態素解析ではない。
-背景説明の制御系語句でも論文が落ち、指定語を書かない制御論文は残る。
+math.OCの制御系除外では、背景説明の指定語句でも論文が落ち、指定語を書かない制御論文は残る。
 件数は論文全体の増加や文章の書き方にも影響される。
 
 ## 構成と確認用データ
 
 | ファイル | 役割 |
 | --- | --- |
-| `run_analysis.py` | 入力・期間の設定と実行入口 |
-| `compact_analysis.py` | 対象選別、件数集計、TOP100、summaryと監査記録 |
-| `snapshot_io.py` | JSONL読込、初回投稿日、比較する12か月の定義 |
-| `paper_filter.py` | 題名・要旨の制御系語句による除外 |
-| `text_features.py` / `term_normalization.py` | 基本前処理と表記統合 |
-| `generic_expressions.py` | 一般表現の除外 |
+| `analysis_config.py` | 取得・集計の分類と期間、集計設定、語句ルール |
+| `run_analysis.py` | 実行入口、JSONL読込、対象選別、件数集計、summaryと監査記録 |
+| `text_processing.py` | 数式除去、表記統合、2-gram抽出、論文・一般表現の除外判定 |
 | `plot_overview.py` | PNG2枚 |
 | `fetch_metadata.py` | API取得。通常の集計では実行しない |
 
-出力先は`results/2026-10-rolling12-math-oc/`。
+解析結果は上記の分類別フォルダーに保存する。分類ごとの図・summaryは再実行時に上書きする。
 読み物はsummaryと図に絞り、再現・監査に必要な次のデータも残す。
 
 - `top100.csv`: 図と同じ100語、直近件数、直前件数、件数差。
 - `selection_audit.csv`: 最低出現数を満たす候補と、一般表現の除外理由・採否。
 - `excluded_papers.csv`: 除外した論文と一致した制御系語句。
-- `compact_manifest.json`: 入力・コードのハッシュ、条件、単複形辞書、月別件数。
+- `compact_manifest.json`: 入力・コードのハッシュと実測件数だけ。設定や再生成できる単複形辞書は複写しない。
 
-旧コード・旧計画・文脈調査・題名選別の試行結果は`legacy/`に退避した。
-旧コードは保管用であり、現在の実行・テスト対象ではない。通常のコードはlegacyをimportしない。
-
-## 検証
-
-```powershell
-New-Item -ItemType Directory -Path tmp -Force | Out-Null
-uv run --offline --no-sync --no-python-downloads pytest -q -p no:cacheprovider --basetemp tmp/arxivtrend-top100-tests 20261299_arXivTrend2026/test_compact_analysis.py 20261299_arXivTrend2026/test_snapshot_io.py 20261299_arXivTrend2026/test_paper_filter.py 20261299_arXivTrend2026/test_term_normalization.py 20261299_arXivTrend2026/test_fetch_metadata.py
-```
-
-件数差がマイナスでも件数上位なら採用すること、論文内の重複除外、表記統合、文章による除外を合成データで確認する。
-取得済みデータは保存API応答と照合する。独立した外部資料との収録件数の照合はしていない。
+実行時に入力ハッシュと保存API応答の月別件数を照合する。
+独立した外部資料との収録件数の照合はしていない。
+テスト専用ファイルは設けず、設定の範囲は実行時のassertで確認する。
 
 ## 後日の取得手順
 
@@ -79,9 +91,9 @@ uv run --offline --no-sync --no-python-downloads pytest -q -p no:cacheprovider -
 
 1. [arXiv API仕様](https://info.arxiv.org/help/api/user-manual.html) と
    [利用規約](https://info.arxiv.org/help/api/tou.html) を実行時点で確認する。
-2. `fetch_metadata.py`の`USER_AGENT`にプロジェクト名と実際の連絡先を記入する。
-   `START_YEAR=2020`、`END_MONTH`、未使用の`OUTPUT`を設定する。
-   既定の`END_MONTH="2026-10"`は暫定値。
+2. `analysis_config.py`で`CATEGORIES`、`START_YEAR`、`TARGET_YEAR`、`CUTOFF_MONTH`を設定する。
+   取得先・解析入力・結果保存先は分類と期間から決まる。制御系語句による論文除外はmath.OCだけに適用する。
+   `fetch_metadata.py`の`USER_AGENT`は既存の連絡先設定を維持している。必要なときだけ変更する。
 3. 最初は短い期間で入力品質を確認し、問題がなければ2020年以降を取得する。
    試行と本取得には別の保存先を使う。同時に複数の取得処理を走らせない。
 4. リポジトリルートから実行する。
@@ -98,7 +110,7 @@ uv run --offline --no-sync --no-python-downloads python 20261299_arXivTrend2026/
 | ファイル | 内容 |
 | --- | --- |
 | `pages/*.xml` | APIの生応答。検索にはcross-listも含まれる |
-| `snapshot.jsonl` | 主分類がmath.OCの論文だけを残したメタデータ |
+| `snapshot.jsonl` | 指定した主分類の論文だけを残したメタデータ |
 | `download_manifest.json` | 取得条件、時刻、月別件数、ハッシュ、正常完了の記録 |
 | `download_config.json` | 再開時に取り違えないための取得条件 |
 
@@ -109,12 +121,12 @@ PDFの取得はしない。
 
 ## 取得の途中再開
 
-同じ`OUTPUT`、`START_YEAR`、`END_MONTH`のまま、同じ取得コマンドを実行する。
+同じ分類・期間・保存先のまま、同じ取得コマンドを実行する。
 旧コードで途中停止した保存先にも対応する。ファイルを削除する必要はない。
 
 - 保存済みXMLの総件数と実件数、ページ位置をローカルで検査する。
 - 完了した月はAPI通信なしで再利用し、途中の月は足りないページから取得する。
-- 月ごとに再利用ページ数、新規ページ数、採用したmath.OC論文数を表示する。
+- 月ごとに再利用ページ数、新規ページ数、採用した主分類の論文数を表示する。
 - 壊れたXMLは取り直し、元ファイルは`pages/archive/`に残す。
 
 既定は`CHECK_CACHED_COUNTS=False`で、保存済みの月についてAPIへの再照会を行わない。

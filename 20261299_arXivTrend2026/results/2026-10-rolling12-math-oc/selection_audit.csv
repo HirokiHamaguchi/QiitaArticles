@@ -3,7 +3,7 @@ accelerate convergence,20,15,5,,いいえ
 accelerated gradient,44,34,10,,いいえ
 accelerated method,27,16,11,一般表現の語: method,いいえ
 accumulation point,37,14,23,,いいえ
-across all,39,16,23,,いいえ
+across all,39,16,23,話題を特定しにくい定型句,いいえ
 across different,22,27,-5,,いいえ
 across multiple,29,18,11,,いいえ
 active set,23,11,12,,いいえ
@@ -11,8 +11,8 @@ adaptive step,23,20,3,,いいえ
 additional assumption,21,20,1,,いいえ
 address these,48,57,-9,一般表現の語: these,いいえ
 agent system,29,23,6,,いいえ
-algorithm achieve,30,39,-9,,いいえ
-algorithm based,41,49,-8,,いいえ
+algorithm achieve,30,39,-9,話題を特定しにくい定型句,いいえ
+algorithm based,41,49,-8,話題を特定しにくい定型句,いいえ
 algorithm can,29,47,-18,一般表現の語: can,いいえ
 algorithm converge,36,28,8,,いいえ
 algorithm under,27,19,8,一般表現の語: under,いいえ
@@ -49,11 +49,11 @@ asymptotic stability,20,4,16,,いいえ
 augmented lagrangian,75,62,13,,はい
 average approximation,31,18,13,,いいえ
 backward stochastic,34,22,12,,いいえ
-based algorithm,37,40,-3,,いいえ
+based algorithm,37,40,-3,話題を特定しにくい定型句,いいえ
 based approach,54,44,10,一般表現の語: approach,いいえ
 based framework,26,13,13,一般表現の語: framework,いいえ
 based method,103,81,22,一般表現の語: method,いいえ
-based optimization,63,55,8,,はい
+based optimization,63,55,8,話題を特定しにくい定型句,いいえ
 batch size,25,13,12,,いいえ
 benchmark instance,37,27,10,,いいえ
 benchmark problem,32,28,4,一般表現の語: problem,いいえ
@@ -216,7 +216,7 @@ dynamic programming,79,51,28,,はい
 dynamical system,93,99,-6,,はい
 each agent,33,26,7,一般表現の語: each,いいえ
 each iteration,103,87,16,一般表現の語: each,いいえ
-efficient algorithm,29,39,-10,,いいえ
+efficient algorithm,29,39,-10,話題を特定しにくい定型句,いいえ
 efficient solution,24,19,5,,いいえ
 electric vehicle,33,26,7,,いいえ
 empirical performance,23,18,5,,いいえ
@@ -353,7 +353,7 @@ high accuracy,37,19,18,,いいえ
 high dimensional,92,86,6,,はい
 high order,23,25,-2,,いいえ
 high probability,84,32,52,話題を特定しにくい定型句,いいえ
-high quality,49,52,-3,,いいえ
+high quality,49,52,-3,話題を特定しにくい定型句,いいえ
 higher order,55,27,28,,いいえ
 hilbert space,78,59,19,,はい
 however existing,22,27,-5,"一般表現の語: existing, however",いいえ
@@ -364,7 +364,7 @@ illustrative example,25,15,10,,いいえ
 improve upon,27,16,11,一般表現の語: improve,いいえ
 improvement over,26,20,6,一般表現の語: over,いいえ
 inclusion problem,23,19,4,一般表現の語: problem,いいえ
-independent interest,24,12,12,,いいえ
+independent interest,24,12,12,話題を特定しにくい定型句,いいえ
 inequality constraint,44,36,8,,いいえ
 inequality problem,20,17,3,一般表現の語: problem,いいえ
 inexact proximal,27,21,6,,いいえ
@@ -436,7 +436,7 @@ location problem,22,22,0,一般表現の語: problem,いいえ
 logarithmic factor,67,15,52,話題を特定しにくい定型句,いいえ
 logistic regression,42,13,29,,いいえ
 long run,25,14,11,,いいえ
-long standing,21,6,15,,いいえ
+long standing,21,6,15,話題を特定しにくい定型句,いいえ
 long term,33,35,-2,,いいえ
 loss function,35,36,-1,,いいえ
 low dimensional,44,20,24,,いいえ
@@ -454,7 +454,7 @@ many application,25,13,12,一般表現の語: many,いいえ
 markov chain,27,17,10,,いいえ
 markov decision,73,49,24,,はい
 master problem,23,14,9,一般表現の語: problem,いいえ
-matching lower,24,4,20,,いいえ
+matching lower,24,4,20,話題を特定しにくい定型句,いいえ
 mathematical program,25,14,11,,いいえ
 matrix factorization,27,14,13,,いいえ
 matrix vector,28,7,21,,いいえ
@@ -506,7 +506,7 @@ more than,47,37,10,一般表現の語: than,いいえ
 moreau envelope,34,20,14,,いいえ
 most existing,43,22,21,"一般表現の語: existing, most",いいえ
 most one,23,3,20,一般表現の語: most,いいえ
-multi agent,58,40,18,,いいえ
+multi agent,58,40,18,,はい
 multi objective,67,50,17,,はい
 multi period,22,15,7,,いいえ
 multiobjective optimization,25,29,-4,,いいえ
@@ -562,7 +562,7 @@ only if,43,30,13,一般表現の語: only,いいえ
 only one,26,15,11,一般表現の語: only,いいえ
 only through,26,3,23,"一般表現の語: only, through",いいえ
 open problem,37,20,17,一般表現の語: problem,いいえ
-open question,36,17,19,,いいえ
+open question,36,17,19,話題を特定しにくい定型句,いいえ
 open source,58,51,7,,いいえ
 operation research,29,21,8,,いいえ
 operational constraint,20,8,12,,いいえ
@@ -652,7 +652,7 @@ pricing problem,21,14,7,一般表現の語: problem,いいえ
 primal dual,198,112,86,,はい
 principal component,23,21,2,,いいえ
 prior knowledge,49,26,23,,いいえ
-prior work,30,24,6,,いいえ
+prior work,30,24,6,話題を特定しにくい定型句,いいえ
 probability distribution,37,39,-2,,いいえ
 probability measure,64,32,32,,はい
 problem admit,26,15,11,一般表現の語: problem,いいえ
@@ -786,7 +786,7 @@ smoothness constant,23,10,13,,いいえ
 so called,47,56,-9,,いいえ
 solution approach,22,11,11,一般表現の語: approach,いいえ
 solution method,40,45,-5,一般表現の語: method,いいえ
-solution quality,57,60,-3,,いいえ
+solution quality,57,60,-3,話題を特定しにくい定型句,いいえ
 solution set,61,36,25,,はい
 solution time,21,12,9,,いいえ
 solution within,22,19,3,,いいえ
@@ -851,10 +851,10 @@ tangent space,25,8,17,,いいえ
 target accuracy,20,2,18,,いいえ
 test problem,36,21,15,一般表現の語: problem,いいえ
 then show,24,10,14,"一般表現の語: show, then",いいえ
-theoretical analysis,58,57,1,,いいえ
+theoretical analysis,58,57,1,話題を特定しにくい定型句,いいえ
 theoretical finding,37,58,-21,一般表現の語: finding,いいえ
 theoretical foundation,25,31,-6,,いいえ
-theoretical guarantee,50,51,-1,,いいえ
+theoretical guarantee,50,51,-1,話題を特定しにくい定型句,いいえ
 theoretical result,115,96,19,一般表現の語: result,いいえ
 there exist,40,32,8,一般表現の語: there,いいえ
 these bound,27,16,11,一般表現の語: these,いいえ
@@ -870,7 +870,7 @@ these two,40,30,10,"一般表現の語: these, two",いいえ
 three dimensional,26,14,12,,いいえ
 through numerical,38,57,-19,"一般表現の語: numerical, through",いいえ
 tikhonov regularization,22,11,11,,いいえ
-time algorithm,33,24,9,,いいえ
+time algorithm,33,24,9,話題を特定しにくい定型句,いいえ
 time dependent,44,23,21,,いいえ
 time horizon,35,23,12,,いいえ
 time invariant,26,20,6,,いいえ
@@ -881,7 +881,7 @@ time window,27,11,16,,いいえ
 together these,32,7,25,"一般表現の語: these, together",いいえ
 topology optimization,20,35,-15,,いいえ
 total cost,28,16,12,,いいえ
-total number,22,9,13,,いいえ
+total number,22,9,13,話題を特定しにくい定型句,いいえ
 trade off,111,88,23,,はい
 transport problem,34,27,7,一般表現の語: problem,いいえ
 travel time,33,21,12,,いいえ
