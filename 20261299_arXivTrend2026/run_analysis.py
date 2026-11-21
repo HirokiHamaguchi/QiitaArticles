@@ -136,6 +136,7 @@ def write_csv(path, columns, rows):
 
 
 def analyze_category(category):
+    from cluster_top100 import plot_cooccurrence
     from plot_overview import plot_corpus_volume, plot_selected
 
     source = DATA_DIRS[category] / "snapshot.jsonl"
@@ -163,8 +164,10 @@ def analyze_category(category):
     overview.mkdir(exist_ok=True)
     plot_selected(ranked, windows, overview, category)
     plot_corpus_volume(monthly, overview, category)
+    plot_cooccurrence(category, papers, aliases, ranked, windows[0])
     # Record measured provenance only; editable rules live in analysis_config.py.
-    files = ("analysis_config.py", "run_analysis.py", "text_processing.py", "plot_overview.py")
+    files = ("analysis_config.py", "run_analysis.py", "text_processing.py", "plot_overview.py",
+             "cluster_top100.py")
     manifest = {"source_sha256": source_hash,
                 "comparison_documents": totals, "monthly_documents": dict(sorted(monthly.items())),
                 "raw_documents": sum(raw.values()), "excluded_documents": len(excluded),
