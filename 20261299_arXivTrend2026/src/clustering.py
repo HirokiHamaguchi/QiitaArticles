@@ -1,4 +1,4 @@
-"""Same-abstract clustering called by run_analysis.py.
+"""Same-abstract clustering used by the analysis module.
 
 Linkage: https://docs.scipy.org/doc/scipy/reference/generated/scipy.cluster.hierarchy.linkage.html
 Tree cuts: https://docs.scipy.org/doc/scipy/reference/generated/scipy.cluster.hierarchy.cut_tree.html
@@ -11,9 +11,9 @@ import numpy as np
 from scipy.cluster.hierarchy import cut_tree, dendrogram, linkage
 from scipy.spatial.distance import squareform
 
-from analysis_config import RESULT_DIRS
-from plot_overview import japanese_font
-from text_processing import normalized_bigrams
+from .analysis_config import RESULT_DIRS
+from .plot_overview import japanese_font
+from .text_processing import normalized_bigrams
 
 
 CLUSTERS = {"math.OC": 15, "cs.DS": 12}

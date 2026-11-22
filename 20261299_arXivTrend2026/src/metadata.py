@@ -21,7 +21,7 @@ import xml.etree.ElementTree as ET
 import requests
 
 
-from analysis_config import CATEGORIES, DATA_DIRS, END_MONTH, START_YEAR
+from .analysis_config import CATEGORIES, DATA_DIRS, END_MONTH, START_YEAR
 
 
 USER_AGENT = "arXivTrend2026/0.1 (mailto:hari64boli64@gmail.com)"
@@ -276,7 +276,7 @@ def _page_time_range(raw: Path) -> dict[str, str]:
             "newest": datetime.fromtimestamp(max(times), timezone.utc).isoformat()}
 
 
-def main() -> None:
+def fetch_all() -> None:
     if not USER_AGENT.strip():
         raise ValueError("Set USER_AGENT to your project name and a real contact address")
     with requests.Session() as session:
@@ -285,7 +285,3 @@ def main() -> None:
             print(f"=== {category} ===", flush=True)
             collect_snapshot(category, DATA_DIRS[category], START_YEAR, END_MONTH,
                              lambda params: request_page(session, params), CHECK_CACHED_COUNTS)
-
-
-if __name__ == "__main__":
-    main()

@@ -1,7 +1,7 @@
 """Editable analysis scope, ranking limits and lexical rules.
 
 Categories and period are shared by acquisition and analysis.
-Request settings stay in fetch_metadata.py; plotting styles in plot_overview.py.
+Request settings stay in metadata.py; plotting styles in plot_overview.py.
 """
 
 from pathlib import Path
@@ -13,7 +13,7 @@ START_YEAR = 2020
 TARGET_YEAR = 2026
 CUTOFF_MONTH = 10  # Last complete month; compare two non-overlapping 12-month periods.
 END_MONTH = f"{TARGET_YEAR:04d}-{CUTOFF_MONTH:02d}"
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 DATA_DIRS = {category: ROOT / "data" / f"{category.lower().replace('.', '-')}-{START_YEAR}-through-{END_MONTH}"
              for category in CATEGORIES}
 RESULT_DIRS = {category: ROOT / "results" / f"{END_MONTH}-rolling12-{category.lower().replace('.', '-')}"

@@ -6,7 +6,7 @@ Layout: https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.subplots.htm
 
 import math
 
-from analysis_config import CONTROL_CATEGORIES
+from .analysis_config import CONTROL_CATEGORIES
 
 
 FONT_FAMILIES = ("Yu Gothic", "Meiryo", "Noto Sans CJK JP", "IPAexGothic", "MS Gothic")

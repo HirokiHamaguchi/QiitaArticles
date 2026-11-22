@@ -3,7 +3,7 @@
 import re
 import unicodedata
 
-from analysis_config import (
+from .analysis_config import (
     CONTROL_PHRASES, EDGE_STOPWORDS, GENERIC_PHRASES, GENERIC_WORDS,
     IRREGULAR, UNCHANGED,
 )

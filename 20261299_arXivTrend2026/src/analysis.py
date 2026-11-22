@@ -11,11 +11,11 @@ import hashlib
 import json
 from pathlib import Path
 
-from analysis_config import (
+from .analysis_config import (
     CATEGORIES, CONTROL_CATEGORIES, CUTOFF_MONTH, DATA_DIRS,
     END_MONTH, MIN_DOCUMENTS, RESULT_DIRS, START_YEAR, TARGET_YEAR, TOP,
 )
-from text_processing import (
+from .text_processing import (
     control_hits, exclusion_reason, normalized_bigrams, normalized_exclusions,
     plural_aliases, spelling_segments,
 )
@@ -136,8 +136,8 @@ def write_csv(path, columns, rows):
 
 
 def analyze_category(category):
-    from cluster_top100 import plot_cooccurrence
-    from plot_overview import plot_corpus_volume, plot_selected
+    from .clustering import plot_cooccurrence
+    from .plot_overview import plot_corpus_volume, plot_selected
 
     source = DATA_DIRS[category] / "snapshot.jsonl"
     output = RESULT_DIRS[category]
@@ -166,8 +166,8 @@ def analyze_category(category):
     plot_corpus_volume(monthly, overview, category)
     plot_cooccurrence(category, papers, aliases, ranked, windows[0])
     # Record measured provenance only; editable rules live in analysis_config.py.
-    files = ("analysis_config.py", "run_analysis.py", "text_processing.py", "plot_overview.py",
-             "cluster_top100.py")
+    files = ("analysis_config.py", "analysis.py", "text_processing.py", "plot_overview.py",
+             "clustering.py")
     manifest = {"source_sha256": source_hash,
                 "comparison_documents": totals, "monthly_documents": dict(sorted(monthly.items())),
                 "raw_documents": sum(raw.values()), "excluded_documents": len(excluded),
@@ -177,18 +177,14 @@ def analyze_category(category):
         manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
-def main():
+def analyze_all():
     assert 1 <= CUTOFF_MONTH <= 12 and TOP > 0 and MIN_DOCUMENTS > 0
     assert f"{START_YEAR}-01" <= period_months(TARGET_YEAR, CUTOFF_MONTH, 1)[0], "Need two full periods"
     # Detect missing downloads before overwriting either category's existing report.
     for category in CATEGORIES:
         for name in ("snapshot.jsonl", "download_config.json", "download_manifest.json"):
             if not (DATA_DIRS[category] / name).is_file():
-                raise FileNotFoundError(f"{category}: missing {name}; complete fetch_metadata.py first")
+                raise FileNotFoundError(f"{category}: missing {name}; run script/fetch_metadata.py first")
     for category in CATEGORIES:
         print(f"=== {category} ===", flush=True)
         analyze_category(category)
-
-
-if __name__ == "__main__":
-    main()
