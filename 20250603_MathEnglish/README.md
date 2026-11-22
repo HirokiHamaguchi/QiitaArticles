@@ -504,8 +504,7 @@ $$
 
 $$
 \begin{align*}
-& \arg\min_{\alpha} \| s_k / \alpha - y_k \|^2\\
-
+   & \arg\min_{\alpha} \| s_k / \alpha - y_k \|^2\\
 ={}& \arg\min_{\alpha} (\alpha^{-2} \| s_k\|^2 - 2 \alpha^{-1} \langle s_k, y_k \rangle + \| y_k\|^2)\\
 ={}& \frac{\| s_k\|^2}{\langle s_k, y_k \rangle}
 \end{align*}
@@ -515,7 +514,7 @@ $$
 
 $$
 \begin{align*}
-& \arg\min_{\alpha} \| s_k - \alpha y_k \|^2\\
+   & \arg\min_{\alpha} \| s_k - \alpha y_k \|^2\\
 ={}& \arg\min_{\alpha} (\| s_k\|^2 - 2 \alpha \langle s_k, y_k \rangle + \alpha^2 \| y_k\|^2)\\
 ={}& \frac{\langle s_k, y_k \rangle}{\| y_k\|^2}
 \end{align*}
@@ -527,7 +526,7 @@ $$
 
 $$
 \begin{align*}
-&\| s_k\| \| y_k\| \geq \langle s_k, y_k \rangle \quad \text{(Cauchy–Schwarz)}\\
+           &\| s_k\| \| y_k\| \geq \langle s_k, y_k \rangle \quad \text{(Cauchy–Schwarz)}\\
 \implies{} & \frac{\| s_k\|^2}{\langle s_k, y_k \rangle} \geq \frac{\langle s_k, y_k \rangle}{\| y_k\|^2} \\
 \implies{} & \alpha_k^{\mathrm{LONG}} \geq \alpha_k^{\mathrm{SHORT}}
 \end{align*}
@@ -822,7 +821,7 @@ https://qiita.com/bezeklik/items/ad32492b5c247399dca9
 
 以上の英語・ヒンディー語・フランス語はいずれも「インド・ヨーロッパ語族」に分類されていますが、語派としては異なり、英語はゲルマン語派に、フランス語はロマンス語派に分類されるようです。共通点と差異の両方を歴史に見出せます。
 
-![Sekai-no-gengo](https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Sekai-no-gengo.png/1200px-Sekai-no-gengo.png?20081022180809)
+![Sekai-no-gengo](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20250603_MathEnglish/Sekai-no-gengo.png)
 
 Auf at Japanese Wikipedia, [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/), via Wikimedia Commons
 
