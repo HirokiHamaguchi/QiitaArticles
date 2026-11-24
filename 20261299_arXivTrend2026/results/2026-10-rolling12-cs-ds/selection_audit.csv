@@ -87,7 +87,7 @@ complement these,25,6,19,一般表現の語: these,いいえ
 complete graph,20,16,4,,いいえ
 completion time,35,15,20,,はい
 complexity bound,20,5,15,,いいえ
-computational complexity,47,31,16,話題を特定しにくい定型句,いいえ
+computational complexity,47,31,16,,はい
 computer science,29,32,-3,,いいえ
 conditional lower,21,16,5,,いいえ
 connected component,42,24,18,,はい
@@ -103,7 +103,7 @@ cut problem,32,23,9,一般表現の語: problem,いいえ
 data structure,163,138,25,,はい
 decide whether,36,15,21,一般表現の語: whether,いいえ
 deciding whether,27,11,16,一般表現の語: whether,いいえ
-dense graph,30,20,10,,はい
+dense graph,30,20,10,,いいえ
 depend only,24,6,18,一般表現の語: only,いいえ
 determine whether,21,16,5,一般表現の語: whether,いいえ
 deterministic algorithm,137,52,85,,はい
@@ -111,7 +111,7 @@ deterministic polynomial,39,2,37,,はい
 difference between,25,21,4,一般表現の語: between,いいえ
 differential privacy,36,30,6,,はい
 differentially private,27,28,-1,,いいえ
-directed acyclic,30,14,16,,はい
+directed acyclic,30,14,16,,いいえ
 directed graph,102,56,46,,はい
 distance between,51,43,8,一般表現の語: between,いいえ
 distribution over,28,16,12,一般表現の語: over,いいえ
@@ -200,7 +200,7 @@ independent interest,77,62,15,話題を特定しにくい定型句,いいえ
 independent set,88,47,41,,はい
 induced subgraph,29,14,15,,いいえ
 information about,20,20,0,,いいえ
-information theoretic,30,11,19,,はい
+information theoretic,30,11,19,,いいえ
 input graph,74,75,-1,話題を特定しにくい定型句,いいえ
 input size,25,14,11,,いいえ
 integrality gap,23,11,12,,いいえ
@@ -212,7 +212,7 @@ known bound,33,14,19,話題を特定しにくい定型句,いいえ
 known lower,31,18,13,話題を特定しにくい定型句,いいえ
 known result,27,21,6,一般表現の語: result,いいえ
 known upper,30,18,12,話題を特定しにくい定型句,いいえ
-large scale,32,27,5,話題を特定しにくい定型句,いいえ
+large scale,32,27,5,,はい
 larger than,25,15,10,一般表現の語: than,いいえ
 learning augmented,29,16,13,,いいえ
 least one,33,22,11,話題を特定しにくい定型句,いいえ
@@ -221,7 +221,7 @@ linear program,35,24,11,,はい
 linear programming,44,28,16,,はい
 linear time,133,99,34,,はい
 local search,32,15,17,,はい
-logarithmic factor,52,24,28,話題を特定しにくい定型句,いいえ
+logarithmic factor,52,24,28,,はい
 long standing,28,14,14,話題を特定しにくい定型句,いいえ
 longest common,20,12,8,,いいえ
 low degree,28,8,20,,いいえ
@@ -238,12 +238,12 @@ matrix multiplication,49,40,9,,はい
 matroid constraint,21,10,11,,いいえ
 maximum degree,88,47,41,,はい
 maximum matching,35,11,24,,はい
-maximum number,30,18,12,話題を特定しにくい定型句,いいえ
+maximum number,30,18,12,,いいえ
 maximum weight,34,15,19,,はい
 metric space,48,46,2,,はい
 minimum cost,33,27,6,,はい
-minimum cut,30,14,16,,はい
-minimum number,43,26,17,話題を特定しにくい定型句,いいえ
+minimum cut,30,14,16,,いいえ
+minimum number,43,26,17,,はい
 minimum spanning,21,18,3,,いいえ
 minimum weight,35,15,20,,はい
 minor free,23,13,10,,いいえ
@@ -273,7 +273,7 @@ oblivious adversary,26,3,23,,いいえ
 off between,29,27,2,一般表現の語: between,いいえ
 one can,46,38,8,一般表現の語: can,いいえ
 one pass,22,6,16,,いいえ
-one sided,30,14,16,,はい
+one sided,30,14,16,,いいえ
 online algorithm,88,48,40,,はい
 online setting,23,10,13,,いいえ
 only if,32,10,22,一般表現の語: only,いいえ
@@ -281,7 +281,7 @@ open problem,86,36,50,一般表現の語: problem,いいえ
 open question,105,60,45,話題を特定しにくい定型句,いいえ
 optimal algorithm,24,22,2,,いいえ
 optimal competitive,25,10,15,,いいえ
-optimal solution,49,55,-6,話題を特定しにくい定型句,いいえ
+optimal solution,49,55,-6,,はい
 optimal up,27,21,6,話題を特定しにくい定型句,いいえ
 optimization problem,66,62,4,一般表現の語: problem,いいえ
 oracle model,21,2,19,,いいえ
@@ -372,7 +372,7 @@ space complexity,31,29,2,,はい
 space efficient,20,17,3,,いいえ
 spanning tree,64,41,23,,はい
 sparse graph,26,22,4,,いいえ
-special case,103,69,34,話題を特定しにくい定型句,いいえ
+special case,103,69,34,,はい
 speed up,21,13,8,,いいえ
 streaming algorithm,46,42,4,,はい
 streaming model,20,26,-6,,いいえ
@@ -391,7 +391,7 @@ these bound,30,12,18,一般表現の語: these,いいえ
 these problem,51,58,-7,"一般表現の語: problem, these",いいえ
 these result,114,67,47,"一般表現の語: result, these",いいえ
 these two,29,17,12,"一般表現の語: these, two",いいえ
-tight bound,30,24,6,,はい
+tight bound,30,24,6,,いいえ
 time algorithm,326,192,134,話題を特定しにくい定型句,いいえ
 time approximation,62,31,31,話題を特定しにくい定型句,いいえ
 time bound,39,24,15,話題を特定しにくい定型句,いいえ
