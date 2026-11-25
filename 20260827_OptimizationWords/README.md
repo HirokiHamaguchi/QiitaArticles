@@ -13,6 +13,7 @@
   - [引用について](#引用について)
   - [用語集](#用語集)
     - [(L0, L1) Smoothness](#l0-l1-smoothness)
+    - [Adaptive Gradient Descent Without Descent](#adaptive-gradient-descent-without-descent)
     - [Additive Smoothing](#additive-smoothing)
     - [Alexandrov Theorem](#alexandrov-theorem)
     - [Antithetic Variates](#antithetic-variates)
@@ -59,6 +60,7 @@
     - [KL Property](#kl-property)
     - [Linear Minimization Oracle](#linear-minimization-oracle)
     - [Locus](#locus)
+    - [Markov Decision Process](#markov-decision-process)
     - [Master Equation](#master-equation)
     - [Maximum Theorem](#maximum-theorem)
     - [Minimax Theorem](#minimax-theorem)
@@ -128,6 +130,22 @@ $L$-Smoothnessの一般化。
 上記のFig.1にあるように、いくつかの問題設定において、勾配ノルムとSmoothnessに相関があることを契機として導入されたようである。
 
 確かに、$L$-Smoothnessの仮定は現実的な問題と不整合だとはよく感じるので、非常に妥当で面白い。
+
+### Adaptive Gradient Descent Without Descent
+
+文献:
+
+https://arxiv.org/abs/1910.09529
+
+![AdaptiveGradientDescentWithoutDescent_Adaptive-Gradient-Descent-without-Descent](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/AdaptiveGradientDescentWithoutDescent/Adaptive-Gradient-Descent-without-Descent.png)
+
+解説:
+
+勾配の大域的な Lipschitz 定数が未知でも収束する適応的勾配降下法を提案した論文。
+局所的な曲率を推定し、ステップサイズを自動的に調整し、各反復で目的関数値が単調減少するとは限らないことが特徴。
+実際、上記アルゴリズムの4行目右側に注目すると、L-smoothの定義式に基づく、直接的な推定になっているのが読み取れる。
+
+証明の中心は Lyapunov 型のエネルギー不等式であり、目的関数値の単調減少に依存せずに収束性を保証する。
 
 ### Additive Smoothing
 
@@ -1215,6 +1233,26 @@ https://en.wikipedia.org/wiki/Locus_(mathematics)#History_and_philosophy
 和訳は単に[軌跡](https://ja.wikipedia.org/wiki/%E8%BB%8C%E8%B7%A1_(%E6%95%B0%E5%AD%A6))。
 
 画像にあるように、Zero locusなどで零点集合を指すので、そういった用例を時々見かける。
+
+### Markov Decision Process
+
+文献:
+
+https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%B3%E3%83%95%E6%B1%BA%E5%AE%9A%E9%81%8E%E7%A8%8B
+
+![MarkovDecisionProcess_wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/MarkovDecisionProcess/wiki.png)
+
+解説:
+
+Markov Processの拡張。行動と報酬が追加されている。
+いくつか定義があるようだが、Wikiでは以下の4つ組で定義されている:
+
+* 状態空間S (システムや環境が取り得る状態の全体)
+* 行動空間A (通常の状態遷移ではない。行動 $a \in A$ を取ると、次にどの状態へ遷移するか、という確率が変化する。行動と遷移は100%で結びついている訳ではない)
+* 遷移関数T (状態 $s_t$ で行動 $a_t$ を取った時に状態 $s_{t+1}$ に遷移するのは何%か? を定める)
+* 報酬関数R (いくつか定義があるようだが、状態 $s_t$ で行動 $a_t$ を取った時に取った時に期待利得がいくらか。報酬は遷移先ごとに定まっている)
+
+基本的には動的計画法で解くが、線形計画法や混合整数線形計画法で解くこともあるらしく、こちらはより複雑な設定への対処や数学的な理解などが主目的のようである。
 
 ### Master Equation
 
