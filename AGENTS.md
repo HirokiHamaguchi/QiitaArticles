@@ -7,3 +7,4 @@
 - If execution fails, check access restrictions before diagnosing a broken
   environment. Use the supported permission mechanism when needed; do not switch
   interpreters or recreate `.venv` as a workaround.
+- Keep project-specific tests in their project directories, never in root `tests/`.

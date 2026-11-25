@@ -15,6 +15,7 @@ from .analysis_config import (
     CATEGORIES, CONTROL_CATEGORIES, CUTOFF_MONTH, DATA_DIRS,
     END_MONTH, MIN_DOCUMENTS, RESULT_DIRS, START_YEAR, TARGET_YEAR, TOP,
 )
+from .lower_bound_purposes import PURPOSES, summarize_purposes
 from .text_processing import (
     control_hits, exclusion_reason, normalized_bigrams, normalized_exclusions,
     plural_aliases, spelling_segments,
@@ -165,16 +166,16 @@ def analyze_category(category):
     plot_selected(ranked, windows, overview, category)
     plot_corpus_volume(monthly, overview, category)
     plot_cooccurrence(category, papers, aliases, ranked, windows[0])
-    # Record measured provenance only; editable rules live in analysis_config.py.
-    files = ("analysis_config.py", "analysis.py", "text_processing.py", "plot_overview.py",
-             "clustering.py")
-    manifest = {"source_sha256": source_hash,
-                "comparison_documents": totals, "monthly_documents": dict(sorted(monthly.items())),
-                "raw_documents": sum(raw.values()), "excluded_documents": len(excluded),
-                "code_sha256": {name: hashlib.sha256((Path(__file__).parent / name).read_bytes()).hexdigest()
-                                for name in files}}
-    (output / "compact_manifest.json").write_text(json.dumps(
-        manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+    if category == "math.OC":
+        # Reuse the same population and normalization as the TOP100 analysis.
+        # These counts are cheap to reproduce; do not persist a second dataset.
+        result = summarize_purposes(papers, aliases, windows)
+        for index, window in enumerate(windows):
+            print(f"lower bound ({window[0]} to {window[-1]}): "
+                  f"{result['lower_bound_documents'][index]} / {result['documents'][index]}", flush=True)
+        for purpose in PURPOSES:
+            print(f"  {purpose}: {result['purpose_counts'].get(purpose, 0)}", flush=True)
+        print(f"  unmatched: {result['unmatched']}", flush=True)
 
 
 def analyze_all():
