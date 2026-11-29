@@ -76,6 +76,7 @@
     - [Polyak Inequality](#polyak-inequality)
     - [Prioritized Constraints](#prioritized-constraints)
     - [Prune and Search](#prune-and-search)
+    - [Quasar Convexity](#quasar-convexity)
     - [Quasiconvex](#quasiconvex)
     - [R-Convergence](#r-convergence)
     - [Radon's Theorem](#radons-theorem)
@@ -84,6 +85,7 @@
     - [Rockafellar's Cyclic Monotonicity Theorem](#rockafellars-cyclic-monotonicity-theorem)
     - [Satisfiability Modulo Theories](#satisfiability-modulo-theories)
     - [Set-Valued Function](#set-valued-function)
+    - [Star Convexity](#star-convexity)
     - [Sturm's Theorem](#sturms-theorem)
     - [Ursescu Theorem](#ursescu-theorem)
     - [VC Dimension](#vc-dimension)
@@ -1564,6 +1566,34 @@ IEEEの[Low-dimensional linear programming with violations](https://ieeexplore.i
 
 2次元ということで、パッと凸包が思い出されるが、あれは未整列な $n$ 点が与えられたときに $\mathcal{O}(n \log n)$ かかっていた。これはそういう手法とは異なり、名前の通り、理論保証付きの枝刈りをしていって、重要な制約だけを残していくことに本質がある。面白い。
 
+### Quasar Convexity
+
+文献:
+
+https://www.jmlr.org/papers/v19/16-465.html
+
+(weak quasi-convexityの提案論文)
+
+![QuasarConvexity_Gradient-Descent-Learns-Linear-Dynamical-Systems](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/QuasarConvexity/Gradient-Descent-Learns-Linear-Dynamical-Systems.png)
+
+https://proceedings.mlr.press/v125/hinder20a.html
+
+(quasar-convexityの提案論文)
+
+![QuasarConvexity_Near-Optimal-Methods-for-Minimizing-Star-Convex-Functions-and-Beyond](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/QuasarConvexity/Near-Optimal-Methods-for-Minimizing-Star-Convex-Functions-and-Beyond.png)
+
+https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%A8%E3%83%BC%E3%82%B5%E3%83%BC
+
+(天文学的なquasar)
+
+解説:
+
+Quasarとは天文学の用語で、準恒星状(quasi-stellar)の短縮形であり、準星と訳される。よって、準星凸性と訳せる。
+
+これはweak quasi-convexity (弱準凸性)と同値な概念であり、命名が悪いということで再命名されているようである。
+
+星型凸性の緩和とも言える概念になっているので、star-convexityも参照のこと。
+
 ### Quasiconvex
 
 文献:
@@ -1576,7 +1606,19 @@ https://en.wikipedia.org/wiki/Quasiconvex_function
 
 解説:
 
-[準凸関数](https://ja.wikipedia.org/wiki/%E6%BA%96%E5%87%B8%E9%96%A2%E6%95%B0)とも。
+[準凸関数](https://ja.wikipedia.org/wiki/%E6%BA%96%E5%87%B8%E9%96%A2%E6%95%B0)とも。任意の劣位集合が凸関数であること。
+
+同値な定義として、任意の $x, y \in S$ および $\lambda \in [0, 1]$ に対して、
+
+$$
+f(\lambda x + (1 - \lambda) y) \leq \max(f(x), f(y))
+$$
+
+が成り立つこと。
+
+先のWiki画像で言えば、右上の $\sqrt{\lvert x \rvert}$ みたいなグラフは準凸関数であるが、右下の4次関数みたいなグラフは、谷底同士の2点を結ぶと、中央の山が上に出てくるので、準凸関数ではない。
+
+狭義準凸関数(strictly quasiconvex function)は、$\leq$ の代わりに $<$ を使う。
 
 ### R-Convergence
 
@@ -1746,6 +1788,34 @@ Set-valued functionはcorrespondenceとも呼ばれる。
 よって、広義の「対応」と呼ぶべきか、「関数」と呼ぶべきかは、かなり注意深い議論が必要になる。
 
 ここでは誤りを避けるために、これ以上の議論には踏み込まない。
+
+### Star Convexity
+
+文献:
+
+https://link.springer.com/article/10.1007/s10107-006-0706-8
+
+(星型凸性の提案論文 Section 4.1 の Definition 1)
+
+https://en.wikipedia.org/wiki/Star_domain
+
+(領域としての星型凸性。ここで扱うのは関数としての星型凸性だが、密接な関係がある。)
+
+![StarConvexity_wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/StarConvexity/wiki.png)
+
+解説:
+
+大域最適解の集合 $X^\star$ が非空で、任意の $x^\star \in X^\star$ と任意の $x \in X$ について、それらを結んだ線分上で凸性が成立する、つまり、
+
+$$
+f(\alpha x^\star + (1 - \alpha) x) \leq \alpha f(x^\star) + (1 - \alpha) f(x), \quad \forall \alpha \in [0, 1]
+$$
+
+となる。
+
+関数として星型凸性は、そのepigraphに関する領域としての星型凸性と同値。
+
+ただし、劣位集合についての星型凸性とは同値ではないので、注意が必要。$\sqrt{\lvert x \rvert}$ などが具体例。
 
 ### Sturm's Theorem
 
