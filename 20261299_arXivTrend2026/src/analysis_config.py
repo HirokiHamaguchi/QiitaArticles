@@ -11,10 +11,10 @@ CATEGORIES = ("math.OC", "cs.DS")  # Both entry points process these sequentiall
 CONTROL_CATEGORIES = frozenset({"math.OC"})
 START_YEAR = 2020
 TARGET_YEAR = 2026
-CUTOFF_MONTH = 10  # Last complete month; compare two non-overlapping 12-month periods.
+CUTOFF_MONTH = 11  # Last complete month; compare two non-overlapping 12-month periods.
 END_MONTH = f"{TARGET_YEAR:04d}-{CUTOFF_MONTH:02d}"
 ROOT = Path(__file__).resolve().parent.parent
-DATA_DIRS = {category: ROOT / "data" / f"{category.lower().replace('.', '-')}-{START_YEAR}-through-{END_MONTH}"
+DATA_DIRS = {category: ROOT / "data" / f"{category.lower().replace('.', '-')}-{START_YEAR}"
              for category in CATEGORIES}
 RESULT_DIRS = {category: ROOT / "results" / f"{END_MONTH}-rolling12-{category.lower().replace('.', '-')}"
                for category in CATEGORIES}

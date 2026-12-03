@@ -228,7 +228,11 @@ def collect_snapshot(category: str, output: Path, start_year: int, end_month: st
               "page_size": PAGE_SIZE, "primary_category": category}
     config_path = output / "download_config.json"
     if config_path.is_file():
-        if json.loads(config_path.read_text(encoding="utf-8")) != config:
+        saved_config = json.loads(config_path.read_text(encoding="utf-8"))
+        # Extending the period preserves monthly queries and their cached pages.
+        saved_end = saved_config.get("end_month", "")
+        if (not saved_end or saved_end > end_month
+                or {**saved_config, "end_month": end_month} != config):
             raise ValueError("Download settings differ from the saved run; use another data directory")
     else:
         # Only legacy math.OC downloads may lack a category record.
@@ -236,7 +240,7 @@ def collect_snapshot(category: str, output: Path, start_year: int, end_month: st
             raise ValueError("Cached pages have no category record; use another data directory")
         if any(p.name[:7] not in months for p in raw.glob("*.xml")):
             raise ValueError("Cached pages are outside the requested range; check the data directory")
-        atomic_write(config_path, (json.dumps(config, indent=2) + "\n").encode("utf-8"))
+    atomic_write(config_path, (json.dumps(config, indent=2) + "\n").encode("utf-8"))
     audit = []
     seen: set[str] = set()
     started = datetime.now(timezone.utc).isoformat()
