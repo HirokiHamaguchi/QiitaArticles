@@ -1,7 +1,7 @@
 {
   "endpoint": "https://export.arxiv.org/api/query",
   "start_year": 2020,
-  "end_month": "2026-10",
+  "end_month": "2026-11",
   "page_size": 500,
   "primary_category": "math.OC"
 }
