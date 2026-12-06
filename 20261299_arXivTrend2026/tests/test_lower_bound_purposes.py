@@ -16,6 +16,8 @@ Paper = importlib.import_module("20261299_arXivTrend2026.src.analysis").Paper
 @pytest.mark.parametrize("abstract, expected", [
     ("We prove a new lower bound matching the known upper bound.", {"derive"}),
     ("Our algorithm matches the known lower bound.", {"attain"}),
+    ("Our algorithm matched the known lower bound.", {"attain"}),
+    ("Our result resolves the matched case left open by existing lower bounds.", {"context"}),
     ("We prove our algorithm matches a known lower bound.", {"attain"}),
     ("We provide a matching lower bound.", {"derive"}),
     ("We provide matching upper and lower bounds.", {"derive", "attain"}),

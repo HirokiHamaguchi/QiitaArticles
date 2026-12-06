@@ -1,0 +1,1053 @@
+﻿語句,直近12か月件数,直前12か月件数,件数差,除外理由,TOP100採用
+accelerate convergence,21,18,3,,いいえ
+accelerated gradient,46,37,9,,いいえ
+accelerated method,28,15,13,一般表現の語: method,いいえ
+accelerated proximal,20,18,2,,いいえ
+accumulation point,45,13,32,,いいえ
+across all,41,17,24,話題を特定しにくい定型句,いいえ
+across different,21,28,-7,,いいえ
+across multiple,28,21,7,,いいえ
+active set,25,12,13,,いいえ
+adaptive step,22,20,2,,いいえ
+additional assumption,26,19,7,,いいえ
+address these,50,58,-8,一般表現の語: these,いいえ
+agent system,27,24,3,,いいえ
+algorithm achieve,29,38,-9,話題を特定しにくい定型句,いいえ
+algorithm based,42,48,-6,話題を特定しにくい定型句,いいえ
+algorithm can,30,47,-17,一般表現の語: can,いいえ
+algorithm converge,33,30,3,,いいえ
+algorithm under,26,21,5,一般表現の語: under,いいえ
+algorithm which,41,41,0,一般表現の語: which,いいえ
+algorithmic framework,25,33,-8,一般表現の語: framework,いいえ
+all three,28,15,13,,いいえ
+allocation problem,21,26,-5,一般表現の語: problem,いいえ
+allow us,87,59,28,"一般表現の語: allow, us",いいえ
+almost sure,69,36,33,,はい
+almost surely,46,16,30,,いいえ
+also derive,38,7,31,"一般表現の語: also, derive",いいえ
+also develop,26,11,15,"一般表現の語: also, develop",いいえ
+also establish,58,19,39,"一般表現の語: also, establish",いいえ
+also extend,25,16,9,一般表現の語: also,いいえ
+also give,33,8,25,一般表現の語: also,いいえ
+also introduce,26,16,10,"一般表現の語: also, introduce",いいえ
+also present,24,27,-3,"一般表現の語: also, present",いいえ
+also prove,30,24,6,"一般表現の語: also, prove",いいえ
+also provide,54,56,-2,"一般表現の語: also, provide",いいえ
+also show,60,39,21,"一般表現の語: also, show",いいえ
+alternating direction,62,49,13,,いいえ
+ambiguity set,49,43,6,,いいえ
+analysis show,29,11,18,一般表現の語: show,いいえ
+any fixed,25,3,22,一般表現の語: any,いいえ
+application such,23,23,0,一般表現の語: such,いいえ
+approach based,21,27,-6,一般表現の語: approach,いいえ
+approach can,23,19,4,"一般表現の語: approach, can",いいえ
+approximate solution,37,31,6,,いいえ
+approximation algorithm,28,17,11,,いいえ
+approximation error,46,17,29,,いいえ
+art method,30,38,-8,一般表現の語: method,いいえ
+assignment problem,20,24,-4,一般表現の語: problem,いいえ
+asymptotic convergence,42,24,18,,いいえ
+asymptotic stability,24,5,19,,いいえ
+augmented lagrangian,83,65,18,,はい
+auxiliary variable,20,11,9,,いいえ
+average approximation,29,19,10,,いいえ
+backward stochastic,29,26,3,,いいえ
+banach space,21,17,4,,いいえ
+based algorithm,32,44,-12,話題を特定しにくい定型句,いいえ
+based approach,55,44,11,一般表現の語: approach,いいえ
+based framework,30,14,16,一般表現の語: framework,いいえ
+based method,103,78,25,一般表現の語: method,いいえ
+based optimization,65,55,10,話題を特定しにくい定型句,いいえ
+batch size,26,12,14,,いいえ
+benchmark instance,42,28,14,,いいえ
+benchmark problem,34,29,5,一般表現の語: problem,いいえ
+bender decomposition,37,26,11,,いいえ
+best known,86,57,29,話題を特定しにくい定型句,いいえ
+better than,21,19,2,一般表現の語: than,いいえ
+between these,20,10,10,"一般表現の語: between, these",いいえ
+between two,27,32,-5,"一般表現の語: between, two",いいえ
+bi objective,25,7,18,,いいえ
+bilevel optimization,76,67,9,,はい
+bilevel problem,23,20,3,一般表現の語: problem,いいえ
+binary optimization,20,12,8,,いいえ
+binary variable,27,24,3,,いいえ
+black box,44,41,3,,いいえ
+block coordinate,28,23,5,,いいえ
+both method,31,16,15,"一般表現の語: both, method",いいえ
+bound hold,23,1,22,話題を特定しにくい定型句,いいえ
+bound match,23,2,21,,いいえ
+bound under,24,9,15,一般表現の語: under,いいえ
+boundary condition,26,19,7,,いいえ
+bounded variance,45,8,37,,いいえ
+broad class,73,41,32,"一般表現の語: broad, class",いいえ
+broader class,22,22,0,一般表現の語: class,いいえ
+but also,60,67,-7,"一般表現の語: also, but",いいえ
+but its,33,5,28,"一般表現の語: but, its",いいえ
+but not,32,18,14,"一般表現の語: but, not",いいえ
+can achieve,24,30,-6,一般表現の語: can,いいえ
+can also,31,20,11,"一般表現の語: also, can",いいえ
+can fail,23,5,18,一般表現の語: can,いいえ
+can have,21,9,12,"一般表現の語: can, have",いいえ
+can improve,32,15,17,"一般表現の語: can, improve",いいえ
+can lead,24,29,-5,一般表現の語: can,いいえ
+can reduce,31,13,18,一般表現の語: can,いいえ
+can substantially,20,4,16,一般表現の語: can,いいえ
+carried out,24,17,7,,いいえ
+case study,133,146,-13,一般表現の語: study,いいえ
+case where,51,64,-13,一般表現の語: where,いいえ
+challenging due,21,24,-3,,いいえ
+chance constrained,23,26,-3,,いいえ
+closed convex,48,22,26,,いいえ
+closed form,152,75,77,,はい
+closed loop,68,33,35,,はい
+column generation,38,20,18,,いいえ
+combinatorial optimization,41,31,10,,いいえ
+commonly used,36,28,8,,いいえ
+compact convex,32,10,22,,いいえ
+competitive performance,22,17,5,,いいえ
+complementarity problem,22,12,10,一般表現の語: problem,いいえ
+complexity analysis,25,21,4,,いいえ
+complexity bound,104,65,39,,はい
+complexity guarantee,41,21,20,,いいえ
+complexity result,22,15,7,一般表現の語: result,いいえ
+component analysis,28,17,11,,いいえ
+composite optimization,74,44,30,,はい
+computation time,33,40,-7,,いいえ
+computational challenge,25,23,2,,いいえ
+computational complexity,61,56,5,,いいえ
+computational cost,88,64,24,,はい
+computational efficiency,75,114,-39,話題を特定しにくい定型句,いいえ
+computational effort,26,21,5,,いいえ
+computational experiment,147,72,75,一般表現の語: experiment,いいえ
+computational performance,30,14,16,,いいえ
+computational result,32,24,8,一般表現の語: result,いいえ
+computational study,39,19,20,一般表現の語: study,いいえ
+computational time,27,28,-1,,いいえ
+computationally challenging,29,20,9,,いいえ
+computationally efficient,32,31,1,,いいえ
+computationally expensive,38,27,11,,いいえ
+concave minimax,29,3,26,,いいえ
+condition ensuring,21,10,11,,いいえ
+condition number,67,29,38,,はい
+condition under,112,36,76,一般表現の語: under,いいえ
+condition which,23,17,6,一般表現の語: which,いいえ
+conditional value,32,19,13,,いいえ
+cone program,22,13,9,,いいえ
+conjugate gradient,35,27,8,,いいえ
+connection between,38,46,-8,一般表現の語: between,いいえ
+consensus based,24,19,5,,いいえ
+constant factor,27,9,18,,いいえ
+constant step,23,11,12,,いいえ
+constant stepsize,21,11,10,,いいえ
+constrained convex,29,10,19,,いいえ
+constrained optimization,94,90,4,,はい
+constrained problem,47,32,15,一般表現の語: problem,いいえ
+constrained quadratic,30,23,7,,いいえ
+constraint function,25,27,-2,,いいえ
+constraint matrix,21,7,14,,いいえ
+constraint qualification,50,38,12,,いいえ
+constraint set,30,33,-3,,いいえ
+constraint violation,40,22,18,,いいえ
+continuous gradient,28,19,9,,いいえ
+continuous time,141,71,70,,はい
+continuously differentiable,34,29,5,,いいえ
+control problem,73,66,7,一般表現の語: problem,いいえ
+converge linearly,29,15,14,,いいえ
+convergence analysis,96,98,-2,,はい
+convergence behavior,42,27,15,,いいえ
+convergence bound,21,4,17,,いいえ
+convergence guarantee,184,133,51,,はい
+convergence property,54,72,-18,話題を特定しにくい定型句,いいえ
+convergence rate,406,346,60,,はい
+convergence result,88,80,8,一般表現の語: result,いいえ
+convergence theory,33,18,15,,いいえ
+convergence under,63,44,19,一般表現の語: under,いいえ
+convex case,26,16,10,,いいえ
+convex composite,25,16,9,,いいえ
+convex concave,45,19,26,,いいえ
+convex constraint,26,16,10,,いいえ
+convex function,156,140,16,,はい
+convex hull,57,34,23,,いいえ
+convex minimization,22,10,12,,いいえ
+convex objective,97,25,72,,はい
+convex optimization,223,153,70,,はい
+convex problem,49,32,17,一般表現の語: problem,いいえ
+convex program,22,23,-1,,いいえ
+convex quadratic,46,30,16,,いいえ
+convex relaxation,29,34,-5,,いいえ
+convex set,88,54,34,,はい
+convex setting,30,18,12,,いいえ
+convexity assumption,26,17,9,,いいえ
+coordinate descent,23,25,-2,,いいえ
+cost function,52,84,-32,,いいえ
+cost while,20,18,2,一般表現の語: while,いいえ
+coupling between,22,5,17,一般表現の語: between,いいえ
+covariance matrix,24,7,17,,いいえ
+critical point,62,49,13,,いいえ
+cutting plane,43,39,4,,いいえ
+data driven,97,90,7,,はい
+dataset demonstrate,20,18,2,一般表現の語: demonstrate,いいえ
+day ahead,21,9,12,,いいえ
+decay rate,20,6,14,,いいえ
+decentralized optimization,24,28,-4,,いいえ
+decision dependent,21,18,3,,いいえ
+decision maker,47,31,16,,いいえ
+decision making,109,120,-11,,はい
+decision problem,26,15,11,一般表現の語: problem,いいえ
+decision process,78,49,29,,はい
+decision support,25,12,13,,いいえ
+decision variable,48,38,10,,いいえ
+decomposition algorithm,21,13,8,,いいえ
+deep learning,35,36,-1,,いいえ
+demonstrate how,20,21,-1,一般表現の語: demonstrate,いいえ
+demonstrate its,23,37,-14,"一般表現の語: demonstrate, its",いいえ
+depend only,28,9,19,一般表現の語: only,いいえ
+derivative free,55,47,8,,いいえ
+derive convergence,22,5,17,一般表現の語: derive,いいえ
+derive explicit,54,7,47,一般表現の語: derive,いいえ
+descent algorithm,28,42,-14,,いいえ
+descent ascent,23,15,8,,いいえ
+descent direction,42,31,11,,いいえ
+descent method,46,50,-4,一般表現の語: method,いいえ
+descent sgd,21,19,2,,いいえ
+design problem,50,30,20,一般表現の語: problem,いいえ
+develop two,28,17,11,"一般表現の語: develop, two",いいえ
+difference between,25,27,-2,一般表現の語: between,いいえ
+differential equation,121,107,14,,はい
+differential game,27,21,6,,いいえ
+dimensional setting,23,24,-1,,いいえ
+directed graph,20,15,5,,いいえ
+direction method,62,46,16,一般表現の語: method,いいえ
+discrete time,106,66,40,,はい
+distance between,33,22,11,一般表現の語: between,いいえ
+distributed algorithm,24,16,8,,いいえ
+distributed optimization,38,43,-5,,いいえ
+distributionally robust,65,85,-20,,はい
+do not,130,96,34,"一般表現の語: do, not",いいえ
+doe not,238,130,108,"一般表現の語: doe, not",いいえ
+douglas rachford,28,27,1,,いいえ
+dual algorithm,31,19,12,,いいえ
+dual bound,23,6,17,,いいえ
+dual formulation,30,12,18,,いいえ
+dual gap,20,15,5,,いいえ
+dual hybrid,34,18,16,,いいえ
+dual method,26,10,16,一般表現の語: method,いいえ
+dual problem,30,36,-6,一般表現の語: problem,いいえ
+dual solution,27,10,17,,いいえ
+dual variable,46,23,23,,いいえ
+duality gap,21,8,13,,いいえ
+dynamic programming,80,55,25,,はい
+dynamical system,96,93,3,,はい
+each agent,38,26,12,一般表現の語: each,いいえ
+each iteration,106,91,15,一般表現の語: each,いいえ
+each time,22,6,16,一般表現の語: each,いいえ
+efficient algorithm,26,41,-15,話題を特定しにくい定型句,いいえ
+efficient solution,27,20,7,,いいえ
+electric vehicle,31,28,3,,いいえ
+empirical performance,20,22,-2,,いいえ
+energy storage,21,26,-5,,いいえ
+energy system,25,30,-5,,いいえ
+entropy regularized,26,10,16,,いいえ
+equality constrained,22,11,11,,いいえ
+equality constraint,49,35,14,,いいえ
+equation pde,21,17,4,,いいえ
+equilibrium problem,35,23,12,一般表現の語: problem,いいえ
+equivalence between,21,30,-9,一般表現の語: between,いいえ
+error bound,131,53,78,,はい
+establish convergence,65,24,41,一般表現の語: establish,いいえ
+establish existence,25,6,19,一般表現の語: establish,いいえ
+establish global,43,15,28,一般表現の語: establish,いいえ
+establish its,35,35,0,"一般表現の語: establish, its",いいえ
+estimation error,35,11,24,,いいえ
+estimation problem,26,11,15,一般表現の語: problem,いいえ
+et al,115,70,45,一般表現の語: et,いいえ
+euclidean space,42,35,7,,いいえ
+even though,21,8,13,,いいえ
+even under,23,13,10,一般表現の語: under,いいえ
+even when,101,45,56,話題を特定しにくい定型句,いいえ
+every accumulation,21,3,18,一般表現の語: every,いいえ
+every fixed,29,1,28,一般表現の語: every,いいえ
+every iteration,26,7,19,一般表現の語: every,いいえ
+exact method,25,21,4,一般表現の語: method,いいえ
+exact penalty,27,11,16,,いいえ
+exact solution,32,22,10,,いいえ
+example illustrate,35,11,24,一般表現の語: illustrate,いいえ
+existing algorithm,24,26,-2,一般表現の語: existing,いいえ
+existing approach,51,51,0,"一般表現の語: approach, existing",いいえ
+existing convergence,20,4,16,一般表現の語: existing,いいえ
+existing literature,25,20,5,一般表現の語: existing,いいえ
+existing method,88,97,-9,"一般表現の語: existing, method",いいえ
+existing result,35,30,5,"一般表現の語: existing, result",いいえ
+existing work,24,16,8,一般表現の語: existing,いいえ
+experiment confirm,29,23,6,一般表現の語: experiment,いいえ
+experiment demonstrate,110,112,-2,"一般表現の語: demonstrate, experiment",いいえ
+experiment illustrate,67,15,52,"一般表現の語: experiment, illustrate",いいえ
+experiment show,93,43,50,"一般表現の語: experiment, show",いいえ
+experiment validate,30,29,1,一般表現の語: experiment,いいえ
+experimental result,22,38,-16,一般表現の語: result,いいえ
+explicit bound,26,6,20,,いいえ
+explicit convergence,23,4,19,,いいえ
+explicit formula,21,17,4,,いいえ
+exponential convergence,39,24,15,,いいえ
+exponential stability,28,11,17,,いいえ
+extensive computational,32,29,3,一般表現の語: extensive,いいえ
+extensive experiment,27,30,-3,"一般表現の語: experiment, extensive",いいえ
+extensive numerical,48,66,-18,"一般表現の語: extensive, numerical",いいえ
+extragradient method,22,11,11,一般表現の語: method,いいえ
+facility location,30,22,8,,いいえ
+fast convergence,24,20,4,,いいえ
+faster convergence,26,31,-5,,いいえ
+faster than,64,35,29,一般表現の語: than,いいえ
+feasibility problem,25,23,2,一般表現の語: problem,いいえ
+feasible point,23,12,11,,いいえ
+feasible region,51,48,3,,いいえ
+feasible set,116,43,73,,はい
+feasible solution,64,50,14,,いいえ
+field game,55,47,8,,いいえ
+finally numerical,42,28,14,一般表現の語: numerical,いいえ
+finite difference,32,19,13,,いいえ
+finite dimension,24,5,19,,いいえ
+finite dimensional,88,39,49,,はい
+finite horizon,92,25,67,,はい
+finite number,20,34,-14,話題を特定しにくい定型句,いいえ
+finite sample,47,17,30,,いいえ
+finite state,31,10,21,,いいえ
+finite sum,60,32,28,,いいえ
+finite time,74,48,26,,はい
+finitely many,59,17,42,一般表現の語: many,いいえ
+first establish,43,17,26,"一般表現の語: establish, first",いいえ
+first order,471,251,220,一般表現の語: first,いいえ
+first show,21,10,11,"一般表現の語: first, show",いいえ
+first stage,37,18,19,一般表現の語: first,いいえ
+first time,23,40,-17,一般表現の語: first,いいえ
+fixed point,125,75,50,,はい
+fixed time,20,6,14,,いいえ
+form expression,20,18,2,,いいえ
+form solution,25,24,1,,いいえ
+forward backward,67,51,16,,はい
+framework based,21,23,-2,一般表現の語: framework,いいえ
+framework provide,23,19,4,"一般表現の語: framework, provide",いいえ
+framework which,20,17,3,"一般表現の語: framework, which",いいえ
+frank wolfe,57,30,27,,いいえ
+free method,21,14,7,一般表現の語: method,いいえ
+free optimization,39,36,3,,いいえ
+function can,20,19,1,一般表現の語: can,いいえ
+function evaluation,37,36,1,,いいえ
+function over,33,28,5,一般表現の語: over,いいえ
+function value,110,57,53,,はい
+function which,27,51,-24,一般表現の語: which,いいえ
+function whose,21,9,12,一般表現の語: whose,いいえ
+further derive,23,3,20,"一般表現の語: derive, further",いいえ
+further develop,26,12,14,"一般表現の語: develop, further",いいえ
+further establish,54,13,41,"一般表現の語: establish, further",いいえ
+further extend,21,13,8,一般表現の語: further,いいえ
+further improve,25,12,13,"一般表現の語: further, improve",いいえ
+further introduce,21,6,15,"一般表現の語: further, introduce",いいえ
+further propose,26,10,16,"一般表現の語: further, propose",いいえ
+further prove,30,7,23,"一般表現の語: further, prove",いいえ
+further show,58,22,36,"一般表現の語: further, show",いいえ
+gap between,67,31,36,一般表現の語: between,いいえ
+gaussian noise,21,13,8,,いいえ
+general convex,26,17,9,一般表現の語: general,いいえ
+general framework,23,23,0,"一般表現の語: framework, general",いいえ
+general purpose,21,17,4,一般表現の語: general,いいえ
+generalized nash,28,9,19,,いいえ
+generated sequence,22,14,8,,いいえ
+geodesically convex,21,9,12,,いいえ
+geometric mean,25,3,22,,いいえ
+global convergence,135,120,15,,はい
+global linear,21,8,13,,いいえ
+global lipschitz,27,12,15,,いいえ
+global minimizer,54,43,11,,いいえ
+global minimum,20,12,8,,いいえ
+global optimality,40,26,14,,いいえ
+global optimization,48,32,16,,いいえ
+global optimum,28,20,8,,いいえ
+globally optimal,23,27,-4,,いいえ
+gpu accelerated,22,14,8,,いいえ
+gradient algorithm,39,37,2,,いいえ
+gradient based,69,67,2,,はい
+gradient descent,236,231,5,,はい
+gradient estimator,34,14,20,,いいえ
+gradient evaluation,44,27,17,,いいえ
+gradient flow,60,39,21,,いいえ
+gradient information,23,23,0,,いいえ
+gradient method,165,132,33,一般表現の語: method,いいえ
+gradient noise,33,12,21,,いいえ
+gradient norm,58,21,37,,いいえ
+gradient step,27,11,16,,いいえ
+gradient tracking,26,21,5,,いいえ
+growth condition,32,15,17,,いいえ
+guarantee convergence,21,12,9,,いいえ
+guarantee under,26,18,8,一般表現の語: under,いいえ
+hand side,27,20,7,,いいえ
+has become,22,15,7,一般表現の語: has,いいえ
+heavy ball,25,16,9,,いいえ
+heavy tailed,45,20,25,,いいえ
+high accuracy,39,20,19,,いいえ
+high dimensional,97,88,9,,はい
+high probability,90,35,55,,はい
+high quality,55,50,5,話題を特定しにくい定型句,いいえ
+higher order,60,29,31,,いいえ
+hilbert space,86,64,22,,はい
+how much,25,5,20,一般表現の語: much,いいえ
+however existing,20,28,-8,"一般表現の語: existing, however",いいえ
+hybrid gradient,35,17,18,,いいえ
+ill conditioned,27,12,15,,いいえ
+illustrate how,29,8,21,一般表現の語: illustrate,いいえ
+illustrative example,27,13,14,,いいえ
+improve upon,31,18,13,一般表現の語: improve,いいえ
+improvement over,27,20,7,一般表現の語: over,いいえ
+inclusion problem,22,21,1,一般表現の語: problem,いいえ
+independent interest,24,12,12,話題を特定しにくい定型句,いいえ
+inequality constraint,51,37,14,,いいえ
+inexact proximal,30,22,8,,いいえ
+infinite dimensional,61,54,7,,いいえ
+infinite horizon,48,25,23,,いいえ
+information about,27,23,4,,いいえ
+initial condition,22,17,5,,いいえ
+initial point,27,13,14,,いいえ
+initial state,24,8,16,,いいえ
+inner product,20,7,13,,いいえ
+instance show,23,5,18,一般表現の語: show,いいえ
+integer linear,132,107,25,,はい
+integer nonlinear,34,30,4,,いいえ
+integer optimization,20,17,3,,いいえ
+integer program,52,31,21,,いいえ
+integer programming,89,70,19,,はい
+interaction between,25,15,10,一般表現の語: between,いいえ
+interior point,65,60,5,,いいえ
+inverse problem,62,56,6,一般表現の語: problem,いいえ
+iterate converge,22,7,15,,いいえ
+iterate convergence,28,13,15,,いいえ
+iteration complexity,93,69,24,,はい
+iteration count,20,5,15,,いいえ
+its convergence,48,50,-2,一般表現の語: its,いいえ
+its own,29,14,15,"一般表現の語: its, own",いいえ
+its performance,22,28,-6,一般表現の語: its,いいえ
+its practical,27,24,3,一般表現の語: its,いいえ
+karush kuhn,58,40,18,,いいえ
+kkt condition,22,14,8,,いいえ
+kkt point,42,23,19,,いいえ
+kkt residual,20,2,18,,いいえ
+known result,20,22,-2,一般表現の語: result,いいえ
+kuhn tucker,60,39,21,,いいえ
+lagrange multiplier,29,21,8,,いいえ
+lagrangian method,50,42,8,一般表現の語: method,いいえ
+language model,50,16,34,,いいえ
+large language,46,13,33,,いいえ
+large number,30,30,0,,いいえ
+large scale,243,234,9,,はい
+last iterate,69,17,52,,はい
+learning algorithm,22,24,-2,,いいえ
+learning based,24,26,-2,,いいえ
+learning problem,22,23,-1,一般表現の語: problem,いいえ
+learning rate,23,11,12,,いいえ
+learning task,20,14,6,,いいえ
+least one,23,11,12,話題を特定しにくい定型句,いいえ
+least square,96,57,39,,はい
+less than,37,26,11,一般表現の語: than,いいえ
+level problem,32,38,-6,一般表現の語: problem,いいえ
+level set,31,18,13,,いいえ
+line search,109,78,31,,はい
+linear algebra,23,13,10,,いいえ
+linear constraint,34,32,2,,いいえ
+linear convergence,174,119,55,,はい
+linear minimization,33,6,27,,いいえ
+linear model,20,14,6,,いいえ
+linear operator,20,20,0,,いいえ
+linear optimization,29,24,5,,いいえ
+linear program,128,74,54,,はい
+linear programming,157,134,23,,はい
+linear quadratic,77,41,36,,はい
+linear rate,44,35,9,,いいえ
+linear system,63,51,12,,いいえ
+linear time,35,31,4,,いいえ
+linearly constrained,34,15,19,,いいえ
+lipschitz constant,58,37,21,,いいえ
+lipschitz continuity,72,28,44,,はい
+lipschitz continuous,92,61,31,,はい
+lipschitz gradient,21,10,11,,いいえ
+local convergence,45,30,15,,いいえ
+local linear,23,15,8,,いいえ
+local lipschitz,21,8,13,,いいえ
+local minima,34,25,9,,いいえ
+local minimizer,26,21,5,,いいえ
+local objective,20,10,10,,いいえ
+local search,31,30,1,,いいえ
+locally lipschitz,39,18,21,,いいえ
+location problem,22,24,-2,一般表現の語: problem,いいえ
+logarithmic factor,76,17,59,,はい
+logistic regression,39,19,20,,いいえ
+long run,26,17,9,,いいえ
+long term,32,38,-6,,いいえ
+loss function,34,37,-3,,いいえ
+low dimensional,45,20,25,,いいえ
+low rank,76,59,17,,はい
+lower bound,362,113,249,,はい
+lower level,68,62,6,,はい
+lower semicontinuous,22,4,18,,いいえ
+lp relaxation,28,12,16,,いいえ
+lyapunov analysis,25,12,13,,いいえ
+lyapunov function,64,35,29,,いいえ
+machine learning,162,181,-19,,はい
+main contribution,36,25,11,一般表現の語: main,いいえ
+main result,69,35,34,"一般表現の語: main, result",いいえ
+making under,23,19,4,一般表現の語: under,いいえ
+markov chain,31,17,14,,いいえ
+markov decision,78,50,28,,はい
+master problem,24,17,7,一般表現の語: problem,いいえ
+matching lower,30,4,26,,いいえ
+mathematical program,28,14,14,,いいえ
+matrix factorization,25,14,11,,いいえ
+matrix valued,20,4,16,,いいえ
+matrix vector,33,7,26,,いいえ
+may fail,34,9,25,一般表現の語: may,いいえ
+may not,32,23,9,"一般表現の語: may, not",いいえ
+mean field,124,87,37,,はい
+mean square,35,15,20,,いいえ
+mean squared,23,10,13,,いいえ
+merit function,23,15,8,,いいえ
+method achieve,61,56,5,一般表現の語: method,いいえ
+method attain,20,6,14,一般表現の語: method,いいえ
+method based,45,41,4,一般表現の語: method,いいえ
+method can,61,50,11,"一般表現の語: can, method",いいえ
+method combine,24,9,15,一般表現の語: method,いいえ
+method converge,31,18,13,一般表現の語: method,いいえ
+method have,24,22,2,"一般表現の語: have, method",いいえ
+method including,22,12,10,"一般表現の語: including, method",いいえ
+method over,20,9,11,"一般表現の語: method, over",いいえ
+method rely,24,11,13,一般表現の語: method,いいえ
+method such,34,37,-3,"一般表現の語: method, such",いいえ
+method typically,20,5,15,一般表現の語: method,いいえ
+method under,27,27,0,"一般表現の語: method, under",いいえ
+method use,20,11,9,一般表現の語: method,いいえ
+method which,43,53,-10,"一般表現の語: method, which",いいえ
+method while,32,14,18,"一般表現の語: method, while",いいえ
+method whose,20,8,12,"一般表現の語: method, whose",いいえ
+metric space,24,12,12,,いいえ
+mild assumption,56,56,0,話題を特定しにくい定型句,いいえ
+mild condition,39,43,-4,,いいえ
+min max,43,37,6,,いいえ
+mini batch,26,15,11,,いいえ
+minimax optimization,37,10,27,,いいえ
+minimax problem,31,20,11,一般表現の語: problem,いいえ
+minimization oracle,32,6,26,,いいえ
+minimization problem,50,69,-19,一般表現の語: problem,いいえ
+minimum norm,20,6,14,,いいえ
+mirror descent,44,25,19,,いいえ
+mixed integer,292,229,63,,はい
+model based,37,33,4,,いいえ
+model can,20,25,-5,一般表現の語: can,いいえ
+model llm,29,5,24,,いいえ
+model parameter,23,20,3,,いいえ
+model where,20,13,7,一般表現の語: where,いいえ
+modern machine,26,12,14,,いいえ
+moment sos,21,9,12,,いいえ
+momentum based,21,11,10,,いいえ
+monotone inclusion,29,18,11,,いいえ
+monotone operator,46,27,19,,いいえ
+monotone variational,24,7,17,,いいえ
+monte carlo,55,32,23,,いいえ
+more efficient,23,36,-13,,いいえ
+more general,58,52,6,一般表現の語: general,いいえ
+more precisely,29,12,17,,いいえ
+more than,61,34,27,一般表現の語: than,いいえ
+moreau envelope,35,20,15,,いいえ
+most existing,44,22,22,"一般表現の語: existing, most",いいえ
+most one,26,4,22,一般表現の語: most,いいえ
+multi agent,57,36,21,,いいえ
+multi objective,74,50,24,,はい
+multi period,22,15,7,,いいえ
+multiobjective optimization,29,29,0,,いいえ
+multiplier admm,39,28,11,,いいえ
+nash equilibria,28,28,0,,いいえ
+nash equilibrium,88,67,21,,はい
+near optimal,73,50,23,話題を特定しにくい定型句,いいえ
+necessary condition,27,24,3,,いいえ
+need not,52,9,43,"一般表現の語: need, not",いいえ
+network design,30,21,9,,いいえ
+network topology,24,15,9,,いいえ
+network where,26,14,12,一般表現の語: where,いいえ
+neural network,157,139,18,,はい
+new algorithm,23,27,-4,一般表現の語: new,いいえ
+new class,27,27,0,"一般表現の語: class, new",いいえ
+newton method,69,56,13,一般表現の語: method,いいえ
+newton type,28,14,14,,いいえ
+nonconvex function,35,43,-8,,いいえ
+nonconvex objective,45,19,26,,いいえ
+nonconvex optimization,110,89,21,,はい
+nonconvex problem,41,42,-1,一般表現の語: problem,いいえ
+nonconvex setting,33,28,5,,いいえ
+nonconvex strongly,23,6,17,,いいえ
+nonlinear optimization,25,24,1,,いいえ
+nonlinear program,26,21,5,,いいえ
+nonlinear programming,39,33,6,,いいえ
+nonlinear system,35,30,5,,いいえ
+nonsmooth convex,40,33,7,,いいえ
+nonsmooth nonconvex,27,15,12,,いいえ
+nonsmooth objective,20,9,11,,いいえ
+nonsmooth optimization,34,37,-3,,いいえ
+not directly,29,6,23,一般表現の語: not,いいえ
+not necessarily,37,32,5,一般表現の語: not,いいえ
+not only,61,71,-10,"一般表現の語: not, only",いいえ
+not require,58,47,11,"一般表現の語: not, require",いいえ
+np hard,85,50,35,,はい
+numerical example,106,116,-10,一般表現の語: numerical,いいえ
+numerical experiment,769,591,178,"一般表現の語: experiment, numerical",いいえ
+numerical result,116,138,-22,"一般表現の語: numerical, result",いいえ
+numerical simulation,71,84,-13,"一般表現の語: numerical, simulation",いいえ
+numerical study,27,28,-1,"一般表現の語: numerical, study",いいえ
+objective function,282,321,-39,,はい
+objective gap,41,2,39,,いいえ
+objective optimization,39,43,-4,,いいえ
+objective value,85,39,46,,はい
+off between,58,64,-6,一般表現の語: between,いいえ
+often require,24,17,7,一般表現の語: require,いいえ
+one dimensional,80,30,50,,はい
+one sided,29,5,24,,いいえ
+one step,39,10,29,,いいえ
+only if,45,33,12,一般表現の語: only,いいえ
+only one,27,15,12,一般表現の語: only,いいえ
+only through,34,3,31,"一般表現の語: only, through",いいえ
+only when,21,3,18,一般表現の語: only,いいえ
+open problem,38,22,16,一般表現の語: problem,いいえ
+open question,40,17,23,話題を特定しにくい定型句,いいえ
+open source,58,56,2,,いいえ
+operation research,30,23,7,,いいえ
+operational constraint,21,8,13,,いいえ
+operational cost,21,15,6,,いいえ
+optimal design,24,14,10,,いいえ
+optimal policy,50,31,19,,いいえ
+optimal power,23,33,-10,,いいえ
+optimal rate,32,8,24,,いいえ
+optimal solution,192,205,-13,,はい
+optimal strategy,25,19,6,,いいえ
+optimal transport,118,89,29,,はい
+optimal value,91,54,37,,はい
+optimality condition,103,72,31,,はい
+optimality gap,75,45,30,,はい
+optimisation problem,25,15,10,一般表現の語: problem,いいえ
+optimization algorithm,124,116,8,,はい
+optimization based,26,28,-2,,いいえ
+optimization dro,25,27,-2,,いいえ
+optimization framework,101,84,17,一般表現の語: framework,いいえ
+optimization landscape,21,11,10,,いいえ
+optimization method,98,109,-11,一般表現の語: method,いいえ
+optimization model,76,84,-8,,はい
+optimization over,75,35,40,一般表現の語: over,いいえ
+optimization problem,773,799,-26,一般表現の語: problem,いいえ
+optimization solver,22,23,-1,,いいえ
+optimization under,49,28,21,一般表現の語: under,いいえ
+optimization where,20,10,10,一般表現の語: where,いいえ
+oracle call,37,10,27,,いいえ
+oracle complexity,97,30,67,,はい
+order algorithm,37,36,1,,いいえ
+order cone,43,42,1,,いいえ
+order derivative,27,21,6,,いいえ
+order information,27,34,-7,,いいえ
+order method,176,112,64,一般表現の語: method,いいえ
+order optimality,37,19,18,,いいえ
+order optimization,37,38,-1,,いいえ
+order oracle,74,16,58,話題を特定しにくい定型句,いいえ
+order stationarity,27,5,22,,いいえ
+order stationary,45,33,12,,いいえ
+ordinary differential,28,22,6,,いいえ
+original problem,50,50,0,一般表現の語: problem,いいえ
+other hand,29,30,-1,一般表現の語: other,いいえ
+outer approximation,31,14,17,,いいえ
+outer iteration,25,6,19,,いいえ
+outperform existing,30,30,0,一般表現の語: existing,いいえ
+over all,32,12,20,一般表現の語: over,いいえ
+over time,54,29,25,一般表現の語: over,いいえ
+paper address,53,51,2,一般表現の語: paper,いいえ
+paper consider,26,33,-7,一般表現の語: paper,いいえ
+paper develop,82,20,62,"一般表現の語: develop, paper",いいえ
+paper introduce,75,88,-13,"一般表現の語: introduce, paper",いいえ
+paper investigate,59,72,-13,"一般表現の語: investigate, paper",いいえ
+paper present,90,96,-6,"一般表現の語: paper, present",いいえ
+paper propose,110,94,16,"一般表現の語: paper, propose",いいえ
+paper study,130,66,64,"一般表現の語: paper, study",いいえ
+parameter free,35,24,11,,いいえ
+parameter space,25,11,14,,いいえ
+pareto front,31,19,12,,いいえ
+partial differential,39,31,8,,いいえ
+penalty parameter,35,21,14,,いいえ
+per iteration,81,38,43,話題を特定しにくい定型句,いいえ
+performance guarantee,22,23,-1,,いいえ
+piecewise linear,43,25,18,,いいえ
+planning problem,21,24,-3,一般表現の語: problem,いいえ
+point algorithm,32,35,-3,,いいえ
+point iteration,22,13,9,,いいえ
+point method,65,56,9,一般表現の語: method,いいえ
+point problem,51,21,30,一般表現の語: problem,いいえ
+point under,21,8,13,一般表現の語: under,いいえ
+point within,22,8,14,,いいえ
+policy gradient,26,7,19,,いいえ
+polyak lojasiewicz,32,15,17,,いいえ
+polynomial optimization,41,30,11,,いいえ
+polynomial time,94,57,37,,はい
+portfolio optimization,35,21,14,,いいえ
+positive definite,61,23,38,,いいえ
+positive semidefinite,46,28,18,,いいえ
+possibly nonconvex,32,18,14,,いいえ
+possibly nonsmooth,22,12,10,,いいえ
+power flow,34,41,-7,,いいえ
+power grid,21,16,5,,いいえ
+power system,50,60,-10,,いいえ
+practical application,27,30,-3,,いいえ
+practical implementation,28,11,17,,いいえ
+practical performance,33,22,11,,いいえ
+preliminary numerical,23,33,-10,一般表現の語: numerical,いいえ
+previous work,26,32,-6,一般表現の語: previous,いいえ
+pricing problem,26,14,12,一般表現の語: problem,いいえ
+primal dual,211,118,93,,はい
+principal component,25,19,6,,いいえ
+prior knowledge,51,29,22,,いいえ
+prior work,32,26,6,話題を特定しにくい定型句,いいえ
+probability distribution,36,41,-5,,いいえ
+probability measure,63,38,25,,いいえ
+problem admit,26,16,10,一般表現の語: problem,いいえ
+problem arising,22,20,2,一般表現の語: problem,いいえ
+problem but,21,9,12,"一般表現の語: but, problem",いいえ
+problem can,40,59,-19,"一般表現の語: can, problem",いいえ
+problem class,46,35,11,"一般表現の語: class, problem",いいえ
+problem demonstrate,58,20,38,"一般表現の語: demonstrate, problem",いいえ
+problem has,28,18,10,"一般表現の語: has, problem",いいえ
+problem including,39,33,6,"一般表現の語: including, problem",いいえ
+problem instance,24,38,-14,一般表現の語: problem,いいえ
+problem involving,45,52,-7,一般表現の語: problem,いいえ
+problem over,59,37,22,"一般表現の語: over, problem",いいえ
+problem parameter,23,10,13,一般表現の語: problem,いいえ
+problem show,26,11,15,"一般表現の語: problem, show",いいえ
+problem size,29,20,9,一般表現の語: problem,いいえ
+problem specific,31,19,12,一般表現の語: problem,いいえ
+problem structure,21,21,0,一般表現の語: problem,いいえ
+problem under,63,55,8,"一般表現の語: problem, under",いいえ
+problem where,84,141,-57,"一般表現の語: problem, where",いいえ
+problem which,70,93,-23,"一般表現の語: problem, which",いいえ
+problem whose,30,28,2,"一般表現の語: problem, whose",いいえ
+process mdp,20,22,-2,,いいえ
+programming formulation,45,25,20,,いいえ
+programming lp,22,25,-3,,いいえ
+programming milp,31,31,0,,いいえ
+programming mip,23,17,6,,いいえ
+programming model,28,35,-7,,いいえ
+programming problem,42,53,-11,一般表現の語: problem,いいえ
+programming sdp,41,22,19,,いいえ
+projected gradient,45,34,11,,いいえ
+projection free,24,5,19,,いいえ
+projection onto,41,21,20,,いいえ
+proof combine,22,0,22,,いいえ
+propose two,39,36,3,"一般表現の語: propose, two",いいえ
+proposed algorithm,176,176,0,一般表現の語: proposed,いいえ
+proposed approach,139,106,33,"一般表現の語: approach, proposed",いいえ
+proposed framework,113,52,61,"一般表現の語: framework, proposed",いいえ
+proposed method,292,276,16,"一般表現の語: method, proposed",いいえ
+proposed model,29,31,-2,一般表現の語: proposed,いいえ
+prove convergence,33,20,13,一般表現の語: prove,いいえ
+prove existence,21,3,18,一般表現の語: prove,いいえ
+prove its,21,13,8,"一般表現の語: its, prove",いいえ
+proximal gradient,68,71,-3,,はい
+proximal method,20,13,7,一般表現の語: method,いいえ
+proximal operator,29,23,6,,いいえ
+proximal point,67,44,23,,はい
+quadratic function,34,13,21,,いいえ
+quadratic growth,36,16,20,,いいえ
+quadratic objective,27,18,9,,いいえ
+quadratic optimization,29,18,11,,いいえ
+quadratic program,57,53,4,,いいえ
+quadratic programming,57,42,15,,いいえ
+quality solution,23,25,-2,,いいえ
+quasi newton,38,40,-2,,いいえ
+randomized algorithm,25,3,22,,いいえ
+rank matrix,21,18,3,,いいえ
+rank one,44,11,33,,いいえ
+rate under,42,39,3,一般表現の語: under,いいえ
+rather than,223,59,164,"一般表現の語: rather, than",いいえ
+real data,30,25,5,,いいえ
+real hilbert,20,21,-1,,いいえ
+real time,81,59,22,,はい
+real world,174,199,-25,,はい
+recent advance,25,28,-3,一般表現の語: recent,いいえ
+recent work,46,27,19,一般表現の語: recent,いいえ
+recently proposed,25,25,0,"一般表現の語: proposed, recently",いいえ
+regime where,25,10,15,一般表現の語: where,いいえ
+region method,22,17,5,一般表現の語: method,いいえ
+regression problem,24,19,5,一般表現の語: problem,いいえ
+regret bound,20,15,5,,いいえ
+regularity assumption,41,17,24,,いいえ
+regularity condition,52,26,26,,いいえ
+regularization parameter,45,28,17,,いいえ
+reinforcement learning,58,35,23,,いいえ
+relationship between,53,42,11,一般表現の語: between,いいえ
+relative error,22,9,13,,いいえ
+remain challenging,29,15,14,,いいえ
+remain open,20,4,16,,いいえ
+require no,28,8,20,一般表現の語: require,いいえ
+require only,35,18,17,"一般表現の語: only, require",いいえ
+resource allocation,24,24,0,,いいえ
+result also,20,13,7,"一般表現の語: also, result",いいえ
+result demonstrate,95,101,-6,"一般表現の語: demonstrate, result",いいえ
+result establish,32,7,25,"一般表現の語: establish, result",いいえ
+result highlight,21,26,-5,一般表現の語: result,いいえ
+result indicate,29,31,-2,一般表現の語: result,いいえ
+result provide,76,27,49,"一般表現の語: provide, result",いいえ
+result show,150,95,55,"一般表現の語: result, show",いいえ
+resulting algorithm,21,13,8,,いいえ
+resulting method,21,12,9,一般表現の語: method,いいえ
+riemannian gradient,35,20,15,,いいえ
+riemannian manifold,32,24,8,,いいえ
+riemannian optimization,26,18,8,,いいえ
+right hand,27,19,8,,いいえ
+rigorous convergence,21,17,4,,いいえ
+risk measure,25,16,9,,いいえ
+robust optimization,93,99,-6,,はい
+routing problem,46,31,15,一般表現の語: problem,いいえ
+running time,37,11,26,,いいえ
+saddle point,83,55,28,,はい
+sample average,34,20,14,,いいえ
+sample complexity,48,36,12,,いいえ
+sample size,28,29,-1,,いいえ
+scheduling problem,45,44,1,一般表現の語: problem,いいえ
+sdp relaxation,28,17,11,,いいえ
+search direction,36,22,14,,いいえ
+search method,25,19,6,一般表現の語: method,いいえ
+search space,29,17,12,,いいえ
+second moment,34,10,24,,いいえ
+second order,268,203,65,,はい
+second stage,33,17,16,,いいえ
+self contained,20,3,17,,いいえ
+semidefinite matrix,21,13,8,,いいえ
+semidefinite program,33,31,2,,いいえ
+semidefinite programming,55,52,3,,いいえ
+semidefinite relaxation,24,11,13,,いいえ
+sensitivity analysis,44,27,17,,いいえ
+sequence generated,27,35,-8,話題を特定しにくい定型句,いいえ
+sequential quadratic,20,18,2,,いいえ
+set valued,44,28,16,,いいえ
+setting where,66,44,22,一般表現の語: where,いいえ
+shortest path,29,24,5,,いいえ
+show how,72,52,20,一般表現の語: show,いいえ
+signal processing,30,32,-2,,いいえ
+significantly improve,21,26,-5,"一般表現の語: improve, significantly",いいえ
+significantly outperform,28,19,9,一般表現の語: significantly,いいえ
+simulation result,24,28,-4,"一般表現の語: result, simulation",いいえ
+single level,36,21,15,,いいえ
+single loop,49,26,23,,いいえ
+single valued,21,8,13,,いいえ
+singular value,24,18,6,,いいえ
+smaller than,26,9,17,一般表現の語: than,いいえ
+smooth convex,96,33,63,,はい
+smooth function,36,46,-10,,いいえ
+smooth nonconvex,61,27,34,,いいえ
+smooth objective,28,15,13,,いいえ
+smooth strongly,39,9,30,,いいえ
+smoothness assumption,29,22,7,,いいえ
+smoothness constant,24,12,12,,いいえ
+so called,44,60,-16,,いいえ
+solution approach,24,10,14,一般表現の語: approach,いいえ
+solution can,23,15,8,一般表現の語: can,いいえ
+solution method,44,47,-3,一般表現の語: method,いいえ
+solution quality,61,62,-1,,いいえ
+solution set,67,36,31,,はい
+solution within,23,19,4,,いいえ
+solving large,24,29,-5,,いいえ
+special case,101,88,13,,はい
+spectral gap,20,5,15,,いいえ
+splitting method,25,25,0,一般表現の語: method,いいえ
+square problem,23,20,3,一般表現の語: problem,いいえ
+square root,41,8,33,,いいえ
+square sos,27,18,9,,いいえ
+stability analysis,20,15,5,,いいえ
+stability result,22,6,16,一般表現の語: result,いいえ
+stage stochastic,50,35,15,,いいえ
+standard assumption,27,25,2,一般表現の語: standard,いいえ
+starting point,23,15,8,,いいえ
+state dependent,36,12,24,,いいえ
+state space,62,36,26,,いいえ
+state stability,20,7,13,,いいえ
+stationary point,200,166,34,,はい
+steady state,29,24,5,,いいえ
+steepest descent,21,17,4,,いいえ
+step size,180,142,38,,はい
+stepsize schedule,20,6,14,,いいえ
+stiefel manifold,21,17,4,,いいえ
+stochastic approximation,35,24,11,,いいえ
+stochastic differential,53,40,13,,いいえ
+stochastic first,24,9,15,一般表現の語: first,いいえ
+stochastic gradient,161,103,58,,はい
+stochastic nonconvex,21,4,17,,いいえ
+stochastic optimization,99,89,10,,はい
+stochastic oracle,28,4,24,,いいえ
+stochastic program,23,11,12,,いいえ
+stochastic programming,23,29,-6,,いいえ
+stochastic setting,32,17,15,,いいえ
+stochastic subgradient,22,6,16,,いいえ
+strictly convex,31,10,21,,いいえ
+strictly positive,22,6,16,,いいえ
+strong convergence,42,24,18,,いいえ
+strong convexity,103,44,59,,はい
+strong duality,24,15,9,,いいえ
+strong monotonicity,32,8,24,,いいえ
+strongly concave,30,5,25,,いいえ
+strongly convex,242,123,119,,はい
+strongly monotone,32,13,19,,いいえ
+structural assumption,22,6,16,,いいえ
+structural property,36,25,11,,いいえ
+study how,43,9,34,一般表現の語: study,いいえ
+study stochastic,24,3,21,一般表現の語: study,いいえ
+subgradient method,45,22,23,一般表現の語: method,いいえ
+sublevel set,31,9,22,,いいえ
+sublinear convergence,22,34,-12,,いいえ
+substantially improve,24,4,20,一般表現の語: improve,いいえ
+substantially reduce,23,6,17,,いいえ
+such problem,42,49,-7,"一般表現の語: problem, such",いいえ
+sufficient condition,190,120,70,話題を特定しにくい定型句,いいえ
+sufficiently large,31,9,22,一般表現の語: sufficiently,いいえ
+sufficiently small,42,14,28,一般表現の語: sufficiently,いいえ
+suitable assumption,29,22,7,一般表現の語: suitable,いいえ
+suitable condition,23,12,11,一般表現の語: suitable,いいえ
+superior performance,30,40,-10,,いいえ
+superlinear convergence,34,27,7,,いいえ
+supply chain,27,27,0,,いいえ
+sure convergence,36,22,14,,いいえ
+surrogate model,21,16,5,,いいえ
+system level,20,4,16,,いいえ
+system operator,26,13,13,,いいえ
+system under,21,23,-2,一般表現の語: under,いいえ
+system where,22,19,3,一般表現の語: where,いいえ
+tailed noise,26,17,9,,いいえ
+tangent space,26,9,17,,いいえ
+target accuracy,20,4,16,,いいえ
+test problem,39,22,17,一般表現の語: problem,いいえ
+than existing,20,11,9,"一般表現の語: existing, than",いいえ
+then apply,21,13,8,一般表現の語: then,いいえ
+then show,28,10,18,"一般表現の語: show, then",いいえ
+theoretical analysis,58,59,-1,,いいえ
+theoretical finding,37,57,-20,一般表現の語: finding,いいえ
+theoretical foundation,25,32,-7,,いいえ
+theoretical guarantee,54,51,3,,いいえ
+theoretical result,115,94,21,一般表現の語: result,いいえ
+there exist,40,31,9,一般表現の語: there,いいえ
+these bound,32,16,16,一般表現の語: these,いいえ
+these challenge,26,40,-14,一般表現の語: these,いいえ
+these condition,36,28,8,一般表現の語: these,いいえ
+these finding,45,33,12,"一般表現の語: finding, these",いいえ
+these limitation,22,21,1,一般表現の語: these,いいえ
+these method,44,61,-17,"一般表現の語: method, these",いいえ
+these problem,57,57,0,"一般表現の語: problem, these",いいえ
+these property,27,9,18,一般表現の語: these,いいえ
+these result,214,119,95,"一般表現の語: result, these",いいえ
+these two,44,30,14,"一般表現の語: these, two",いいえ
+three dimensional,31,13,18,,いいえ
+through numerical,36,59,-23,"一般表現の語: numerical, through",いいえ
+tikhonov regularization,23,7,16,,いいえ
+time algorithm,35,24,11,話題を特定しにくい定型句,いいえ
+time convergence,21,10,11,,いいえ
+time dependent,43,27,16,,いいえ
+time faster,22,15,7,,いいえ
+time horizon,33,24,9,,いいえ
+time invariant,26,23,3,,いいえ
+time limit,31,15,16,,いいえ
+time scale,22,14,8,,いいえ
+time step,20,17,3,,いいえ
+time varying,72,62,10,,はい
+time window,30,12,18,,いいえ
+together these,32,12,20,"一般表現の語: these, together",いいえ
+topology optimization,22,32,-10,,いいえ
+total cost,28,18,10,,いいえ
+total number,24,9,15,話題を特定しにくい定型句,いいえ
+total variation,21,18,3,,いいえ
+trade off,112,95,17,話題を特定しにくい定型句,いいえ
+transport cost,20,6,14,,いいえ
+transport problem,37,30,7,一般表現の語: problem,いいえ
+travel time,36,22,14,,いいえ
+trust region,62,42,20,,いいえ
+tucker kkt,34,20,14,,いいえ
+two complementary,33,8,25,一般表現の語: two,いいえ
+two dimensional,60,24,36,一般表現の語: two,いいえ
+two phase,23,19,4,一般表現の語: two,いいえ
+two player,38,17,21,一般表現の語: two,いいえ
+two point,26,22,4,一般表現の語: two,いいえ
+two sided,32,6,26,一般表現の語: two,いいえ
+two stage,115,75,40,一般表現の語: two,いいえ
+type algorithm,24,24,0,,いいえ
+type method,48,39,9,一般表現の語: method,いいえ
+typically rely,29,7,22,,いいえ
+typically require,20,9,11,一般表現の語: require,いいえ
+unbiased stochastic,21,2,19,,いいえ
+uncertainty set,43,26,17,,いいえ
+unconstrained binary,20,13,7,,いいえ
+unconstrained optimization,31,29,2,,いいえ
+under additional,20,10,10,一般表現の語: under,いいえ
+under appropriate,24,24,0,一般表現の語: under,いいえ
+under both,23,16,7,"一般表現の語: both, under",いいえ
+under bounded,20,3,17,一般表現の語: under,いいえ
+under certain,25,41,-16,"一般表現の語: certain, under",いいえ
+under general,21,10,11,"一般表現の語: general, under",いいえ
+under heavy,20,11,9,一般表現の語: under,いいえ
+under mild,95,79,16,一般表現の語: under,いいえ
+under standard,65,31,34,"一般表現の語: standard, under",いいえ
+under strong,37,14,23,一般表現の語: under,いいえ
+under suitable,88,45,43,"一般表現の語: suitable, under",いいえ
+under two,21,9,12,"一般表現の語: two, under",いいえ
+under uncertainty,63,51,12,一般表現の語: under,いいえ
+under which,134,52,82,"一般表現の語: under, which",いいえ
+unified framework,44,32,12,一般表現の語: framework,いいえ
+uniformly bounded,35,4,31,話題を特定しにくい定型句,いいえ
+uniformly over,24,0,24,一般表現の語: over,いいえ
+unit commitment,31,22,9,,いいえ
+unit sphere,20,10,10,,いいえ
+update rule,22,8,14,,いいえ
+upper bound,222,90,132,,はい
+upper level,35,45,-10,,いいえ
+use only,23,6,17,一般表現の語: only,いいえ
+valid inequality,34,23,11,,いいえ
+validated through,20,18,2,一般表現の語: through,いいえ
+value function,108,65,43,,はい
+value gap,20,5,15,,いいえ
+variance reduced,27,23,4,,いいえ
+variance reduction,53,31,22,,いいえ
+variational inequality,102,67,35,,はい
+vector product,38,7,31,,いいえ
+vehicle routing,43,25,18,,いいえ
+wall clock,22,8,14,,いいえ
+warm start,24,16,8,,いいえ
+wasserstein distance,33,29,4,,いいえ
+weak convergence,30,23,7,,いいえ
+weakly convex,47,32,15,,いいえ
+weighted sum,33,14,19,,いいえ
+well defined,28,19,9,,いいえ
+well established,20,15,5,一般表現の語: established,いいえ
+well known,80,114,-34,話題を特定しにくい定型句,いいえ
+well posedness,49,21,28,,いいえ
+when all,21,6,15,,いいえ
+where each,42,36,6,"一般表現の語: each, where",いいえ
+which allow,35,39,-4,"一般表現の語: allow, which",いいえ
+which can,75,96,-21,"一般表現の語: can, which",いいえ
+which combine,27,5,22,一般表現の語: which,いいえ
+which each,44,9,35,"一般表現の語: each, which",いいえ
+which has,23,24,-1,"一般表現の語: has, which",いいえ
+which may,32,29,3,"一般表現の語: may, which",いいえ
+which provide,28,21,7,"一般表現の語: provide, which",いいえ
+which require,22,12,10,"一般表現の語: require, which",いいえ
+which yield,22,9,13,一般表現の語: which,いいえ
+while allowing,20,2,18,"一般表現の語: allowing, while",いいえ
+while maintaining,72,47,25,一般表現の語: while,いいえ
+while preserving,99,39,60,一般表現の語: while,いいえ
+while reducing,20,17,3,一般表現の語: while,いいえ
+while retaining,51,12,39,"一般表現の語: retaining, while",いいえ
+wide range,48,58,-10,話題を特定しにくい定型句,いいえ
+widely used,115,74,41,話題を特定しにくい定型句,いいえ
+within each,22,6,16,一般表現の語: each,いいえ
+without any,37,26,11,"一般表現の語: any, without",いいえ
+without assuming,34,10,24,一般表現の語: without,いいえ
+without imposing,23,6,17,一般表現の語: without,いいえ
+without requiring,102,59,43,"一般表現の語: requiring, without",いいえ
+world application,23,28,-5,,いいえ
+world data,27,25,2,,いいえ
+world dataset,21,19,2,,いいえ
+worst case,237,116,121,,はい
+zero sum,40,20,20,,いいえ
+zeroth order,63,41,22,,いいえ

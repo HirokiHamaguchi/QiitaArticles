@@ -129,8 +129,9 @@ def classify_purposes(abstract, aliases):
                     continue
                 if re.search(OTHER_OBJECT + "|" + CLAUSE_LINK, obj):
                     continue
-                # In 'a matching lower bound', matching modifies the bound.
-                if action.group() == "matching" and (not prefix.strip() or re.search(r"\b(?:a|an|the|new|our|tight|corresponding)\s*$", prefix)):
+                # Determiner + matching/matched is adjectival, as in 'a matching
+                # lower bound' or 'the matched case', not a method attaining it.
+                if action.group() in {"matching", "matched"} and (not prefix.strip() or re.search(r"\b(?:a|an|the|new|our|tight|corresponding)\s*$", prefix)):
                     continue
                 if action.group() == "matching":
                     proofs = list(re.finditer(PROOF + r"|\b(?:proved|established|derived|obtained|provided|shown|constructed)\b", prefix))

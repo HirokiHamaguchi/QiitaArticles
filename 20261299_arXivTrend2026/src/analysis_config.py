@@ -91,6 +91,7 @@ GENERIC_PHRASES = frozenset({
     "convergence properties",
     "efficient algorithm",
     "et al",
+    "even if",
     "even when",
     "extensively studied",
     "finite number",

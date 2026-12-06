@@ -7,88 +7,133 @@ arXivのAPIを使い、指定分類の論文の件数と共起語句を集計す
 また、その結果をもとに、共起クラスター図を生成する。
 そして、各クラスターに関して、どのような話題が多かったか、分野としてどのような進展が得られたのかを概観する。
 
-なお、集計等に利用したコードは、[本レポジトリ](todo)に置いてある。
+なお、集計等に利用したコードは、[本レポジトリ](https://github.com/HirokiHamaguchi/QiitaArticles/tree/main/20261299_arXivTrend2026)に置いてある。
 
 ## 対象分類と期間
 
-対象は**主分類math.OCとcs.DS、2020年1月〜2026年10月**。
+対象は**主分類math.OCとcs.DS、2020年1月〜2026年11月**。
 
-math.OCとは、最適化・制御・計算数学の分野であり、数理最適化、制御理論、数値解析などが含まれる。
-cs.DSとは、データ構造とアルゴリズムの分野であり、データベース、グラフ理論、計算幾何学などが含まれる。
+各論文の初回投稿日時(UTC)を基準に集計する。
+
+math.OCは最適化と制御、cs.DSはデータ構造とアルゴリズム解析の分類である。
+分類の定義は[arXiv公式の分類表](https://arxiv.org/category_taxonomy)による。
+以下のmath.OCの集計では、指定語句に一致する制御系論文を除いている。
 
 月別件数は以下の通り。
 
-![math.OC 月別件数](results/2026-10-rolling12-math-oc/overview/corpus_volume.png)
-![cs.DS 月別件数](results/2026-10-rolling12-cs-ds/overview/corpus_volume.png)
+![math.OC 月別件数](results/2026-11-rolling12-math-oc/overview/corpus_volume.png)
+![cs.DS 月別件数](results/2026-11-rolling12-cs-ds/overview/corpus_volume.png)
 
 生成AIの影響か、近年は特に件数が急増している。
 
 ## 直近のTOP100の変化
 
 以下の手順で、直近のTOP100の変化を集計した。
-今回の期間は直近2025年11月〜2026年10月と、直前2024年11月〜2025年10月。
+比較する期間は、直近2025年12月〜2026年11月と、直前2024年12月〜2025年11月。
 
 1. 指定分類が主分類の論文だけを使う。
 2. math.OCでは題名または要旨に`src/analysis_config.py`の制御系語句があれば除外する。
 3. 要旨から数式を除き、NFKC・小文字化、英字間ハイフンの空白化、単複形の統合を行う。
 4. 隣接する2語を数え、同一論文内の反復と異表記はまとめて1件にする。
 5. `src/analysis_config.py`の一般表現・定型句を除く。
+6. 直近12か月に20件以上ある語句から、件数順に100語句を選ぶ。同数では語句の辞書順とする。
+
+math.OCの対象論文数は前年期間の3,269件から4,412件へ35.0%増、cs.DSは1,498件から2,741件へ83.0%増だった。
+いずれも要旨が空でない論文を数える。
 
 結果は以下の通りである。
 
-![math.OC TOP100](results/2026-10-rolling12-math-oc/overview/selected_changes.png)
-![cs.DS TOP100](results/2026-10-rolling12-cs-ds/overview/selected_changes.png)
+![math.OC TOP100](results/2026-11-rolling12-math-oc/overview/selected_changes.png)
+![cs.DS TOP100](results/2026-11-rolling12-cs-ds/overview/selected_changes.png)
 
 ## 共起クラスター図
 
-以下の手順で、共起クラスター図を生成した。
 
-1. 対象期間2025年11月〜2026年10月のTOP100語句を、分類ごとに使う。
-2. 上の集計と同じ論文・表記統合を使い、各abstractに各語句があるかを0または1で記録する。
-3. 語句の組ごとに、この二値データの相関係数 (φ係数) を計算する。
-4. 距離を$1-\phi$として平均連結法で階層クラスタリングし、指定した群数で分ける。
-5. クラスター順に相関行列を並べ、樹形図と群の枠を付けたヒートマップを描く。
+### math.OCの話題のまとまり
 
-![math.OC 共起クラスター](results/2026-10-rolling12-math-oc/overview/cooccurrence.png)
+15群の主な語句と、その語句から読める話題を整理する。群の番号は上の図と対応する。
+語句数は論文数ではなく、各群に入ったTOP100語句の数である。
 
-![cs.DS 共起クラスター](results/2026-10-rolling12-cs-ds/overview/cooccurrence.png)
+| 群 | 語句数 | 主な語句 | 話題の読み取り |
+| --- | ---: | --- | --- |
+| C1 | 3 | `bilevel optimization`, `lower level`, `optimality condition` | 二段階最適化と下位問題の最適性条件 |
+| C2 | 12 | `mixed integer`, `integer programming`, `linear programming` | 混合整数・線形計画と組合せ最適化 |
+| C3 | 4 | `optimal solution`, `optimal value`, `solution set` | 最適解集合と目的値 |
+| C4 | 1 | `special case` | 特殊な場合 |
+| C5 | 6 | `robust optimization`, `distributionally robust`, `optimal transport` | ロバスト最適化と分布の不確実性 |
+| C6 | 1 | `one dimensional` | 単独の次元に関する表現 |
+| C7 | 3 | `stochastic optimization`, `optimization algorithm`, `optimization model` | 確率的最適化を含む広いモデル・手法の表現 |
+| C8 | 4 | `machine learning`, `neural network`, `gradient based` | 機械学習と勾配に基づく計算 |
+| C9 | 3 | `least square`, `low rank`, `computational cost` | 最小二乗・低ランク構造と計算コスト |
+| C10 | 1 | `closed form` | 閉形式を表す単独語句 |
+| C11 | 37 | `convergence rate`, `lower bound`, `oracle complexity`, `last iterate` | 凸・非凸最適化の収束解析と計算量 |
+| C12 | 3 | `error bound`, `feasible set`, `convex set` | 実行可能集合と誤差評価 |
+| C13 | 7 | `continuous time`, `dynamical system`, `closed loop` | 連続・離散時間の力学系的な記述 |
+| C14 | 5 | `dynamic programming`, `markov decision`, `value function` | 動的計画法と意思決定過程 |
+| C15 | 10 | `variational inequality`, `nash equilibrium`, `proximal point` | 変分不等式・均衡と近接点法など |
+
+最も大きいC11には37語句が入り、勾配法の収束率、停留点、オラクル計算量、上下界が同じ群にまとまった。
+この中の`lower bound`を次節で詳しく見る。
+
+### cs.DSの話題のまとまり
+
+cs.DSは12群に分けた。語句の共起からは、グラフ問題、近似、計算量、データ構造、上下界、オンライン計算などのまとまりが見える。
+
+| 群 | 語句数 | 主な語句 | 話題の読み取り |
+| --- | ---: | --- | --- |
+| C1 | 4 | `independent set`, `bipartite graph`, `maximum matching` | 独立集合とマッチングなどのグラフ問題 |
+| C2 | 7 | `maximum degree`, `spanning tree`, `connected component` | 次数制約・連結性・全域木 |
+| C3 | 14 | `fixed parameter`, `parameterized complexity`, `fpt algorithm` | パラメータ化計算量とグラフ問題 |
+| C4 | 11 | `polynomial time`, `np hard`, `time hypothesis` | 実行時間と計算困難性 |
+| C5 | 15 | `approximation algorithm`, `approximation ratio`, `submodular function` | 近似保証と組合せ最適化 |
+| C6 | 4 | `exact algorithm`, `linear program`, `logarithmic factor` | 厳密解法や計算量に関する語句 |
+| C7 | 12 | `shortest path`, `matrix multiplication`, `fine grained` | 最短路・行列積と詳細な計算量解析 |
+| C8 | 4 | `linear time`, `dynamic programming`, `time complexity` | 動的計画法と線形時間計算 |
+| C9 | 11 | `data structure`, `query time`, `fully dynamic`, `nearest neighbor` | 動的データ構造・問合せ・近傍探索 |
+| C10 | 2 | `query complexity`, `one sided` | 問合せ計算量と片側性を表す語句 |
+| C11 | 8 | `lower bound`, `upper bound`, `streaming algorithm`, `differential privacy` | ストリーミングやプライバシーに関する上下界 |
+| C12 | 8 | `online algorithm`, `competitive ratio`, `randomized algorithm` | オンライン・ランダム化手法と競合比 |
+
+`lower bound`は659件で1位だった。C11には`upper bound`や`matching lower`も入り、
+可能な性能とその限界を比較する語彙がまとまっている。
+C5の近似保証、C9の問合せ・更新時間、C12の競合比は、評価する性能指標の違いとして読める。
 
 ## lower boundに注目する
 
-math.OCでは、要旨に`lower bound`を含む論文が前年の111件から296件へ、約2.7倍に増えた。
-論文全体の増加率(29.9%)を上回り、出現割合も3.5%から7.1%に上昇した。
+math.OCでは、要旨に`lower bound`を含む論文が前年期間の113件から362件へ、約3.2倍に増えた。
+論文全体の増加率(35.0%)を上回り、出現割合も3.5%から8.2%に上昇した。
 直近1年間の要旨の2-gram集計では2位である。
 `lower-bound`や`lower bounds`も同じ語句にまとめ、`lower boundary`は含めていない。
 
-この296件を、要旨に現れる語句から、lower boundへの言及目的で自動分類した。
+この362件を、要旨に現れる語句から、lower boundへの言及目的で自動分類した。
 各行の判定表現が一つでもあれば1件と数え、分類間の重複を認める。
 表記統一は上の2-gram集計と共通で、論文ごとのラベル修正は行っていない。
 
 | 言及の目的 | 判定表現の例 | 件数 |
 | --- | --- | ---: |
-| 下界の導出・改善 | `prove/derive/establish … lower bound`, `new/improved lower bound` | 148 |
-| 手法・上界の最適性・性能評価 | `match/achieve/attain … lower bound` | 45 |
-| 下界の計算・利用 | `compute/use … lower bound`, `lower bound computation` | 36 |
-| 背景・仮定・補助評価 | `known/existing lower bound`, 変数・ステップ幅の下限など | 20 |
-| 上記の規則では判定できず | — | 72 |
+| 下界の導出・改善 | `prove/derive/establish … lower bound`, `new/improved lower bound` | 175 |
+| 手法・上界の最適性・性能評価 | `match/achieve/attain … lower bound` | 54 |
+| 下界の計算・利用 | `compute/use … lower bound`, `lower bound computation` | 41 |
+| 背景・仮定・補助評価 | `known/existing lower bound`, 変数・ステップ幅の下限など | 25 |
+| 上記の規則では判定できず | — | 97 |
 
 `prove … lower bound`と`prove … algorithm matches a lower bound`は区別する。
 また、下界が既知の上界に一致する場合は「導出・改善」、提案手法が下界に一致・近接する場合は「手法・上界の最適性・性能評価」とする。
 「背景・仮定・補助評価」は、ほかの目的の表現が見つからない場合に数える。
 
-したがって、296件すべてが下界そのものを主題とする論文ではない。
-自動分類では45件で、手法や上界を下界と比較する表現を検出した。
+したがって、362件すべてが下界そのものを主題とする論文ではない。
+自動分類では54件で、手法や上界を下界と比較する表現を検出した。
 この集計は明示的な表現を数えたものであり、書き方による取りこぼしはある。
 
-参考として、題名にも`lower bound`を含む42件の話題を下表に示す。
-こちらは既存の要旨別メモに基づき、各論文に主な話題を一つ割り当てた整理である。
+参考として、題名にも`lower bound`を含む44件の話題を下表に示す。
+各論文の要旨に基づき、主な話題を一つずつ割り当てた。
 
 | 主な話題 | 件数 | 論文(arXiv ID) |
 | --- | ---: | --- |
 | 非凸最適化の停留点探索 | 7 | [2512.18713](https://arxiv.org/abs/2512.18713), [2608.09004](https://arxiv.org/abs/2608.09004), [2609.28202](https://arxiv.org/abs/2609.28202), [2610.00245](https://arxiv.org/abs/2610.00245), [2610.00275](https://arxiv.org/abs/2610.00275), [2610.02791](https://arxiv.org/abs/2610.02791), [2610.22208](https://arxiv.org/abs/2610.22208) |
 | Frank–Wolfe・線形最小化オラクル | 4 | [2602.04378](https://arxiv.org/abs/2602.04378), [2602.22608](https://arxiv.org/abs/2602.22608), [2605.10595](https://arxiv.org/abs/2605.10595), [2610.13590](https://arxiv.org/abs/2610.13590) |
 | ステップ幅によるGDの加速 | 4 | [2607.02053](https://arxiv.org/abs/2607.02053), [2608.10418](https://arxiv.org/abs/2608.10418), [2609.02855](https://arxiv.org/abs/2609.02855), [2609.04032](https://arxiv.org/abs/2609.04032) |
-| 凸最適化の情報モデル | 4 | [2511.02082](https://arxiv.org/abs/2511.02082), [2607.13335](https://arxiv.org/abs/2607.13335), [2607.16558](https://arxiv.org/abs/2607.16558), [2610.00345](https://arxiv.org/abs/2610.00345) |
+| 凸最適化の情報モデル・正則性 | 5 | [2607.13335](https://arxiv.org/abs/2607.13335), [2607.16558](https://arxiv.org/abs/2607.16558), [2610.00345](https://arxiv.org/abs/2610.00345), [2611.05527](https://arxiv.org/abs/2611.05527), [2611.38643](https://arxiv.org/abs/2611.38643) |
 | minimax・bilevel・行列ゲーム | 5 | [2609.14233](https://arxiv.org/abs/2609.14233), [2609.21905](https://arxiv.org/abs/2609.21905), [2609.35206](https://arxiv.org/abs/2609.35206), [2610.01662](https://arxiv.org/abs/2610.01662), [2610.02095](https://arxiv.org/abs/2610.02095) |
 | 確率的最適化・PL条件・漸近速度 | 5 | [2604.13965](https://arxiv.org/abs/2604.13965), [2606.28278](https://arxiv.org/abs/2606.28278), [2609.32729](https://arxiv.org/abs/2609.32729), [2610.11693](https://arxiv.org/abs/2610.11693), [2609.34303](https://arxiv.org/abs/2609.34303) |
 | 幾何・制約付き変分不等式 | 3 | [2610.12184](https://arxiv.org/abs/2610.12184), [2610.26815](https://arxiv.org/abs/2610.26815), [2609.32981](https://arxiv.org/abs/2609.32981) |
@@ -96,23 +141,25 @@ math.OCでは、要旨に`lower bound`を含む論文が前年の111件から296
 | 通信・ピボット規則 | 2 | [2606.12675](https://arxiv.org/abs/2606.12675), [2512.16684](https://arxiv.org/abs/2512.16684) |
 | ランク・Ramsey型の構造量 | 4 | [2602.21570](https://arxiv.org/abs/2602.21570), [2605.14058](https://arxiv.org/abs/2605.14058), [2610.11950](https://arxiv.org/abs/2610.11950), [2608.18769](https://arxiv.org/abs/2608.18769) |
 | 体積・反応速度・摂動応答 | 3 | [2606.01754](https://arxiv.org/abs/2606.01754), [2608.12109](https://arxiv.org/abs/2608.12109), [2610.05164](https://arxiv.org/abs/2610.05164) |
+| 混合整数計画の実行不能性 | 1 | [2611.39046](https://arxiv.org/abs/2611.39046) |
 
-[集計コード](src/analysis.py) / [判定規則](src/lower_bound_purposes.py) / [42件の要旨別メモ](#appendix-42件の要旨別メモ)
+[集計コード](src/analysis.py) / [判定規則](src/lower_bound_purposes.py) / [44件の要旨別メモ](#appendix-44件の要旨別メモ)
 
-## Appendix: 42件の要旨別メモ
+同じlower boundでも、評価する量や役割は異なる。
+[高階の滑らかさと一様凸性の次数が一致する場合の下界](https://arxiv.org/abs/2611.05527)は、
+決定論的手法の問合せ数について既存の上界に一致する下界を示す。
+[相対勾配誤差がある場合の下界](https://arxiv.org/abs/2611.38643)は、
+線形包条件の下で、条件数と誤差の大きさが加速収束に与える制約を調べる。
+一方、[混合整数線形計画の実行不能部分系に関する下界](https://arxiv.org/abs/2611.39046)は、
+必要な制約などの最小個数を下から評価し、得られた部分系の最小性を検証するためのものである。
 
-math.OCの対象296件のうち、題名にもlower bound(s)がある42件をまとめる。
-根拠は保存済み要旨のみで、本文の定理や証明は確認していない。説明は各200字以内。
-役割と話題は要旨を読んだ編集上の分類であり、本文の自動分類とは区別する。
+## Appendix: 44件の要旨別メモ
+
+math.OCの対象362件のうち、題名にもlower bound(s)がある44件をまとめる。
+各論文の要旨に基づき、下界の役割と主な話題をまとめた。
 
 役割の「導出・改善」は解析的な下界の証明、「一致する上界・手法」は本研究の上界と下界の一致、
 「計算・利用」は具体的な下界値を求めたり解法に使ったりすることを指す。複数の役割がある場合は併記する。
-
-### 下界の導出・改善 / 凸最適化の情報モデル (2511.02082)
-
-- [Tight Lower Bounds for Binary First-Order Oracles for Convex Optimization](https://arxiv.org/abs/2511.02082)
-
-混合整数凸最適化で、勾配などの情報をビット単位で得る場合の難しさを調べる。座標ごとの情報と、勾配などとの内積の符号を返す情報モデルを扱い、連続変数の数に対して二次的な情報量が必要と示す。切断平面法に基づく上界と対数因子を除いて一致する。
 
 ### 下界の導出・改善 / 凸最適化の情報モデル (2607.13335)
 
@@ -131,6 +178,18 @@ math.OCの対象296件のうち、題名にもlower bound(s)がある42件をま
 - [Lower Bounds For Gradient-Free Convex Optimization And Convex-Concave Saddle-Point Problems](https://arxiv.org/abs/2610.00345)
 
 滑らかな凸関数を正確な関数値だけで最小化するランダム化手法について、次元・滑らかさ・要求精度に依存する下界を示す。問合せ位置を制限しない場合や強凸関数も扱う。さらに双線形ゲームなどの鞍点問題へ広げ、関数値と一部の勾配を併用する場合も調べる。
+
+### 下界の導出・改善 / 凸最適化の情報モデル・正則性 (2611.05527)
+
+- [Tight Lower Bounds under Matched High-Order Hölder Smoothness and Uniform Convexity](https://arxiv.org/abs/2611.05527)
+
+高階微分のHölder連続性と一様凸性の次数が一致する凸最適化を扱う。所定の階数までの微分を使う決定論的手法について、条件数と要求精度に依存する問合せ数の下界を示す。既存の上界と一致し、次数が異なる場合の既知結果に残っていた一致次数の場合を埋める。
+
+### 下界の導出・改善 / 凸最適化の情報モデル・正則性 (2611.38643)
+
+- [Applying Potential Theory to Lower Bounds for Gradient Methods with a Relative Error Oracle](https://arxiv.org/abs/2611.38643)
+
+相対誤差を含む勾配を使う、滑らかな強凸最適化の一次法を扱う。線形包条件の下で、固定されたアフィン摂動を持つ二次関数による下界を示す。行列摂動論とポテンシャル理論を用い、条件数と相対誤差が加速収束率に与える影響を定量化する。
 
 ### 下界の導出・改善 / Frank-Wolfeと線形最小化オラクル (2602.04378)
 
@@ -359,3 +418,9 @@ Ramsey数の下界を、禁止された単色クリークを含まない具体�
 - [Chebyshev-Exact Acceleration under Hessian Variation, II: Computer-Assisted Variational Lower Bound](https://arxiv.org/abs/2610.05164)
 
 固定二次関数上でChebyshev最適な終端誤差を持つ二段漸化式でも、各段階のHessian変動への感度は異なる。その一次応答ノルムを下から抑え、特定の漸化式がほぼ最適と示す。下界の対象は通常の問合せ数ではなく摂動への応答で、区間演算による証明書も用いる。
+
+### 下界の計算・利用 / 混合整数計画の実行不能性 (2611.39046)
+
+- [Lower Bounds for Minimum-Cardinality Infeasible Subsystems in Mixed-Integer Linear Programs](https://arxiv.org/abs/2611.39046)
+
+実行不能な混合整数線形計画から、最小個数の制約・変数境界・整数条件で実行不能性を保つ部分系を探す。暗黙のhitting-set定式化を分枝カット法で解き、最小個数の下界を求める。30例の約半数で上下界が一致し、一部では厳密算術の証明書も確認する。
