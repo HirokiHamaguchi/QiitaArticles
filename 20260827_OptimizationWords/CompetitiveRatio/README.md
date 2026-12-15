@@ -1,0 +1,36 @@
+# Competitive Ratio
+
+文献:
+
+https://en.wikipedia.org/wiki/Competitive_analysis_(online_algorithm)
+
+https://en.wikipedia.org/wiki/Ski_rental_problem
+
+https://www.kurims.kyoto-u.ac.jp/coss/coss2021/kawase-lecture.pdf
+
+(河瀬康志先生の発表資料、以下の説明はこちらに基づく)
+
+解説:
+
+個別のインスタンスに対する競合比は、入力列 $\sigma$、オンラインアルゴリズム $\mathrm{ALG}$, 最適オフラインアルゴリズム $\mathrm{OPT}$ に対し、出力の目的関数値の比として定義され、一般的な競合比は、そのsupとして定義される:
+
+$$
+\sup_\sigma \frac{\mathrm{obj}(\mathrm{ALG}(\sigma))}{\mathrm{obj}(\mathrm{OPT}(\sigma))}.
+$$
+
+上記のWikipediaにもある、Ski Rental Problemを見ると、その意味が分かりやすい。
+
+スキーに何回行くか分からない状況で、スキー板を買うかレンタルするか、決定したい。
+レンタルすると1回にあたり1万円で、買うと5万円かかる。
+任意の決定的アルゴリズムは、$\ell$ を正の整数として、$\ell-1$ 回目までレンタルし、$\ell$ 回目に購入する、という戦略で記述できる。
+この時、各 $\sigma$ は、スキーに何回行くか? という情報 $k$ を含むインスタンスであり、$1 \leq k < \infty$ とする。
+最適オフラインアルゴリズムでは、$k < 5$ のときに毎回レンタルし、$k \geq 5$ のときに最初から購入すればよく、目的関数値は $\min(k, 5)$ となる。
+よって、競合比とその下界は、次のように計算できる:
+
+$$
+\sup_{k \geq 1} \frac{\mathrm{obj}(\mathrm{ALG}(k))}{\mathrm{obj}(\mathrm{OPT}(k))} = \sup_{k \geq 1} \frac{(\ell-1) + 5}{\min(k, 5)} \geq \frac{9}{5} = 1.8.
+$$
+
+実際、4回目までレンタルし、5回目に購入する戦略をとると、競合比は1.8となり、これが最適戦略である。
+
+こういった競合比の考え方は、各種のオンラインアルゴリズムの解析で用いられている。

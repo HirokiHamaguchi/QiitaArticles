@@ -10,4 +10,4 @@ https://en.wikipedia.org/wiki/Augmented_Lagrangian_method
 
 解説:
 
-日本語では拡張ラグランジュ関数法とも。ADMMはこの亜種。
+拡張ラグランジュ関数法とも。ADMMはこの亜種。
