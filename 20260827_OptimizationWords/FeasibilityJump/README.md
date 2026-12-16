@@ -8,7 +8,7 @@ https://link.springer.com/article/10.1007/s12532-023-00234-8
 
 上記提案論文のAbstractからの要約:
 
-Feasibility Jumpは、混合整数線形計画問題 (MIP) の実行可能解を高速に見つけるためのヒューリスティック。
+Feasibility Jump(FJ)は、混合整数線形計画問題 (MIP) の実行可能解を高速に見つけるためのヒューリスティック。
 
 実行可能解が存在しても必ず発見できるとは限らず、得られた解の最適性は一般に保証されず、実行不可能性も判定できないが、LPを使わないMIPヒューリスティックを競うMIP 2022 Computational CompetitionでFJに基づく解法が1位を獲得した。
 
