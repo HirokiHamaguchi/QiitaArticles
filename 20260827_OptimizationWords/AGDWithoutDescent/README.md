@@ -4,7 +4,7 @@
 
 https://arxiv.org/abs/1910.09529
 
-![Adaptive-Gradient-Descent-without-Descent](Adaptive-Gradient-Descent-without-Descent.png)
+![AGD-without-Descent](AGD-without-Descent.png)
 
 解説:
 

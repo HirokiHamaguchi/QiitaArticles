@@ -175,7 +175,7 @@ Additive SmoothingはLaplace Smoothingとも呼ばれている。少しだけ値
 
 https://arxiv.org/abs/1910.09529
 
-![AGDWithoutDescent_Adaptive-Gradient-Descent-without-Descent](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/AGDWithoutDescent/Adaptive-Gradient-Descent-without-Descent.png)
+![AGDWithoutDescent_AGD-without-Descent](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/AGDWithoutDescent/AGD-without-Descent.png)
 
 解説:
 
