@@ -13,8 +13,8 @@
   - [引用について](#引用について)
   - [用語集](#用語集)
     - [(L0, L1) Smoothness](#l0-l1-smoothness)
-    - [Adaptive Gradient Descent Without Descent](#adaptive-gradient-descent-without-descent)
     - [Additive Smoothing](#additive-smoothing)
+    - [AGD Without Descent](#agd-without-descent)
     - [Alexandrov Theorem](#alexandrov-theorem)
     - [Antithetic Variates](#antithetic-variates)
     - [Asplund Space](#asplund-space)
@@ -154,22 +154,6 @@ $L$-Smoothnessの一般化。
 
 確かに、$L$-Smoothnessの仮定は現実的な問題と不整合だとはよく感じるので、非常に妥当で面白い。
 
-### Adaptive Gradient Descent Without Descent
-
-文献:
-
-https://arxiv.org/abs/1910.09529
-
-![AdaptiveGradientDescentWithoutDescent_Adaptive-Gradient-Descent-without-Descent](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/AdaptiveGradientDescentWithoutDescent/Adaptive-Gradient-Descent-without-Descent.png)
-
-解説:
-
-勾配の大域的な Lipschitz 定数が未知でも収束する適応的勾配降下法を提案した論文。
-局所的な曲率を推定し、ステップサイズを自動的に調整し、各反復で目的関数値が単調減少するとは限らないことが特徴。
-実際、上記アルゴリズムの4行目右側に注目すると、L-smoothの定義式に基づく、直接的な推定になっているのが読み取れる。
-
-証明の中心は Lyapunov 型のエネルギー不等式であり、目的関数値の単調減少に依存せずに収束性を保証する。
-
 ### Additive Smoothing
 
 文献:
@@ -184,6 +168,22 @@ https://en.wikipedia.org/wiki/Additive_smoothing
 
 Additive SmoothingはLaplace Smoothingとも呼ばれている。少しだけ値を足してから頻度を求める。
 なお、[Laplacian Smoothing](https://en.wikipedia.org/wiki/Laplacian_smoothing) もあるが、そちらはグラフ理論関連の話。
+
+### AGD Without Descent
+
+文献:
+
+https://arxiv.org/abs/1910.09529
+
+![AGDWithoutDescent_Adaptive-Gradient-Descent-without-Descent](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/AGDWithoutDescent/Adaptive-Gradient-Descent-without-Descent.png)
+
+解説:
+
+勾配の大域的な Lipschitz 定数が未知でも収束する適応的勾配降下法を提案した論文。
+局所的な曲率を推定し、ステップサイズを自動的に調整し、各反復で目的関数値が単調減少するとは限らないことが特徴。
+実際、上記アルゴリズムの4行目右側に注目すると、L-smoothの定義式に基づく、直接的な推定になっているのが読み取れる。
+
+証明の中心は Lyapunov 型のエネルギー不等式であり、目的関数値の単調減少に依存せずに収束性を保証する。
 
 ### Alexandrov Theorem
 

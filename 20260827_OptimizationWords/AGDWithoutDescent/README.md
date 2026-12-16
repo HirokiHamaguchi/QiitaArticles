@@ -1,4 +1,4 @@
-# Adaptive Gradient Descent Without Descent
+# AGD Without Descent
 
 文献:
 
