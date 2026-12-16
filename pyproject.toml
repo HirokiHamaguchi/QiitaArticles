@@ -36,3 +36,8 @@ packages = ["."]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 python_files = ["test_*.py"]
+
+[dependency-groups]
+dev = [
+    "black>=26.12.0",
+]

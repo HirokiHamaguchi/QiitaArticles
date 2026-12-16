@@ -12,7 +12,7 @@ https://onlinelibrary.wiley.com/doi/10.1002/mana.202300567
 
 解説:
 
-ランダウ--コルモゴロフと読む。
+ランダウ–コルモゴロフと読む。
 関数 $f \colon \mathbb{R}^n\to\mathbb{R}$ が $L_1$-smoothかつ $L_r$-smoothである、すなわち、$\nabla f$ が $L_1$-Lipschitz連続かつ $\nabla^r f$ が $L_r$-Lipschitz連続であるという設定を考える。
 中間の $L_j$-smoothness ($j=2,\ldots,r-1$) を保証するのが、この不等式。
 

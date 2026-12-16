@@ -6,7 +6,8 @@
         "Change-Making",
         "Prox-Grad",
         "Albert-Ludwigs-Universit",
-        "Hiriart-Urruty"
+        "Hiriart-Urruty",
+        "Fine-Grained"
     ],
     "latexlint.userDefinedRules": [
         "真閉凸",
