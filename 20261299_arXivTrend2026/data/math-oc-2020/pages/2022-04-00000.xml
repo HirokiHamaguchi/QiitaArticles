@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/y6ysj7ocmN/HXCnqpNrZFdRAe6o</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202204010000 TO 202204302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:42:19Z</updated>
+  <updated>2026-12-18T14:53:43Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202204010000+TO+202204302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>432</opensearch:totalResults>
@@ -5525,12 +5525,12 @@ AMS subject classifications: 90C33, 90C30, 15A69, 46G25.</summary>
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2204.07949v2</id>
-    <title>On best uniform approximation of finite sets by linear combinations of real valued functions using linear programming</title>
-    <updated>2022-09-15T13:01:39Z</updated>
-    <link href="https://arxiv.org/abs/2204.07949v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2204.07949v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study the best approximation problem: \[ \displaystyle \min_{α\in \mathbb R^m}\max_{1\leq i\leq n}\left|y_i -\sum_{j=1}^m α_j Γ_j ({\bf x}_i) \right|. \] Here: $Γ:=\left\{Γ_1,...,Γ_m\right\}$ is a list of functions where for each $1\leq j\leq m$, $Γ_j:Δ\rightarrow \mathbb R$ with $Δ$ a set of evaluation points $\left\{{\bf x_1},...,{\bf x_n}\right\}$. $\left\{y_1,...,y_n\right\}$ is a set of real values and $\mathbb R^m:=\left\{(α_1,...,α_m),\, α_j\in \mathbb R,\, 1\leq j\leq m\right\}$.</summary>
+    <id>http://arxiv.org/abs/2204.07949v3</id>
+    <title>Best Uniform Approximation on Finite Sets: Exact Lipschitz Constants, Worst-Case Growth and Stability for Sampled Data</title>
+    <updated>2026-12-12T15:25:25Z</updated>
+    <link href="https://arxiv.org/abs/2204.07949v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2204.07949v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study how the best uniform approximation of $n\geq 1$ real data on a finite set by an $m\geq 1$-dimensional linear family depends on the data. Under a Haar condition, it is piecewise linear in the data, and its exact Lipschitz constant $L$ is the largest norm of the levelled maps of the exchange method. We evaluate this constant. For lines, $L=n-\tfrac32$ on $n$ equally spaced points. For polynomials of degree $m-1$, $L$ grows like $n^{m-1}$ on $n$ equally spaced points and like $n^{2(m-1)}$ on $n$ Chebyshev nodes. For every degree we prove a sharp bound in terms of the mesh ratio , attained on equally spaced points ($n^2-5n+5$ for quadratics), and with it the sharp leading constant of the worst case. The proof is analytic, apart from a finite check of one-variable polynomial inequalities for degrees $2$ to $15$. This growth is a worst case: for data sampled from a function whose error curve has exactly $m+1$ extremal points, the local Lipschitz constants converge, uniformly on balls of fixed radius, to the local Lipschitz constant of the continuous best approximation operator; the radius is explicit under a falloff condition. Large local constants arise only from optimal references with nearly coalescing points.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2022-04-17T07:35:34Z</published>
     <arxiv:primary_category term="math.OC"/>

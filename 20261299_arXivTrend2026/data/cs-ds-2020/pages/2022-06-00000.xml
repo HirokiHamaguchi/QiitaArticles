@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/9IjE0EVqo0KDsjUJBKSVFqwgwCk</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202206010000 TO 202206302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:16:31Z</updated>
+  <updated>2026-12-18T15:05:24Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202206010000+TO+202206302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>169</opensearch:totalResults>
@@ -1889,16 +1889,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2206.08342v2</id>
+    <id>http://arxiv.org/abs/2206.08342v4</id>
     <title>An Optimal Product-State Approximation for 2-Local Quantum Hamiltonians with Positive Terms</title>
-    <updated>2026-03-25T21:25:31Z</updated>
-    <link href="https://arxiv.org/abs/2206.08342v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2206.08342v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We resolve the approximability of the maximum energy of the Quantum Max Cut (QMC) problem using product states. A classical 0.498-approximation, using a basic semidefinite programming relaxation, is known for QMC, paralleling the celebrated 0.878-approximation for classical Max Cut. For Max Cut, improving the 0.878-approximation is Unique-Games-hard (UG-hard), and one might expect that improving the 0.498-approximation is UG-hard for QMC. In contrast, we give a classical 1/2-approximation for QMC that is unconditionally optimal, since simple examples exhibit a gap of 1/2 between the energies of an optimal product state and general quantum state. Our result relies on a new nonlinear monogamy of entanglement inequality on a triangle that is derived from the second level of the quantum Lasserre hierarchy. This inequality also applies to the quantum Heisenberg model, and our results generalize to instances of Max 2-Local Hamiltonian where each term is positive and has no 1-local parts. Finally, we give further evidence that product states are essential for approximations of 2-Local Hamiltonian.</summary>
+    <updated>2026-12-16T22:24:59Z</updated>
+    <link href="https://arxiv.org/abs/2206.08342v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2206.08342v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We resolve the approximability of the maximum energy of the Quantum Max Cut (QMC) problem using product states. A classical 0.498-approximation, using a basic semidefinite programming relaxation, is known for QMC, paralleling the celebrated 0.878-approximation for classical Max Cut. For Max Cut, improving the 0.878-approximation is Unique-Games-hard (UG-hard), and one might expect that improving the 0.498-approximation is UG-hard for QMC. In contrast, we give a classical 1/2-approximation for QMC that is unconditionally optimal, since simple examples exhibit a gap of 1/2 between the energies of an optimal product state and general quantum state. Our result relies on a new nonlinear monogamy of entanglement inequality on a triangle that is derived from the second level of the quantum Lasserre hierarchy. This inequality also applies to the quantum Heisenberg model, and our results generalize to instances of Max 2-Local Hamiltonian where each term is positive and has no 1-local parts. Finally, we give further evidence that product states are essential for approximations of 2-Local Hamiltonians.</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2022-06-16T17:44:52Z</published>
-    <arxiv:comment>40 pages; presented at QIP 2022</arxiv:comment>
+    <arxiv:comment>presented at QIP 2022</arxiv:comment>
     <arxiv:primary_category term="quant-ph"/>
     <author>
       <name>Ojas Parekh</name>

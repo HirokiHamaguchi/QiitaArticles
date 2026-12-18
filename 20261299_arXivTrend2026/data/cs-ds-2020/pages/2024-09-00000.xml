@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/+lRqqeJaJp9ZunbtwYglb38YL+A</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202409010000 TO 202409302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:18:38Z</updated>
+  <updated>2026-12-18T15:08:15Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202409010000+TO+202409302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>175</opensearch:totalResults>
@@ -442,15 +442,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2409.02757v1</id>
-    <title>V-Words, Lyndon Words and Galois Words</title>
-    <updated>2024-09-04T14:35:06Z</updated>
-    <link href="https://arxiv.org/abs/2409.02757v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2409.02757v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We say that a family $\mathcal{W}$ of strings over $Σ^+$ forms a Unique Maximal Factorization Family (UMFF) if and only if every $w \in \mathcal{W}$ has a unique maximal factorization. Further, an UMFF $\mathcal{W}$ is called a circ-UMFF whenever it contains exactly one rotation of every primitive string $x \in Σ^+$. $V$-order is a non-lexicographical total ordering on strings that determines a circ-UMFF. In this paper we propose a generalization of circ-UMFF called the substring circ-UMFF and extend combinatorial research on $V$-order by investigating connections to Lyndon words. Then we extend these concepts to any total order. Applications of this research arise in efficient text indexing, compression, and search problems.</summary>
+    <id>http://arxiv.org/abs/2409.02757v2</id>
+    <title>Forming UMFFs on Lyndon Words, $V$-Words and Galois Words</title>
+    <updated>2026-12-14T16:02:41Z</updated>
+    <link href="https://arxiv.org/abs/2409.02757v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.02757v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We say that a family $\mathcal{W}$ of strings over $Σ^+$ forms a Unique Maximal Factorization Family (UMFF) if and only if every $\s{w} \in \mathcal{W}$ has a unique maximal factorization. Further, an UMFF $\mathcal{W}$ is called a circ-UMFF whenever it contains exactly one rotation of every primitive string $\s{x} \in Σ^+$. $V$-order is a non-lexicographical total ordering on strings that determines a circ-UMFF of $V$-words. In this paper we extend combinatorial research on $V$-order and its connections to Lyndon words, showing in particular that there are infinitely more $V$-words than Lyndon words. We then show that, for any total order on strings, the border-free strings that are least in their conjugacy class form a circ-UMFF. We propose a generalization of circ-UMFF called the substring circ-UMFF, establish the analogous result for it, and obtain two new substring circ-UMFFs based on lex-extension order, a generalization of lexicographic order that compares substrings rather than single letters. Finally, we apply these concepts to Galois words, which are defined using the alternating lexicographic order $\prec_{alt}$. Galois words are not necessarily border-free and do not form an UMFF; we show, however, that the border-free Galois words do form an UMFF, and we study their structure in the binary case. Additionally, over an arbitrary alphabet, we establish a Galois analogue of the classical characterization of Lyndon concatenation: for distinct Galois words $\s{u}$ and $\s{v}$ with $\s{u}$ border-free, $\s{uv}$ is a Galois word if and only if $\s{u} \prec_{alt} \s{v}$. Practical applications of UMFFs arise in efficient indexing of strings, text compression, and search problems.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-09-04T14:35:06Z</published>
-    <arxiv:comment>30 pages</arxiv:comment>
+    <arxiv:comment>34 pages</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Jacqueline W. Daykin</name>
@@ -1631,12 +1631,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2409.08350v1</id>
-    <title>An efficient heuristic for approximate maximum flow computations</title>
-    <updated>2024-09-12T18:28:05Z</updated>
-    <link href="https://arxiv.org/abs/2409.08350v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2409.08350v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Several concepts borrowed from graph theory are routinely used to better understand the inner workings of the (human) brain. To this end, a connectivity network of the brain is built first, which then allows one to assess quantities such as information flow and information routing via shortest path and maximum flow computations. Since brain networks typically contain several thousand nodes and edges, computational scaling is a key research area. In this contribution, we focus on approximate maximum flow computations in large brain networks. By combining graph partitioning with maximum flow computations, we propose a new approximation algorithm for the computation of the maximum flow with runtime O(|V||E|^2/k^2) compared to the usual runtime of O(|V||E|^2) for the Edmonds-Karp algorithm, where $V$ is the set of vertices, $E$ is the set of edges, and $k$ is the number of partitions. We assess both accuracy and runtime of the proposed algorithm on simulated graphs as well as on graphs downloaded from the Brain Networks Data Repository (https://networkrepository.com).</summary>
+    <id>http://arxiv.org/abs/2409.08350v2</id>
+    <title>An efficient heuristic for approximate maximum flow computations in brain connectivity networks</title>
+    <updated>2026-11-28T21:19:18Z</updated>
+    <link href="https://arxiv.org/abs/2409.08350v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.08350v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Several concepts borrowed from graph theory are routinely used to better understand the inner workings of the (human) brain. To this end, a connectivity network of the brain is built, which allows one to assess quantities such as information flow and information routing via shortest path and maximum flow computations. Since brain networks typically contain thousands (or even millions) of nodes and edges, computational scaling is a key research area. In this contribution, we focus on approximate maximum flow computations in large brain networks. By combining graph partitioning with maximum flow computations, we propose a new approximation algorithm for the computation of the maximum flow with runtime $O(|V||E|^2/k^2)$ compared to the usual runtime of $O(|V||E|^2)$ for the Edmonds-Karp algorithm, where $V$ is the set of vertices, $E$ is the set of edges, and $k$ is the number of partitions. We assess both accuracy and runtime of the proposed algorithm on simulated graphs as well as on graphs downloaded from the Brain Networks Data Repository.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-09-12T18:28:05Z</published>
@@ -2390,6 +2390,7 @@
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-09-19T08:39:10Z</published>
     <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 10, 2276 (2026)</arxiv:journal_ref>
     <author>
       <name>Gregory Rosenthal</name>
     </author>
@@ -2405,6 +2406,8 @@
     <author>
       <name>Tom Gur</name>
     </author>
+    <arxiv:doi>10.22331/q-2026-11-18-2276</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2026-11-18-2276" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2409.12694v3</id>
@@ -2874,11 +2877,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2409.15205v1</id>
+    <id>http://arxiv.org/abs/2409.15205v2</id>
     <title>Fast and Accurate Triangle Counting in Graph Streams Using Predictions</title>
-    <updated>2024-09-23T16:52:11Z</updated>
-    <link href="https://arxiv.org/abs/2409.15205v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2409.15205v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-11T10:37:16Z</updated>
+    <link href="https://arxiv.org/abs/2409.15205v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.15205v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this work, we present the first efficient and practical algorithm for estimating the number of triangles in a graph stream using predictions. Our algorithm combines waiting room sampling and reservoir sampling with a predictor for the heaviness of edges, that is, the number of triangles in which an edge is involved. As a result, our algorithm is fast, provides guarantees on the amount of memory used, and exploits the additional information provided by the predictor to produce highly accurate estimates. We also propose a simple and domain-independent predictor, based on the degree of nodes, that can be easily computed with one pass on a stream of edges when the stream is available beforehand.
   Our analytical results show that, when the predictor provides useful information on the heaviness of edges, it leads to estimates with reduced variance compared to the state-of-the-art, even when the predictions are far from perfect. Our experimental results show that, when analyzing a single graph stream, our algorithm is faster than the state-of-the-art for a given memory budget, while providing significantly more accurate estimates. Even more interestingly, when sequences of hundreds of graph streams are analyzed, our algorithm significantly outperforms the state-of-the-art using our simple degree-based predictor built by analyzing only the first graph of the sequence.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
@@ -4031,14 +4034,14 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2409.20314v3</id>
+    <id>http://arxiv.org/abs/2409.20314v4</id>
     <title>Faster algorithms for packing forests in graphs and related problems</title>
-    <updated>2026-01-23T12:32:46Z</updated>
-    <link href="https://arxiv.org/abs/2409.20314v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2409.20314v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We consider several problems related to packing forests in graphs. The first one is to find $k$ edge-disjoint forests in a directed graph $G$ of maximal size such that the indegree of each vertex in these forests is at most $k$. We describe a min-max characterization for this problem and show that it can be solved in almost linear time for fixed $k$, extending the algorithm of [Gabow, 1995]. Specifically, the complexity is $O(k δm \log n)$, where $n, m$ are the number of vertices and edges in $G$ respectively, and $δ= \max\{1, k - k_G\}$, where $k_G$ is the edge connectivity of the graph. Using our solution to this problem, we improve complexities for two existing applications:
-  (1) $k$-forest problem: find $k$ forests in an undirected graph $G$ maximizing the number of edges in their union. We show how to solve this problem in $O(k^3 \min\{kn, m\} \log^2 n + k \cdot{\rm MAXFLOW}(m, m) \log n)$ time, breaking the $O_k(n^{3/2})$ complexity barrier of previously known approaches.
-  (2) Directed edge-connectivity augmentation problem: find a smallest set of directed edges whose addition to the given directed graph makes it strongly $k$-connected. We improve the deterministic complexity for this problem from $O(k δ(m+δn)\log n)$ [Gabow, STOC 1994] to $O(k δm \log n)$. A similar approach with the same complexity also works for the undirected version of the problem.</summary>
+    <updated>2026-11-20T10:01:15Z</updated>
+    <link href="https://arxiv.org/abs/2409.20314v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.20314v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider several problems related to packing forests in graphs. The first one is to find $k$ edge-disjoint forests of maximum size in a directed graph $G$ such that the indegree of each vertex in these forests is at most $k$. We describe a min-max characterization for this problem and show that it can be solved in almost linear time for fixed $k$, extending the algorithm of [Gabow, 1995]. Specifically, the complexity is $O(k δm \log n)$, where $n, m$ are the numbers of vertices and edges in $G$, respectively, and $δ= \max\{1, k - k_G\}$, where $k_G$ is the edge connectivity of the graph. Using our solution to this problem, we obtain algorithms for two applications:
+  (1) The $k$-forest problem: find $k$ forests in an undirected graph $G$ maximizing the number of edges in their union. We show how to solve this problem in $O(k^3 \min\{kn, m\} \log^2 n + k \cdot{\rm MAXFLOW}(m, m) \log n)$ time, breaking the $O_k(n^{3/2})$ complexity barrier of previously known approaches.
+  (2) The Directed edge-connectivity augmentation problem: find a smallest set of directed edges whose addition to the given directed graph makes it strongly $k$-connected. We give a deterministic algorithm with complexity $O(k δm \log n)+T_{\rm split}$, where $T_{\rm split}$ is the time to split off one vertex in a graph with $O(m+δn)$ edges while preserving strong connectivity among the original vertices. For Eulerian directed graphs, the total complexity is $O(k δm \log n)$. A similar approach solves the undirected version of the problem in $O(k δm \log n)$ time.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-09-30T14:15:53Z</published>
     <arxiv:comment>arXiv admin note: substantial text overlap with arXiv:2409.14881</arxiv:comment>
@@ -4087,15 +4090,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2410.00209v1</id>
+    <id>http://arxiv.org/abs/2410.00209v2</id>
     <title>Closed Repeats</title>
-    <updated>2024-09-30T20:10:13Z</updated>
-    <link href="https://arxiv.org/abs/2410.00209v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2410.00209v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Much research in stringology focuses on structures that can, in a way, ``grasp'' repeats (substrings that occur multiple times) as, for example, the so-called runs, a.k.a. maximal repetitions, compactly describe all tandem repeats. In this paper we introduce closed repeats: given a string $s$, its non-empty substring $s[i\,..\,j]$ is a right (left) closed repeat if its closest occurrence $s[i'\,..\,j']$ with $i' &gt; i$ cannot be ``extended'' to the right (respectively, left) matching $s[j{+}1] = s[j'{+}1]$ (respectively, $s[i{-}1] = s[i'{-}1]$); the repeat is closed if it is both left and right closed. We note that the closed repeats correspond to the maximal closed substrings recently proposed by Badkobeh et al. and they include all runs as a special case. We prove that the number of right/left closed repeats is $O(n \log n)$, where $n$ is the length of $s$, and we show that this bound is tight. The (right/left) closed repeats can be computed in the optimal time $O(n\log n)$; as we prove, the computation time cannot be lower than $Ω(n\logσ)$ over a general ordered alphabet of size $σ$ even when the number of the closed repeats is $O(n)$. As an application, we describe data structures using the closed repeats for a number of substring queries: finding the period of the substring provided it is ``periodic'', finding the longest repeat in the substring, computing the rightmost LZ77 parsing of the substring.</summary>
+    <updated>2026-11-21T12:13:33Z</updated>
+    <link href="https://arxiv.org/abs/2410.00209v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.00209v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Much research in stringology focuses on structures that can, in a way, ``grasp'' repeats (substrings that occur multiple times) as, for example, the so-called runs, a.k.a. maximal repetitions, compactly describe all tandem repeats. In this paper we introduce closed repeats: given a string $s$, its non-empty substring $s[i\,..\,j]$ is a right (left) closed repeat if its closest occurrence $s[i'\,..\,j']$ with $i' &gt; i$ cannot be ``extended'' to the right (respectively, left) matching $s[j{+}1] = s[j'{+}1]$ (respectively, $s[i{-}1] = s[i'{-}1]$); the repeat is closed if it is both left and right closed. We note that the closed repeats correspond to the maximal closed substrings recently proposed by Badkobeh, De Luca, Fici, and Puglisi and they include all runs as a special case. We prove that the number of right/left closed repeats is $O(n \log n)$, where $n$ is the length of $s$, and we show that this bound is tight. The (right/left) closed repeats can be computed in the optimal time $O(n\log n)$; as we prove, the time cannot be lower than $Ω(n\logσ)$ over a general size-$σ$ alphabet even if there are only $O(n)$ closed repeats. As an application, we describe data structures using the closed repeats for substring queries: finding the period of the substring provided it is ``periodic'', finding the longest repeat in the substring, computing the rightmost LZ77 parsing of the substring.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-09-30T20:10:13Z</published>
-    <arxiv:comment>11 pages, 1 figure</arxiv:comment>
+    <arxiv:comment>14 pages, 1 figure</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Dmitry Kosolobov</name>

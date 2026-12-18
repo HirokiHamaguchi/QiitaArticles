@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/cyVZ15l+sVPuyP8q+yFGd2v3C2I</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202302010000 TO 202302282359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:17:08Z</updated>
+  <updated>2026-12-18T15:06:16Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202302010000+TO+202302282359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>199</opensearch:totalResults>
@@ -1868,11 +1868,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2302.06506v5</id>
+    <id>http://arxiv.org/abs/2302.06506v7</id>
     <title>A Myhill-Nerode Theorem for Generalized Automata, with Applications to Pattern Matching and Compression</title>
-    <updated>2026-09-21T17:12:39Z</updated>
-    <link href="https://arxiv.org/abs/2302.06506v5" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2302.06506v5" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-14T15:48:00Z</updated>
+    <link href="https://arxiv.org/abs/2302.06506v7" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.06506v7" rel="related" type="application/pdf" title="pdf"/>
     <summary>The model of generalized automata, introduced by Eilenberg in 1974, allows representing a regular language more concisely than conventional automata by allowing edges to be labeled not only with characters, but also strings. Giammarresi and Montalbano introduced a notion of determinism for generalized automata [STACS 1995]. While generalized deterministic automata retain many properties of conventional deterministic automata, the uniqueness of a minimal generalized deterministic automaton is lost.
   In the first part of the paper, we show that the lack of uniqueness can be explained by introducing a set $ \mathcal{W(A)} $ associated with a generalized automaton $ \mathcal{A} $. In this way, we derive for the first time a full Myhill-Nerode theorem for generalized automata, which contains the textbook Myhill-Nerode theorem for conventional automata as a degenerate case. In the second part of the paper, we show that the set $ \mathcal{W(A)} $ leads to applications for pattern matching and data compression. We show that a Wheeler generalized automata can be stored using $ \mathfrak{e} \log σ(1 + o(1)) + O(e) $ bits so that pattern matching queries can be solved in $ O(m \log \log σ) $ time, where $ \mathfrak{e} $ is the total length of all edge labels, $ e $ is the number of edges, $ σ$ is the size of the alphabet and $ m $ is the length of the pattern.</summary>
     <category term="cs.FL" scheme="http://arxiv.org/schemas/atom"/>
@@ -3702,11 +3702,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2302.12136v2</id>
+    <id>http://arxiv.org/abs/2302.12136v3</id>
     <title>Warehouse Problem with Bounds, Fixed Costs and Complementarity Constraints</title>
-    <updated>2026-08-05T17:20:33Z</updated>
-    <link href="https://arxiv.org/abs/2302.12136v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2302.12136v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-14T16:30:56Z</updated>
+    <link href="https://arxiv.org/abs/2302.12136v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.12136v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>This paper studies an open question in the warehouse problem where a merchant trading a commodity tries to find an optimal inventory-trading policy to decide on purchase and sale quantities during a fixed time horizon in order to maximize their total pay-off, making use of fluctuations in sale and cost prices. We provide the first known polynomial-time algorithms for the case when there are fixed costs for purchases and sales, optional complementarity constraints that prohibit purchasing and selling during the same time period, and bounds on purchase and sales quantities. We do so by providing an exact characterization of the extreme points of the feasible region and using this to construct a suitable network where a min-cost flow computation provides an optimal solution. We are also able to provide polynomial extended linear formulations for the original feasible regions. Our methods build on the work by Wolsey and Yaman (Discrete Optimization 2018). We also consider the problem without fixed costs and provide a fully polynomial time approximation scheme in a setting with time-dependent bounds.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-02-23T16:21:27Z</published>

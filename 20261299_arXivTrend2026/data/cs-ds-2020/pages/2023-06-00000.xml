@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/dyPnW3NOR/uaTAKnpRk6RzFOk9Y</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202306010000 TO 202306302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:17:27Z</updated>
+  <updated>2026-12-18T15:06:37Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202306010000+TO+202306302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>197</opensearch:totalResults>
@@ -21,6 +21,7 @@
     <published>2023-06-01T00:58:50Z</published>
     <arxiv:comment>62 pages, 1 figure</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
+    <arxiv:journal_ref>Mathematics of Operations Research, 51(4):3232-3251 (November 2026)</arxiv:journal_ref>
     <author>
       <name>Jian Ding</name>
     </author>
@@ -2854,21 +2855,29 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2306.11241v1</id>
+    <id>http://arxiv.org/abs/2306.11241v2</id>
     <title>Online Vector Bin Packing and Hypergraph Coloring Illuminated: Simpler Proofs and New Connections</title>
-    <updated>2023-06-20T02:39:07Z</updated>
-    <link href="https://arxiv.org/abs/2306.11241v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2306.11241v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper studies the online vector bin packing (OVBP) problem and the related problem of online hypergraph coloring (OHC). Firstly, we use a double counting argument to prove an upper bound of the competitive ratio of $FirstFit$ for OVBP. Our proof is conceptually simple, and strengthens the result in Azar et. al. by removing the dependency on the bin size parameter. Secondly, we introduce a notion of an online incidence matrix that is defined for every instance of OHC. Using this notion, we provide a reduction from OHC to OVBP, which allows us to carry known lower bounds of the competitive ratio of algorithms for OHC to OVBP. Our approach significantly simplifies the previous argument from Azar et. al. that relied on using intricate graph structures. In addition, we slightly improve their lower bounds. Lastly, we establish a tight bound of the competitive ratio of algorithms for OHC, where input is restricted to be a hypertree, thus resolving a conjecture in Nagy-Gyorgy et. al. The crux of this proof lies in solving a certain combinatorial partition problem about multi-family of subsets, which might be of independent interest.</summary>
+    <updated>2026-12-12T06:56:08Z</updated>
+    <link href="https://arxiv.org/abs/2306.11241v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.11241v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper studies the online vector bin packing (OVBP) problem and the online hypergraph coloring (OHC) problem. Throughout the whole paper the matrix view plays an important part.
+  Firstly, we introduce a notion of an online incidence matrix that is defined for every instance of OHC. Using this notion, we provide a simple reduction from OHC to OVBP, which allows us to carry known lower bounds of the competitive ratio of algorithms for OHC to OVBP. Our approach significantly simplifies the previous argument from Azar et al (2013) that relied on using intricate graph structures.
+  Secondly, we use a double counting argument to prove upper bounds of the competitive ratio of $FirstFit$ for OVBP. The double counting is applied to estimate the sum of entries of all online vectors viewed as a matrix. Our proof is conceptually simple, and strengthens the result in Azar et al (2013) by removing the dependency on the bin size parameter. We also provide matching lower bounds for both the discrete and continuous cases.
+  Lastly, we establish a tight bound on the competitive ratio of algorithms for OHC, where input is restricted to be a hypertree, thus resolving a conjecture by Nagy-Gy{ö}rgy and Imreh (2008). The crux of this proof lies in solving a certain combinatorial partition problem about multi-family of subsets, which might be of independent interest.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-06-20T02:39:07Z</published>
+    <arxiv:comment>fixed an error and simplified a proof</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
+    <arxiv:journal_ref>Discrete Applied Mathematics,2027</arxiv:journal_ref>
     <author>
       <name>Yaqiao Li</name>
     </author>
     <author>
       <name>Denis Pankratov</name>
+    </author>
+    <author>
+      <name>Yu Zhu</name>
     </author>
   </entry>
   <entry>
@@ -2923,18 +2932,19 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2306.11802v3</id>
+    <id>http://arxiv.org/abs/2306.11802v4</id>
     <title>Fast quantum algorithm for differential equations</title>
-    <updated>2025-09-15T23:25:42Z</updated>
-    <link href="https://arxiv.org/abs/2306.11802v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2306.11802v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Partial differential equations (PDEs) are ubiquitous in science and engineering. Prior quantum algorithms for solving the system of linear algebraic equations obtained from discretizing a PDE have a computational complexity that scales at least linearly with the condition number $κ$ of the matrices involved in the computation. For many practical applications, $κ$ scales polynomially with the size $N$ of the matrices, rendering a polynomial complexity in $N$ for these algorithms. Here we present a quantum algorithm with a complexity that is polylogarithmic in $N$ but is independent of $κ$ for a large class of PDEs. Our algorithm generates a quantum state from which features of the solution can be extracted. Central to our methodology is using a wavelet basis as an auxiliary system of coordinates in which the condition number of associated matrices becomes independent of $N$ by a simple diagonal preconditioner. We present numerical simulations showing the effect of the wavelet preconditioner for several differential equations. Our work could provide a practical way to boost the performance of quantum simulation algorithms where standard methods are used for discretization.</summary>
+    <updated>2026-12-12T18:19:00Z</updated>
+    <link href="https://arxiv.org/abs/2306.11802v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.11802v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Partial differential equations (PDEs) are ubiquitous in science and engineering. Prior quantum algorithms for solving the system of linear algebraic equations obtained from discretizing a PDE have a computational complexity that scales at least linearly with the condition number $κ$ of the matrices involved in the computation. For many practical applications, $κ$ scales polynomially with the size $N$ of the matrices, rendering a polynomial complexity in $N$ for these algorithms. Here we present a quantum algorithm with a complexity that is polylogarithmic in $N$ but is independent of $κ$ for a large class of PDEs. Our algorithm generates a quantum state from which features of the solution can be extracted. Central to our method is using a wavelet basis as an auxiliary basis in which a simple diagonal preconditioner makes the condition number of associated matrices independent of $N$. Crucially, to achieve polylogarithmic complexity, we avoid directly applying this preconditioner. Instead, we introduce a new algorithmic technique that distributes the solution across subspaces of an extended space, yielding a quantum representation from which the desired features can be extracted directly. We present numerical simulations showing the effect of the preconditioner for several differential equations. By removing the condition-number bottleneck, our work restores the possibility of exponential quantum advantage for PDEs and provides a practical way to boost the performance of quantum algorithms that use standard discretization~methods.</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-06-20T18:01:07Z</published>
-    <arxiv:comment>Added the wavelet approach; Added a new plot comparing the wavelet approach with the hybrid approach; Extended the work to non-periodic boundaries; Improved the presentation</arxiv:comment>
+    <arxiv:comment>This version is identical in content to the published version</arxiv:comment>
     <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Phys. Rev. Research 8, 043248 (2026)</arxiv:journal_ref>
     <author>
       <name>Mohsen Bagherimehrab</name>
     </author>
@@ -2953,6 +2963,8 @@
     <author>
       <name>Alán Aspuru-Guzik</name>
     </author>
+    <arxiv:doi>10.1103/2mlq-dbfg</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/2mlq-dbfg" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2306.11828v2</id>

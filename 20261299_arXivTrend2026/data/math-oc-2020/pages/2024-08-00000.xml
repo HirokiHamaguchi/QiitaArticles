@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/UtqPtfiFa8ewSjr013jp1of8YgQ</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202408010000 TO 202408312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:46:23Z</updated>
+  <updated>2026-12-18T14:57:01Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202408010000+TO+202408312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>409</opensearch:totalResults>
@@ -940,6 +940,7 @@
     <published>2024-08-04T18:24:02Z</published>
     <arxiv:comment>25 pages, 26 figures</arxiv:comment>
     <arxiv:primary_category term="eess.SY"/>
+    <arxiv:journal_ref>Information Sciences 718 (2025) 122365</arxiv:journal_ref>
     <author>
       <name>Sarah Boufelja Y.</name>
     </author>
@@ -949,6 +950,8 @@
     <author>
       <name>Robert Shorten</name>
     </author>
+    <arxiv:doi>10.1016/j.ins.2025.122365</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.ins.2025.122365" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2408.02136v1</id>
@@ -1713,6 +1716,7 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-08-06T21:27:53Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Optim. Theory Appl. 206 (2025) 8</arxiv:journal_ref>
     <author>
       <name>Alessandro Alla</name>
     </author>
@@ -1722,6 +1726,8 @@
     <author>
       <name>Elisa Calzola</name>
     </author>
+    <arxiv:doi>10.1007/s10957-025-02686-5</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10957-025-02686-5" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2408.03496v3</id>
@@ -3431,6 +3437,7 @@
     <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-08-13T15:43:09Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Convex Anal. 32 (2025) 511-544</arxiv:journal_ref>
     <author>
       <name>Adrian S. Lewis</name>
     </author>
@@ -3440,6 +3447,8 @@
     <author>
       <name>Tonghua Tian</name>
     </author>
+    <arxiv:doi>10.68381/jca32025</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca32025" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2408.06999v2</id>
@@ -4053,11 +4062,11 @@
     <link rel="related" href="https://doi.org/10.46298/jnsao-2025-15577" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2408.08130v1</id>
+    <id>http://arxiv.org/abs/2408.08130v2</id>
     <title>Kolm-Pollack Form, Translation Homotheticity and Tropical Limit of Production Technologies</title>
-    <updated>2024-08-15T12:55:05Z</updated>
-    <link href="https://arxiv.org/abs/2408.08130v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2408.08130v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-17T10:23:42Z</updated>
+    <link href="https://arxiv.org/abs/2408.08130v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.08130v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this paper, we consider a new class of generalized Convex structure and we investigate their tropical limits. Some properties are pointing out such that translation homotheticity and others ones allowing to consider the case of discrete production sets that are related to some specific dual forms. Along this line a general class of mathematical programs are derived and it is shown that they can be computed using standard methods. The proposed approach allows to deal with efficiency measures (output oriented or input oriented) on continuous and discrete data.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-08-15T12:55:05Z</published>
@@ -6349,15 +6358,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2408.12849v1</id>
+    <id>http://arxiv.org/abs/2408.12849v2</id>
     <title>Nonzero-sum Discrete-time Stochastic Games with Risk-sensitive Ergodic Cost Criterion</title>
-    <updated>2024-08-23T05:35:05Z</updated>
-    <link href="https://arxiv.org/abs/2408.12849v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2408.12849v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-15T05:07:33Z</updated>
+    <link href="https://arxiv.org/abs/2408.12849v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.12849v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this paper we study infinite horizon nonzero-sum stochastic games for controlled discrete-time Markov chains on a Polish state space with risk-sensitive ergodic cost criterion. Under suitable assumptions we show that the associated ergodic optimality equations admit unique solutions. Finally, the existence of Nash-equilibrium in randomized stationary strategies is established by showing that an appropriate set-valued map has a fixed point.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-08-23T05:35:05Z</published>
+    <arxiv:comment>The paper is withdrawn due to some technical flaws in the arguments</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Bivakar Bose</name>

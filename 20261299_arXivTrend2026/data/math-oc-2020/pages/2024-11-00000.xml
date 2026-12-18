@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/E66Gr5ygBoPwXov4XCeutX3yPUU</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202411010000 TO 202411302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:46:49Z</updated>
+  <updated>2026-12-18T14:57:26Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202411010000+TO+202411302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>464</opensearch:totalResults>
@@ -1983,9 +1983,12 @@
     <published>2024-11-06T19:17:23Z</published>
     <arxiv:comment>38 pages, preprint, ss</arxiv:comment>
     <arxiv:primary_category term="math.FA"/>
+    <arxiv:journal_ref>J. Convex Anal. 34 (2027) 49-76</arxiv:journal_ref>
     <author>
       <name>M. D. Voisei</name>
     </author>
+    <arxiv:doi>10.68381/jca34005</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca34005" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2411.04237v3</id>
@@ -2143,15 +2146,15 @@
     <link rel="related" href="https://doi.org/10.1007/s10732-025-09568-z" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2411.04301v2</id>
+    <id>http://arxiv.org/abs/2411.04301v3</id>
     <title>The one-shot problem: Solution to an open question of finite-fuel singular control with discretionary stopping</title>
-    <updated>2026-07-14T18:29:27Z</updated>
-    <link href="https://arxiv.org/abs/2411.04301v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2411.04301v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-19T15:02:29Z</updated>
+    <link href="https://arxiv.org/abs/2411.04301v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.04301v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We resolve a long-standing open question posed by Karatzas, Ocone, Wang, and Zervos (Stochastics, 2000) on finite-fuel singular stochastic control with discretionary stopping. Our approach introduces a novel "one-shot" solution technique, based on reduction to an auxiliary optimal stopping problem. We prove that, despite the convexity of the objective function, the waiting region of the optimal strategy need not be connected. Furthermore, we identify a qualitative transition in the optimal policy: even with arbitrarily small positive fuel, the solution can differ from the zero-fuel (pure optimal stopping) limit. These results reveal a fundamental non-robustness in such control problems, showing that zero-fuel models need not approximate behaviour under small but positive fuel constraints.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-11-06T22:54:55Z</published>
-    <arxiv:comment>53 pages, 9 figures</arxiv:comment>
+    <arxiv:comment>52 pages, 9 figures. To appear in The Annals of Applied Probability</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>John Moriarty</name>
@@ -3136,6 +3139,7 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-11-09T21:23:35Z</published>
     <arxiv:primary_category term="math.NA"/>
+    <arxiv:journal_ref>Systematic design of compliant morphing structures: A phase-field approach. Applied Mathematics &amp; Optimization, 91(2), 2025</arxiv:journal_ref>
     <author>
       <name>Jamal Shabani</name>
     </author>
@@ -3145,6 +3149,8 @@
     <author>
       <name>Blaise Bourdin</name>
     </author>
+    <arxiv:doi>10.1007/s00245-025-10237-7</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s00245-025-10237-7" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2411.06290v1</id>
@@ -6083,11 +6089,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2411.12085v1</id>
+    <id>http://arxiv.org/abs/2411.12085v2</id>
     <title>Lagrangian dual with zero duality gap that admits decomposition</title>
-    <updated>2024-11-18T21:49:57Z</updated>
-    <link href="https://arxiv.org/abs/2411.12085v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2411.12085v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-16T19:57:50Z</updated>
+    <link href="https://arxiv.org/abs/2411.12085v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.12085v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>For mixed integer programs (MIPs) with block structures and coupling constraints, on dualizing the coupling constraints the resulting Lagrangian relaxation becomes decomposable into blocks which allows for the use of parallel computing. However, the resulting Lagrangian dual can have non-zero duality gap due to the inherent non-convexity of MIPs. In this paper, we propose two reformulations of such MIPs by adding redundant constraints, such that the Lagrangian dual obtained by dualizing the coupling constraints and the redundant constraints have zero duality gap while still remaining decomposable. One of these reformulations is similar, although not the same as the RLT hierarchy. In this case, we present multiplicative bounds on the quality of the dual bound at each level of the hierarchy for packing and covering MIPs. We show our results are applicable to general sparse MIPs, where decomposability is revealed via the tree-decomposition of the intersection graph of the constraint matrix. In preliminary experiments, we observe that the proposed Lagrangian duals give better dual bounds than classical Lagrangian dual and Gurobi in equal time, where Gurobi is not exploiting decomposability.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-11-18T21:49:57Z</published>
@@ -6932,12 +6938,12 @@
     <link rel="related" href="https://doi.org/10.1109/TIT.2026.3715654" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2411.13711v1</id>
+    <id>http://arxiv.org/abs/2411.13711v2</id>
     <title>Almost Sure Convergence Rates and Concentration of Stochastic Approximation and Reinforcement Learning with Markovian Noise</title>
-    <updated>2024-11-20T21:09:09Z</updated>
-    <link href="https://arxiv.org/abs/2411.13711v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2411.13711v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper establishes the first almost sure convergence rate and the first maximal concentration bound with exponential tails for general contractive stochastic approximation algorithms with Markovian noise. As a corollary, we also obtain convergence rates in $L^p$. Key to our successes is a novel discretization of the mean ODE of stochastic approximation algorithms using intervals with diminishing (instead of constant) length. As applications, we provide the first almost sure convergence rate for $Q$-learning with Markovian samples without count-based learning rates. We also provide the first concentration bound for off-policy temporal difference learning with Markovian samples.</summary>
+    <updated>2026-11-19T18:10:56Z</updated>
+    <link href="https://arxiv.org/abs/2411.13711v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.13711v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper establishes, to our knowledge, the first almost sure convergence rate and the first maximal concentration bound with sub-Weibull tails for general contractive stochastic approximation algorithms with Markovian noise. As a corollary, we also obtain convergence rates in $L^p$. Key to our successes is a novel discretization of the mean ODE of stochastic approximation algorithms using intervals with diminishing (instead of constant) length. Applications yield the first almost sure convergence rate for $Q$-learning without count-based learning rates and the first maximal concentration bound for off-policy temporal difference learning, both with Markovian samples.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
@@ -8791,6 +8797,7 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-11-26T18:17:49Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Convex Anal. 33 (2026) 565-596</arxiv:journal_ref>
     <author>
       <name>Fouad Battahi</name>
     </author>
@@ -8803,6 +8810,8 @@
     <author>
       <name>Hassan Riahi</name>
     </author>
+    <arxiv:doi>10.68381/jca33036</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca33036" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2411.17668v2</id>
@@ -9591,19 +9600,19 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2411.19193v4</id>
+    <id>http://arxiv.org/abs/2411.19193v5</id>
     <title>The Price of Failure Risk: Clipped Barrier Policy Gradients with Convex Regularization</title>
-    <updated>2026-10-29T07:50:49Z</updated>
-    <link href="https://arxiv.org/abs/2411.19193v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2411.19193v4" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In many control problems, actions consume a resource budget, such as a wear allowance, and the probability of exhausting it within a given horizon must stay below a tolerance. A simple, widely used approach is to augment the state with the remaining budget, subtract an interior barrier from the utility and penalize exhaustion, so that policy-gradient methods can be applied unchanged. We clip the combined one-step reward from below at a level m to keep the returns of exploratory policies finite. The clip level is a price of failure risk, since the clipped value decomposes exactly into the utility before failure, the cost of the interior margin and m times a geometric failure risk. Consequently, an approximately optimal policy maximizes utility net of margin cost among policies with no greater risk. Its risk exceeds that of any comparison policy by at most order 1/m and can be certified from its value or from validation data. Our main result proves exponential convergence of the population policy-gradient flow for every parameter regularizer that is convex along generalized geodesics and sufficiently strong relative to the price. This extends the mean-field analysis from relative entropy to weight decay and to finite networks. Relative entropy adds parameter noise and a pull toward a prior, whereas weight decay provides only the pull. Action regularization bounds changes in failure risk by the relative entropy to a reference policy. The bounds are evaluated on an exact maintenance benchmark, a fuel-tank controller, a solvable flow and a benchmark-suite task.</summary>
+    <updated>2026-11-27T12:20:16Z</updated>
+    <link href="https://arxiv.org/abs/2411.19193v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.19193v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study policy learning when a decision maker limits the probability of exhausting a resource budget by a specified horizon. We add the remaining budget to the state, subtract an interior barrier from utility and clip the resulting reward below at $-m$. The expected discounted return equals stopped utility less the interior loss and a charge of $m/(1-β)$ per unit of geometric failure risk, where $β$ is the discount factor. An approximate maximizer is within its optimization error of the best utility net of interior loss among policies with no greater geometric risk. We bound its excess risk over a comparison policy in terms of interior loss, regularization cost and optimization error. The bound scales as $1/m$ when these terms are uniformly bounded. Risk can be assessed from a valid lower bound on value or from independent trajectories of the fixed policy. We prove exponential convergence of the exact population gradient flow when the parameter regularizer supplies sufficient curvature along generalized geodesics. The analysis covers relative entropy and convex potentials such as weight decay. For suitable potentials it also describes continuous-time training of a finite network. We bound the changes in value and risk when units are sampled independently from a softmax parameter law, and relate failure risk to the achieved action relative entropy to a reference policy. We illustrate the results with a grid-based wear-allowance benchmark, a learned lander and a numerically computed population gradient flow.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-11-28T15:04:43Z</published>
-    <arxiv:comment>40 pages, 8 figures, 1 table; Online Resource 1 (36 pages) as an ancillary file. Revised version; replaces v3 (text revised, the paper made independent of the Online Resource). Code: https://github.com/pma-papers/bpg-replication</arxiv:comment>
+    <arxiv:comment>43 pages, 9 figures, 1 table; Online Resource 1 (55 pages) and Online Resource 2 (code and records) as ancillary files. Revised version; replaces v4 (results sharpened, experiments revised, text shortened). Code: https://github.com/pma-papers/bpg-replication</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Pekka Malo</name>

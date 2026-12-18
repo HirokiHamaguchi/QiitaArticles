@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/A5RKJWSYGkNsKzvUNtmwjlL+HTQ</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202405010000 TO 202405312359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T22:46:02Z</updated>
+  <updated>2026-12-18T14:56:28Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202405010000+TO+202405312359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>536</opensearch:totalResults>
@@ -719,15 +719,16 @@
     <link rel="related" href="https://doi.org/10.1016/j.heliyon.2024.e31771" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2405.20912v6</id>
+    <id>http://arxiv.org/abs/2405.20912v8</id>
     <title>A Branch-Price-Cut-And-Switch Approach for Optimizing Team Formation and Routing for Airport Baggage Handling Tasks with Stochastic Travel Times</title>
-    <updated>2026-08-26T11:22:35Z</updated>
-    <link href="https://arxiv.org/abs/2405.20912v6" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2405.20912v6" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-14T12:08:09Z</updated>
+    <link href="https://arxiv.org/abs/2405.20912v8" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.20912v8" rel="related" type="application/pdf" title="pdf"/>
     <summary>In airport operations, optimally using dedicated personnel for baggage handling tasks plays a crucial role in the design of resource-efficient processes. Teams of workers with different qualifications must be formed, and loading or unloading tasks must be assigned to them. Each task has a time window within which it can be started and should be finished. Violating these temporal restrictions incurs severe financial penalties for the operator. In practice, various components of this process are subject to uncertainties. We consider the aforementioned problem under the assumption of time-dependent stochastic travel times across the apron. We present two binary program formulations to model the problem at hand and propose a novel solution approach that we call Branch-Price-Cut-and-Switch, in which we dynamically switch between two master problem formulations. Furthermore, we use an exact separation method to identify violated rank-1 Chvátal-Gomory cuts and utilize an efficient branching rule relying on task finish times. We test the algorithm on instances generated based on real-world data from a major European hub airport with a planning horizon of up to two hours, 30 flights per hour, and three available task execution modes to choose from. Our results indicate that our algorithm is able to significantly outperform existing solution approaches. Moreover, an explicit consideration of stochastic travel times allows for solutions that utilize the available workforce more efficiently, while simultaneously guaranteeing a stable service level for the baggage handling operator.</summary>
     <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-05-31T15:21:20Z</published>
+    <arxiv:comment>Accepted for publication in Computers &amp; Operations Research; Journal reference TBD</arxiv:comment>
     <arxiv:primary_category term="econ.GN"/>
     <author>
       <name>Andreas Hagn</name>
@@ -741,6 +742,8 @@
     <author>
       <name>Stefan Weltge</name>
     </author>
+    <arxiv:doi>10.1016/j.cor.2026.107767</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.cor.2026.107767" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2405.21023v1</id>

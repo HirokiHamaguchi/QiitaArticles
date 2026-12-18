@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/3XU67Qv6DcjqrbgAclf/Kibh3G8</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202604010000 TO 202604302359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T23:11:07Z</updated>
+  <updated>2026-12-18T15:00:20Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202604010000+TO+202604302359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>752</opensearch:totalResults>
@@ -538,11 +538,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.19381v1</id>
+    <id>http://arxiv.org/abs/2604.19381v2</id>
     <title>Sharp recovery and landscape guarantees for the nonconvex matrix LASSO</title>
-    <updated>2026-04-21T12:04:07Z</updated>
-    <link href="https://arxiv.org/abs/2604.19381v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.19381v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-03T21:13:50Z</updated>
+    <link href="https://arxiv.org/abs/2604.19381v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.19381v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Low-rank matrix recovery can be solved to statistical optimality by convex matrix optimization under the classical assumption of restricted isometry property (RIP). However, for large problems, the convex formulation is commonly replaced by a smooth rank-constrained factored nonconvex problem for which algorithmic theory typically only guarantees convergence to second-order critical points. In this paper, we develop a sharp and statistically optimal theory for second-order critical points of the factored nonconvex matrix LASSO (nuclear-norm--regularized least-squares estimator) under RIP with particular emphasis on the overparametrized regime where the search rank $r$ exceeds the ground-truth rank $r_*$. Our recovery error bounds reveal the precise role of nuclear norm regularization, interpolating between the classical convex rate and known rates for the unregularized nonconvex problem. Complementing this positive result, we give examples showing that, contrary to popular belief, rank overparametrization does not always improve the optimization landscape even under RIP. This negative result raises questions about the fundamental statistical recovery capability of rank-constrained nonconvex approaches in comparison to convex approaches which have worse computational scaling. All of our results generalize to arbitrary convex functions with nuclear-norm regularization under restricted strong convexity and smoothness. In particular, we give sharp conditions under which second-order critical points of the nonconvex problem either (1) approximately recover low-rank approximate minima of the convex problem or (2) exactly recover a low-rank global optimum if one exists.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
@@ -787,12 +787,15 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-22T02:09:17Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>Numerical Algorithms (2026)</arxiv:journal_ref>
     <author>
       <name>Peicong Cheng</name>
     </author>
     <author>
       <name>Makoto Yamashita</name>
     </author>
+    <arxiv:doi>10.1007/s11075-026-02548-9</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11075-026-02548-9" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2604.20109v1</id>
@@ -877,11 +880,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.20147v1</id>
+    <id>http://arxiv.org/abs/2604.20147v2</id>
     <title>Robust Out-of-Distribution Stochastic Optimization</title>
-    <updated>2026-04-22T03:24:41Z</updated>
-    <link href="https://arxiv.org/abs/2604.20147v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.20147v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-30T16:01:20Z</updated>
+    <link href="https://arxiv.org/abs/2604.20147v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.20147v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Data-driven decision-making under uncertainty typically presumes the collection of historical data from an unknown target probability distribution. However, one may have no access to any data from the target distribution prior to decision-making. To address this challenge, we propose robust out-of-distribution stochastic optimization, a novel data-driven framework that effectively utilizes relevant data distributions for robust decision-making under unseen distributions. A key feature of our framework is that all data distributions are assumed to be randomly generated from a meta-distribution over distributions. To describe uncertainty in distribution generation, we propose to learn a data-driven uncertainty set in a reproducing kernel Hilbert space (RKHS) from relevant data distributions, with adjustable conservatism. We then incorporate this set into a min-max stochastic program to derive robust decisions. Notably, under randomness of distribution generation, we establish rigorous out-of-distribution generalization guarantees for the uncertainty set as well as the solution. To ease problem-solving in RKHS, an approximate parametrization with a provably bounded suboptimality and a row generation strategy are presented. Extensive numerical experiments on multi-item newsvendor and portfolio optimization demonstrate the superior out-of-distribution performance of our decision-making framework under unseen data distribution, even when only a small or moderate number of relevant sources are available.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
@@ -1274,15 +1277,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.21132v3</id>
+    <id>http://arxiv.org/abs/2604.21132v4</id>
     <title>The Method of Ellipcenters for Strongly Convex Functions</title>
-    <updated>2026-06-26T14:04:19Z</updated>
-    <link href="https://arxiv.org/abs/2604.21132v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.21132v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The Method of Ellipcenters (ME), introduced in~\cite{ME2025} for strongly convex quadratic minimization, uses two gradient evaluations per iteration: one at the current iterate and one at a companion point on the same level set. We extend ME to the broader class of strongly convex functions with Lipschitz continuous gradient. We prove that ME contracts unconditionally at the linear rate $1-μ^2/L^2$, and that at every step where the two gradient directions are linearly independent, which, in dimension at least two, is every step generically, it matches the rate of gradient descent with exact line search. In that linearly independent case, a midpoint argument exploiting the level-set symmetry yields a further per-step improvement, which is global when the angle between the two gradients is uniformly bounded away from zero. The same symmetry forces this angle to be obtuse, so the improvement is strictly active at every such step. ME also converges in at most two steps in dimension two. Numerical experiments on regularized logistic regression confirm the theoretical predictions.</summary>
+    <updated>2026-12-03T02:04:31Z</updated>
+    <link href="https://arxiv.org/abs/2604.21132v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.21132v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Method of Ellipcenters (ME) of Behling, Correa Aquines, Ferreira Zanatta, and Guigues minimizes a strongly convex quadratic by moving, at each iteration, to the minimizer of the objective over the plane spanned by two gradients: one at the current iterate and one at a companion point on the same level set. We study this plane-search step for $L$-smooth, $μ$-strongly convex functions with condition number $κ=L/μ$. We prove that every step contracts the optimality gap by the factor $ρ^2-\sin^2θ_k/(4κ^2)$, with $ρ=(κ-1)/(κ+1)$ and $θ_k$ the angle between the two gradients; $ρ^2$ is the tight factor of steepest descent with exact line search, and no linear independence assumption is required. The level-set condition forces the two gradients to lie within the angle $\arctan(κ-1)$ of opposite directions. If the objective is twice differentiable at the minimizer, the asymptotic contraction factor is at most the two-step Chebyshev factor $(κ_*-1)^4/(κ_*^2+6κ_*+1)^2$ of the Hessian at the solution, and convergence is superlinear when that Hessian has at most two distinct eigenvalues. A performance-estimation computation indicates that the worst-case one-step factor lies strictly between $ρ^4$ and $ρ^2$. Experiments on regularized logistic regression illustrate the results.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-22T22:46:28Z</published>
-    <arxiv:comment>15 pages</arxiv:comment>
+    <arxiv:comment>15 pages, 1 figure, 4 tables. v4: substantially revised. The global rate is improved to rho^2 - sin^2(theta_k)/(4 kappa^2) for every step; a local rate is added; the claim of termination in at most two steps in dimension two and the sufficient conditions for linear independence of v1-v3 are withdrawn; experiments redone</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Yunier Bello-Cruz</name>
@@ -1912,11 +1915,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.22366v2</id>
+    <id>http://arxiv.org/abs/2604.22366v3</id>
     <title>Statistical Estimation of Monge Transport Maps via Brenier Potentials</title>
-    <updated>2026-09-02T11:49:22Z</updated>
-    <link href="https://arxiv.org/abs/2604.22366v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.22366v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-02T10:23:03Z</updated>
+    <link href="https://arxiv.org/abs/2604.22366v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.22366v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We introduce and analyze a statistical estimator for Monge transport maps: solutions to the quadratic optimal transport problem in the Euclidean space. For absolutely continuous source measures, this map is uniquely defined as the gradient of a convex function, a result known as Brenier's theorem. Without absolute continuity, the problem is relaxed, maps are replaced by coupling measures, and optimal couplings are supported on the subdifferential of a convex function, called a Brenier potential. This potential is the basis for our transport map statistical estimator, for measures known only through finite samples. We construct an explicit optimal Brenier potential for the empirical problem, with a simple closed form expression based on dual solutions. Our transport map estimator is then defined as a suitable subdifferential selection, and can be extended to $\mathbb{R}^d$. We exhibit convergence rates for this estimator based on a new error bound for the quadratic optimal transport problem. In the semi-discrete setting, where the target measure is finitely supported, our estimator enjoys sharper convergence rates. Our methodology does not rely on smoothness or continuity of the target Monge transport map and requires no computation beyond primal-dual solutions of the empirical finite dimensional problem. Finally, using similar proof techniques, we provide novel convergence rates for empirical couplings.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
@@ -1971,12 +1974,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.22487v1</id>
+    <id>http://arxiv.org/abs/2604.22487v2</id>
     <title>Non static exponential turnpike property for optimal control problems with symmetries and boundary conditions</title>
-    <updated>2026-04-24T12:14:04Z</updated>
-    <link href="https://arxiv.org/abs/2604.22487v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.22487v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Optimal control problems with symmetries often admit a non stationary turnpike property called trim turnpike, which characterizes the convergence of optimal solutions to certain symmetry induced trajectories called trim primitives. In this paper we establish an exponential trim turnpike property for a class of optimal control problems with structural properties related to Abelian Lie group symmetries. The key ingredient of our approach is the introduction of an appropriate reduced optimal control problem. We show that extremals of the original problem can be characterized through a reduced Hamiltonian boundary value problem that coincides with the optimality system of the reduced problem. Under a hyperbolicity assumption on the equilibrium of the corresponding reduced Hamiltonian system we prove that optimal trajectories remain exponentially close, up to boundary layers near the endpoints, to a trim primitive defined by the static reduced problem. The theoretical results are illustrated on three representative examples: linear and nonlinear problems with quadratic cost and the Kepler orbital transfer problem.</summary>
+    <updated>2026-11-27T12:51:12Z</updated>
+    <link href="https://arxiv.org/abs/2604.22487v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.22487v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Optimal control problems with symmetries often admit a non stationary turnpike property, called trim turnpike, in which optimal solutions converge to symmetry-induced trajectories called trims. We establish an exponential trim turnpike property for problems with cyclic variables, as arising from Abelian symmetries, when the final values of all state variables are prescribed. In this setting, optimal solutions converge to a trim that itself depends on the time horizon and the boundary conditions. The key contributions of this work are a characterization of the trim turnpike trajectory, obtained through an adapted formulation of the reduced problem and a midpoint anchoring, and the derivation of exponential estimates with constants independent of the time horizon. The results are illustrated on a linear--quadratic problem, a nonlinear problem with two cyclic variables, and the Kepler orbital transfer with prescribed final phase.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-24T12:14:04Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -2393,12 +2396,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.23104v1</id>
+    <id>http://arxiv.org/abs/2604.23104v2</id>
     <title>Rank One Completion for Higher Order Tensors</title>
-    <updated>2026-04-25T01:57:26Z</updated>
-    <link href="https://arxiv.org/abs/2604.23104v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.23104v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study the rank one completion problem for tensors of arbitrary orders. The notion of rank one determinable tensors is introduced. We explore its properties and propose a recursive algorithm for computing rank one tensor completion. This algorithm only requires solving linear systems and computing singular vectors. In the absence of noise, it produces a unique rank one completion under some assumptions. In the presence of noise, we show that the computed rank one tensor completion is close to the exact one when the noise is sufficiently small. Numerical experiments demonstrate the efficiency and accuracy of the proposed method.</summary>
+    <updated>2026-12-08T01:45:31Z</updated>
+    <link href="https://arxiv.org/abs/2604.23104v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.23104v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the rank one completion problem for tensors of arbitrary orders. The notion of rank one determinable tensors is introduced. We explore its properties and propose a recursive algorithm for rank one tensor completion. This algorithm only requires solving linear systems and computing singular vectors. In the absence of noise, it produces a unique rank one completion under some assumptions. In the presence of noise, we show that the computed rank one tensor is close to the exact completion when the noise is sufficiently small. Numerical experiments demonstrate the efficiency and accuracy of the proposed method.</summary>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-25T01:57:26Z</published>
@@ -3009,6 +3012,7 @@
     <published>2026-04-26T23:59:27Z</published>
     <arxiv:comment>12 pages, 3 figures</arxiv:comment>
     <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>J. Fluid Mech. 1044 (2026) R1</arxiv:journal_ref>
     <author>
       <name>Vicente Iligaray</name>
     </author>
@@ -3018,6 +3022,8 @@
     <author>
       <name>Federico Fuentes</name>
     </author>
+    <arxiv:doi>10.1017/jfm.2026.12039</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1017/jfm.2026.12039" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2604.23922v1</id>
@@ -3883,12 +3889,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.25357v1</id>
-    <title>Handling Overtime Constraints in Mixed Integer Linear Programming for Surgical Scheduling: A Comparison of Neural Network and Classical Linearization Techniques</title>
-    <updated>2026-04-28T08:24:25Z</updated>
-    <link href="https://arxiv.org/abs/2604.25357v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.25357v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Uncertainty in surgery durations continues to be difficult to account for in operating room scheduling. In particular, it remains complex to accurately incorporate uncertainty in surgical overtime constraints within mixed-integer linear programming (MILP) models. Therefore, we propose a method that integrates feedforward neural networks (FNNs) into MILP models to approximate the total surgery duration in these overtime constraints. The proposed approach is evaluated using real-life hospital data and compared against two classical approaches: scenario-based modelling and piecewise linear function approximations. We demonstrate that with a relatively small FNN, we achieve competitive operating room schedules in terms of both solution quality and computational performance. The FNN-based approach is the most computationally efficient with an optimality gap lower than 2% in all cases, achieves the highest operating room utilization in six out of eight considered cases, and on average produces simulated overtime probabilities closest to the predefined target.</summary>
+    <id>http://arxiv.org/abs/2604.25357v2</id>
+    <title>Handling Overtime Constraints in Mixed Integer Linear Programming for Surgical Scheduling: A Comparison of Neural Network and Classical Linearisation Techniques</title>
+    <updated>2026-12-02T12:57:34Z</updated>
+    <link href="https://arxiv.org/abs/2604.25357v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.25357v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Uncertainty in surgery durations continues to be difficult to account for in operating room scheduling. In particular, it remains complex to accurately incorporate uncertainty in surgical overtime constraints within mixed integer linear programming (MILP) models. Therefore, we propose a method that integrates feedforward neural networks (FNNs) into MILP models to approximate the total surgery duration in these overtime constraints. The proposed approach is evaluated using real-life hospital data and compared against two classical approaches: scenario-based modelling and piecewise linear function approximations. We demonstrate that with a relatively small FNN, we achieve competitive operating room schedules in terms of both solution quality and computational performance for different predefined allowed overtime probabilities. The FNN-based approach is computationally efficient, with the implicit formulation attaining an optimality gap below 6.5% in all instances within a time limit of 5 minutes. It achieves high OR utilisation, ranging from 74.0% to 87.2%, and on average yields simulated overtime probabilities and conditional expected overtimes that are closest to their predefined targets compared to the classical linearisation techniques.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-28T08:24:25Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -4093,14 +4099,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.25764v1</id>
+    <id>http://arxiv.org/abs/2604.25764v2</id>
     <title>Benders Cut Filtering for Affine Potential-Based Flow Problems with Robustness Scenarios and Topology Switching</title>
-    <updated>2026-04-28T15:27:53Z</updated>
-    <link href="https://arxiv.org/abs/2604.25764v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.25764v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Many large-scale optimization problems decompose into a master problem and scenario subproblems, a structure that can be exploited by Benders decomposition. In Benders decomposition, each iteration may generate many cuts from scenario subproblems, and adding all of them as constraints then causes the master problem to grow rapidly. These are constraints that may need to be added to the master problem to guarantee optimality and feasibility of solutions, but we can avoid adding those constraints that are never violated. Adding fewer cuts per iteration can reduce the number of cuts added in total, but increase the number of iterations. In contrast, the cuts filtered for regular cut selection in mixed-integer programming solvers are optional and added exclusively to improve runtime behavior.
-  We study Benders cut filtering: given the Benders cuts produced in an iteration, which subset should be added to the master problem? To our knowledge, few prior works have studied this question. We propose violation-based filtering (retaining the most-violated cuts), diversity-based filtering via k-medoids clustering on pairwise cosine distances (adding an original cut closest to the cluster centroid), and a hybrid that selects a most-violated cut per cluster. Each strategy can be augmented with an aggregated cut that retains discarded information.
-  Computational experiments on 149 instances of an affine potential-based flow problem with topology switching and robustness scenarios -- solved via Benders decomposition -- show that all informed filtering strategies solve at least 125 instances (vs. 91 for the unfiltered baseline), reducing shifted geometric mean solve time by 55-57%. The hybrid strategy attains the best geometric mean (271.89 s vs. 629.34 s, a 57% reduction, p &lt; 0.001).</summary>
+    <updated>2026-11-19T12:49:02Z</updated>
+    <link href="https://arxiv.org/abs/2604.25764v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.25764v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many large-scale optimization problems decompose into a master problem and scenario subproblems. Benders decomposition exploits this structure by iteratively solving the subproblems and adding constraints, called Benders cuts, to the master problem. We study Benders cut filtering: given a set of Benders cuts produced in one iteration, which subset should be added to the master problem? Adding all generated cuts can cause rapid master problem growth, whereas retaining fewer cuts may require more Benders iterations. To our knowledge, few prior works have studied this question for Benders cuts. Classical cut filtering techniques require modification because Benders cuts enforce constraints omitted from the master problem, whereas conventional cutting planes are optional inequalities that strengthen the relaxation. We propose violation-based filtering, diversity-based filtering via k-medoids clustering on cosine distances, and a hybrid that selects a most-violated cut per cluster. We compare these strategies with no filtering, random filtering, and our adaptation of SCIP's hybrid cut selector on an affine potential-based flow problem with topology switching and robustness scenarios. On instances solved by all configurations, our hybrid approach reduces the shifted geometric mean solve time by about 45% compared to no filtering, and by 39% compared to our adaptation of SCIP's hybrid cut selector. While violation-based filtering achieves a similar runtime, the hybrid approach requires about 17% fewer callback rounds. These results demonstrate the effectiveness of Benders cut filtering on this problem class and motivate evaluation in other domains.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-28T15:27:53Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -5454,12 +5458,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2605.00158v1</id>
+    <id>http://arxiv.org/abs/2605.00158v2</id>
     <title>Moral Hazard in LTI Dynamics: A Hypothesis Testing Approach</title>
-    <updated>2026-04-30T19:28:23Z</updated>
-    <link href="https://arxiv.org/abs/2605.00158v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2605.00158v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Many incentive design problems must contend with information asymmetries due to non-observation of efficiency (adverse selection) or non-observation of effort (moral hazard). And although a growing body of literature considers incentive design in control systems, the problem of designing incentives for control systems under information asymmetries has been less well-studied. This paper considers a model of moral hazard within control systems. In our model, the control system is described by an (affine) linear time-invariant (LTI) system with process noise. There is an agent who gets to choose (from between two choices) a linear state-feedback controller to apply to the LTI system, with one of the state-feedback controllers having a higher quadratic cost on the control inputs than the other. Our goal is to design a payment scheme that incentivizes the agent to choose the state-feedback controller that minimizes a quadratic cost on system states plus the time-discounted payment amount, subject to the understanding that the agent bears the control cost while being risk-averse with respect to their time-discounted payment. We formulate the problem as a constrained optimization, and prove that for a payment given after a fixed (but optimizable) time horizon the optimal payment scheme chooses the payment amount using a likelihood ratio hypothesis test. We numerically demonstrate our results by applying the derived optimal payment scheme to two examples: load frequency control (LFC) in power systems and wellness interventions for body weight loss.</summary>
+    <updated>2026-12-03T00:42:55Z</updated>
+    <link href="https://arxiv.org/abs/2605.00158v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.00158v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many incentive design problems must contend with information asymmetries due to non-observation of efficiency (adverse selection) or non-observation of effort (moral hazard). Although a growing body of literature considers incentive design in control systems, the problem of designing incentives for control systems under information asymmetries has been less studied. This paper considers a model of moral hazard within control systems. In our model, the control system is described by an (affine) linear time-invariant (LTI) system with process noise. There is an agent who gets to choose (from between two choices) a linear state-feedback controller to apply to the LTI system, with one of the state-feedback controllers having a higher quadratic cost on the control inputs than the other. Our goal is to design a payment scheme that incentivizes the agent to choose the state-feedback controller that minimizes a quadratic cost on system states plus the time-discounted payment amount, subject to the understanding that the agent bears the control cost while being risk-averse with respect to their time-discounted payment. We formulate the problem as a constrained optimization, and prove that for a payment given after a fixed (but optimizable) time horizon the optimal payment scheme chooses the payment amount using a likelihood ratio hypothesis test. We numerically demonstrate our results by applying the derived optimal payment scheme to two examples: load frequency control (LFC) in power systems and wellness interventions for body weight loss.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>

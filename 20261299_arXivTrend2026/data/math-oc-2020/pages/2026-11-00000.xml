@@ -2,10 +2,10 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/fhTN82tUkc5Uugp5qyG2fxI7q+k</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202611010000 TO 202611302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-12-03T01:30:46Z</updated>
+  <updated>2026-12-18T15:02:21Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202611010000+TO+202611302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
-  <opensearch:totalResults>1095</opensearch:totalResults>
+  <opensearch:totalResults>1102</opensearch:totalResults>
   <opensearch:startIndex>0</opensearch:startIndex>
   <entry>
     <id>http://arxiv.org/abs/2611.01373v1</id>
@@ -229,17 +229,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.01584v1</id>
-    <title>Smoothed analysis of stability radii for the assignment problem</title>
-    <updated>2026-11-01T05:10:28Z</updated>
-    <link href="https://arxiv.org/abs/2611.01584v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.01584v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Every linear program can tolerate small changes to its costs and still yield a solution of the original problem. The size of this tolerance measures how robust an optimal decision is to noise or numerical error, and how much regularization the problem can support. Classical sensitivity analysis can determine this tolerance only from an optimal solution. This paper provides a priori lower bounds on two measures of this tolerance -- the optimality gap and the $\infty$-norm stability radius -- for the $n$-by-$n$ linear assignment problem over the Birkhoff polytope. The bounds derive from a smoothed analysis, which adds Gaussian noise with standard deviation of at least $σ$ in every direction to an arbitrary base cost. At every fixed confidence level, uniformly over the base cost, both quantities are at least of order $σ/(n\sqrt{\log n})$. The radius bound is asymptotically sharp. Under isotropic noise, the worst case occurs when every assignment has equal cost, and in this case, a scaled stability radius converges in distribution to a standard exponential variable.</summary>
+    <id>http://arxiv.org/abs/2611.01584v2</id>
+    <title>Smoothed analysis of stability radii over 0/1 polytopes</title>
+    <updated>2026-12-05T04:56:35Z</updated>
+    <link href="https://arxiv.org/abs/2611.01584v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.01584v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A linear program over a polytope can tolerate small changes to its costs and still yield a solution of the original problem. The size of this tolerance measures how robust an optimal decision is to noise or numerical error, and how much regularization the problem can support. This paper provides a priori lower bounds on two measures of this tolerance -- the optimality gap and the $\infty$-norm stability radius -- for linear optimization over a polytope with 0/1 vertices, a class that includes shortest-path, spanning-tree, matching, and assignment problems. The bounds derive from a smoothed analysis, which adds Gaussian noise with standard deviation $σ$ to an arbitrary base cost. At every fixed confidence level, uniformly over the base cost, both quantities are at least of order $σ$ divided by a width parameter of the vertex set. For the $n$-by-$n$ assignment problem, the guaranteed order is $σ/(n \sqrt{\log n})$, the radius bound is asymptotically sharp, and in the worst case a scaled stability radius converges in distribution to a standard exponential variable.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-01T05:10:28Z</published>
-    <arxiv:comment>17 pages, 3 figures</arxiv:comment>
+    <arxiv:comment>18 pages, 4 figures, 1 table. Lean formalization, figure code and data: https://doi.org/10.5281/zenodo.24851696</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Michael P. Friedlander</name>
@@ -329,31 +329,31 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.01727v2</id>
+    <id>http://arxiv.org/abs/2611.01727v3</id>
     <title>Singular Tracking of Fractional Brownian Motion under Proportional Costs</title>
-    <updated>2026-11-14T12:04:19Z</updated>
-    <link href="https://arxiv.org/abs/2611.01727v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.01727v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study the tracking of fractional Brownian motion by adapted controls of finite variation, with quadratic loss and proportional adjustment costs. Let $B^H$ be standard fractional Brownian motion with Hurst parameter $H\in(0,1)$. We write $V_λ(T;a,b,σ)$ for the optimal expected cost of tracking $σB^H$ over a horizon $T&gt;0$, where $σ&gt;0$ is the target amplitude, $a&gt;0$ weights the quadratic loss, and $λb$ is the cost per unit of adjustment, with $λ,b&gt;0$. We prove \[V_λ(T;a,b,σ)\underset{λ\to0}{\sim}κ_HT a^{(1-H)/(1+H)}(λb)^{2H/(1+H)}σ^{2/(1+H)}. \] Here $κ_H&gt;0$ is the long-run optimal cost per unit time in the normalized problem $a=b=σ=λ=1$. Observing the entire past does not change $κ_H$. For the normalized problem with full past information, a horizon $L&gt;0$ and a terminal adjustment to the target, the difference between its value and $κ_H L$ is bounded uniformly in $L$. This estimate also yields continuity of $κ_H$ in $H$. In the Brownian case, $κ_{1/2}=\frac12(\frac32)^{2/3}$. We extend the asymptotic formula to nonstationary targets under a coupling condition on local paths and their observation filtrations. We verify this condition for Gaussian Volterra targets under Brownian observation. All asymptotically optimal controls have the same leading-order split between tracking and adjustment costs. We also give primal and dual bounds on $κ_H$. For $H&lt;1/2$, we construct approximations based on exponential sums with positive weights and quantify their error as the horizon grows.</summary>
+    <updated>2026-12-13T16:15:34Z</updated>
+    <link href="https://arxiv.org/abs/2611.01727v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.01727v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the tracking of fractional Brownian motion by adapted controls of finite variation, with quadratic loss and proportional adjustment costs. Let $B^H$ be standard fractional Brownian motion with Hurst parameter $H\in(0,1)$. We write $V_λ(T;a,b,σ)$ for the optimal expected cost of tracking $σB^H$ over a horizon $T&gt;0$, where $σ&gt;0$ is the target amplitude, $a&gt;0$ weights the quadratic loss, and $λb$ is the cost per unit of adjustment, with $λ,b&gt;0$. For fixed $H$, we prove \[ V_λ(T;a,b,σ)\underset{λ\to0}{\sim}κ_H T a^{(1-H)/(1+H)}(λb)^{2H/(1+H)}σ^{2/(1+H)}. \] Here $κ_H&gt;0$ is the long-run optimal cost per unit time in the normalized problem $a=b=σ=λ=1$. In the Brownian case, $κ_{1/2}=\frac12(\frac32)^{2/3}$. As $H\downarrow0$, we obtain $κ_H=1/4+(H/4)\log(1/H)+O(H)$. A uniform finite-horizon estimate identifies the cost of the initial adjustment and shows that the limits $H\downarrow0$ and $λ\downarrow0$ do not commute. Observing the entire past leaves $κ_H$ unchanged. With full past information and a terminal adjustment to the target, the normalized value differs from $κ_H L$ by a bounded amount, uniformly over horizons $L&gt;0$. This bound yields continuity of $κ_H$ in $H$. We extend the formula to nonstationary targets under a coupling condition on local paths and their observation filtrations. We verify it for a class of Gaussian Volterra targets under Brownian observation. All asymptotically optimal controls have the same leading-order split between tracking and adjustment costs. We also give primal and dual bounds on $κ_H$. For $H&lt;1/2$, we bound the error in the value as the horizon grows when the kernel is approximated by positive exponential sums.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-01T09:24:19Z</published>
-    <arxiv:comment>48 pages, 2 figures</arxiv:comment>
+    <arxiv:comment>51 pages, 2 figures. Version 3 adds Section 7.3 on the asymptotic expansion of $κ_H$ as $H\downarrow0$ and the non-commutation of the small-Hurst and small-cost limits</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Alexandre Autran</name>
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.01739v1</id>
-    <title>Expected Minimax Regret Rates for Adaptive LQG Control on Fixed Parameter Sets</title>
-    <updated>2026-11-01T09:39:51Z</updated>
-    <link href="https://arxiv.org/abs/2611.01739v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.01739v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study how a fixed model family determines expected minimax regret in adaptive LQG control. The family is compact and affine, with partial observation and unknown noise covariances. We quantify how information from residual covariances and input responses can vanish relative to differences between optimal control laws. This relation yields matching bounds that classify regret as bounded, logarithmic, sublinear polynomial or linear. Polynomial exponents are rational. For real algebraic model and cost data, a terminating procedure determines the regret class and the exact exponent of polynomial growth before data collection. A causal policy attains these rates using model estimation and bounded probes, reselecting model sets from observations without a supplied common stabilizer. For costs with fixed positive definite output and input weights, polynomial exponents are at most one half.</summary>
+    <id>http://arxiv.org/abs/2611.01739v2</id>
+    <title>Minimax Regret Rates for Adaptive LQG Control on Fixed Parameter Sets</title>
+    <updated>2026-12-04T20:04:59Z</updated>
+    <link href="https://arxiv.org/abs/2611.01739v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.01739v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We characterize expected minimax regret in adaptive linear-quadratic-Gaussian (LQG) control on compact, affinely parameterized families with partial observations and unknown noise covariances. Regret is bounded, logarithmic, sublinear polynomial, or linear, with matching bounds in the growing regimes and rational polynomial exponents. Across the logarithmic and sublinear polynomial regimes, regret grows faster when information from residual covariances and input responses vanishes faster relative to differences in optimal laws. For state costs and exact real algebraic data, a terminating offline procedure determines the regret class and the exact exponent in the sublinear polynomial regime. A causal policy attains these rates without a supplied common stabilizer. When optimal laws vary, it selects model sets from pulse responses. With fixed positive definite output and input weights, regret is at most of square-root order.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-01T09:39:51Z</published>
-    <arxiv:comment>23 pages, no figures</arxiv:comment>
+    <arxiv:comment>21 pages, 2 figures, 1 table</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Zhaobo Liu</name>
@@ -2039,11 +2039,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.04325v1</id>
+    <id>http://arxiv.org/abs/2611.04325v2</id>
     <title>Computing Invariant Reachable Sets through Sum-of-Squares Programming</title>
-    <updated>2026-11-03T05:06:08Z</updated>
-    <link href="https://arxiv.org/abs/2611.04325v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.04325v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-07T19:52:34Z</updated>
+    <link href="https://arxiv.org/abs/2611.04325v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.04325v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Funnels, time-varying invariant sets around nominal trajectories, certify that a closed-loop system tracks its plan, and can be composed into verified motion plans. Their computation by sum-of-squares (SOS) programming is well established in formulation but not in practice: the result depends on implementation choices such as the initial guess, Lyapunov function normalization, and termination rule, which the literature documents only briefly. This paper presents a self-contained treatment of SOS-based funnel computation, implemented in the open-source package computeSOSFunnels. We propose a minimum-volume formulation with inlet and outlet constraints under which funnels with coinciding nominal endpoints compose by construction. Numerical experiments on a unicycle, with timing studies on a cart-pole and a 12-state quadrotor, characterize the pipeline: infeasible initial guesses are partly decidable before solving, the certificate shows no violations among 39,000 boundary samples per funnel under the true dynamics, and constructing the semidefinite program, not solving it, dominates computation time.</summary>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
@@ -2273,15 +2273,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.07114v1</id>
+    <id>http://arxiv.org/abs/2611.07114v2</id>
     <title>How to Look Inside the Black Box: A Survey of Yu. E. Nesterov's Contributions (On the Award of the 2026 Gauss Prize)</title>
-    <updated>2026-11-03T12:49:43Z</updated>
-    <link href="https://arxiv.org/abs/2611.07114v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.07114v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-02T18:10:48Z</updated>
+    <link href="https://arxiv.org/abs/2611.07114v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.07114v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>On July 23, 2026, at the opening of the International Congress of Mathematicians in Philadelphia, the International Mathematical Union announced the award of the Gauss Prize to Yurii Evgenievich Nesterov -- an award for mathematical work with significant applications outside mathematics. This article explains the mathematical content of the recognized work of Yu. E. Nesterov and traces its influence on modern computational practice. The exposition is based on a concept that Yu. E. Nesterov himself regards as one of his main results: the classical complexity theory of convex optimization is oriented toward a black-box oracle, but its pessimistic bounds can be overcome by using a priori information about the internal structure of the objective function. We trace Yu. E. Nesterov's scientific career, then introduce the language of oracle complexity together with a classification of objective function models (geometric, algebraic, and structural), and subsequently discuss his main results in chronological order: the fast gradient method, fast automatic differentiation, the theory of self-concordant barriers and polynomial-time interior-point methods, the $π/2$ theorem, the stable dynamics model of traffic flows, the smoothing technique, primal-dual methods, cubic regularization of Newton's method, the modified Gauss--Newton scheme, coordinate descent methods and methods for huge-scale problems, gradient-free methods, universal gradient methods, implementable tensor methods, and "superfast" methods. Each topic is accompanied by historical background, precise statements specifying the problem class, oracle, and type of guarantee, examples, and a discussion of the current state of the art.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-03T12:49:43Z</published>
-    <arxiv:comment>115 pages, in English; 7 figures, 4 tables, 191 references</arxiv:comment>
+    <arxiv:comment>115 pages, in English; 7 figures, 4 tables, 194 references. Minor updates to discussion and references in Sections 13 and 17</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>A. V. Gasnikov</name>
@@ -2590,11 +2590,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.05508v1</id>
+    <id>http://arxiv.org/abs/2611.05508v2</id>
     <title>Generalized Disjunctive Programming with Derivative-Free Configuration Search</title>
-    <updated>2026-11-03T19:09:21Z</updated>
-    <link href="https://arxiv.org/abs/2611.05508v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.05508v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-02T16:43:54Z</updated>
+    <link href="https://arxiv.org/abs/2611.05508v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.05508v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Generalized disjunctive programming (GDP) describes process design alternatives with Boolean variables, disjunctions, and logical propositions, and fixing one configuration leaves a subproblem in the continuous variables. Conventional GDP methods require explicit equations, which a simulator may not expose, and mixed-integer nonlinear programming (MINLP) reformulations can be intractable for nonconvex models. The external-variable reformulation turns configuration choice into an optimization over an integer lattice whose objective is the subproblem value, which derivative-free optimization (DFO) can search while the GDP model continues describing the alternatives. We pair GDP models with surrogate DFO methods and the direct-search method NOMAD and compare them with discrete steepest descent (D-SDA), logic-based and MINLP solvers, and enumeration on nine process models, 21 test functions, a pharmaceutical flowsheet simulated in PharmaPy, and a catalytic distillation column with 100,947 configurations. On the largest reactor network, the surrogate methods MISO and RBFOpt reach the reference in nine or ten of ten runs with about 30 subproblem solves, whereas logic-based methods solve nearly one subproblem for each admissible configuration and most D-SDA descents end at one local minimum. In the flowsheet example, where GDP solvers do not apply, RBFOpt and MISO find the best of 36 simulated configurations in every run with 20 evaluations. For the catalytic column, D-SDA and MISO reach the best known design with 100 evaluations, whereas MINLP solvers find no design within 15% of it and global solvers return contradictory certificates. This search pays off when the configuration space is too large to enumerate, has deceptive local minima, or has MINLP reformulations that fail, and enumeration or a direct reformulation is simpler for small algebraic models.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-03T19:09:21Z</published>
@@ -2646,11 +2646,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.05726v4</id>
+    <id>http://arxiv.org/abs/2611.05726v5</id>
     <title>Do Language Models Know Which Constraints Belong Together?</title>
-    <updated>2026-11-15T02:01:43Z</updated>
-    <link href="https://arxiv.org/abs/2611.05726v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.05726v4" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-10T21:08:26Z</updated>
+    <link href="https://arxiv.org/abs/2611.05726v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.05726v5" rel="related" type="application/pdf" title="pdf"/>
     <summary>Dantzig--Wolfe reformulation strengthens the linear relaxation of a mixed-integer program by convexifying constraint families, and each candidate costs a column generation run. The choice is hard when families strengthen the bound only together, as in classical lot-sizing, network-design, and facility-location formulations. We prove that when an evaluation convexifies at most $s$ of $k$ families, methods that observe only bounds need of order $k^w$ evaluations to find a hidden group of $w$ families in the worst case. A prediction missing $e$ members reduces this to $Θ(k^e)$ through a staged search that need not know $e$. The orders extend to several groups, prices, and growing evaluation costs. We study two predictors: a lookahead at an optimal LP dual, which vanishes on groups whose families share no variable, and language models reading the model, verified by the staged search in JointDW. Such groups appear in three of ten MIPLIB-NL models whose bound can be improved and in all 59 benchmark instances. Given the coefficients of constructed models with up to 16 families, one language model names a true group first in 249 of 252 answers. On the benchmark instances, decompositions chosen by language models from the text solve faster than those of GCG's detector.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
@@ -2754,11 +2754,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.05819v1</id>
+    <id>http://arxiv.org/abs/2611.05819v2</id>
     <title>Analysis of a Two Membrane Thermoelastic Problem</title>
-    <updated>2026-11-04T01:55:59Z</updated>
-    <link href="https://arxiv.org/abs/2611.05819v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.05819v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-12T20:53:31Z</updated>
+    <link href="https://arxiv.org/abs/2611.05819v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.05819v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We formulate and study a mathematical model of a thermoforming process involving two interdependent thermoelastic membranes coupled with equations governing heat transfer. These membranes interact with each other through means of elastic forces and thermal transfer which determines changes in elastic properties and further deform the membranes. The two thermoelastic membranes lead to a pair of implicit obstacle problems which are modeled both as a 2-membrane problem or a pair of quasi-variational inequalities. Mathematically, the primary model couples an elliptic two membrane problem with associated nonlinear elliptic equations describing temperature distribution. We show, under physically relevant conditions, the existence of solutions via a fixed point approach that involves reformulation of the problem to improve regularity of solutions.</summary>
     <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -3959,12 +3959,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.08297v1</id>
-    <title>A Proximal Newton Framework with Local Superlinear Convergence for Simple Bilevel Optimization</title>
-    <updated>2026-11-05T16:57:36Z</updated>
-    <link href="https://arxiv.org/abs/2611.08297v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.08297v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In this paper, we study a penalty method for simple bilevel optimization in which the lower-level objective has a convex composite structure. Our approach is based on a vanishing-penalty reformulation, which gives rise to a sequence of penalized problems as the penalty parameter decreases. A key difficulty is that metric subregularity of the lower-level optimality mapping does not, in general, yield a uniform error bound for the penalized problems as the penalty parameter vanishes, preventing a direct application of standard proximal Newton theory. To address this difficulty, we first analyze a regularized proximal Newton step by exploiting the specific structure of simple bilevel problems, and establish the local estimates that underpin superlinear convergence. Building on this local analysis, we propose SiB-Newton, which incorporates the proximal Newton step into a globalization strategy. We establish convergence guarantees for SiB-Newton and show that, under suitable local conditions, Newton steps are eventually accepted and the iterates converge at a superlinear rate. Numerical experiments on synthetic examples verify the predicted local superlinear convergence rate.</summary>
+    <id>http://arxiv.org/abs/2611.08297v2</id>
+    <title>Regularized Inexact Proximal Newtonian Methods for Simple Bilevel Optimization</title>
+    <updated>2026-12-15T13:05:41Z</updated>
+    <link href="https://arxiv.org/abs/2611.08297v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.08297v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper is devoted to the study of a broad class of models labeled as simple bilevel optimization, where the objective functions at both lower and upper levels depend on the same variable. The main contribution is proposing and developing a generalized Newtonian method to compute an optimal solution; this seems to be the first second-order method specifically designed for simple bilevel optimization. Our approach is based on a vanishing-penalty reformulation, which gives rise to a sequence of penalized problems the penalty parameter tending to zero. Employing tools of variational analysis and generalized differentiation, we design and investigate regularized inexact Newton methods under a weak assumption on the metric subregularity of the subgradient mapping associated with the convex objective at the lower level. However, this general property doesn't ensure a uniform error bound for the penalized problems as the penalty parameter vanishes, thus creating significant difficulties in conducting convergence analysis. To address this challenge, we first analyze a local regularized proximal Newton step by exploiting the specific structure of simple bilevel problems to provide desired local estimates that underpin superlinear convergence. Building on this local analysis, we propose a novel SiB-Newton method, which incorporates the proximal Newton step into a globalization strategy. We establish convergence guarantees for the proposed SiB-Newton algorithm and show that, under suitable local conditions, Newton steps are eventually accepted and the iterates converge at a superlinear rate. Numerical experiments on synthetic examples verify a high performance of the designed Newtonian method.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-05T16:57:36Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -5391,11 +5391,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.10812v1</id>
+    <id>http://arxiv.org/abs/2611.10812v2</id>
     <title>A Low-Rank Augmented Lagrangian Frank-Wolfe-Based Method for SDPs with Unbounded Feasible Regions</title>
-    <updated>2026-11-07T15:44:40Z</updated>
-    <link href="https://arxiv.org/abs/2611.10812v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.10812v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-10T11:14:53Z</updated>
+    <link href="https://arxiv.org/abs/2611.10812v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.10812v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>In contrast to HALLaR (Monteiro et al. 2026), which is designed for solving problems with a trace-bounding constraint, this work develops a new augmented Lagrangian (AL) method, HALLaR+, for solving large-scale semidefinite programming problems without such constraint. Even though a trace constraint which preserves an optimal solution can always be added, choosing its bound is challenging: a value that is too small may exclude all optimal solutions, whereas one that is too large may substantially increase the computational effort. HALLaR+ is also a low-rank inexact AL method but, in contrast to HALLaR, it doubles the penalty parameter at every AL iteration and its AL subproblems have unbounded feasible regions that are approximately solved by a relaxed unbounded Frank--Wolfe (RUFW) variant. Its analysis relies on a uniform bound on the diameters of the sublevel sets of all generated AL subproblems instead of a bounded feasible set. Assuming that a primal--dual KKT pair exists and the primal optimal set is nonempty and bounded, it is shown that HALLaR+ returns a $\varepsilon$-primal-dual feasible solution in $\tilde {\mathcal O}(\varepsilon^{-2})$ total RUFW iterations. Numerical results suggest that HALLaR+ has very promising competitive performance against current state-of-the-art solvers.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-07T15:44:40Z</published>
@@ -5919,15 +5919,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.11419v1</id>
+    <id>http://arxiv.org/abs/2611.11419v2</id>
     <title>Solution Size Growth as an Obstacle to Iterative Refinement for Linear Optimization</title>
-    <updated>2026-11-08T14:32:42Z</updated>
-    <link href="https://arxiv.org/abs/2611.11419v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.11419v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-03T17:28:43Z</updated>
+    <link href="https://arxiv.org/abs/2611.11419v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.11419v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Iterative refinement is a technique used to exponentially boost the precision of the solution to certain problems by solving a sequence of related problem instances. We study the size of the solutions arising from the sequence of problems produced by the iterative refinement algorithm when applied to linear optimization problems (LPs). We introduce a class of problems for which the size of such solutions can grow exponentially with the number of refinement iterations, and we show evidence that to avoid this undesirable behavior, a black-box LP solver would have to be \emph{lucky}---a concept introduced formally in this paper, by which we mean that the solver would have to return a solution of better quality than what is required by its termination tolerances. Furthermore, we show that the exponential scaling occurs if one uses a natural instantiation of the simplex algorithm using Bland's pivoting rule. We discuss the implications of our lower bound on the solution size for optimization algorithms whose running time depends polynomially on the solution size, such as quantum multiplicative weights update algorithms and quantum matrix games algorithms.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-08T14:32:42Z</published>
+    <arxiv:comment>Updated introduction to better explain the implications of this paper</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Henry Graven</name>
@@ -6581,11 +6582,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.12577v1</id>
+    <id>http://arxiv.org/abs/2611.12577v2</id>
     <title>Monetisation and Cost Function Scalarisation Cannot Guarantee Valid Multi-Criteria Decision-Making</title>
-    <updated>2026-11-09T15:36:19Z</updated>
-    <link href="https://arxiv.org/abs/2611.12577v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.12577v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-14T13:47:48Z</updated>
+    <link href="https://arxiv.org/abs/2611.12577v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.12577v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Monetary quantities are not preferences. Cost is an object-related system performance; value-for-money is an actor's subjective evaluation of it. Monetisation embeds trade-off information: its conversion coefficients express valuations and determine how heterogeneous performances compensate one another. Cost-benefit analysis, even net present value, yields quantities of money, not the preference value actors attribute to them.
   This creates a monetisation paradox. Cost enters a multi-criteria problem as one performance among several, but money is then elevated into the universal representation of all others, creating representational dominance. The problem collapses into a single-criterion one in which every performance acts only through its imposed monetary equivalent. Cost-function scalarisation does not resolve this by substituting points, normalised scores, losses, or penalties: these transformations and their weights fix preference directions, intensities, and trade-offs, so they are implicit preference models, yet are treated as technical constructs rather than measured and validated.
   A well-defined scalar optimum is therefore not necessarily a decision-valid multi-criteria outcome. Numerical commensurability does not establish preference commensurability. Decision validity requires heterogeneous performances to be transformed into actor preferences in a unified preference domain. Preference is relational and contextual, yet can be represented on an affine scale. Preference Function Modelling and the Linear Preference Space provide the commensurability required for valid aggregation. The decision criterion should thus maximise aggregated actor preference over the feasible and acceptable design-decision space, not monetised quantities or scalarised scores.</summary>
@@ -6866,12 +6867,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.12766v2</id>
+    <id>http://arxiv.org/abs/2611.12766v3</id>
     <title>Riemannian Real-Time Optimization for Robotics: Active Set SQP Parametric Pathfollowing</title>
-    <updated>2026-11-19T20:41:18Z</updated>
-    <link href="https://arxiv.org/abs/2611.12766v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.12766v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Robot optimal control often combines Euclidean states with configurations on Lie groups and other smooth manifolds. This paper develops a parametric Riemannian Newton pathfollowing method based on homotopy quadratic programs and parallel strict-working-set tasks. It specifies the event handling, working-set exchanges, matrix factor updates, synchronization, and residual checks used by the algorithm. Tracking guarantees are given under mildly degenerate regularity conditions and the Riemannian strong second-order sufficient condition. Drone navigation and arm manipulation are formulated as geometric optimal-control problems, including finite-force grasp acquisition, transport and supported release. Numerical examples illustrate drone navigation and arm pick-and-place through KKT-residual histories and MuJoCo simulations, together with preliminary initialization results for the full-horizon optimal-control problems.</summary>
+    <updated>2026-12-11T20:32:38Z</updated>
+    <link href="https://arxiv.org/abs/2611.12766v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.12766v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In nonlinear model predictive control a robot updates its planned trajectory whenever a new measurement arrives. Even a small change in the measured state can alter which constraints are active. We develop a Riemannian sequential quadratic programming method that uses the previous trajectory and its multipliers to compute the next control. The method builds a quadratic model in the tangent space and follows a piecewise affine path from an auxiliary problem with a known solution to the target quadratic program. When several working sets represent the same solution, the algorithm can follow their paths in parallel. It maps the candidates back to the manifold and compares their optimality residuals in the nonlinear problem. We derive a local tracking bound accounting for prediction errors and changes of working set. We test a Rust implementation in MuJoCo on drone navigation around an obstacle and robotic pick-and-place. The flight experiments show how preserving the geometry improves the consistency of the predicted motion. The manipulation experiments identify the cost of long prediction horizons as the main limitation on feedback speed.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-09T17:39:34Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -7059,12 +7060,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.13220v1</id>
+    <id>http://arxiv.org/abs/2611.13220v2</id>
     <title>Optimality Guarantees for Minimum Variance Subset Selection via Semidefinite Programming</title>
-    <updated>2026-11-09T20:46:44Z</updated>
-    <link href="https://arxiv.org/abs/2611.13220v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.13220v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Given a set of data points in Euclidean space and a prescribed cardinality $k$, the minimum variance $k$-subset problem asks for $k$ points minimizing their average squared distance from their centroid. We develop a semidefinite programming (SDP) framework for exact recovery and global optimization. First, we show that the natural SDP relaxation fails Slater's condition. Identifying the proper face containing its feasible region yields an equivalent, lower-dimensional, strictly feasible formulation that enjoys strong duality. A primal--dual characterization of optimality then gives geometric necessary and sufficient conditions under which the SDP relaxation is guaranteed to be tight. These conditions reveal how tightness depends on the internal geometry of the selected subset and on its separation from the remaining points. Second, we embed the SDP relaxation in a branch-and-cut algorithm combining first-order optimization, valid inequalities and dimension-reducing branching. Extensive experiments on public data sets, with up to 1,500 points and different values of $k$, show that the method strongly outperforms general-purpose exact solvers as the number of points and cardinality increase.</summary>
+    <updated>2026-12-14T20:34:57Z</updated>
+    <link href="https://arxiv.org/abs/2611.13220v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.13220v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Given a set of data points in Euclidean space and a prescribed cardinality $k$, the minimum variance $k$-subset problem asks for $k$ points minimizing their average squared distance from their centroid. We develop a semidefinite programming (SDP) framework for exact recovery and global optimization. First, we show that the natural SDP relaxation fails Slater's condition. Identifying the proper face containing its feasible region yields an equivalent, lower-dimensional, strictly feasible formulation that enjoys strong duality. A primal-dual characterization of optimality then gives geometric sufficient conditions under which the SDP relaxation is guaranteed to be tight. We establish two complementary certificates: one based on perfect separation and the other accounting for the internal geometry of the selected subset. Second, we embed the SDP relaxation in a branch-and-cut algorithm combining first-order optimization, valid inequalities and dimension-reducing branching. Extensive experiments on public datasets, with up to $1{,}500$ points and different values of $k$, show that the method strongly outperforms general-purpose exact solvers as the number of points and cardinality increase.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-09T20:46:44Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -7249,11 +7250,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.13421v1</id>
+    <id>http://arxiv.org/abs/2611.13421v2</id>
     <title>Boundary-controlled irreversible port--Hamiltonian modeling and structure-preserving discretization of tubular reactors</title>
-    <updated>2026-11-10T01:04:58Z</updated>
-    <link href="https://arxiv.org/abs/2611.13421v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.13421v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-07T05:32:46Z</updated>
+    <link href="https://arxiv.org/abs/2611.13421v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.13421v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>This paper presents a boundary-controlled irreversible port-Hamiltonian model and a structure-preserving spatial discretization for a non-isothermal tubular reactor with axial convection, variable-density momentum dynamics, chemical reaction, mass diffusion, heat conduction, and jacket heat transfer. Reaction, diffusion, and heat conduction are described by irreversible port-Hamiltonian channels, whereas convection and momentum are represented by a weighted Eulerian interconnection. The boundary ports recover the axial energy flux and the corresponding entropy flux. A partitioned finite-element method is then formulated in conservative coordinates using a power-preserving change of variables. The semi-discrete model satisfies the Hamiltonian balance and a discrete entropy balance with non-negative entropy production due to reaction, diffusion, heat conduction, and jacket heat transfer. Numerical results for an open tubular reactor are validated against independently computed continuous steady boundary-value solutions and show the transient temperature, composition, and velocity profiles in the very-low-Mach regime. The same discretization is also tested with reciprocal Soret--Dufour coupling, for which the discrete entropy production remains non-negative.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-10T01:04:58Z</published>
@@ -7427,18 +7428,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.13585v1</id>
+    <id>http://arxiv.org/abs/2611.13585v2</id>
     <title>Approximating graphic TSP by b-matchings</title>
-    <updated>2026-11-10T04:57:54Z</updated>
-    <link href="https://arxiv.org/abs/2611.13585v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.13585v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-03T18:14:36Z</updated>
+    <link href="https://arxiv.org/abs/2611.13585v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.13585v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We give a polynomial-time algorithm for graphic TSP that returns a tour of length at most $\frac{89}{64}=\frac{7}{5}-\frac{3}{320}$ times the value of the subtour relaxation. This improves the long-standing ratio $\frac75$ of Sebő and Vygen and shows that the integrality gap of the subtour LP on graphic instances is at most $\frac{89}{64}\approx 1.3906$. We optimize a non-linear objective function over an odd-join polytope, which uses (i) a new removable system of edges, and (ii) reconnection of subtours if the graph is disconnected. This approach gives a $\frac{13}{10}$-approximation algorithm for $4$-regular $4$-vertex-connected graphs, improving the $\frac43$ of Newman, and a $\frac43$-approximation for $k$-vertex-connected graphs of maximum degree at most $k+1$, for every $k\ge 3$. For the general graphic TSP, we construct a feasible point in the odd-join polytope, using an optimal vertex from the Subtour linear programming relaxation of TSP, which helps us bound the approximation factor by 89/64.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-10T04:57:54Z</published>
-    <arxiv:comment>72 pages, 30 figures</arxiv:comment>
+    <arxiv:comment>70 pages, 30 figures. Updated related work and references, with some minor wording and layout changes. Results are unchanged</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Swati Gupta</name>
@@ -9053,15 +9054,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.15916v1</id>
-    <title>Proximal random reshuffling with inexact gradients for nonconvex composite optimization</title>
-    <updated>2026-11-11T19:14:54Z</updated>
-    <link href="https://arxiv.org/abs/2611.15916v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.15916v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We design and justify a proximal inexact random reshuffling method for minimizing sums of the finite average of functions with Lipschitz continuous gradients and lower semicontinuous regularizers that may be nonconvex. Each epoch visits every component once, using inexact gradients with a prescribed tolerance, and ends with a single proximal step. Our analysis is pathwise: it holds for every sequence of permutations and does not depend on how the reshuffling is performed. We show that when the stepsizes and error tolerances satisfy suitable summability conditions, the objective values converge and every accumulation point is stationary. Furthermore, under the Polyak--Łojasiewicz--Kurdyka condition at a single accumulation point and sufficient decrease of stepsizes, the entire sequence has finite length and converges to that point. For polynomial stepsizes and power-type desingularizing functions, we derive convergence rates for objective values and iterates. Finally, faster objective-value rates are derived when the limit is a local minimizer.</summary>
+    <id>http://arxiv.org/abs/2611.15916v2</id>
+    <title>Inexact proximal random reshuffling in nonconvex optimization</title>
+    <updated>2026-12-08T14:04:24Z</updated>
+    <link href="https://arxiv.org/abs/2611.15916v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.15916v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study a proximal inexact random reshuffling method for minimizing the sum of a finite average of functions with Lipschitz continuous gradients and a lower semicontinuous regularizer that may be nonconvex. Each epoch visits every component once, using inexact gradients with a prescribed tolerance, and ends with a single proximal step. The analysis is pathwise: it holds for every sequence of permutations and doesn't depend on how the reshuffling is performed. We show that when stepsizes and error tolerances satisfy suitable summability conditions, objective values converge and every accumulation point is stationary. Furthermore, under the Polyak--Łojasiewicz--Kurdyka (PLK) condition at a single accumulation point, a summability condition on the stepsizes and errors independent of the desingularizing function, the whole sequence has finite length and converges to that point. A counterexample shows that the basic summability conditions alone don't guarantee convergence, even with exact gradients, no regularizer, and a smooth convex coercive objective satisfying the PLK property at every accumulation point of the bounded sequence. For polynomial stepsizes and power-type desingularizing functions, we derive convergence rates for objective values and iterates. Finally, faster objective-value rates are derived when the limit is a local minimizer.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-11T19:14:54Z</published>
-    <arxiv:comment>26 pages</arxiv:comment>
+    <arxiv:comment>25 pages</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Boris S. Mordukhovich</name>
@@ -9834,27 +9835,27 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.17477v1</id>
+    <id>http://arxiv.org/abs/2611.17477v2</id>
     <title>First-order characterizations of strong quasiconvexity with the exact modulus</title>
-    <updated>2026-11-12T20:02:22Z</updated>
-    <link href="https://arxiv.org/abs/2611.17477v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.17477v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-13T19:02:43Z</updated>
+    <link href="https://arxiv.org/abs/2611.17477v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.17477v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this paper, we study first-order characterizations of strong quasiconvexity for functions defined on convex subsets of real normed spaces. For functions that are continuous along segments, an inequality involving the lower Dini derivative is a known necessary condition for strong quasiconvexity with a given modulus, whereas the established converse guarantees only half of that modulus. By means of a one-dimensional lemma, we prove that this inequality, and even its weaker version with the upper Dini derivative, ensures strong quasiconvexity with the same modulus, without requiring the domain to be open; this answers a question raised in the recent literature. The main result leads to a characterization with the same modulus in terms of the Clarke subdifferential for locally Lipschitz functions on Banach spaces, which answers another open question, and to a formula for the exact modulus of radial functions defined on Hilbert spaces. We also present some consequences in optimization, such as an optimality condition without Clarke regularity, an error bound with optimal constant and, for the projected subgradient method, the same convergence rate as in the strongly convex case, together with the exponential convergence of the associated flow. Finally, we show that the converse of a relation between proximal points and strong subdifferentials fails in general, but holds for a truncation of the function.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-12T20:02:22Z</published>
-    <arxiv:comment>21 pages, 1 figure, 1 table</arxiv:comment>
+    <arxiv:comment>29 pages, 1 figure, 1 table</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
-      <name>John Matos Ascona</name>
+      <name>John Frank Matos Ascona</name>
     </author>
     <author>
-      <name>Jackeline C. Huaccha Neyra</name>
+      <name>Jackeline del Carmen Huaccha Neyra</name>
     </author>
     <author>
       <name>Lizet Santa Cruz Calderón</name>
     </author>
     <author>
-      <name>Heraclio López-Lázaro</name>
+      <name>Heraclio Ledgar López-Lázaro</name>
     </author>
   </entry>
   <entry>
@@ -9941,19 +9942,22 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.17656v1</id>
+    <id>http://arxiv.org/abs/2611.17656v2</id>
     <title>Optimal Dividend Problem for a Threshold Dependent Surplus Process with Bounded Dividend Rate</title>
-    <updated>2026-11-13T02:05:13Z</updated>
-    <link href="https://arxiv.org/abs/2611.17656v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.17656v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study optimal bounded-rate dividend payments for a diffusion surplus process whose drift and volatility change at a fixed surplus threshold. Optimal strategies admit an exhaustive classification into zero-threshold, positive single-threshold, two-boundary, and three-boundary configurations. The latter two configurations have separated dividend regions, which arise because the interface can reverse the monotonicity of the derivative of the value function with respect to the initial surplus. Multiband optimality requires an upward change in drift. Without prescribing a strategy in advance, we construct the unique bounded classical solution of the Hamilton-Jacobi-Bellman transmission problem by varying the derivative at zero surplus and selecting the unique value for which the resulting solution agrees in both value and derivative with a bounded solution at a fixed sufficiently large surplus level. Verification identifies this solution with the value function and determines the optimal feedback strategy. For each configuration, we derive necessary and sufficient optimality conditions and characterize the switching boundaries through explicit formulas or equations in one unknown obtained by matching the value function and its derivative. The analysis also shows how changes in the drift and volatility of the upper regime affect the optimal value and dividend strategy. Numerical analysis illustrates how model parameters affect the optimal dividend regions.</summary>
+    <updated>2026-12-02T13:24:23Z</updated>
+    <link href="https://arxiv.org/abs/2611.17656v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.17656v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study an optimal bounded-rate dividend problem for a diffusion surplus process whose drift and volatility change at a fixed surplus threshold. Optimal strategies admit an exhaustive classification into zero-threshold, positive single-threshold, two-boundary, and three-boundary configurations. The latter two configurations have separated dividend regions, which arise because the interface can reverse the monotonicity of the derivative of the value function with respect to the initial surplus. Without prescribing a strategy in advance, we construct the unique bounded classical solution of the Hamilton-Jacobi-Bellman transmission problem using a shooting construction. Verification identifies this solution with the value function and determines the optimal strategy. For each configuration, we derive necessary and sufficient optimality conditions and characterize the switching boundaries through either explicit formulas or one-variable equations obtained by matching the value function and its derivative. We also show how the model parameters affect the optimal strategy and the value function.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-13T02:05:13Z</published>
-    <arxiv:comment>25 pages, 6 figures</arxiv:comment>
+    <arxiv:comment>27 pages, 6 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Zhongqin Gao</name>
+    </author>
+    <author>
+      <name>Yingqi Wang</name>
     </author>
     <author>
       <name>Panyu Wu</name>
@@ -10044,17 +10048,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.17745v1</id>
+    <id>http://arxiv.org/abs/2611.17745v2</id>
     <title>The Polyak-Łojasiewicz Paper: A 10-Year Retrospective</title>
-    <updated>2026-11-13T05:01:53Z</updated>
-    <link href="https://arxiv.org/abs/2611.17745v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.17745v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-08T21:23:00Z</updated>
+    <link href="https://arxiv.org/abs/2611.17745v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.17745v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>In 2016, we wrote a paper introducing the phrase "Polyak-Lojasiewicz (PL) condition" for an old idea, unsure of how readers would react. The paper ultimately had a larger impact than we expected, and we are surprised and honoured to receive the 2026 PKDD ECML Test of Time Award. With 10 years of hindsight, this note offers an informal and candid retrospective on the PL condition. We take a look back at the origins of the paper, give an AI-assisted refined version of the main theorem, review criticisms of the work, and discuss a variety of related ideas and extensions.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-13T05:01:53Z</published>
-    <arxiv:comment>20 pages, 6 figures</arxiv:comment>
+    <arxiv:comment>20 pages, 6 figures; added references to the works of Guille-Escuret et al. [2021] and Saad et al. [2025], and noted that the RSI condition is included in Polyak's original paper</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Hamed Karimi</name>
@@ -10114,11 +10118,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.17902v1</id>
+    <id>http://arxiv.org/abs/2611.17902v2</id>
     <title>Well-Posedness of Semimartingale Optimal Transport with Partial Marginal Constraints for Model Calibration</title>
-    <updated>2026-11-13T08:47:12Z</updated>
-    <link href="https://arxiv.org/abs/2611.17902v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.17902v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-15T09:28:10Z</updated>
+    <link href="https://arxiv.org/abs/2611.17902v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.17902v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study the well-posedness and stability of a semimartingale optimal transport problem with partial marginal constraints at several maturities, motivated by the calibration of financial models to finitely many option prices. We connect its probabilistic and Eulerian formulations within the Benamou--Brenier framework. Under convex-duality assumptions, we establish strong duality for every price vector in the extended-value sense and existence of a primal optimizer whenever the value is finite. Under additional PDE assumptions, we establish dual attainment on the relative interior of the admissible price set, together with uniqueness of the primal optimizer. Under further non-degeneracy assumptions, we show that this price set has nonempty interior, on which the dual optimizer is unique and depends locally Lipschitz continuously on the prices. The analysis combines convex methods with regularity and local strong convexity results for Hamilton--Jacobi--Bellman solution maps established in a companion paper. For a fixed deterministic initial state, we also prove continuity of the optimal law on path space in the adapted Wasserstein distance of order two as prices vary within this interior. This stability concerns the optimizer over the full admissible class of semimartingale laws, allowing characteristics that depend on the past. The framework accommodates bounded uniformly continuous payoffs, including European puts in log-price coordinates, without payoff regularization or spatial truncation.</summary>
     <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -10327,6 +10331,24 @@
     </author>
   </entry>
   <entry>
+    <id>http://arxiv.org/abs/2612.06342v1</id>
+    <title>Large Initial Gaps in Weakly Convex Optimization</title>
+    <updated>2026-11-13T15:25:49Z</updated>
+    <link href="https://arxiv.org/abs/2612.06342v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.06342v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study how the initial objective gap affects the query complexity of finding approximate stationary points of nonsmooth weakly convex functions. The gap is the difference between the initial function value and the global infimum, and stationarity is measured by the gradient of the Moreau envelope. Over an explicit range of initial gaps, we establish a high-dimensional round lower bound matching the standard subgradient upper bound. At fixed regularity parameters and target accuracy, this bound grows linearly with the gap, even for randomized algorithms making multiple simultaneous queries per round. In fixed dimensions, we construct a deterministic algorithm using only function values whose query complexity depends polylogarithmically on the gap. These results clarify the role of dimension in determining whether linear dependence on the initial objective gap is unavoidable.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-13T15:25:49Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Kang Liu</name>
+    </author>
+    <author>
+      <name>Quanen Wu</name>
+    </author>
+  </entry>
+  <entry>
     <id>http://arxiv.org/abs/2611.18302v1</id>
     <title>Integrated Topology and Redispatch Optimization of Real-World Power Transmission Systems using Branch-and-Benders-Cut</title>
     <updated>2026-11-13T15:26:08Z</updated>
@@ -10429,26 +10451,6 @@
     </author>
     <author>
       <name>Hideaki Ishii</name>
-    </author>
-  </entry>
-  <entry>
-    <id>http://arxiv.org/abs/2611.18368v1</id>
-    <title>The BCC Lattice Maximizes the First Positive Neumann Eigenvalue among 3D Lattice Voronoi Cells</title>
-    <updated>2026-11-13T16:14:58Z</updated>
-    <link href="https://arxiv.org/abs/2611.18368v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.18368v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>It is shown that, among three-dimensional lattices of fixed covolume, the body-centered cubic lattice maximizes the first positive Neumann eigenvalue of its Voronoi cell uniquely, up to orthogonal transformations.</summary>
-    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
-    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
-    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
-    <category term="math.SP" scheme="http://arxiv.org/schemas/atom"/>
-    <published>2026-11-13T16:14:58Z</published>
-    <arxiv:primary_category term="math.AP"/>
-    <author>
-      <name>Kaixin Deng</name>
-    </author>
-    <author>
-      <name>Senping Luo</name>
     </author>
   </entry>
 </feed>

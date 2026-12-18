@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/SsyNn3LOYgW/aXD/HjslCfBBCLo</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202303010000 TO 202303312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:43:42Z</updated>
+  <updated>2026-12-18T14:54:41Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202303010000+TO+202303312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>560</opensearch:totalResults>
@@ -4575,6 +4575,8 @@
     <author>
       <name>Maximilian Penka</name>
     </author>
+    <arxiv:doi>10.1090/mcom/3968</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1090/mcom/3968" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2303.07140v1</id>
@@ -8245,16 +8247,16 @@ This approach is illustrated by in silico stochastic analysis with different-siz
     <link rel="related" href="https://doi.org/10.1007/s11590-023-01995-w" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2303.12567v11</id>
+    <id>http://arxiv.org/abs/2303.12567v12</id>
     <title>The Time-Interlaced Self-Consistent Master System of Heterogeneous-Agent Models</title>
-    <updated>2025-05-01T09:40:29Z</updated>
-    <link href="https://arxiv.org/abs/2303.12567v11" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2303.12567v11" rel="related" type="application/pdf" title="pdf"/>
-    <summary>It is shown that the structure of general equilibrium incomplete market models is intrinsically self-consistent and time-interlaced, with mean field interactions that are only implicit and also endogenous. Novel mathematical tools that can handle such structures and do not rely on the representative agent point of view are developed. The study was prompted by the surprising discovery that the common strategy for resolving the classical Aiyagari-Bewley-Huggett model fails to achieve its objective in a widely cited benchmark study. In addition to providing a numerically verifiable solution to such models, the scope of the approximate aggregation conjecture of Krusell and Smith (still an open problem in macroeconomics) is clarified. New features of Krusell-Smith's model are uncovered and novel computational technique, which does not involve simulation, is developed.</summary>
+    <updated>2026-12-13T17:28:02Z</updated>
+    <link href="https://arxiv.org/abs/2303.12567v12" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.12567v12" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The paper develops a non-stationary counterpart of the recursive equilibrium in the macro literature for an economy with many heterogeneous agents and both systematic and idiosyncratic risks. The structure of such models is shown to be intrinsically self-consistent and time-interlaced, with mean field interactions that are only implicit and also endogenous. Novel mathematical tools that can handle such structures and lead to feedback equilibria are developed. New features of Krusell-Smith's model are uncovered and novel computational technique, which does not involve simulation, is developed. The scope of their approximate aggregation conjecture is clarified both analytically and numerically.</summary>
     <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-03-22T13:50:56Z</published>
-    <arxiv:comment>53 pages, 16 figures</arxiv:comment>
+    <arxiv:comment>56 pages, 15 figures</arxiv:comment>
     <arxiv:primary_category term="econ.GN"/>
     <author>
       <name>Andrew Lyasoff</name>

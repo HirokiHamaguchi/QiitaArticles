@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/VDdU5qV3Wkl5iCWv4JM3L/CZwnU</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202509010000 TO 202509302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T23:07:30Z</updated>
+  <updated>2026-12-18T14:58:54Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202509010000+TO+202509302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>614</opensearch:totalResults>
@@ -29,11 +29,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2509.01054v2</id>
+    <id>http://arxiv.org/abs/2509.01054v3</id>
     <title>Optimal control of SDEs with merely measurable drift: an HJB approach</title>
-    <updated>2026-07-16T09:50:49Z</updated>
-    <link href="https://arxiv.org/abs/2509.01054v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2509.01054v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-24T03:37:34Z</updated>
+    <link href="https://arxiv.org/abs/2509.01054v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.01054v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We investigate an optimal control problem for a diffusion whose drift and running cost are merely measurable in the state variable. Such low regularity rules out the use of Pontryagin's maximum principle and also invalidates the standard proof of the Bellman principle of optimality. We address these difficulties by analyzing the associated Hamilton-Jacobi-Bellman (HJB) equation. Working in a weak formulation of admissible controls, we first establish the state-equation solvability and Krylov estimates needed to make the control problem well defined. Using PDE techniques together with a policy iteration scheme, we prove that the HJB equation admits a unique strong solution, and this solution coincides with the value function of the control problem. Based on this identification, we establish a verification theorem and recover the Bellman optimality principle without imposing any additional smoothness assumptions.
   We further investigate a mollification scheme depending on a parameter $\varepsilon &gt; 0$. It turns out that the smoothed value functions $V_{\varepsilon}$ may fail to converge to the original value function $V$ as $\varepsilon \to 0$, and we provide an explicit counterexample. To resolve this, we identify a structural condition on the control set. When the control set is countable, convergence $V_{\varepsilon} \to V$ holds locally uniformly.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -929,12 +929,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2509.02370v1</id>
+    <id>http://arxiv.org/abs/2509.02370v2</id>
     <title>Bilevel Mixed-Integer Linear Program with Binary Tender</title>
-    <updated>2025-09-02T14:34:39Z</updated>
-    <link href="https://arxiv.org/abs/2509.02370v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2509.02370v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Bilevel programs model sequential decision interactions between two sets of players and find wide applications in real-world complex systems. In this paper, we consider a bilevel mixed-integer linear program with binary tender, wherein the upper and lower levels are linked via binary decision variables and both levels may involve additional mixed-integer decisions. We recast this bilevel program as a single-level formulation through a value function for the lower-level problem and then propose valid inequalities to replace and iteratively approximate the value function. We first derive a family of Lagrangian-based valid inequalities that give a complete description of the value function, providing a baseline method to obtain exact solutions for the considered class of bilevel programs. To enhance the strength of this approach, we further investigate another two types of valid inequalities. First, when the lower-level value function has intrinsic special properties such as supermodularity or submodularity, we exploit such properties to separate the Lagrangian-based inequalities quickly. Second, we derive decision rule-based valid inequalities, where linear decision rules and learning techniques are explored respectively. We demonstrate the effectiveness and efficiency of the proposed methods in extensive numerical experiments, including instances of general bilevel mixed-integer programs and those of a facility location interdiction problem.</summary>
+    <updated>2026-12-12T16:40:09Z</updated>
+    <link href="https://arxiv.org/abs/2509.02370v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.02370v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider a bilevel mixed-integer linear program with binary tender, wherein the upper and lower levels are linked via binary decision variables and both levels may involve additional mixed-integer decisions. We recast this bilevel program as a single-level formulation through a value function for the lower-level problem and then propose valid inequalities to iteratively approximate the value function. We first derive a family of Lagrangian-based valid inequalities that give a complete description of the value function, providing a baseline method to obtain exact solutions for the considered class of bilevel programs, and we characterize the tightest valid Lagrangian coefficients. To enhance the strength of this approach, we further investigate two other types of valid inequalities. First, when the lower-level value function has intrinsic special properties such as supermodularity or submodularity, we exploit such properties to compute the Lagrangian coefficients efficiently and derive stronger valid inequalities. Second, we derive valid inequalities based on linear decision rules and neural network approximation. We demonstrate the effectiveness of the proposed methods and valid inequalities via extensive numerical experiments, including benchmarks from the bilevel optimization instance library, instances of general bilevel mixed-integer programs, and those of a facility location interdiction problem. Our results show that exploiting binary tender leads to exact methods that solve general instances with up to 2,000 tender variables to optimality and reduce computational time by more than 90% on large benchmark instances relative to the state-of-the-art open-source solver. The special property-based and decision rule-based inequalities substantially tighten the bounds on larger instances that remain unsolved within the time limit.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-09-02T14:34:39Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -3929,11 +3929,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2509.08471v1</id>
+    <id>http://arxiv.org/abs/2509.08471v2</id>
     <title>Hierarchical exact controllability for a parabolic equation with Hardy potential</title>
-    <updated>2025-09-10T10:19:30Z</updated>
-    <link href="https://arxiv.org/abs/2509.08471v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2509.08471v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-04T11:01:15Z</updated>
+    <link href="https://arxiv.org/abs/2509.08471v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.08471v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>The main objective of this paper is to study the hierarchical exact controllability for a parabolic equation with Hardy potential by Stackelberg-Nash strategy. In linear case, we employ Lax-Milgram theorem to prove the existence of an associated Nash equilibrium pair corresponding to a bi-objective optimal control problem for each leader, which is responsible for an exact controllability property. Then the observability inequality of a coupled parabolic system is established by using global Carleman inequalities, which results in the existence of a leader that drives the controlled system exactly to any prescribed trajectory. In semilinear case, we first prove the well-posedness of the coupled parabolic system to obtain the existence of Nash quasi-equilibrium pair and show that Nash quasi-equilibrium is equivalent to Nash equilibrium. Based on these results, we establish the existence of a leader that drives the controlled system exactly to a prescribed (but arbitrary) trajectory by Leray-Schauder fixed point theorem.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
@@ -4011,16 +4011,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2509.08532v2</id>
-    <title>Beta representations with minimal average digit</title>
-    <updated>2026-07-30T15:58:10Z</updated>
-    <link href="https://arxiv.org/abs/2509.08532v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2509.08532v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We consider the problem of minimising the average digit in beta representations with unrestricted digits, equivalent to a one dimensional affine switched system obtained from a formal limit of a stabilisable two dimensional linear system. We give a countable set of $β$ for which the result is given by the usual (greedy) beta expansion, an interval of values for which it is strictly less, a numerical upper bound, and a conditional lower bound for all $β$.</summary>
+    <id>http://arxiv.org/abs/2509.08532v3</id>
+    <title>Beta representations with minimal mean digit</title>
+    <updated>2026-11-23T14:14:04Z</updated>
+    <link href="https://arxiv.org/abs/2509.08532v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.08532v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the problem of minimising the mean digit in beta representations with unrestricted digits, equivalent to a one dimensional affine switched system obtained from a formal limit of a stabilisable two dimensional linear system. We give a countable set of $β$ for which the result is given by the usual (greedy) beta expansion, an interval of values for which it is strictly less, a numerical upper bound, and a conditional lower bound for all $β$.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-09-10T12:19:45Z</published>
-    <arxiv:comment>15 pages, 1 figure. Significantly repackaged, including a new title, definitions and structure</arxiv:comment>
+    <arxiv:comment>17 pages, 1 figure. Changes include the title, formulation of Conjecture 1 and Theorem 1(b) and proof of Theorem 1</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Carl P. Dettmann</name>
@@ -4259,11 +4259,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2509.08799v1</id>
+    <id>http://arxiv.org/abs/2509.08799v2</id>
     <title>Unidimensional semi-discrete partial optimal transport</title>
-    <updated>2025-09-10T17:32:21Z</updated>
-    <link href="https://arxiv.org/abs/2509.08799v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2509.08799v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-10T18:09:55Z</updated>
+    <link href="https://arxiv.org/abs/2509.08799v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.08799v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study the semi-discrete formulation of one-dimensional partial optimal transport with quadratic cost, where a probability density is partially transported to a finite sum of Dirac masses of smaller total mass. This problem arises naturally in applications such as risk management, the modeling of crowd motion, and sliced partial transport algorithms for point cloud registration. Unlike higher-dimensional settings, the dual functional in the unidimensional case exhibits reduced regularity. To overcome this difficulty, we introduce a regularization procedure based on thickening the density along an auxiliary dimension. We prove that the maximizers of the regularized dual problem converge to those of the original dual problem, with quadratic rate in the introduced thickness. We further provide a numerical scheme that leverages the regularized functional, and we validate our analysis with simulations that confirm the quadratic convergence rate. Finally, we compare the semi-discrete and fully discrete settings, demonstrating that our approach offers both improved stability and computational efficiency for unidimensional partial transport problems.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
@@ -4866,11 +4866,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2509.10439v2</id>
+    <id>http://arxiv.org/abs/2509.10439v3</id>
     <title>Understanding Outer Optimizers in Local SGD: Learning Rates, Momentum, and Acceleration</title>
-    <updated>2025-12-11T17:09:43Z</updated>
-    <link href="https://arxiv.org/abs/2509.10439v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2509.10439v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-02T08:08:09Z</updated>
+    <link href="https://arxiv.org/abs/2509.10439v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.10439v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>Modern machine learning often requires training with large batch size, distributed data, and massively parallel compute hardware (like mobile and other edge devices or distributed data centers). Communication becomes a major bottleneck in such settings but methods like Local Stochastic Gradient Descent (Local SGD) show great promise in reducing this additional communication overhead. Local SGD consists of three parts: a local optimization process, an aggregation mechanism, and an outer optimizer that uses the aggregated updates from the nodes to produce a new model. While there exists an extensive literature on understanding the impact of hyperparameters in the local optimization process, the choice of outer optimizer and its hyperparameters is less clear. We study the role of the outer optimizer in Local SGD, and prove new convergence guarantees for the algorithm. In particular, we show that tuning the outer learning rate allows us to (a) trade off between optimization error and stochastic gradient noise variance, and (b) make up for ill-tuning of the inner learning rate. Our theory suggests that the outer learning rate should sometimes be set to values greater than $1$. We extend our results to settings where we use momentum in the outer optimizer, and we show a similar role for the momentum-adjusted outer learning rate. We also study acceleration in the outer optimizer and show that it improves the convergence rate as a function of the number of communication rounds, improving upon the convergence rate of prior algorithms that apply acceleration locally. Finally, we also introduce a novel data-dependent analysis of Local SGD that yields further insights on outer learning rate tuning. We conduct comprehensive experiments with standard language models and various outer optimizers to validate our theory.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -6494,12 +6494,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2509.13065v1</id>
+    <id>http://arxiv.org/abs/2509.13065v2</id>
     <title>A Dantzig-Wolfe Reformulation for Automated Aircraft Arrival Routing and Scheduling</title>
-    <updated>2025-09-16T13:21:14Z</updated>
-    <link href="https://arxiv.org/abs/2509.13065v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2509.13065v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We consider the problem of computing aircraft arrival routes in a terminal maneuvering area (TMA) together with an automated scheduling of all the arrivals within a given time interval. The arrival routes are modeled as energy-efficient continuous-descent operations, such that separation based on wake-turbulence categories is guaranteed within the TMA. We propose a new model based on a Dantzig-Wolfe reformulation of a previous model for this problem. As in the previous model, we include tree consistency across consecutive planning intervals. However, the reformulation enables us to further improve the model and also consider aircraft that remain in the TMA from the previous period, a feature critical for operational safety. In computational experiments for Stockholm Arlanda airport, the new model consistently outperforms the previous one: we obtain solutions within 5 seconds to 12.65 minutes compared to 40.9 hours with the old model for instances of half hours with high traffic. In addition, we are able to solve instances of a full hour of arriving aircraft with high traffic (33 aircraft) within 22.22 to 58.57 minutes, whereas the old model could not solve these instances at all. While we schedule all aircraft as continuous-descent arrivals, our model can be applied to any type of speed profiles for the arriving aircraft.</summary>
+    <updated>2026-11-23T09:53:02Z</updated>
+    <link href="https://arxiv.org/abs/2509.13065v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.13065v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the problem of computing dynamic arrival routes (DARs) in a terminal maneuvering area (TMA) together with an automated scheduling of all the arrivals within a given time interval. DARs are aircraft arrival routes from all entry points of a TMA, which merge traffic in that time interval towards the runway, and are modeled as energy-efficient continuous-descent operations, such that separation based on wake-turbulence categories is guaranteed within the TMA. We propose a new model based on a Dantzig-Wolfe reformulation of a previous model for this problem. As in the previous model, we include tree consistency across consecutive planning intervals. However, the reformulation enables us to further improve the model and also consider aircraft that remain in the TMA from the previous period, a feature critical for operational safety. In computational experiments for Stockholm Arlanda airport, the new model consistently outperforms the previous one: we obtain solutions within 5 seconds to 12.65 minutes compared to up tp 40.9 hours with the old model for instances of half hours with high traffic. In addition, we are able to solve instances of a full hour of arriving aircraft with high traffic (33 aircraft) within 22.22 to 58.57 minutes, whereas the old model could not solve these instances at all. While we schedule all aircraft as continuous-descent arrivals, our model can be applied to any type of speed profiles for the arriving aircraft.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-09-16T13:21:14Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -6517,11 +6517,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2509.13091v1</id>
+    <id>http://arxiv.org/abs/2509.13091v2</id>
     <title>Optimal Annuitization with stochastic mortality: Piecewise Deterministic Mortality Force</title>
-    <updated>2025-09-16T13:50:32Z</updated>
-    <link href="https://arxiv.org/abs/2509.13091v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2509.13091v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-02T14:27:10Z</updated>
+    <link href="https://arxiv.org/abs/2509.13091v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.13091v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>This paper addresses the problem of determining the optimal time for an individual to convert retirement savings into a lifetime annuity. The individual invests their wealth into a dividend-paying fund that follows the dynamics of a geometric Brownian motion, exposing them to market risk. At the same time, they face an uncertain lifespan influenced by a stochastic mortality force. The latter is modelled as a piecewise deterministic Markov process (PDMP), which captures sudden and unpredictable changes in the individual's mortality force. The individual aims to maximise expected lifetime linear utility from consumption and bequest, balancing market risk and longevity risk under an irreversible, all-or-nothing annuitization decision. The problem is formulated as a three-dimensional optimal stopping problem and, by exploiting the PDMP structure, it is reduced to a sequence of nested one-dimensional problems. We solve the optimal stopping problem and find a rich structure for the optimal annuitization rule, which cover all parameter specifications. Our theoretical analysis is complemented by a numerical example illustrating the impact of a single health shock on annuitization timing, along with a sensitivity analysis of key model parameters.</summary>
     <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -7937,15 +7937,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2509.16402v1</id>
+    <id>http://arxiv.org/abs/2509.16402v2</id>
     <title>"It Was a Magical Box": Understanding Practitioner Workflows and Needs in Optimization</title>
-    <updated>2025-09-19T20:23:56Z</updated>
-    <link href="https://arxiv.org/abs/2509.16402v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2509.16402v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Optimization underpins decision-making in domains from healthcare to logistics, yet for many practitioners it remains a "magical box": powerful but opaque, difficult to use, and reliant on specialized expertise. While prior work has extensively studied machine learning workflows, the everyday practices of optimization model developers (OMDs) have received little attention. We conducted semi-structured interviews with 15 OMDs across diverse domains to examine how optimization is done in practice. Our findings reveal a highly iterative workflow spanning six stages: problem elicitation, data processing, model development, implementation, validation, and deployment. Importantly, we find that optimization practice is not only about algorithms that deliver better decisions, but is equally shaped by data and dialogue - the ongoing communication with stakeholders that enables problem framing, trust, and adoption. We discuss opportunities for future tooling that foregrounds data and dialogue alongside decision-making, opening new directions for human-centered optimization.</summary>
+    <updated>2026-11-20T09:58:49Z</updated>
+    <link href="https://arxiv.org/abs/2509.16402v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.16402v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Optimization underpins decision-making in domains from healthcare to logistics, yet for many practitioners it remains a "magical box": powerful but opaque, difficult to use, and reliant on specialized expertise. While prior work has extensively studied machine learning workflows, the everyday practices of optimization model developers (OMDs) have received little attention. We conducted semi-structured interviews with 15 OMDs across diverse domains to examine how optimization is done in practice. Our findings reveal a highly iterative workflow spanning six stages: problem elicitation, data processing, model development, implementation, validation, and deployment. Importantly, we find that optimization practice is not only about algorithms that deliver better decisions, but is equally shaped by data and dialogue---the ongoing communication with stakeholders that enables problem framing, calibrated trust, and adoption. We discuss opportunities for future tooling that foregrounds data and dialogue alongside decision-making, opening new directions for human-centered optimization.</summary>
     <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-09-19T20:23:56Z</published>
+    <arxiv:comment>Proc. ACM Hum.-Comput. Interact., Vol. 11, No. 2, Article CSCW010</arxiv:comment>
     <arxiv:primary_category term="cs.HC"/>
     <author>
       <name>Connor Lawless</name>
@@ -7956,6 +7957,8 @@
     <author>
       <name>Madeleine Udell</name>
     </author>
+    <arxiv:doi>10.1145/3858672</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3858672" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2509.16451v3</id>
@@ -10075,12 +10078,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2509.20145v3</id>
+    <id>http://arxiv.org/abs/2509.20145v4</id>
     <title>Leaf It to Renewal: Improved Predictive Maintenance Policies via Renewal Theory and Decision Trees</title>
-    <updated>2026-06-12T16:58:05Z</updated>
-    <link href="https://arxiv.org/abs/2509.20145v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2509.20145v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We propose a hybrid planning method for deriving prognostics-based predictive maintenance policies. The method accounts for the available decision options, the information on the future state of the system provided by a prognostic model, and the costs of the underlying renewal-reward process. It results in policies defined by only a few parameters, which can be determined based on theoretical considerations or by optimization from run-to-failure data. We demonstrate the potential of the method in two separate predictive maintenance decision settings: preventive replacement and preventive ordering. Numerical investigations show that the derived policies rival the performance of optimized benchmark policies, while being significantly more efficient and robust against overfitting.</summary>
+    <updated>2026-12-01T15:57:36Z</updated>
+    <link href="https://arxiv.org/abs/2509.20145v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.20145v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose a hybrid planning method for deriving prognostics-based predictive maintenance policies. The method accounts for the available decision options, the information on the future state of the system provided by a prognostic model, and the costs of the underlying renewal-reward process. It results in policies defined by only a few parameters, which can be determined based on theoretical considerations or by optimization from run-to-failure data. We demonstrate the potential of the method in two separate predictive maintenance decision settings: preventive replacement and preventive ordering. Our numerical investigations on a virtual remaining useful life simulator and the C-MAPSS dataset show that the derived policies rival the performance of optimized benchmark policies, while being significantly more robust against overfitting.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-09-24T14:09:55Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -10173,16 +10176,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2509.20610v2</id>
+    <id>http://arxiv.org/abs/2509.20610v3</id>
     <title>Optimal phase change for a generalized Grover's algorithm</title>
-    <updated>2026-01-21T15:29:30Z</updated>
-    <link href="https://arxiv.org/abs/2509.20610v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2509.20610v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-19T04:19:09Z</updated>
+    <link href="https://arxiv.org/abs/2509.20610v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.20610v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study the generalized Grover's algorithm with an arbitrary amplitude vector to find the optimal phase change for maximizing the gain in probability for the target of each iteration. In the classic setting of Grover's algorithm with a real initial amplitude vector, we find that a phase change of $π$ stays optimal until the probability of observing the target is quite close to 1. We provide a formula for identifying this cut-off point based on the size of the data set. When the amplitude is truly complex, we find that the optimal phase change depends non-trivially on the complexity of the amplitude vector. We provide an optimization formula to identify the required optimal phase change.</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-09-24T23:12:20Z</published>
-    <arxiv:comment>18 pages, 3 figures</arxiv:comment>
+    <arxiv:comment>21 pages, 3 figures</arxiv:comment>
     <arxiv:primary_category term="quant-ph"/>
     <author>
       <name>Christopher Cardullo</name>
@@ -10643,7 +10646,7 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-09-25T22:49:00Z</published>
     <arxiv:primary_category term="cs.LG"/>
-    <arxiv:journal_ref>The Fourteenth International Conference on Learning Representations (ICLR), 2026</arxiv:journal_ref>
+    <arxiv:journal_ref>International Conference on Learning Representations (ICLR), vol. 2026 (2026), pp. 102037-102069</arxiv:journal_ref>
     <author>
       <name>Peng Xu</name>
     </author>
@@ -10699,11 +10702,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2509.21724v1</id>
+    <id>http://arxiv.org/abs/2509.21724v2</id>
     <title>Decentralized Detection with Many Sensors: Optimality of Exchangeable and Identical Encoding Policies</title>
-    <updated>2025-09-26T00:51:14Z</updated>
-    <link href="https://arxiv.org/abs/2509.21724v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2509.21724v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-26T20:11:37Z</updated>
+    <link href="https://arxiv.org/abs/2509.21724v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.21724v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study a class of binary detection problems involving a single fusion center and a large or countably infinite number of sensors. Each sensor acts under a decentralized information structure, accessing only a local noisy observation related to the hypothesis. Based on this observation, sensors select policies to transmit a quantized signal through their actions to the fusion center, which makes the final decision using only these actions. This paper makes the following contributions: i) In the finitely many sensor setting, we provide a formal proof that an optimal encoding policy exists, and such an optimal policy is independent, deterministic, and of threshold type for the sensors and the maximum \emph{a posteriori} probability type for the fusion center; ii) For the finitely many sensor setting, we further show that an optimal encoding policy exhibits an exchangeability (permutation invariance) property; iii) We establish that an optimal encoding policy exists that is symmetric (identical) and independent across sensors in the infinitely many sensor setting under the error exponent cost; iv) Finally, we show that a symmetric optimal policy for the infinite population regime with the error exponent cost is approximately optimal for the large but finite sensor regime under the same cost criterion. We anticipate that the mathematical program used in the paper will find applications in several other massive communications applications.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-09-26T00:51:14Z</published>
@@ -10856,14 +10859,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2509.21897v1</id>
-    <title>A Riemannian Accelerated Proximal Gradient Method</title>
-    <updated>2025-09-26T05:31:18Z</updated>
-    <link href="https://arxiv.org/abs/2509.21897v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2509.21897v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Riemannian accelerated gradient methods have been well studied for smooth optimization, typically treating geodesically convex and geodesically strongly convex cases separately. However, their extension to nonsmooth problems on manifolds with theoretical acceleration remains underexplored. To address this issue, we propose a unified Riemannian accelerated proximal gradient method for problems of the form $F(x) = f(x) + h(x)$ on manifolds, where $f$ can be either geodesically convex or geodesically strongly convex, and $h$ is $ρ$-retraction-convex, possibly nonsmooth. We rigorously establish accelerated convergence rate under reasonable conditions. Additionally, we introduce a safeguard mechanism to ensure global convergence in non-convex settings. Numerical results validate the theoretical acceleration of the proposed method.</summary>
+    <id>http://arxiv.org/abs/2509.21897v2</id>
+    <title>A FISTA-type Riemannian Accelerated Proximal Gradient Method</title>
+    <updated>2026-11-19T01:31:49Z</updated>
+    <link href="https://arxiv.org/abs/2509.21897v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.21897v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study accelerated proximal gradient methods for minimizing the sum of a smooth and a nonsmooth function on Riemannian manifolds. Accelerated convergence rates under geodesic convexity have not been established for some existing methods, and global geodesic convexity may fail or be difficult to verify. We develop a Riemannian accelerated proximal gradient method that combines tangent-space proximal steps with momentum updates based on parallel transport and the exponential map. Under geodesic $μ$-strong convexity ($μ\geqslant0$) of the smooth term and pullback $ρ$-convexity ($ρ\in\mathbb{R}$) of the nonsmooth term, we establish accelerated convergence rates for the objective gap: an $\mathcal{O}(k^{-2})$ rate when $μ-ρ\geqslant0$ and a linear rate when $μ-ρ&gt;0$, where $k$ is the iteration count. The rates depend on sectional curvature bounds and the diameter of a prescribed region assumed to contain the iterates. For nonconvex objectives or unknown problem parameters, we further consider an adaptive restart variant with proximal gradient safeguards. If the initial sublevel set is compact, we prove that every accumulation point of the safeguard reference sequence is stationary and that an $\varepsilon$-stationary point is obtained within $\mathcal{O}(\varepsilon^{-2})$ iterations for any tolerance $\varepsilon&gt;0$. Both methods also apply to smooth objectives. In this setting, the basic method yields a single Riemannian accelerated gradient scheme for geodesically convex and geodesically $μ$-strongly convex problems. Its iteration and parameter recurrence extend continuously to $μ=0$, and a single analysis establishes accelerated rates in both cases. Numerical experiments on nonsmooth composite and smooth problems demonstrate the effectiveness of the proposed methods.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-09-26T05:31:18Z</published>
+    <arxiv:comment>v1 to v2: Updated title and abstract, restructured manuscript, revised theoretical analysis, and redesigned numerical experiments. Thanks to all who provided valuable comments and suggestions on this work</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Shuailing Feng</name>
@@ -10876,6 +10880,9 @@
     </author>
     <author>
       <name>Shihui Ying</name>
+    </author>
+    <author>
+      <name>Bisheng Xia</name>
     </author>
   </entry>
   <entry>

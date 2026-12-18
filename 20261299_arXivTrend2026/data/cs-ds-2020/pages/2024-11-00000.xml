@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/qqe5H/81xEkAVtIrwd25ctpV6qE</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202411010000 TO 202411302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:18:49Z</updated>
+  <updated>2026-12-18T15:08:25Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202411010000+TO+202411302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>232</opensearch:totalResults>
@@ -1480,13 +1480,14 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2411.06370v2</id>
+    <id>http://arxiv.org/abs/2411.06370v3</id>
     <title>One Attack to Rule Them All: Tight Quadratic Bounds for Adaptive Queries on Cardinality Sketches</title>
-    <updated>2025-03-14T02:06:38Z</updated>
-    <link href="https://arxiv.org/abs/2411.06370v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2411.06370v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Cardinality sketches are compact data structures for representing sets or vectors. These sketches are space-efficient, typically requiring only logarithmic storage in the input size, and enable approximation of cardinality (or the number of nonzero entries). A crucial property in applications is \emph{composability}, meaning that the sketch of a union of sets can be computed from individual sketches. Existing designs provide strong statistical guarantees, ensuring that a randomly sampled sketching map remains robust for an exponential number of queries in terms of the sketch size $k$. However, these guarantees degrade to quadratic in $k$ when queries are \emph{adaptive}, meaning they depend on previous responses.
-  Prior works on statistical queries (Steinke and Ullman, 2015) and specific MinHash cardinality sketches (Ahmadian and Cohen, 2024) established that this is tight in that they can be compromised using a quadratic number of adaptive queries. In this work, we develop a universal attack framework that applies to broad classes of cardinality sketches. We show that any union-composable sketching map can be compromised with $\tilde{O}(k^4)$ adaptive queries and this improves to a tight bound of $\tilde{O}(k^2)$ for monotone maps (including MinHash, statistical queries, and Boolean linear maps). Similarly, any linear sketching map over the reals $\mathbb{R}$ and finite fields $\mathbb{F}_p$ can be compromised using $\tilde{O}(k^2)$ adaptive queries, which is optimal and strengthens some of the recent results by~\citet{GribelyukLWYZ:FOCS2024}, who established a weaker polynomial bound.</summary>
+    <updated>2026-12-05T19:34:31Z</updated>
+    <link href="https://arxiv.org/abs/2411.06370v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.06370v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cardinality sketches estimate the number of distinct keys or nonzero coordinates. Union-composable and linear sketches can be combined across inputs that share a sampled sketching map. At fixed relative accuracy, standard sketches with size parameter $k$ support exponentially many nonadaptive queries, and generic robust estimators support $\widetildeΩ(k^2)$ adaptive queries.
+  We show that this quadratic bound on the number of adaptive queries is tight in the worst case up to logarithmic factors. For any $α\in(0,1]$ and fixed $η\in(0,1/2)$, our attack forces relative error $Ω(α)$ on at least an $η$ fraction of the queries. The attack forces the same fraction of incorrect answers even when the responder need only distinguish the two sides of a multiplicative gap of $1+α$. For any union-composable map of rank $k$ or any $k$-row linear map over the reals or a finite field, the attack uses $O(1+α^2k^2)$ queries and succeeds with probability at least $2/3$ on a universe of size $n\ge Ck$. For $k$-row integer matrices with entries of magnitude at most $Δ\ge1$, the same query and universe bounds hold with $k$ replaced by $k\log(2kΔ)$. Over the reals and integers, the query coordinates are nonnegative and polynomially bounded in $n$.
+  We obtain these results by designing a universal adaptive black-box attack on sketching maps that admit a small determining pool under a suitable encoding of query sets: Membership of pool keys in a query set suffices to approximately determine the sketch of the encoded input. Given an upper bound $m$ on the pool size, the attack uses $O(1+α^2m^2)$ queries at constant confidence. The attack succeeds even against a computationally unbounded, randomized responder that knows the map, the attack code, the full preceding history, and the conditional distribution of the next query.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-11-10T06:10:34Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -2950,15 +2951,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2411.11277v2</id>
+    <id>http://arxiv.org/abs/2411.11277v3</id>
     <title>Massively Parallel Maximum Coverage Revisited</title>
-    <updated>2024-11-24T22:52:56Z</updated>
-    <link href="https://arxiv.org/abs/2411.11277v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2411.11277v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study the maximum set coverage problem in the massively parallel model. In this setting, $m$ sets that are subsets of a universe of $n$ elements are distributed among $m$ machines. In each round, these machines can communicate with each other, subject to the memory constraint that no machine may use more than $\tilde{O}(n)$ memory. The objective is to find the $k$ sets whose coverage is maximized. We consider the regime where $k = Ω(m)$, $m = O(n)$, and each machine has $\tilde{O}(n)$ memory. Maximum coverage is a special case of the submodular maximization problem subject to a cardinality constraint. This problem can be approximated to within a $1-1/e$ factor using the greedy algorithm, but this approach is not directly applicable to parallel and distributed models. When $k = Ω(m)$, to obtain a $1-1/e-ε$ approximation, previous work either requires $\tilde{O}(mn)$ memory per machine which is not interesting compared to the trivial algorithm that sends the entire input to a single machine, or requires $2^{O(1/ε)} n$ memory per machine which is prohibitively expensive even for a moderately small value $ε$. Our result is a randomized $(1-1/e-ε)$-approximation algorithm that uses $O(1/ε^3 \cdot \log m \cdot (\log (1/ε) + \log m))$ rounds. Our algorithm involves solving a slightly transformed linear program of the maximum coverage problem using the multiplicative weights update method, classic techniques in parallel computing such as parallel prefix, and various combinatorial arguments.</summary>
+    <updated>2026-12-07T08:57:10Z</updated>
+    <link href="https://arxiv.org/abs/2411.11277v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.11277v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the maximum coverage problem in the massively parallel computation (MPC) model. Given $m$ subsets of a universe of $n$ elements, distributed among $m$ machines each with $\tilde{O}(n)$ memory, the goal is to find $k$ sets whose union is as large as possible. We focus on the regime $k = Ω(m)$ and $m \le n$. The $(1-1/e-ε)$-approximation algorithm of Assadi and Khanna uses $O(\frac{1}ε\log m)$ rounds, and it is unclear whether it can be implemented with $\tilde{O}(n)$ memory per machine independent of $ε$.
+  Our first result is a simple randomized $(1-1/e-ε)$-approximation algorithm that uses $O(1/ε^2)$ rounds, independent of $m$. For general $k$, it uses $O(\frac{m}{k} \cdot \frac{1}{ε^2}\log\frac{em}{k})$ rounds. The algorithm first adds $εk/4$ uniformly random sets to the solution and removes the elements they cover. With high probability, every remaining element then belongs to only $O(\frac{m \log n}{εk})$ sets. It then simulates threshold greedy by routing the resulting sparse instance through a single machine. When every element belongs to at most $f$ sets, the same simulation gives a deterministic $(1-1/e-ε)$-approximation in $O((1+f/\log n) \cdot \frac{1}ε\log\frac{k}ε)$ rounds, for any $k$.
+  Finally, we show that solving the linear programming relaxation with the multiplicative weights update method gives a deterministic algorithm that estimates the optimal coverage to within $[(1-ε){OPT}, {OPT}/(1-1/e-ε)]$ in $O(1/ε^3 \cdot \log n \cdot \log m)$ rounds.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-11-18T04:33:34Z</published>
+    <arxiv:comment>Add a new $O(1/ε^2)$-round algorithm. Correct some literature comparisons in the conference version at SOFSEM 2025</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Thai Bui</name>
@@ -5393,20 +5397,21 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2411.19906v3</id>
-    <title>A Graph-Based Classical and Quantum Approach to Deterministic L-System Inference</title>
-    <updated>2025-06-30T19:57:15Z</updated>
-    <link href="https://arxiv.org/abs/2411.19906v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2411.19906v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>L-systems can be made to model and create simulations of many biological processes, such as plant development. Finding an L-system for a given process is typically solved by hand, by experts, in a massively time-consuming process. It would be significant if this could be done automatically from data, such as from sequences of images. In this paper, we are interested in inferring a particular type of L-system, deterministic context-free L-system (D0L-system) from a sequence of strings. We introduce the characteristic graph of a sequence of strings, which we then utilize to translate our problem (inferring D0L-systems) in polynomial time into the maximum independent set problem (MIS) and the SAT problem. After that, we offer a classical exact algorithm and an approximate quantum algorithm for the problem.</summary>
+    <id>http://arxiv.org/abs/2411.19906v4</id>
+    <title>A characteristic-graph reduction for deterministic L-system inference with classical and quantum-heuristic solvers</title>
+    <updated>2026-11-23T02:06:43Z</updated>
+    <link href="https://arxiv.org/abs/2411.19906v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.19906v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>L-systems are widely used to model and simulate biological growth processes, including plant development. Motivated by the broader goal of automating L-system construction, this paper studies the formal deterministic context-free L-system (D0L-system) inference problem in which the input is a finite, noise-free sequence of strings. We introduce the characteristic graph of a string sequence and prove that the existence of a compatible D0L-system is equivalent to the existence of an independent set of a prescribed size in this graph. This gives polynomial reductions from D0L inference to maximum independent set (MIS) and SAT, and hence an exact classical decision route when combined with an exact MIS or SAT solver. We also describe a Quantum Approximate Optimization Algorithm (QAOA)-based quantum heuristic for generating candidate independent sets. This heuristic is not a decision procedure for D0L inference, and failure of the heuristic is inconclusive rather than a certificate of nonexistence. We include computational validation on $22$ generated D0L traces and $8$ negative controls, explicitly incorporate known fixed-identity symbols, and report small statevector QAOA simulations. The quantum component is presented as a proof-of-concept candidate generator, not as a claimed quantum speedup; the immediately useful contribution is the characteristic-graph reduction and the exact classical/SAT decision framework it enables.</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.FL" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-11-29T18:11:39Z</published>
-    <arxiv:comment>17 pages, 1 figure</arxiv:comment>
+    <arxiv:comment>26 pages, 1 figure, 4 tables. Published in Research in the Mathematical Sciences (2026)</arxiv:comment>
     <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Research in the Mathematical Sciences 13, 87 (2026)</arxiv:journal_ref>
     <author>
       <name>Ali Lotfi</name>
     </author>
@@ -5416,6 +5421,8 @@
     <author>
       <name>Steven Rayan</name>
     </author>
+    <arxiv:doi>10.1007/s40687-026-00667-2</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s40687-026-00667-2" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2412.00222v2</id>
@@ -5442,12 +5449,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2412.00284v2</id>
+    <id>http://arxiv.org/abs/2412.00284v3</id>
     <title>Enumeration algorithms for combinatorial problems using Ising machines: When should we stop exploring energy landscapes?</title>
-    <updated>2025-11-07T12:45:01Z</updated>
-    <link href="https://arxiv.org/abs/2412.00284v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2412.00284v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Combinatorial problems such as combinatorial optimization and constraint satisfaction problems arise in decision-making across various fields of science and technology. In real-world applications, when multiple optimal or constraint-satisfying solutions exist, enumerating all these solutions is often desirable, as it provides flexibility in decision-making. However, combinatorial problems and their enumeration versions pose significant computational challenges due to combinatorial explosion. To address these challenges, we propose enumeration algorithms for combinatorial optimization and constraint satisfaction problems using Ising machines. Ising machines are specialized devices designed to efficiently solve combinatorial problems by exploring the energy landscape of an Ising model. Ising machines typically sample lower-energy solutions with higher probability. Our enumeration algorithms repeatedly perform such sampling to collect all desirable solutions. The crux of the proposed algorithms lies in their stopping criteria for sampling-based energy landscape exploration, which are derived from probability theory. In particular, the proposed algorithms have theoretical guarantees that the failure probability of enumeration is bounded above by a user-specified value, provided that lower-cost solutions are sampled more frequently and equal-cost solutions are sampled with equal probability. Many physics-based Ising machines are expected to (approximately) satisfy these conditions. As a demonstration, we applied our algorithm using simulated annealing to maximum clique enumeration on random graphs. We found that our algorithm enumerates all maximum cliques in large, dense graphs faster than a conventional branch-and-bound algorithm specifically designed for maximum clique enumeration. These findings underscore the effectiveness and potential of our proposed approach.</summary>
+    <updated>2026-12-15T17:27:05Z</updated>
+    <link href="https://arxiv.org/abs/2412.00284v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.00284v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Combinatorial problems such as combinatorial optimization and constraint satisfaction problems arise in decision-making across various fields of science and technology. In real-world applications, when multiple optimal or constraint-satisfying solutions exist, enumerating all these solutions is often desirable, as it provides flexibility in decision-making. However, combinatorial problems and their enumeration versions pose significant computational challenges due to combinatorial explosion. To address these challenges, we propose enumeration algorithms for combinatorial optimization and constraint satisfaction problems using Ising machines. Ising machines are specialized devices designed to efficiently solve combinatorial problems by exploring the energy landscape of an Ising model. Ising machines typically sample lower-energy solutions with higher probability. Our enumeration algorithms repeatedly perform such sampling to collect all desirable solutions. The crux of the proposed algorithms lies in their stopping criteria for sampling-based energy landscape exploration, which are derived from probability theory. In particular, the proposed algorithms have theoretical guarantees that the failure probability of enumeration is bounded above by a user-specified value, provided that lower-cost solutions are sampled more frequently and equal-cost solutions are sampled with equal probability. Several physics-based Ising machines are expected to (approximately) satisfy these conditions. As a demonstration, we applied our algorithm using simulated annealing to maximum clique enumeration on random graphs. We found that our algorithm enumerates all maximum cliques in large, dense graphs faster than a conventional branch-and-bound algorithm specifically designed for maximum clique enumeration. These findings underscore the effectiveness and potential of our proposed approach.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-11-29T23:33:26Z</published>

@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/G0Ao/nO714Ku/BQ3oOAgLrT/6HE</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202308010000 TO 202308312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:44:17Z</updated>
+  <updated>2026-12-18T14:55:13Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202308010000+TO+202308312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>399</opensearch:totalResults>
@@ -3887,6 +3887,7 @@ the convex quadratic minimization problems $ \mathop {\min }\limits_{x \in { \ma
     <published>2023-08-15T10:19:58Z</published>
     <arxiv:comment>Post-referee version</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Convex Anal. 32 (2025) 399-430</arxiv:journal_ref>
     <author>
       <name>L. De Pascale</name>
     </author>
@@ -3896,6 +3897,8 @@ the convex quadratic minimization problems $ \mathop {\min }\limits_{x \in { \ma
     <author>
       <name>K. Wyczesany</name>
     </author>
+    <arxiv:doi>10.68381/jca32020</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca32020" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2308.07689v1</id>

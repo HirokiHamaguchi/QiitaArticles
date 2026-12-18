@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/kvcZ8+Fj3o5nUFqp81vCfYOhivY</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202403010000 TO 202403312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:45:40Z</updated>
+  <updated>2026-12-18T14:56:05Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202403010000+TO+202403312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>670</opensearch:totalResults>
@@ -1710,12 +1710,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2403.02704v2</id>
-    <title>Geometric Certificates for Deterministic Global Linear Convergence of Overparameterized Projected Gradient Descent</title>
-    <updated>2026-10-14T04:18:56Z</updated>
-    <link href="https://arxiv.org/abs/2403.02704v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2403.02704v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study projected gradient descent (ProjGD) for the rank-constrained problem $\min\{f(X): \operatorname{rank}(X)\le r\}$ when the unconstrained minimizer $X_*$ has rank $r_*\le r$. Our main contribution is a quantitative geometric certificate relating the normal component of $\nabla f(X)$ to the smallest nonzero singular value of $X$. Under a rank-$(r+r_*)$ restricted curvature condition with constants $0&lt;μ&lt;L$, every nonoptimal rank-$r$ stationary point satisfies $\|P_{T(X)^\perp}\nabla f(X)\|/σ_r(X)\ge [2Lμ/(L-μ)]\sqrt{r/r_*}$, where $T(X)$ is the tangent space to the rank-$r$ manifold at $X$. This certificate implies that $X_*$ is the unique fixed point of ProjGD whenever the step size satisfies $η&gt;\sqrt{r_*/r}(L-μ)/(2Lμ)$. With an additional rank-$2r$ restricted smoothness assumption, we establish deterministic global linear convergence for $\sqrt{r_*/r}(L-μ)/(2Lμ)&lt;η&lt;1/L$. The result accommodates arbitrary rank overparameterization $r\ge r_*$ and is independent of the singular-value condition number of $X_*$. As a consequence, we obtain an alternative proof of the sharp threshold $δ&lt;(1+\sqrt{r_*/r})^{-1}$ for the absence of spurious local minima in the asymmetric setting, where $δ=(L-μ)/(L+μ)$. This threshold and matching asymmetric examples were established in recent work.</summary>
+    <id>http://arxiv.org/abs/2403.02704v3</id>
+    <title>Critical-Point Characterization of Rank-Constrained Optimization and Global Convergence of Projected Gradient Descent</title>
+    <updated>2026-11-20T09:47:21Z</updated>
+    <link href="https://arxiv.org/abs/2403.02704v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.02704v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the rank-constrained problem $\min_{\mathrm{rank}(\mathbf{X})\leq r} f(\mathbf{X})$ when the unconstrained minimizer $\mathbf{X}_*$ has rank $r_*\leq r$. We apply a sharp matrix inequality to characterize critical points and establish deterministic global linear convergence of projected gradient descent (ProjGD). First, assuming that $f$ satisfies rank-$(r+r_*)$ restricted smoothness and strong convexity with constants $L$ and $μ$, respectively, where $0&lt;μ&lt;L$, we show that every nonoptimal rank-$r$ critical point satisfies the inequality $\|P_{T(\mathbf{X})^\perp}\nabla f(\mathbf{X})\|/σ_r(\mathbf{X}) \geq (2Lμ/(L-μ))\sqrt{r/r_*}$. Here $P_{T(\mathbf{X})^\perp}\nabla f(\mathbf{X})$ is the component of the gradient normal to the tangent space $T(\mathbf{X})$ and $σ_r(\mathbf{X})$ is the $r$-th singular value of $\mathbf{X}$. Second, this inequality implies that $\mathbf{X}_*$ is the unique fixed point of ProjGD whenever the step size $η$ satisfies $η&gt;\sqrt{r_*/r}(L-μ)/(2Lμ)$. Finally, under an additional rank-$2r$ restricted smoothness assumption, we apply the argument to the actual ProjGD iterates, establish a uniform improvement estimate for every iteration, and prove deterministic global linear convergence from every initialization of rank at most $r$ for $\sqrt{r_*/r}(L-μ)/(2Lμ)&lt;η&lt;1/L$. The result allows arbitrary rank overparameterization $r\geq r_*$, and its convergence rate is independent of the singular-value condition number of $\mathbf{X}_*$. As a consequence, a rank-preserving curve argument proves the no-spurious-local-minima property whenever $(L-μ)/(L+μ)&lt;(1+\sqrt{r_*/r})^{-1}$. This matches the sharp threshold established by McRae et al. (2026). A quadratic example shows that the lower bound on the step size $\sqrt{r_*/r}(L-μ)/(2Lμ)$ is also sharp.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-03-05T06:54:49Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -5159,11 +5159,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2403.07467v3</id>
+    <id>http://arxiv.org/abs/2403.07467v4</id>
     <title>Asymptotic Value in Zero-Sum Stochastic Games with Vanishing Stage Duration and Public Signals</title>
-    <updated>2026-02-19T00:42:49Z</updated>
-    <link href="https://arxiv.org/abs/2403.07467v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2403.07467v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-08T13:27:25Z</updated>
+    <link href="https://arxiv.org/abs/2403.07467v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.07467v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study $λ$-discounted zero-sum games as the discount factor $λ$ approaches $0$ (that is, the players are more and more patient), in the context of games with stage duration. In stochastic games with stage duration $h$, players act at times $0, h, 2h$, and so on. The payoff and leaving probabilities are proportional to $h$. When $h$ tends to $0$, such discrete-time games approximate games played in continuous time. The asymptotic behavior of the values (when both $λ$ and $h$ tend to $0$) has already been studied for stochastic games with full state observation and for state-blind games. We consider the same question for the case of stochastic games with deterministic public signals on the state. We construct a stochastic game with public signals, with no asymptotic value (as the discount factor $λ$ goes to $0$) if the stage duration is $1$, but with an asymptotic value when the stage duration $h$ and the discount factor $λ$ both tend to $0$. Informally, this means that the asymptotic value in discrete time does not exist, whereas it does exist in continuous time. This situation cannot occur in stochastic games with full state observation.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-03-12T10:02:46Z</published>
@@ -5171,6 +5171,8 @@
     <author>
       <name>Ivan Novikov</name>
     </author>
+    <arxiv:doi>10.1007/s00182-026-01018</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s00182-026-01018" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2403.07485v1</id>
@@ -6544,11 +6546,11 @@
     <link rel="related" href="https://doi.org/10.23919/ECC64448.2024.10591291" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2403.09763v1</id>
+    <id>http://arxiv.org/abs/2403.09763v2</id>
     <title>On the Impact of Co-Optimizing Station Locations, Trip Assignment, and Charging Schedules for Electric Buses</title>
-    <updated>2024-03-14T16:04:20Z</updated>
-    <link href="https://arxiv.org/abs/2403.09763v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2403.09763v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-04T15:31:02Z</updated>
+    <link href="https://arxiv.org/abs/2403.09763v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.09763v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>As many public transportation systems around the world transition to electric buses, the planning and operation of fleets can be improved via tailored decision-support tools. In this work, we study the impact of jointly locating charging facilities, assigning electric buses to trips, and determining when and where to charge the buses. We propose a mixed integer linear program that co-optimizes planning and operational decisions jointly and an iterated local search heuristic to solve large-scale instances. Herein, we use a concurrent scheduler algorithm to generate an initial feasible solution, which serves as a starting point for our iterated local search algorithm. In the sequential case, we first optimize trip assignments and charging locations. Charging schedules are then determined after fixing the optimal decisions from the first level. The joint model, on the other hand, integrates charge scheduling within the local search procedure. The solution quality of the joint and sequential iterated local search models are compared for multiple real-world bus transit networks. Our results demonstrate that joint models can help further improve operating costs by 14.1% and lower total costs by about 4.1% on average compared with sequential models. In addition, energy consumption costs and contracted power capacity costs have been reduced significantly due to our integrated planning approach.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-03-14T16:04:20Z</published>
@@ -6562,6 +6564,8 @@
     <author>
       <name>Maximilian Schiffer</name>
     </author>
+    <arxiv:doi>10.1016/j.trc.2024.104839</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.trc.2024.104839" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2403.09532v4</id>

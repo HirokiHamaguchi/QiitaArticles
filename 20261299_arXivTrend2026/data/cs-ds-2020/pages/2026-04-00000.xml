@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api//QGFLkzWghy1n2Yir2k5Xmb3EIY</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202604010000 TO 202604302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:20:09Z</updated>
+  <updated>2026-12-18T15:09:47Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202604010000+TO+202604302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>269</opensearch:totalResults>
@@ -558,17 +558,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.01571v3</id>
+    <id>http://arxiv.org/abs/2604.01571v4</id>
     <title>Bipartite Exact Matching in P</title>
-    <updated>2026-04-09T16:10:05Z</updated>
-    <link href="https://arxiv.org/abs/2604.01571v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.01571v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-07T16:36:32Z</updated>
+    <link href="https://arxiv.org/abs/2604.01571v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.01571v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>The Exact Matching problem asks whether a bipartite graph with edges colored red and blue admits a perfect matching with exactly $t$ red edges. Introduced by Papadimitriou and Yannakakis in 1982, the problem has resisted deterministic polynomial-time algorithms for over four decades, despite admitting a randomized solution via the Schwartz-Zippel lemma since 1987.
   We establish the Affine-Slice Nonvanishing Theorem (ASNC) for all bipartite braces: a Vandermonde-weighted determinant polynomial is nonzero whenever the exact-$t$ fiber is nonempty. This yields a deterministic $O(n^6)$ algorithm for Exact Matching on all bipartite graphs via the tight-cut decomposition into brace blocks. The proof proceeds by structural induction on McCuaig's brace decomposition. We handle the McCuaig exceptional families via a parity-resolved cylindric-network positivity argument, the replacement determinant algebra, and the narrow-extension cases (KA, $J3 \to D1$). For the superfluous-edge step, we introduce two closure tools: a matching-induced Two-extra Hall theorem that resolves the rank-$(m-2)$ branch via projective-collapse contradiction, and a distinguished-state $q$-circuit lemma that eliminates the rank-$(m-1)$ branch entirely by showing that any minimal dependent set containing the superfluous state forces rank $m-2$. A Lean 4 formalization accompanies the paper. The formalization reduces the main theorem to eight explicit hypotheses corresponding to results proved here and in McCuaig (2001), with all algebraic tools, the induction skeleton, and the combinatorial infrastructure fully machine-checked.</summary>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-02T03:36:59Z</published>
+    <arxiv:comment>This paper has been withdrawn by the authors due to a flaw in the reasoning/proof. A revised version will be submitted once the issue is resolved</arxiv:comment>
     <arxiv:primary_category term="cs.DM"/>
     <author>
       <name>Yuefeng Du</name>
@@ -2206,17 +2207,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.10369v1</id>
+    <id>http://arxiv.org/abs/2604.10369v2</id>
     <title>Optimal FPT-Approximability for Modular Linear Equations</title>
-    <updated>2026-04-11T22:45:56Z</updated>
-    <link href="https://arxiv.org/abs/2604.10369v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.10369v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-10T19:24:05Z</updated>
+    <link href="https://arxiv.org/abs/2604.10369v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.10369v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We show optimal FPT-approximability results for solving almost satisfiable systems of modular linear equations, completing the picture of the parameterized complexity and FPT-approximability landscape for the Min-$r$-Lin$(\mathbb{Z}_m)$ problem for every $r$ and $m$. In Min-$r$-Lin$(\mathbb{Z}_m)$, we are given a system $S$ of linear equations modulo $m$, each on at most $r$ variables, and the goal is to find a subset $Z \subseteq S$ of minimum cardinality such that $S - Z$ is satisfiable. The problem is UGC-hard to approximate within any constant factor for every $r \geq 2$ and $m \geq 2$, which motivates studying it through the lens of parameterized complexity with solution size as the parameter. From previous work (Dabrowski et al. SODA'23/TALG and ESA'25) we know that Min-$r$-Lin$(\mathbb{Z}_m)$ is W[1]-hard to FPT-approximate within any constant factor when $r \geq 3$, and that Min-$2$-Lin$(\mathbb{Z}_m)$ is in FPT when $m$ is prime and W[1]-hard when $m$ has at least two distinct prime factors. The case when $m = p^d$ for some prime $p$ and $d \geq 2$ has remained an open problem. We resolve this problem in this paper and prove the following:
   (1) We prove that Min-$2$-Lin$(\mathbb{Z}_{p^d})$ is in FPT for every prime $p$ and $d \geq 1$. This implies that Min-$2$-Lin$(\mathbb{Z}_{m})$ can be FPT-approximated within a factor of $ω(m)$, where $ω$ is the number of distinct prime factors of $m$.
-  (2) We show that, under the ETH, Min-$2$-Lin$(\mathbb{Z}_m)$ cannot be FPT-approximated within $ω(m) - ε$ for any $ε&gt; 0$.
-  Our main algorithmic contribution is a new technique coined balanced subgraph covering, which generalizes important balanced subgraphs of Dabrowski et al. (SODA'23/TALG) and shadow removal of Marx and Razgon (STOC'11/SICOMP). For the lower bounds, we develop a framework for proving optimality of FPT-approximation factors under the ETH.</summary>
+  (2) We show that, under the PIH, Min-$2$-Lin$(\mathbb{Z}_m)$ cannot be FPT-approximated within $ω(m) - ε$ for any $ε&gt; 0$.
+  Our main algorithmic contribution is a new technique coined balanced subgraph covering, which generalizes important balanced subgraphs of Dabrowski et al. (SODA'23/TALG) and shadow removal of Marx and Razgon (STOC'11/SICOMP). For the lower bounds, we develop a framework for proving optimality of FPT-approximation factors under the PIH.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-11T22:45:56Z</published>
+    <arxiv:comment>Revised version of the FOCS 2026 paper. The lower bounds now assume the Parameterized Inapproximability Hypothesis (PIH) instead of the ETH</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Konrad K. Dabrowski</name>
@@ -2309,14 +2311,14 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.10525v2</id>
+    <id>http://arxiv.org/abs/2604.10525v3</id>
     <title>Edge-Tilting Field Dynamics: Rapid Mixing at the Uniqueness Threshold and Optimal Mixing for Swendsen-Wang Dynamics</title>
-    <updated>2026-05-01T06:38:44Z</updated>
-    <link href="https://arxiv.org/abs/2604.10525v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.10525v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We prove two results on the mixing times of Markov chains for two-spin systems. First, we show that the Glauber dynamics mixes in polynomial time for the Gibbs distributions of antiferromagnetic two-spin systems at the critical threshold of the uniqueness phase transition of the Gibbs measure on infinite regular trees. This completes the computational phase transition picture for antiferromagnetic two-spin systems, which includes near-linear-time optimal mixing in the uniqueness regime [Chen--Liu--Vigoda, STOC '21; Chen--Feng--Yin--Zhang, FOCS '22], NP-hardness of approximate sampling in the non-uniqueness regime [Sly--Sun, FOCS '12], and polynomial-time mixing at criticality (this work).
-  Second, we prove an optimal $O(\log n)$ mixing time bound as well as an optimal $Ω(1)$ spectral gap for the Swendsen--Wang dynamics for the ferromagnetic Ising model with an external field on bounded-degree graphs. To the best of our knowledge, these are the first sharp bounds on the mixing rate of this classical global Markov chain beyond mean-field or strong spatial mixing (SSM) regimes, and resolve a conjecture of [Feng--Guo--Wang, IANDC '23].
-  A key ingredient in both proofs is a new family of localization schemes that extends the field dynamics of [Chen--Feng--Yin--Zhang, FOCS '21] by tilting general edge (or hyperedge) weights rather than vertex fields. This framework, which subsumes the classical Swendsen--Wang dynamics as a special case, extends the localization framework of [Chen--Eldan, FOCS '22] beyond stochastic and field localizations, and enables controlled tilting of interaction strengths while preserving external fields.</summary>
+    <updated>2026-12-02T14:06:08Z</updated>
+    <link href="https://arxiv.org/abs/2604.10525v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.10525v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove two results on the mixing times of Markov chains for two-spin systems. First, we show that the Glauber dynamics mixes in polynomial time for the Gibbs distributions of antiferromagnetic two-spin systems at the critical threshold of the uniqueness phase transition of the Gibbs measure on infinite regular trees. This result complements the near-linear-time optimal mixing in the uniqueness regime [Chen-Liu-Vigoda, STOC '21; Chen-Feng-Yin-Zhang, FOCS '22] and the NP-hardness of approximate sampling in the non-uniqueness regime [Sly-Sun, FOCS '12]. Along the way, we prove a tight spectral-independence bound for antiferromagnetic two-spin systems by introducing a new control-function approach to total influence.
+  Second, we prove an optimal $O(\log n)$ mixing-time bound and an optimal $Ω(1)$ spectral-gap bound for the Swendsen-Wang dynamics for the ferromagnetic Ising model with external field on bounded-degree graphs. These bounds improve the previous general $O(n\log n)$ mixing-time bound and resolve a conjecture of [Feng-Guo-Wang, IANDC '23].
+  A key ingredient in both proofs is a new family of localization schemes that extends the field dynamics of [Chen-Feng-Yin-Zhang, FOCS '21] by tilting general edge (or hyperedge) weights rather than vertex fields. This framework, which subsumes the classical Swendsen-Wang dynamics as a special case, extends the localization framework of [Chen-Eldan, FOCS '22] beyond stochastic and field localizations, and enables controlled tilting of interaction strengths while preserving external fields.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-12T08:36:47Z</published>
@@ -2555,15 +2557,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.11388v5</id>
+    <id>http://arxiv.org/abs/2604.11388v6</id>
     <title>Min-Sum Set Cover on Parallel Machines</title>
-    <updated>2026-09-29T16:52:57Z</updated>
-    <link href="https://arxiv.org/abs/2604.11388v5" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.11388v5" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-27T14:04:56Z</updated>
+    <link href="https://arxiv.org/abs/2604.11388v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.11388v6" rel="related" type="application/pdf" title="pdf"/>
     <summary>We consider a generalization of the Min-Sum Set Cover to the setup with $m$ set-sequences, or in scheduling terminology, $m$ parallel machines. We call this problem Parallel Min-Sum Set Cover. To obtain approximation algorithms for its numerous variants we use a crucial sub-problem called Parallel Densest Subfamily. We prove that an $α$-approximation algorithm for this task gives a $4\cdotα$-approximation for the Parallel Min-Sum Set Cover, which yields $\frac{4\cdot e}{e-1}+ε$ and $4\cdot \frac{e}{e-1}^2+ε$-approximation ratios for identical and unrelated machines, respectively. To obtain the latter result we give a new $\frac{e}{e-1}^2+ε$-approximation algorithm for the Maximum Coverage Multiple Knapsacks problem which is of independent interest. If the sets are precedence-constrained, for unit cost sets we give an $\mathcal{O}(k^{2/3})$ approximation ($k$ is the number of sets). For the case of out-forest precedence constraints we improve this bound to $\mathcal{O}(\log k)$ via a reduction to the Group Steiner Orienteering problem, and show this is tight, unless $NP\subseteq ZTIME(n^{\mathcal{O}(\text{poly}(\log n))})$.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-13T12:29:05Z</published>
-    <arxiv:comment>19 pages</arxiv:comment>
+    <arxiv:comment>25 pages, Appears in the Proceedings of the 52nd International Conference on Current Trends in Theory and Practice of Computer Science (Sofsem 2027)</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Michał Szyfelbein</name>
@@ -3421,17 +3423,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.15435v2</id>
+    <id>http://arxiv.org/abs/2604.15435v5</id>
     <title>Quantum Search without Global Diffusion</title>
-    <updated>2026-05-04T09:28:10Z</updated>
-    <link href="https://arxiv.org/abs/2604.15435v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.15435v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Quantum search is among the most important algorithms in quantum computing. At its core is quantum amplitude amplification, a technique that achieves a quadratic speedup over classical search by combining two global reflections: the oracle, which marks the target, and the diffusion operator, which reflects about the initial state. We show that this speedup can be preserved when the oracle is the only global operator, with all other operations acting locally on non-overlapping partitions of the search register. We present a recursive construction that, when the initial and target states both decompose as tensor products over these chosen partitions, admits an exact closed-form solution for the algorithm's dynamics. This is enabled by an intriguing degeneracy in the principal angles between successive reflections, which collapse to just two distinct values governed by a single recursively defined angle.
-  Applied to unstructured search, a problem that naturally satisfies the tensor decomposition, the approach retains the $O(\sqrt{N})$ oracle complexity of Grover search when each partition contains at least $\log_2(\log_2 N)$ qubits. On an 18-qubit search problem, partitioning into two stages reduces the non-oracle circuit depth by as much as 51%-96% relative to Grover, requiring up to 9% additional oracle calls. For larger problem sizes this oracle overhead rapidly diminishes, and valuable depth reductions persist when the oracle circuit is substantially deeper than the diffusion operator. More broadly, these results show that a global diffusion operator is not necessary to achieve the quadratic speedup in quantum search, offering a new perspective on this foundational algorithm. Moreover, the scalar reduction at the heart of our analysis inspires and motivates new directions and innovations in quantum algorithm design and evaluation.</summary>
+    <updated>2026-12-16T16:20:01Z</updated>
+    <link href="https://arxiv.org/abs/2604.15435v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.15435v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Standard quantum search works by alternating an oracle with a global diffusion operator, both of which act on every qubit that encodes the search space. We show that the quadratic speedup it achieves can be preserved for search problems such as single-target unstructured search, even when the operations between any two successive oracle calls are restricted to a small subset of the search qubits. We present a recursive construction that, when the state preparation unitary and the projector onto the marked subspace factorise across a partition of the search register, acts on only one register of this partition between successive oracle calls and admits an exact solution for the algorithm's dynamics. This is enabled by a degeneracy in the principal angles between successive reflections, which collapse to at most two distinct values governed by a single recursively defined angle. Applied to single-target unstructured search, which naturally satisfies this factorisation, the approach retains the $O(\sqrt{N})$ oracle complexity of Grover search while acting on as few as $\log_2(\log_2 N)$ qubits between successive oracle calls. On an 18-qubit search problem, partitioning into three stages reduces the expected non-oracle circuit depth by as much as 50%-86% relative to Grover, depending on the gate decomposition used, requiring 6.7% additional expected oracle calls. For larger problem sizes with sufficiently large partitions, this oracle overhead rapidly diminishes, and depth reductions persist when the oracle circuit is substantially deeper than the diffusion operator. More broadly, these results show that quantum search does not need to manipulate more than a small subset of qubits between successive oracle calls to achieve its quadratic speedup.</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-16T18:00:27Z</published>
-    <arxiv:comment>24 pages, 5 figures. Data and code available on request</arxiv:comment>
+    <arxiv:comment>32 pages, 5 figures, 1 table. Code available at https://github.com/JohnBurke4/Quantum_Search_Without_Global_Diffusion</arxiv:comment>
     <arxiv:primary_category term="quant-ph"/>
     <author>
       <name>John Burke</name>
@@ -3654,14 +3655,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.16725v1</id>
+    <id>http://arxiv.org/abs/2604.16725v2</id>
     <title>FliX: Flipped-Indexing for Scalable GPU Queries and Updates</title>
-    <updated>2026-04-17T22:00:09Z</updated>
-    <link href="https://arxiv.org/abs/2604.16725v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.16725v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>GPU-based concurrent data structures (CDSs) achieve high throughput for read-only queries, but efficient support for dynamic updates on fully GPU-resident data remains challenging. Ordered CDSs (e.g., B-trees and LSM-trees) maintain an index layer that directs operations to a data layer (buckets or leaves), while hash tables avoid the cost of maintaining order but do not support range or successor queries. On GPUs, maintaining and traversing an index layer under frequent updates introduces contention and warp divergence.
-  To tackle these problems, we flip the indexing paradigm on its head with FliX, a comparison-based, flipped indexing strategy for dynamic, fully GPU-resident CDSs. Traditional GPU CDSs typically take a batch of operations and assign each operation to a GPU thread or warp. FliX, however, assigns compute (e.g., a warp) to each bucket in the data layer, and each bucket then locates operations it is responsible for in the batch. FliX can replace many index layer traversals with a single binary search on the batch, reducing redundant work and warp divergence. Further, FliX simplifies updates as no index layer must be maintained.
-  In our experiments, FliX achieves 6.5x reduced query latency compared to a leading GPU B-tree and 1.5x compared to a leading GPU LSM-tree, while delivering 4x higher throughput per memory footprint than ordered competitors. Despite maintaining order, FliX also surpasses state-of-the-art unordered GPU hash tables in query and deletion performance, and is highly competitive in insertion performance. In update-heavy workloads, it outperforms the closest fully dynamic ordered baseline by over 8x in insertion throughput while supporting dynamic memory reclamation. These results suggest that eliminating the index layer and adopting a compute-to-bucket mapping can enable practical, fully dynamic GPU indexing without sacrificing query performance.</summary>
+    <updated>2026-11-24T07:15:16Z</updated>
+    <link href="https://arxiv.org/abs/2604.16725v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.16725v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>GPU concurrent data structures (CDSs) achieve very high read-only throughput, but fully dynamic updates on GPU-resident data remain challenging. Ordered CDSs (e.g., B-trees and LSM-trees) route operations through an index layer to a data layer of buckets. Maintaining and traversing that index under updates causes contention, warp divergence, and memory overhead. Hash tables avoid this cost but lose range and successor queries. We present FliX, a comparison-based flipped indexing strategy that eliminates the index layer. Instead of assigning a warp to each operation, FliX assigns a warp to each bucket. Each bucket then binary-searches a sorted batch for its operations, so one search replaces many index traversals and updates become simple. FliX reduces query latency by up to 6.5x versus a leading GPU B-tree and 1.5x versus the leading GPU LSM-tree. It delivers 4x higher throughput per memory footprint than ordered competitors and over 8x higher insertion throughput than the closest fully dynamic ordered baseline. It also matches or beats unordered GPU hash tables on point queries and deletions, so its ordering support comes at virtually no cost. FliX also supports fully concurrent execution of queries and updates. In an update-heavy mixed workload, it achieves 4.42x the throughput of a GPU hash table and 11.39s the throughput of a B-tree. Our results suggest that FliX can support fast queries, efficient updates, and memory reclamation on fully GPU-resident data while maintaining key order and allowing fully concurrent execution.</summary>
     <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
@@ -3965,20 +3964,23 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.18872v1</id>
+    <id>http://arxiv.org/abs/2604.18872v2</id>
     <title>Meeting times on graphs in near-cubic time</title>
-    <updated>2026-04-20T21:53:06Z</updated>
-    <link href="https://arxiv.org/abs/2604.18872v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.18872v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The expected meeting time of two random walkers on an undirected graph of size $N$, where at each time step one walker moves and the process stops when they collide, satisfies a system of $\binom{N}{2}$ linear equations. Naïvely, solving this system takes $O\left(N^{6}\right)$ operations. However, this system of linear equations has nice structure in that it is almost a Sylvester equation, with the obstruction being a diagonal absorption constraint. We give a simple algorithm for solving this system that exploits this structure, leading to $O\left(N^{4}\right)$ operations and $Θ\left(N^{2}\right)$ space for exact computation of all $\binom{N}{2}$ meeting times. While this practical method uses only standard dense linear algebra, it can be improved (in theory) to $O\left(N^{3}\log^{2}N\right)$ operations by exploiting the Cauchy structure of the diagonal correction. We generalize this result slightly to cover the Poisson equation for the absorbing "lazy" pair walk with an arbitrary source, which can be solved at the same cost, with $O\left(N^{3}\right)$ per additional source on the same graph. We conclude with applications to evolutionary dynamics, giving improved algorithms for calculating fixation probabilities and mean trait frequencies.</summary>
+    <updated>2026-11-30T19:59:40Z</updated>
+    <link href="https://arxiv.org/abs/2604.18872v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.18872v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The expected meeting time of two random walkers on an undirected graph of size $N$, where at each time step one walker moves and the process stops when they collide (the ``lazy'' pair walk), satisfies a system of $\binom{N}{2}$ linear equations. Naïvely, solving this system takes $O\left(N^{6}\right)$ operations. However, this system of linear equations has nice structure in that it is \emph{almost} a Sylvester equation, with the obstruction being a diagonal absorption constraint. We give a simple algorithm for solving this system that exploits this structure, leading to $O\left(N^{4}\right)$ operations and $Θ\left(N^{2}\right)$ space for direct computation of all $\binom{N}{2}$ meeting times. While this practical method uses only standard dense linear algebra, it can be improved to $O\left(N^{3}\log^{2}N\right)$ operations by exploiting the Cauchy structure of the diagonal correction. We treat the near-cubic bound as theoretical, however, since it appears to involve a large constant factor. In practice, the dense $O\left(N^{4}\right)$ algorithm computes all meeting times on graphs with $N$ in the low thousands in minutes on a laptop. We generalize this result slightly to cover the Poisson equation for the absorbing lazy pair walk with an arbitrary source, which can be solved at the same cost, with $O\left(N^{3}\right)$ per additional source on the same graph. We conclude with applications to evolutionary dynamics, giving improved algorithms for calculating fixation probabilities and mean trait frequencies.</summary>
     <category term="q-bio.PE" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-20T21:53:06Z</published>
-    <arxiv:comment>11 pages</arxiv:comment>
+    <arxiv:comment>12 pages; final version</arxiv:comment>
     <arxiv:primary_category term="q-bio.PE"/>
+    <arxiv:journal_ref>J. Math. Biol. 93, 76 (2026)</arxiv:journal_ref>
     <author>
       <name>Alex McAvoy</name>
     </author>
+    <arxiv:doi>10.1007/s00285-026-02488-x</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s00285-026-02488-x" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2604.18911v1</id>
@@ -4588,19 +4590,20 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.23193v1</id>
+    <id>http://arxiv.org/abs/2604.23193v2</id>
     <title>Well-Conditioned Oblivious Perturbations in Linear Space</title>
-    <updated>2026-04-25T07:54:23Z</updated>
-    <link href="https://arxiv.org/abs/2604.23193v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.23193v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Perturbing a deterministic $n$-dimensional matrix with small Gaussian noise is a cornerstone of smoothed analysis of algorithms [Spielman and Teng, JACM 2004], as it reduces the condition number of the input to $O(n)$, and with it the complexity of many matrix algorithms. However, when deployed algorithmically, these perturbations are expensive due to the cost of generating and storing $n^2$ Gaussian random variables. We propose a perturbation that requires generating and storing $O(n)$ random numbers in $O(\log n)$ bits of precision, and reduces the condition number of any deterministic matrix to $O(n)$, matching Gaussian perturbations. Our result in particular implies a better complexity for the perturbed conjugate gradient algorithm, showing that we can solve an $n\times n$ linear system in linear space to within an arbitrarily small constant backward error using $O(n)$ matrix-vector products.
-  In our construction, we introduce the concept of a pattern matrix, which is a dense deterministic matrix that maps all sparse vectors into dense vectors, and we combine it with a sparse perturbation whose entries are dependent and located in a non-uniform fashion. In order to analyze this construction, we develop new techniques for lower bounding the smallest singular value of a random matrix with dependent entries.</summary>
+    <updated>2026-11-23T14:03:19Z</updated>
+    <link href="https://arxiv.org/abs/2604.23193v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.23193v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Perturbing a deterministic $n$-dimensional matrix with small Gaussian noise is a cornerstone of smoothed analysis of algorithms [Spielman and Teng, JACM 2004], as it reduces the condition number of the input to $O(n)$, and with it the complexity of many matrix algorithms. However, when deployed algorithmically, these perturbations are expensive due to the cost of generating and storing $n^2$ Gaussian random variables. We propose a perturbation that requires generating and storing $O(n)$ random numbers in $O(\log n)$ bits of precision, and reduces the condition number of any deterministic matrix to $O(n)$, matching Gaussian perturbations. Our result takes a step towards derandomizing matrix perturbations in numerical linear algebra, and in particular, implies that we can solve an $n\times n$ linear system to within $\varepsilon$ backward error in $O(n^2\log(n)/\varepsilon)$ time using only $O(n\log n)$ random bits.
+  In our construction, we introduce the concept of a pattern matrix, which is a dense deterministic matrix that maps all sparse vectors into dense vectors in a way that goes beyond the classical uncertainty principle of the Fourier transform. We combine this with a sparse perturbation whose entries are dependent and located in a non-uniform fashion. In order to analyze this construction, we develop new techniques for lower bounding the smallest singular value of a random matrix with dependent entries.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-25T07:54:23Z</published>
+    <arxiv:comment>SODA 2027</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Shabarish Chenakkod</name>
@@ -4771,31 +4774,6 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.24135v2</id>
-    <title>Tight Fréchet bounds for $λ$-low density curves</title>
-    <updated>2026-09-22T08:54:05Z</updated>
-    <link href="https://arxiv.org/abs/2604.24135v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.24135v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The Fréchet distance is a well-studied similarity measure between curves. We computing the Fréchet distance between $λ$-low-density curves, the most general of realistic curve assumptions, where every ball of radius $r$ intersects at most $λ$ edges of length at least $r$. Previous algorithms either assumed constant $λ$ or had no tight dependence on $λ$. For two $n$-vertex $λ$-low-density curves in $\mathbb{R}^d$, we give a $(1+\varepsilon)$-approximation algorithm for the continuous and discrete Fréchet distance running in $ \tilde{O}\!\left(\frac{λ^{2/d}n^{2-2/d}}{\varepsilon^2}\right) $ time. Our key insight is a tight property of simplifying $λ$-low density curves: the simplification of any $n$-vertex $λ$-low-density curve is $O(λ^{1/d}n^{1-1/d})$-low-density. We show this is tight, and this provides the structural property under simplification that was previously known for $c$-packed curves. We provide matching lower bounds for $n$ and $λ$: assuming the Orthogonal Vectors Hypothesis, for every $δ&gt;0$, we rule out algorithms with running time $O\!\left( \left( \frac{λ^{2/d}n^{2-2/d}}
-  {\varepsilon^{2-4/d}} \right)^{1-δ} \right). $ We extend our techniques to the map matching problem, where we also give tight bounds.</summary>
-    <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
-    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
-    <published>2026-04-27T07:42:51Z</published>
-    <arxiv:primary_category term="cs.CG"/>
-    <author>
-      <name>Jacobus Conradi</name>
-    </author>
-    <author>
-      <name>Ivor van der Hoog</name>
-    </author>
-    <author>
-      <name>Frederikke Uldahl</name>
-    </author>
-    <author>
-      <name>Eva Rotenberg</name>
-    </author>
-  </entry>
-  <entry>
     <id>http://arxiv.org/abs/2604.24134v2</id>
     <title>Near-Optimal Working-Set Heaps and Dijkstra on Pointer Machines</title>
     <updated>2026-07-02T12:52:51Z</updated>
@@ -4821,6 +4799,33 @@
     </author>
     <author>
       <name>Daniel Rutschmann</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.24135v4</id>
+    <title>Tight Fréchet bounds for $λ$-low density curves</title>
+    <updated>2026-12-04T10:02:49Z</updated>
+    <link href="https://arxiv.org/abs/2604.24135v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.24135v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study computing the Fréchet distance between $λ$-low-density curves. Out of all realistic curve assumptions, $λ$-low density is the most general: it demands that every ball of radius $r$ intersects at most $λ$ edges of length at least $r$. Crucially, grid graphs have $O(1)$-low density.
+  For the less general realism assumptions such as $c$-packedness and $κ$-straightness, tight bounds for $(1+\varepsilon)$-approximation are known under the Orthogonal Vector Hypothesis (OVH). This contrasts with $λ$-low density, which has only been studied under the assumption that $λ$ is constant, and which has no previously known lower bounds. In this paper, we show an $\widetilde O\left(
+  \frac{λ^{2/d}n^{2-2/d}}{\varepsilon^{2-4/d}}
+  \right)$ time algorithm to compute a $(1+\varepsilon)$-approximation of the Fréchet distance under the $\ell_1$ norm between two $λ$-low density, complexity $n$ curves in $\mathbb{R}^d$. Assuming OVH, we show that no algorithm can achieve a polynomial improvement over our running time as a function of $\varepsilon$, $n$, and $λ$. We also give tight bounds in $n$ and $λ$ for approximating the Fréchet distance under the Euclidean norm. Our techniques extend to Fréchet map matching, yielding a $(1+\varepsilon)$-approximation algorithm for undirected graphs. Our complementary lower bound assumes a directed graph, or, that a traversal cannot make U-turns.</summary>
+    <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-27T07:42:51Z</published>
+    <arxiv:primary_category term="cs.CG"/>
+    <author>
+      <name>Jacobus Conradi</name>
+    </author>
+    <author>
+      <name>Ivor van der Hoog</name>
+    </author>
+    <author>
+      <name>Frederikke Uldahl</name>
+    </author>
+    <author>
+      <name>Eva Rotenberg</name>
     </author>
   </entry>
   <entry>
@@ -4892,11 +4897,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.24237v3</id>
+    <id>http://arxiv.org/abs/2604.24237v4</id>
     <title>Computational Complexity of the Interval Ordering Problem</title>
-    <updated>2026-11-11T08:21:42Z</updated>
-    <link href="https://arxiv.org/abs/2604.24237v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.24237v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-17T14:07:08Z</updated>
+    <link href="https://arxiv.org/abs/2604.24237v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.24237v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study an interval ordering problem introduced by Dürr et al. [Discrete Appl. Math. 2012] which is motivated by applications in bioinformatics. The task is to order a given set of n intervals with the goal of minimizing a certain objective which is defined via a given cost function $f$ which assigns a cost to the exposed part of each interval (that is, the pieces not covered by previous intervals). We develop a dynamic programming approach which solves the problem with $O(2^n\text{poly}(n))$ oracle calls to $f$ and arithmetic operations. Moreover, our approach yields polynomial-time algorithms for all cost functions $f$ such that $f-f(0)$ is subadditive or superadditive. This answers an open question for the function $f(x)=2^x$. We contrast these results by proving a running time lower bound of $2^{n-1}$ for any algorithm that solves the problem for every function $f$ (with oracle access only) and further proving NP-hardness for some classes of simple functions. Thus, we significantly narrow the gap regarding the computational complexity of the problem.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-27T09:46:02Z</published>
@@ -4989,23 +4994,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.24343v1</id>
+    <id>http://arxiv.org/abs/2604.24343v2</id>
     <title>Maximum Weight Independent Set in Hereditary Classes of Ordered Graphs</title>
-    <updated>2026-04-27T11:35:25Z</updated>
-    <link href="https://arxiv.org/abs/2604.24343v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.24343v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The complexity of classical computational problems in graph classes defined by forbidding induced subgraphs is one of the central topics of algorithmic graph theory.
-  Recently, there has been a growing interest in the complexity of such problems in ordered graphs, i.e., graphs with a fixed linear ordering of vertices.
-  Such an approach allows us to investigate the boundary of tractability more closely.
-  However, most results so far concern coloring problems.
-  In this paper, we focus on the complexity of the Maximum Weight Independent Set (MWIS) problem in classes of ordered graphs.
-  For every ordered graph $H$, we classify the complexity of MWIS in ordered graphs that exclude $H$ as an induced subgraph into one of the following cases:
-  (1) solvable in polynomial time,
-  (2) solvable in quasipolynomial time,
-  (3) solvable in subexponential time,
-  (4) NP-hard.
-  Notably, case (3) contains only one well-structured family of $H$ obtained from two nested edges by adding isolated vertices in a specific way.
-  Thus, our results yield an almost complete complexity dichotomy for MWIS in classes of ordered graphs defined by a single forbidden induced subgraph into cases solvable in quasipolynomial time and those that are NP-hard.</summary>
+    <updated>2026-12-07T18:58:07Z</updated>
+    <link href="https://arxiv.org/abs/2604.24343v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.24343v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The complexity of classical computational problems in graph classes defined by forbidding induced subgraphs is one of the central topics of algorithmic graph theory. Recently, there has been a growing interest in the complexity of such problems in ordered graphs, i.e., graphs with a fixed linear ordering of vertices. Such an approach allows us to investigate the boundary of tractability more closely. However, most results so far concern coloring problems. In this paper, we focus on the complexity of the Maximum Weight Independent Set (MWIS) problem in classes of ordered graphs. We provide a complete complexity dichotomy for MWIS in classes of ordered graphs defined by a single forbidden induced subgraph into cases solvable in quasipolynomial time and those that are NP-hard. Furthermore, we revisit one of the NP-hard cases, i.e., graphs that exclude two nonadjacent nested edges. In this family, we show that MWIS admits a subexponential-time algorithm and a quasipolynomial-time approximation scheme (QPTAS). We also show that the unweighted Maximum Independent Set problem is fixed-parameter tractable (FPT) when parameterized by the solution size.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-27T11:35:25Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -5152,17 +5146,17 @@
     <link rel="related" href="https://doi.org/10.4230/LIPIcs.LICS.2026.76" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.25397v2</id>
+    <id>http://arxiv.org/abs/2604.25397v3</id>
     <title>A dynamic $(1+\varepsilon)$-spanner for disk intersection graphs</title>
-    <updated>2026-07-10T12:00:43Z</updated>
-    <link href="https://arxiv.org/abs/2604.25397v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.25397v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-17T13:13:35Z</updated>
+    <link href="https://arxiv.org/abs/2604.25397v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.25397v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We maintain a $(1+\varepsilon)$-spanner over the disk intersection graph of a dynamic set of disks. We restrict all disks to have their diameter in $[4,Ψ]$ for some fixed and known $Ψ$. The resulting $(1+\varepsilon)$-spanner has size $O(n \varepsilon^{-2} \log Ψ\log (\varepsilon^{-1}))$, where $n$ is the present number of disks.
   We develop a novel use of persistent data structures to dynamically maintain our $(1+\varepsilon)$-spanner. Our approach requires $O(\varepsilon^{-2} n \log^4 n \log Ψ)$ space and has an $O( \left( \fracΨ{\varepsilon} \right)^2 \log^4 n \log^2 Ψ\log^2 (\varepsilon^{-1}))$ expected amortised update time. For constant $\varepsilon$ and $Ψ$, this spanner has near-linear size, uses near-linear space and has polylogarithmic update time. Furthermore, we observe that for any $\varepsilon &lt; 1$, our spanner also serves as a connectivity data structure. With a slight adaptation of our techniques, this leads to better bounds for dynamically supporting connectivity queries in a disk intersection graph. In particular, we improve the space usage when compared to the dynamic data structure of (Baumann et al., DCG'24), replacing the linear dependency on $Ψ$ by a polylogarithmic dependency. Finally, we generalise our results to $d$-dimensional hypercubes.</summary>
     <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-28T09:07:25Z</published>
-    <arxiv:comment>To appear at ESA 2026</arxiv:comment>
+    <arxiv:comment>Appeared at ESA 2026</arxiv:comment>
     <arxiv:primary_category term="cs.CG"/>
     <author>
       <name>Sarita de Berg</name>
@@ -5360,12 +5354,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.26019v1</id>
+    <id>http://arxiv.org/abs/2604.26019v2</id>
     <title>Converting an Integer to a Decimal String in Under Two Nanoseconds</title>
-    <updated>2026-04-28T18:01:46Z</updated>
-    <link href="https://arxiv.org/abs/2604.26019v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.26019v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Converting binary integers to variable-length decimal strings is a fundamental operation in computing. Conventional fast approaches rely on recursive division and small lookup tables. We propose a SIMD-based algorithm that leverages integer multiply-add instructions available on recent AMD and Intel processors. Our method eliminates lookup tables entirely and computes multiple quotients and remainders in parallel. Additionally, we introduce a dual-variant design with dynamic selection that adapts to input characteristics: a branch-heavy variant optimized for homogeneous digit-length distributions and a branch-light variant for heterogeneous datasets. Our single-core algorithm consistently outperforms all competing methods across the full range of integer sizes, running 1.4-2x faster than the closest competitor and 2-4x faster than the C++ standard library function std::to_chars across tested workloads.</summary>
+    <updated>2026-12-10T00:26:25Z</updated>
+    <link href="https://arxiv.org/abs/2604.26019v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.26019v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Converting binary integers to variable-length decimal strings is a fundamental operation in computing. Conventional fast approaches rely on recursive division and small lookup tables. We propose a SIMD-based algorithm that leverages integer multiply-add instructions available on recent AMD and Intel processors. Our method eliminates lookup tables entirely and computes multiple quotients and remainders in parallel. Additionally, we introduce a dual-variant design with dynamic selection that adapts to input characteristics: a branch-heavy variant optimized for homogeneous digit-length distributions and a branch-light variant for heterogeneous datasets. Our single-core algorithm consistently outperforms all competing methods on all tested datasets, running up to 2x faster than the closest competitor and 2-4x faster than the C++ standard library function std::to_chars across tested workloads.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-28T18:01:46Z</published>
     <arxiv:comment>Software at https://github.com/fastfloat/int_serialization_benchmark</arxiv:comment>
@@ -6085,17 +6079,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.28096v1</id>
-    <title>Succinct Graph Representations and Algorithmic Applications</title>
-    <updated>2026-04-30T16:38:56Z</updated>
-    <link href="https://arxiv.org/abs/2604.28096v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.28096v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We propose new graph representations that exploit dense local structure to improve time and space simultaneously. Given an undirected graph $G$, we define a dual clique cover (DCC) representation of $G$ to be the pair $(C, L)$, where $C$ is a collection of cliques that covers the edges of $G$ and $L$ is the incidence dual of $C$. We identify classes of polynomial-time constructible DCC representations that are compact and call them succinct DCC representations. We then develop representation-aware algorithms for several fundamental graph problems.
-  We show that graph primitives such as connected components, breadth-first search forests, depth-first search forests, and maximal matchings can be computed in time proportional to the size of a DCC representation rather than the number of edges. Combined with our succinct DCC representations, these results give a class of algorithms that either match or improve the time and space bounds of their counterparts on standard graph representations. Furthermore, we design several algorithms for constructing succinct DCC representations and establish provable guarantees on their efficiency.
-  We evaluate several graph algorithms on DCC representations against adjacency-list-based implementations on a large collection of real-world and synthetic graphs. All evaluated applications show substantial execution memory savings and total-time speedups; for example, the connected components algorithm achieves about $9\times$ execution memory savings on average, with a maximum of $35\times$, and about $6.5\times$ total-time speedups on average, with a maximum of $35\times$. We also evaluate several DCC construction algorithms and find that the succinctness property plays a key role in making DCC representations effective for algorithmic applications.</summary>
+    <id>http://arxiv.org/abs/2604.28096v2</id>
+    <title>Concise Clique Covers for Parsimonious Graph Algorithms</title>
+    <updated>2026-11-27T03:20:11Z</updated>
+    <link href="https://arxiv.org/abs/2604.28096v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.28096v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large cliques or overlapping collections of cliques can make adjacency lists highly redundant, even in sparse graphs. We exploit this structure through clique-cover representations that support graph computation directly in compressed form. Given an edge clique cover $C$ of total size $σ(C):=\sum_{C_\ell\in C}|C_\ell|$, our cover-parsimonious algorithms use $\tilde{O}(σ(C))$ time and $O(σ(C))$ space. They include breadth-first and depth-first search forests, a $3/2$-approximation of maximum matching, and a $2$-approximation of minimum weighted vertex cover, all in $O(σ(C))$ time. We also obtain a $(3/2+ε)$-approximation of maximum vertex-weighted matching in $\tilde{O}(σ(C))$ time for any fixed $ε&gt;0$.
+  We prove that minimizing total cover size on $n$-vertex graphs admits no polynomial-time $n^c$-approximation for some constant $c&gt;0$ unless $P=NP$. We introduce concise clique covers, in which no two cliques can be merged and total size is $O(m)$. For an $n$-vertex, $m$-edge graph of degeneracy $d$, we construct a concise cover of size $O(\min\{m,n\sqrtμ\})$ in $\tilde{O}(d^2\min\{m,μ\})$ time and $O(m)$ space, where $μ:=\binom{n}{2}-m+1$. This size bound is sublinear in $m$ whenever $μ=o(n^2)$.
+  On 48 real and synthetic graphs with up to 24 billion edges, our two constructions achieve near-optimal total sizes and geometric-mean compression ratios of 731 and 562 relative to adjacency lists, with the largest exceeding four orders of magnitude. For all 240 graph-algorithm pairs, our implementations run faster than counterparts using WebGraph and Zuckerli compressed adjacency lists. Median speedups are 4,700 and 4,900, respectively, and median peak-memory reduction factors are 4.9 and 4.5, with maxima exceeding six and two orders of magnitude, respectively.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-30T16:38:56Z</published>
-    <arxiv:comment>53 pages, 26 figures</arxiv:comment>
+    <arxiv:comment>43 pages. Substantially revised version with a new title</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Ahammed Ullah</name>

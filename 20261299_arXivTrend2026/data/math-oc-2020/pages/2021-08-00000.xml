@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/nuA0azIZPnvUnXW8l6PZn1V8l5Q</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202108010000 TO 202108312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:41:28Z</updated>
+  <updated>2026-12-18T14:52:57Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202108010000+TO+202108312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>332</opensearch:totalResults>
@@ -3614,17 +3614,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2108.06729v1</id>
+    <id>http://arxiv.org/abs/2108.06729v2</id>
     <title>Dissipative probability vector fields and generation of evolution semigroups in Wasserstein spaces</title>
-    <updated>2021-08-15T12:32:00Z</updated>
-    <link href="https://arxiv.org/abs/2108.06729v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2108.06729v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-09T15:00:34Z</updated>
+    <link href="https://arxiv.org/abs/2108.06729v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2108.06729v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We introduce and investigate a notion of multivalued $λ$-dissipative probability vector field (MPVF) in the Wasserstein space $\mathcal{P}_2(\mathsf X)$ of Borel probability measures on a Hilbert space $\mathsf X$. Taking inspiration from the theory of dissipative operators in Hilbert spaces and of Wasserstein gradient flows of geodesically convex functionals, we study local and global well posedness of evolution equations driven by dissipative MPVFs. Our approach is based on a measure-theoretic version of the Explicit Euler scheme, for which we prove novel convergence results with optimal error estimates under an abstract CFL stability condition, which do not rely on compactness arguments and also hold when $\mathsf X$ has infinite dimension. We characterize the limit solutions by a suitable Evolution Variational Inequality (EVI), inspired by the Bénilan notion of integral solutions to dissipative evolutions in Banach spaces. Existence, uniqueness and stability of EVI solutions are then obtained under quite general assumptions, leading to the generation of a semigroup of nonlinear contractions.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
     <published>2021-08-15T12:32:00Z</published>
-    <arxiv:comment>63 pages</arxiv:comment>
+    <arxiv:comment>70 pages</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <arxiv:journal_ref>Probability Theory and Related Fields (2022)</arxiv:journal_ref>
     <author>

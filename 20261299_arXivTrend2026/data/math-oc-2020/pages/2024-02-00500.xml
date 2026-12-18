@@ -2,18 +2,18 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/cnaR2bKIUCYh42QTFGBRBA0XgX0</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202402010000 TO 202402292359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T22:45:35Z</updated>
+  <updated>2026-12-18T14:56:00Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202402010000+TO+202402292359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>537</opensearch:totalResults>
   <opensearch:startIndex>500</opensearch:startIndex>
   <entry>
-    <id>http://arxiv.org/abs/2402.17900v1</id>
+    <id>http://arxiv.org/abs/2402.17900v2</id>
     <title>Pathwise Relaxed Optimal Control of Rough Differential Equations</title>
-    <updated>2024-02-27T21:34:04Z</updated>
-    <link href="https://arxiv.org/abs/2402.17900v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2402.17900v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This note lays part of the theoretical ground for a definition of differential systems modeling reinforcement learning in continuous time non-Markovian rough environments. Specifically we focus on optimal relaxed control of rough equations (the term relaxed referring to the fact that controls have to be considered as measure valued objects). With reinforcement learning in view, our reward functions encompass forms that involve an entropy-type term favoring exploration. In this context, our contribution focuses on a careful definition of the corresponding relaxed Hamilton-Jacobi-Bellman (HJB)-type equation. A substantial part of our endeavor consists in a precise definition of the notion of test function and viscosity solution for the rough relaxed PDE obtained in this framework. Note that this task is often merely sketched in the rough viscosity literature, in spite of the fact that it gives a proper meaning to the differential system at stake. In the last part of the paper we prove that the natural value function in our context solves a relaxed rough HJB equation in the viscosity sense.</summary>
+    <updated>2026-12-09T14:01:27Z</updated>
+    <link href="https://arxiv.org/abs/2402.17900v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.17900v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This note lays part of the theoretical ground for a definition of differential systems modeling reinforcement learning in continuous time non-Markovian rough environments. Specifically we focus on optimal relaxed control of rough equations (the term relaxed referring to the fact that controls have to be considered as measure valued objects). With reinforcement learning in view, our reward functions encompass forms that involve an entropy-type term favoring exploration. In this context, our contribution focuses on a careful definition of the corresponding relaxed Hamilton-Jacobi (HJ)-type equation. A substantial part of our endeavor consists in a precise definition of the notion of test function and viscosity solution for the rough relaxed PDE obtained in this framework. Note that this task is often merely sketched in the rough viscosity literature, in spite of the fact that it gives a proper meaning to the differential system at stake. We also prove that the control problem admits an optimal measurable relaxed control, under a concavity assumption on the reward which is satisfied by entropic rewards. In the last part of the paper we prove that the natural value function in our context solves a relaxed rough HJ equation in the viscosity sense.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
@@ -30,14 +30,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2402.17947v4</id>
+    <id>http://arxiv.org/abs/2402.17947v5</id>
     <title>Quantitative asymptotic regularity of the VAM iteration with error terms for m-accretive operators in Banach spaces</title>
-    <updated>2024-06-25T20:23:27Z</updated>
-    <link href="https://arxiv.org/abs/2402.17947v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2402.17947v4" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-15T17:21:22Z</updated>
+    <link href="https://arxiv.org/abs/2402.17947v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.17947v5" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this paper we obtain, by using proof mining methods, quantitative results on the asymptotic regularity of the viscosity approximation method (VAM) with error terms for m-accretive operators in Banach spaces. For concrete instances of the parameter sequences, linear rates are computed by applying a lemma due to Sabach and Shtern.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-02-28T00:11:08Z</published>
+    <arxiv:comment>Corrections based on the formalization notes of the Google DeepMind Formal Papers project</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Paulo Firmino</name>

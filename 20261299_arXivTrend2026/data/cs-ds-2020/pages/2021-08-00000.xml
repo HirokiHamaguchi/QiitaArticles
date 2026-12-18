@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/QQOkAqN/gbub/6dXMB6psHw7COE</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202108010000 TO 202108312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:15:45Z</updated>
+  <updated>2026-12-18T15:04:23Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202108010000+TO+202108312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>133</opensearch:totalResults>
@@ -1943,17 +1943,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2108.09420v1</id>
+    <id>http://arxiv.org/abs/2108.09420v2</id>
     <title>Fast Sketching of Polynomial Kernels of Polynomial Degree</title>
-    <updated>2021-08-21T02:14:55Z</updated>
-    <link href="https://arxiv.org/abs/2108.09420v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2108.09420v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Kernel methods are fundamental in machine learning, and faster algorithms for kernel approximation provide direct speedups for many core tasks in machine learning. The polynomial kernel is especially important as other kernels can often be approximated by the polynomial kernel via a Taylor series expansion. Recent techniques in oblivious sketching reduce the dependence in the running time on the degree $q$ of the polynomial kernel from exponential to polynomial, which is useful for the Gaussian kernel, for which $q$ can be chosen to be polylogarithmic. However, for more slowly growing kernels, such as the neural tangent and arc-cosine kernels, $q$ needs to be polynomial, and previous work incurs a polynomial factor slowdown in the running time. We give a new oblivious sketch which greatly improves upon this running time, by removing the dependence on $q$ in the leading order term. Combined with a novel sampling scheme, we give the fastest algorithms for approximating a large family of slow-growing kernels.</summary>
+    <updated>2026-11-24T05:20:38Z</updated>
+    <link href="https://arxiv.org/abs/2108.09420v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2108.09420v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Kernel methods are fundamental in machine learning, and faster algorithms for kernel approximation provide direct speedups for many core tasks in machine learning. The polynomial kernel is especially important as other kernels can often be approximated by the polynomial kernel via a Taylor series expansion. Recent techniques in oblivious sketching reduce the dependence in the running time on the degree $q$ of the polynomial kernel from exponential to polynomial, which is useful for the Gaussian kernel, for which $q$ can be chosen to be polylogarithmic (for data of bounded radius and ridge parameter $λ\geq 1/\mathrm{poly}(n)$). However, for more slowly growing kernels, such as the neural tangent and arc-cosine kernels, $q$ needs to be polynomial, and previous work incurs a polynomial factor slowdown in the running time. We give a new oblivious sketch which greatly improves upon this running time, by removing the dependence on $q$ from the $nd$ term, which is the leading order term when the dimension $d$ is large. For kernels approximated through a truncated Taylor series, our guarantees hold up to a ridge term $λI$. Combined with a sampling scheme over the degrees of the Taylor series, we further reduce the running time for slowly growing kernels such as the neural tangent kernel, for which we obtain time $\tilde O(nd+ε^{-4}λ^{-4}n^6)$ on $n$ unit-norm points with accuracy $ε$. Since the neural tangent kernel has a closed form that can be evaluated exactly in $O(n^2d)$ time, this bound is faster only when $d$ is at least about $(n/(ελ))^4$.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2021-08-21T02:14:55Z</published>
-    <arxiv:comment>ICML 2021</arxiv:comment>
+    <arxiv:comment>ICML 2021. Corrections: each sketch-tree level uses an independent sketch ($O(\log q)$ total, same bounds). Gaussian, $p$-convergent and NTK bounds hold up to a ridge term, with corrected truncation degrees. Sampling and NTK bound corrected (NTK: $\widetilde O(nd+n^6/(ελ)^4)$). Preconditioner bound in the $G^{-1}$ norm. Kernel ridge regression gains a $λ_{\max}/λ$ factor</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Zhao Song</name>

@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/0drrInBXEfHJOKVIrJg3dJg2uzI</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202507010000 TO 202507312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T23:02:47Z</updated>
+  <updated>2026-12-18T14:58:44Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202507010000+TO+202507312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>500</opensearch:totalResults>
@@ -1673,18 +1673,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.04035v1</id>
-    <title>Divergence-Kernel method for scores of random systems</title>
-    <updated>2025-07-05T13:20:24Z</updated>
-    <link href="https://arxiv.org/abs/2507.04035v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.04035v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We derive the divergence-kernel formula for the scores of random dynamical systems, then formally pass to the continuous-time limit of SDEs. Our formula works for multiplicative noise systems over any period of time; it does not require hyperbolicity. We also consider several special cases: (1) for additive noise, we give a pure kernel formula; (2) for short-time, we give a pure divergence formula; (3) we give a formula which does not involve scores of the initial distribution. Based on the new formula, we derive a pathwise Monte-Carlo algorithm for scores, and demonstrate it on the 40-dimensional Lorenz 96 system with multiplicative noise.</summary>
+    <id>http://arxiv.org/abs/2507.04035v2</id>
+    <title>Divergence-kernel formulas for scores of random dynamical systems</title>
+    <updated>2026-12-16T00:09:29Z</updated>
+    <link href="https://arxiv.org/abs/2507.04035v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.04035v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We derive and prove divergence-kernel formulas for the scores of discrete-time random dynamical systems and stochastic differential equations. The formulas express the terminal score as the conditional expectation of a forward covector given the terminal state. They allow multiplicative noise over long time intervals without assuming hyperbolicity. One choice of schedule eliminates the initial score, allowing singular initial distributions. We demonstrate the resulting pathwise Monte Carlo algorithm on the 40-dimensional Lorenz 96 system with multiplicative noise.</summary>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-07-05T13:20:24Z</published>
-    <arxiv:comment>22 pages</arxiv:comment>
+    <arxiv:comment>40 pages. With rigorous proofs of all four continuous-time score formulas in Appendices A-D</arxiv:comment>
     <arxiv:primary_category term="math.PR"/>
     <author>
       <name>Angxiu Ni</name>
@@ -2277,12 +2277,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.04836v1</id>
+    <id>http://arxiv.org/abs/2507.04836v2</id>
     <title>Time-inconsistent singular control problems: Reflection and Absolutely continuous controls with exploding rates</title>
-    <updated>2025-07-07T09:57:57Z</updated>
-    <link href="https://arxiv.org/abs/2507.04836v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.04836v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study a time-inconsistent singular stochastic control problem for a general one-dimensional diffusion, where time-inconsistency arises from a non-exponential discount function. To address this, we adopt a game-theoretic framework and study the optimality of a novel class of controls that encompasses both traditional singular controls -- responsible for generating multiple jumps and reflective boundaries (strong thresholds) -- and new mild threshold control strategies, which allow for the explosion of the control rate in absolutely continuous controls, thereby creating an inaccessible boundary (mild threshold) for the controlled process. We establish a general verification theorem, formulated in terms of a system of variational inequalities, that provides both necessary and sufficient conditions for equilibrium within the proposed class of control strategies and their combinations. To demonstrate the applicability of our theoretical results, we examine case studies in inventory management. We show that for certain parameter values, the problem admits a strong threshold control equilibrium in the form of Skorokhod reflection. In contrast, for other parameter values, we prove that no such equilibrium exists, necessitating the use of our extended control class. In the latter case, we explicitly construct an equilibrium using a mild threshold control strategy with a discontinuous, increasing, and exploding rate that induces an inaccessible boundary for the optimally controlled process, marking the first example of a singular control problem with such a solution structure.</summary>
+    <updated>2026-12-14T13:41:30Z</updated>
+    <link href="https://arxiv.org/abs/2507.04836v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.04836v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study a time-inconsistent singular stochastic control problem for a general one-dimensional diffusion, where time-inconsistency arises from a non-exponential discount function. To address this, we adopt a game-theoretic framework and study the optimality of a novel class of controls that encompasses both traditional singular controls -- responsible for generating multiple jumps and reflective boundaries ({\it strong thresholds}) -- and new {\it mild threshold control strategies}, which allow for the explosion of the control rate in absolutely continuous controls, thereby creating an inaccessible boundary ({\it mild threshold}) for the controlled process. We establish a general verification theorem, formulated in terms of a system of variational inequalities, that provides both necessary and sufficient conditions for equilibrium within the proposed class of control strategies and their combinations. To demonstrate the applicability of our theoretical results, we examine case studies in inventory management. We show that for certain parameter values, the problem admits a strong threshold control equilibrium in the form of Skorokhod reflection. In contrast, for other parameter values, we prove that no such equilibrium exists, necessitating the use of our extended control class. In the latter case, we explicitly construct a mild threshold control equilibrium with a discontinuous, increasing, and exploding rate that induces an inaccessible boundary for the optimally controlled process, marking the first example of a singular control problem with such a solution structure.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-07-07T09:57:57Z</published>
@@ -2456,17 +2456,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.05562v2</id>
-    <title>A fast algorithm for solving the lasso problem exactly without homotopy using differential inclusions</title>
-    <updated>2025-10-19T01:07:29Z</updated>
-    <link href="https://arxiv.org/abs/2507.05562v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.05562v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We prove in this work that the well-known lasso problem can be solved exactly without homotopy using novel differential inclusions techniques. Specifically, we show that a selection principle from the theory of differential inclusions transforms the dual lasso problem into the problem of calculating the trajectory of a projected dynamical system that we prove is integrable. Our analysis yields an exact algorithm for the lasso problem, numerically up to machine precision, that is amenable to computing regularization paths and is very fast. Moreover, we show the continuation of solutions to the integrable projected dynamical system in terms of the hyperparameter naturally yields a rigorous homotopy algorithm. Numerical experiments confirm that our algorithm outperforms the state-of-the-art algorithms in both efficiency and accuracy. Beyond this work, we expect our results and analysis can be adapted to compute exact or approximate solutions to a broader class of polyhedral-constrained optimization problems.</summary>
+    <id>http://arxiv.org/abs/2507.05562v3</id>
+    <title>A fast algorithm based on differential inclusions for solving the lasso problem exactly without homotopy</title>
+    <updated>2026-12-17T17:14:55Z</updated>
+    <link href="https://arxiv.org/abs/2507.05562v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.05562v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove that the lasso problem can be solved exactly, without homotopy, using novel differential-inclusion techniques. Specifically, we show that a selection principle from the theory of differential inclusions reduces the dual lasso problem to computing the trajectory of an integrable projected dynamical system. Our analysis yields a fast, exact algorithm for the lasso problem---numerically up to machine precision---that is amenable to computing regularization paths. Moreover, we show that continuing solutions of the integrable projected dynamical system as the hyperparameter varies yields a rigorous homotopy algorithm. Numerical experiments confirm that our algorithm outperforms state-of-the-art algorithms in both efficiency and accuracy. We expect our results and analysis can be adapted to compute exact or approximate solutions to a broader class of optimization problems with polyhedral constraints.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-07-08T01:07:22Z</published>
-    <arxiv:comment>50 pages, 2 figures, submitted</arxiv:comment>
+    <arxiv:comment>33 pages, 2 figures, 3 tables, submitted</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Gabriel P. Langlois</name>
@@ -2795,18 +2795,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.06428v2</id>
+    <id>http://arxiv.org/abs/2507.06428v3</id>
     <title>Neural Actor-Critic Methods for Hamilton-Jacobi-Bellman PDEs: Asymptotic Analysis and Numerical Studies</title>
-    <updated>2026-05-19T10:40:41Z</updated>
-    <link href="https://arxiv.org/abs/2507.06428v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.06428v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We mathematically analyze and numerically study an actor-critic machine learning algorithm for solving high-dimensional Hamilton-Jacobi-Bellman (HJB) partial differential equations from stochastic control theory. The architecture of the critic (the estimator for the value function) is structured so that the boundary condition is always perfectly satisfied (rather than being included in the training loss) and utilizes a biased gradient which reduces computational cost. The actor (the estimator for the optimal control) is trained by minimizing the integral of the Hamiltonian over the domain, where the Hamiltonian is estimated using the critic. We show that the training dynamics of the actor and critic neural networks converge in a Sobolev-type space to a certain infinite-dimensional ordinary differential equation (ODE) as the number of hidden units in the actor and critic $\rightarrow \infty$. Further, under a convexity-like assumption on the Hamiltonian, we prove that any fixed point of this limit ODE is a solution of the original stochastic control problem. This provides an important guarantee for the algorithm's performance in light of the fact that finite-width neural networks may only converge to a local minimizers (and not optimal solutions) due to the non-convexity of their loss functions. In our numerical studies, we demonstrate that the algorithm can solve stochastic control problems accurately in up to 200 dimensions. In particular, we construct a series of increasingly complex stochastic control problems with known analytic solutions and study the algorithm's numerical performance on them. These problems range from a linear-quadratic regulator equation to highly challenging equations with non-convex Hamiltonians, allowing us to identify and analyze the strengths and limitations of this neural actor-critic method for solving HJB equations.</summary>
+    <updated>2026-11-30T18:48:27Z</updated>
+    <link href="https://arxiv.org/abs/2507.06428v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.06428v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We mathematically analyze and numerically study an actor-critic machine learning algorithm for solving high-dimensional Hamilton-Jacobi-Bellman (HJB) partial differential equations from stochastic control theory. The architecture of the critic (the estimator for the value function) is structured so that the boundary condition is always perfectly satisfied (rather than being included in the training loss) and utilizes a biased gradient which reduces computational cost. The actor (the estimator for the optimal control) is trained by minimizing the integral of the Hamiltonian over the domain, where the Hamiltonian is estimated using the critic. We show that the training dynamics of the actor and critic neural networks converge in a Sobolev-type space to a certain infinite-dimensional ordinary differential equation (ODE) as the number of hidden units in the actor and critic $\rightarrow \infty$. Further, under a convexity-like assumption on the Hamiltonian, we prove that any fixed point of this limit ODE is a solution of the original stochastic control problem. This provides an important guarantee for the algorithm's performance in light of the fact that finite-width neural networks may only converge to local minimizers (and not optimal solutions) due to the non-convexity of their loss functions. In our numerical studies, we demonstrate that the algorithm can solve stochastic control problems accurately in up to 200 dimensions. In particular, we construct a series of increasingly complex stochastic control problems with known analytic solutions and study the algorithm's numerical performance on them. These problems range from a linear-quadratic regulator equation to highly challenging equations with non-convex Hamiltonians, allowing us to identify and analyze the strengths and limitations of this neural actor-critic method for solving HJB equations.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-07-08T22:20:22Z</published>
-    <arxiv:comment>46 pages</arxiv:comment>
+    <arxiv:comment>50 pages</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Samuel N. Cohen</name>
@@ -6289,12 +6289,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.14051v4</id>
+    <id>http://arxiv.org/abs/2507.14051v5</id>
     <title>cuPDLPx: A Further Enhanced GPU-Based First-Order Solver for Linear Programming</title>
-    <updated>2025-09-23T00:42:30Z</updated>
-    <link href="https://arxiv.org/abs/2507.14051v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.14051v4" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We introduce cuPDLPx, a further enhanced GPU-based first-order solver for linear programming. Building on the recently developed restarted Halpern PDHG for LP, cuPDLPx incorporates a number of new techniques, including a new restart criterion and a PID-controlled primal weight update. These improvements are carefully tailored for GPU architectures and deliver substantial computational gains. Across benchmark datasets, cuPDLPx achieves 2.5x-5x speedups on MIPLIB LP relaxations and 3x-6.8x on Mittelmann's benchmark set, with particularly strong improvements in high-accuracy and presolve-enabled settings. The solver is publicly available at https://github.com/MIT-Lu-Lab/cuPDLPx.</summary>
+    <updated>2026-12-01T21:06:47Z</updated>
+    <link href="https://arxiv.org/abs/2507.14051v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.14051v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce cuPDLPx , a further enhanced GPU-based first-order solver for linear programming in C and CUDA. Building on the recently developed restarted Halpern PDHG for LP [28], cuPDLPx incorporates algorithmic techniques, including fixed-point-error-based restart criteria, a PID-controlled primal weight update, active-set stepsize boosting, and infeasibility detection. It also introduces a carefully engineered GPU C implementation that exploits modern CUDA features, including systematic kernel fusion, CUDA Graph execution, and an optimized sparse matrix-vector multiplication pipeline, together with integration of the PSLP presolver, all of which are major contributors to its practical performance. These improvements are carefully tailored for GPU architectures and deliver substantial computational gains. Compared with cuPDLP.jl, cuPDLPx v0.4.0 achieves speedups of 7.1x-8.4x on MIPLIB 2017 LP relaxations and 9.9x-11.5x on Mittelmann's LP benchmark, and detects infeasibility or unboundedness on all 334 instances in the MIPLIB 2017 Infeas benchmark. The solver is publicly available at https://github.com/MIT-Lu-Lab/cuPDLPx.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-07-18T16:17:20Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -6356,11 +6356,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.14354v2</id>
+    <id>http://arxiv.org/abs/2507.14354v3</id>
     <title>Interpretable Gradient Descent for Kalman Gain</title>
-    <updated>2025-07-22T14:57:57Z</updated>
-    <link href="https://arxiv.org/abs/2507.14354v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.14354v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-14T01:24:08Z</updated>
+    <link href="https://arxiv.org/abs/2507.14354v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.14354v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We derive a decomposition for the gradient of the innovation loss with respect to the filter gain in a linear time-invariant system, decomposing as a product of an observability Gramian and a term quantifying the ``non-orthogonality" between the estimation error and the innovation. We leverage this decomposition to give a convergence proof of gradient descent to the optimal Kalman gain, specifically identifying how recovery of the Kalman gain depends on a non-standard observability condition, and obtaining an interpretable geometric convergence rate.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
@@ -6819,17 +6819,17 @@
     <link rel="related" href="https://doi.org/10.1109/TAC.2025.3582531" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.15320v5</id>
+    <id>http://arxiv.org/abs/2507.15320v6</id>
     <title>The uncertainty of a tournament draw: Insights from the Champions League</title>
-    <updated>2026-07-04T18:03:08Z</updated>
-    <link href="https://arxiv.org/abs/2507.15320v5" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.15320v5" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The group draw of major sports tournaments implies some uncertainty, with lucky teams often enjoying a substantial unfair advantage. First in the literature, we propose a technique to quantify this draw uncertainty, which, arguably, has an optimal level of zero. Our simulation-based approach requires generating a representative set of random draws to compute the variance of qualifying probabilities for each team. The method is applied to compare draw uncertainty in the former group stage and the current incomplete round-robin league phase of the UEFA Champions League, under both accurate and inaccurate seedings. We also break down the impact of the 2024/25 reform into various components. The new format is found to decrease draw uncertainty, but the reduction is mainly attributable to the inaccurate seeding system used by UEFA. Consequently, the primary benefit of an incomplete round-robin tournament compared to the standard group stage lies in the robustness of its draw uncertainty to the seeding of the teams.</summary>
+    <updated>2026-11-23T17:54:45Z</updated>
+    <link href="https://arxiv.org/abs/2507.15320v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.15320v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The group draw of major sports tournaments implies some uncertainty, with lucky teams often enjoying a substantial unfair advantage. For the first time in the literature, we propose a technique to quantify this draw uncertainty, which, arguably, should be minimised. Our simulation-based approach requires generating a representative set of random draws to compute the variance of qualifying probabilities for each team. The method is applied to compare draw uncertainty in the former group stage and the current incomplete round-robin league phase of the UEFA Champions League, under both accurate and inaccurate seedings. We also break down the impact of the 2024/25 reform into various components. The new format is found to decrease draw uncertainty, but the reduction is mainly attributable to the inaccurate seeding system used by UEFA. Consequently, the primary benefit of an incomplete round-robin tournament compared to the standard group stage lies in the robustness of its draw uncertainty to the seeding of the teams.</summary>
     <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="physics.soc-ph" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-07-21T07:22:15Z</published>
-    <arxiv:comment>33 pages, 13 figures, 3 tables</arxiv:comment>
+    <arxiv:comment>34 pages, 13 figures, 3 tables</arxiv:comment>
     <arxiv:primary_category term="stat.AP"/>
     <author>
       <name>László Csató</name>
@@ -7187,15 +7187,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.15806v1</id>
+    <id>http://arxiv.org/abs/2507.15806v2</id>
     <title>Power-Constrained Policy Gradient Methods for LQR</title>
-    <updated>2025-07-21T17:07:54Z</updated>
-    <link href="https://arxiv.org/abs/2507.15806v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.15806v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Consider a discrete-time Linear Quadratic Regulator (LQR) problem solved using policy gradient descent when the system matrices are unknown. The gradient is transmitted across a noisy channel over a finite time horizon using analog communication by a transmitter with an average power constraint. This is a simple setup at the intersection of reinforcement learning and networked control systems. We first consider a communication-constrained optimization framework, where gradient descent is applied to optimize a non-convex function under noisy gradient transmission. We provide an optimal power allocation algorithm that minimizes an upper bound on the expected optimality error at the final iteration and show that adaptive power allocation can lead to better convergence rate as compared to standard gradient descent with uniform power distribution. We then apply our results to the LQR setting.</summary>
+    <updated>2026-12-15T06:34:37Z</updated>
+    <link href="https://arxiv.org/abs/2507.15806v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.15806v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Consider a discrete-time Linear Quadratic Regulator (LQR) problem solved using policy gradient descent when the system matrices are unknown. The gradient is transmitted across a noisy channel over a finite time horizon using analog communication by a transmitter with an average power constraint. This is a simple setup at the intersection of reinforcement learning and networked control systems. We first consider a communication-constrained optimization framework, where gradient descent is applied to optimize a non-convex function under noisy gradient transmission. We provide an optimal power allocation algorithm that minimizes an upper bound on the expected optimality error at the final iteration and show that adaptive power allocation can lead to a better convergence rate as compared to standard gradient descent with uniform power distribution. We then apply our results to the LQR setting.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-07-21T17:07:54Z</published>
-    <arxiv:comment>8 pages, 0 figures</arxiv:comment>
+    <arxiv:comment>9 pages, 1 figure</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Ashwin Verma</name>
@@ -7209,6 +7209,8 @@
     <author>
       <name>Vijay Gupta</name>
     </author>
+    <arxiv:doi>10.1109/TAC.2026.3731933</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TAC.2026.3731933" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2507.15829v2</id>
@@ -7338,15 +7340,15 @@
     <link rel="related" href="https://doi.org/10.4153/S0008414X25101284" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.16216v2</id>
+    <id>http://arxiv.org/abs/2507.16216v3</id>
     <title>Conservative fusion of unbiased partial state estimates: CI is optimal</title>
-    <updated>2026-07-21T04:17:57Z</updated>
-    <link href="https://arxiv.org/abs/2507.16216v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.16216v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-29T11:02:44Z</updated>
+    <link href="https://arxiv.org/abs/2507.16216v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.16216v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We show that Covariance Intersection (CI) is optimal amongst all conservative unbiased linear fusion rules also in the general case of information fusion of two unbiased partial state estimates, significantly generalizing the known optimality result for fusion of full state estimates. In fact, we prove the much stronger result that three different optimization problems are equivalent, namely the abstract optimal conservative unbiased linear information fusion problem with respect to a strictly isotone cost function, the scalar CI problem, and a simple semi-definite program. We provide a general solvability condition for these problems as well as equations characterizing the optimal solutions for the matrix determinant and matrix trace cost functions.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-07-22T04:18:25Z</published>
-    <arxiv:comment>Provisionally accepted for Automatica</arxiv:comment>
+    <arxiv:comment>Accepted for Automatica</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Jochen Trumpf</name>
@@ -7601,12 +7603,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.16582v1</id>
+    <id>http://arxiv.org/abs/2507.16582v2</id>
     <title>Mean-Field Stochastic Linear-Quadratic Optimal Controls: Roles of Expectation and Conditional Expectation Operators</title>
-    <updated>2025-07-22T13:34:44Z</updated>
-    <link href="https://arxiv.org/abs/2507.16582v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.16582v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper investigates a mean-field linear-quadratic optimal control problem where the state dynamics and cost functional incorporate both expectation and conditional expectation terms. We explicitly derive the pre-committed, naïve, and equilibrium solutions and establish the well-posedness of the associated Riccati equations. This reveals how the expectation and conditional expectation operators influence time-consistency.</summary>
+    <updated>2026-12-14T01:48:17Z</updated>
+    <link href="https://arxiv.org/abs/2507.16582v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.16582v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper investigates a mean-field linear-quadratic optimal control problem where the state dynamics and cost functional incorporate both expectation and conditional expectation terms. We explicitly derive the pre-committed, naïve, and equilibrium solutions and establish the well-posedness of the associated Riccati equations. In the nonhomogeneous case, the feedback strategies also involve an affine term determined by a linear differential equation. The equilibrium solution is constructed via a multi-person differential game, and its local optimality is established in the setting where each player updates the conditioning time in the state equation. This reveals how the expectation and conditional expectation operators influence time-consistency. In particular, although the optimal feedback coefficients are independent of the initial time, the corresponding feedback operator may depend on the initial time through the conditional expectation. As an application, we introduce a unified mean-variance model, where the risk measure is given by a convex combination of the conditional variance and the unconditional variance. The effect of the weight coefficient on the conditional expected terminal wealth is examined under the equilibrium strategy.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-07-22T13:34:44Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -8305,11 +8307,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.19123v1</id>
+    <id>http://arxiv.org/abs/2507.19123v2</id>
     <title>Existence of Strong Randomized Equilibria in Mean-Field Games of Optimal Stopping with Common Noise</title>
-    <updated>2025-07-25T10:03:01Z</updated>
-    <link href="https://arxiv.org/abs/2507.19123v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.19123v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-13T17:01:53Z</updated>
+    <link href="https://arxiv.org/abs/2507.19123v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.19123v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study a mean-field game of optimal stopping and investigate the existence of strong solutions via a connection with the Bank-El Karoui's representation problem. Under certain continuity assumptions, where the common noise is generated by a countable partition, we show that a strong randomized mean-field equilibrium exists, in which the mean-field interaction term is adapted to the common noise and the stopping time is randomized. Furthermore, under suitable monotonicity assumptions and for a general common noise, we provide a comparative statics analysis of the set of strong mean-field equilibria with strict equilibrium stopping times.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
@@ -8868,11 +8870,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.20029v1</id>
+    <id>http://arxiv.org/abs/2507.20029v2</id>
     <title>A general perspective on CBO methods with stochastic rate of information</title>
-    <updated>2025-07-26T18:11:11Z</updated>
-    <link href="https://arxiv.org/abs/2507.20029v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.20029v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-10T15:27:12Z</updated>
+    <link href="https://arxiv.org/abs/2507.20029v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.20029v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>This paper studies a class of Consensus-Based Optimization (CBO) models featuring an additional stochastic rate of information, modeling the agents' knowledge of the environment and energy landscape. The well-posedness of the stochastic system is proved, together with its finite-particle approximation and the mean-field convergence to a kinetic PDE. Particles are shown to concentrate around the consensus point under mild assumptions on the initial spatial distribution and initial level of knowledge. In particular, the analysis unveils that a positive, however small, initial level of knowledge is enough for convergence to consensus to happen. The framework presented is general enough to include the first instances of CBO proposed in the literature.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
@@ -9282,18 +9284,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.20708v3</id>
+    <id>http://arxiv.org/abs/2507.20708v4</id>
     <title>Exposing the Illusion of Fairness: Auditing Vulnerabilities to Distributional Manipulation Attacks</title>
-    <updated>2026-06-16T13:12:06Z</updated>
-    <link href="https://arxiv.org/abs/2507.20708v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.20708v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-16T08:50:21Z</updated>
+    <link href="https://arxiv.org/abs/2507.20708v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.20708v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>The rapid deployment of AI systems in high-stakes domains, including those classified as high-risk under the The EU AI Act (Regulation (EU) 2024/1689), has intensified the need for reliable compliance auditing. For binary classifiers, regulatory risk assessment often relies on global fairness metrics such as the Disparate Impact ratio, widely used to evaluate potential discrimination. In typical auditing settings, the auditee provides a subset of its dataset to an auditor, while a supervisory authority may verify whether this subset is representative of the full underlying distribution. In this work, we investigate to what extent a malicious auditee can construct a fairness-compliant yet representative-looking sample from a non-compliant original distribution, thereby creating an illusion of fairness. We formalize this problem as a constrained distributional projection task and introduce mathematically grounded manipulation strategies based on entropic and optimal transport projections. These constructions characterize the minimal distributional shift required to satisfy fairness constraints. To counter such attacks, we formalize representativeness through distributional distance based statistical tests and systematically evaluate their ability to detect manipulated samples. Our analysis highlights the conditions under which fairness manipulation can remain statistically undetected and provides practical guidelines for strengthening supervisory verification. We validate our theoretical findings through experiments on standard tabular datasets for bias detection. Code is publicly available at https://github.com/ValentinLafargue/Inspection.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.AP" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-07-28T11:01:48Z</published>
     <arxiv:primary_category term="cs.LG"/>
-    <arxiv:journal_ref>European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases, Applied Data Science Track, 2026</arxiv:journal_ref>
+    <arxiv:journal_ref>ECML PKDD 2026 - European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases, Applied Data Science Track</arxiv:journal_ref>
     <author>
       <name>Valentin Lafargue</name>
     </author>
@@ -9850,12 +9852,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.21901v3</id>
+    <id>http://arxiv.org/abs/2507.21901v4</id>
     <title>Communication-Efficient Decentralized Stochastic Minimax Optimization</title>
-    <updated>2026-05-23T15:33:26Z</updated>
-    <link href="https://arxiv.org/abs/2507.21901v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.21901v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In this work, we study decentralized stochastic nonconvex Polyak--Łojasiewicz minimax problems and propose a communication-efficient algorithm. Motivated by the efficiency of local SGD in federated learning, we investigate decentralized minimax algorithms that perform multiple local updates between gossip rounds to improve communication efficiency. Existing results show that the local decentralized gradient descent-ascent algorithm requires an excessive number of local updates, on the order of $\tilde{\mathcal{O}}(κ^2\varepsilon^{-2})$ per communication round, to achieve the communication complexity $\tilde{\mathcal{O}}(κ^3\varepsilon^{-2})$, where $\varepsilon$ denotes the target accuracy and $κ&gt;1$ is the condition number. However, such a large number of local updates can be impractical: it can underexploit available communication resources and exacerbate local drift, as agents may move toward their own local optima. To address this limitation, we develop a local decentralized minimax method that integrates accelerated momentum with local updates. Our method reduces the number of local updates to $\tilde{\mathcal{O}}(κ\varepsilon^{-1})$ per communication round while achieving the best-known communication complexity $\mathcal{O}(κ^2\varepsilon^{-2})$. Compared with the local gradient descent-ascent method, the proposed method also achieves an enhanced sample complexity. Experiments on robust logistic regression with real-world datasets demonstrate that our method achieves superior communication efficiency over several existing baselines.</summary>
+    <updated>2026-11-22T22:17:28Z</updated>
+    <link href="https://arxiv.org/abs/2507.21901v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.21901v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study decentralized stochastic nonconvex Polyak--Łojasiewicz minimax problems. Motivated by local SGD in federated learning, we improve communication efficiency by allowing agents to perform several local updates before the communication stage. Existing work gives a communication bound of $\mathcal{O}\Big(\frac{κ^3\varepsilon^{-2}}{(1-λ)^2}\Big)$ for local decentralized gradient descent--ascent using $\mathcal{O}\Big(\varepsilon^{-2}+\frac{κ^2\varepsilon^{-2}}{K(1-λ)}\Big)$ local updates per round. Here $\varepsilon$ is the target accuracy, $1-λ$ is the spectral gap and $κ\ge1$ is the condition number. However, too many local updates can leave available communication resources underused and increase local drift, as agents follow their own objectives for longer before exchanging information. We therefore pursue improved communication efficiency while keeping the number of local steps small. To this end, we propose DiMA, a structured local--global learning strategy that uses local updates to build an accelerated momentum and perform decentralized learning through either standard gossip or accelerated mixing. By exploiting the positive semidefiniteness of the mixing matrix, we derive complexity bounds for DiMA under different updating strategies. Experiments on robust logistic regression demonstrate improved performance over several existing baselines.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-07-29T15:10:20Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -10080,12 +10082,12 @@
     <link rel="related" href="https://doi.org/10.1007/978-3-032-32210-4_6" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.22176v1</id>
+    <id>http://arxiv.org/abs/2507.22176v2</id>
     <title>Derivative Estimation from Coarse, Irregular, Noisy Samples: An MLE-Spline Approach</title>
-    <updated>2025-07-29T19:14:18Z</updated>
-    <link href="https://arxiv.org/abs/2507.22176v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.22176v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We address numerical differentiation under coarse, non-uniform sampling and Gaussian noise. A maximum-likelihood estimator with $L_2$-norm constraint on a higher-order derivative is obtained, yielding spline-based solution. We introduce a non-standard parameterization of quadratic splines and develop recursive online algorithms. Two formulations -- quadratic and zero-order -- offer tradeoff between smoothness and computational speed. Simulations demonstrate superior performance over high-gain observers and super-twisting differentiators under coarse sampling and high noise, benefiting systems where higher sampling rates are impractical.</summary>
+    <updated>2026-11-25T11:11:48Z</updated>
+    <link href="https://arxiv.org/abs/2507.22176v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.22176v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We address numerical differentiation under coarse, non-uniform sampling and Gaussian noise. A maximum-likelihood estimator with $L_2$-norm constraint on a higher-order derivative is obtained, yielding spline-based solution. We introduce a non-standard parameterization of quadratic splines and develop recursive online algorithms. Two formulations---quadratic and zero-order---offer tradeoff between smoothness and computational speed. Simulations demonstrate superior performance over high-gain observers and super-twisting differentiators under coarse sampling and high noise, benefiting systems where higher sampling rates are impractical.</summary>
     <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>

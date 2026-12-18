@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/NhJI6nOKe6hKm0WCG0u+46CZ7Is</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202301010000 TO 202301312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:17:03Z</updated>
+  <updated>2026-12-18T15:06:06Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202301010000+TO+202301312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>143</opensearch:totalResults>
@@ -1006,11 +1006,11 @@
     <link rel="related" href="https://doi.org/10.14778/3579075.3579080" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2301.04009v3</id>
+    <id>http://arxiv.org/abs/2301.04009v4</id>
     <title>On the Complexity of the Two-Stage Majoritarian Rule</title>
-    <updated>2026-03-13T09:48:07Z</updated>
-    <link href="https://arxiv.org/abs/2301.04009v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2301.04009v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-17T14:00:08Z</updated>
+    <link href="https://arxiv.org/abs/2301.04009v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2301.04009v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>Sequential voting rules have played a crucial role in shaping decisions within parliamentary and legislative frameworks. After observing that the existing sequential rules fail several fundamental axioms, Horan and Sprumont [2022] proposed a sequential rule named two-stage majoritarian rule (TSMR). This paper examines this rule by investigating the complexity of {\sc{Agenda Control}}, {\sc{Coalition Manipulation}}, {\sc{Possible Winner}}, {\sc{Necessary Winner}}, and eight standard election control problems. Our study offers a comprehensive insight into the complexity landscape of these problems.</summary>
     <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
@@ -1507,14 +1507,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2301.06246v2</id>
-    <title>Mobility Data in Operations: The Facility Location Problem</title>
-    <updated>2023-12-10T04:00:15Z</updated>
-    <link href="https://arxiv.org/abs/2301.06246v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2301.06246v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The recent large scale availability of mobility data, which captures individual mobility patterns, poses novel operational problems that are exciting and challenging. Motivated by this, we introduce and study a variant of the (cost-minimization) facility location problem where each individual is endowed with two locations (hereafter, her home and work locations), and the connection cost is the minimum distance between any of her locations and its closest facility. We design a polynomial-time algorithm whose approximation ratio is at most 2.497. We complement this positive result by showing that the proposed algorithm is at least a 2.428-approximation, and there exists no polynomial-time algorithm with approximation ratio $2-ε$ under UG-hardness. We further extend our results and analysis to the model where each individual is endowed with K locations. Finally, we conduct numerical experiments over both synthetic data and US census data (for NYC, greater LA, greater DC, Research Triangle) and evaluate the performance of our algorithms.</summary>
+    <id>http://arxiv.org/abs/2301.06246v3</id>
+    <title>Facility Location with Customer Mobility: Greedy Algorithm with Optimal Approximation</title>
+    <updated>2026-12-17T13:05:59Z</updated>
+    <link href="https://arxiv.org/abs/2301.06246v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2301.06246v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The increasing availability of mobility data allows decision makers to take into account the different places that individuals visit regularly. Motivated by these data, we introduce and study Facility Location with Customer Mobility (FLCM), a variant of the uncapacitated facility location problem in which each individual has $K$ origins. Her connection cost is the minimum of the distances from these origins to their respective closest open facilities. The objective is to minimize the sum of facility opening costs and individual connection costs. We propose a polynomial-time algorithm, 2-Chance Greedy, that allows an individual to contribute to subsequent facility openings even after she first connects. We prove that its worst-case approximation ratio is exactly $K$ for every $K \geq 2$. For each fixed $K \geq 2$, achieving any strictly smaller constant factor is NP-hard. Unless RP = NP, even a randomized polynomial-time algorithm cannot improve on this factor in expectation. We conduct numerical experiments using synthetic data and US Census commuting flows. With home and work as the two origins, the mean optimality gap on 100 synthetic instances is 1.34% before pruning and 1.13% afterward. Across 50 opening-cost settings in four metropolitan areas, the unpruned algorithm saves 14.21% on average relative to a home-only policy and 4.05% relative to a workplace-only policy.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-01-16T03:35:35Z</published>
+    <arxiv:comment>Substantially revised and retitled. We introduce a new repeated-offer rule for 2-Chance Greedy, improving the approximation guarantee from 2.497 to 2 for the two-origin problem. More generally, we establish a tight $K$-approximation guarantee with matching NP-hardness for every fixed $K \geq 2$</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Ozan Candogan</name>

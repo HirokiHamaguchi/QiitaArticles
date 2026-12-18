@@ -2,10 +2,10 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/kirK9rcsCdRNT00WmKiHWO9r89k</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202602010000 TO 202602282359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:19:59Z</updated>
+  <updated>2026-12-18T15:09:38Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202602010000+TO+202602282359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
-  <opensearch:totalResults>256</opensearch:totalResults>
+  <opensearch:totalResults>257</opensearch:totalResults>
   <opensearch:startIndex>0</opensearch:startIndex>
   <entry>
     <id>http://arxiv.org/abs/2602.01074v1</id>
@@ -207,17 +207,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.04895v1</id>
+    <id>http://arxiv.org/abs/2602.04895v2</id>
     <title>Privacy Amplification Persists under Unlimited Synthetic Data Release</title>
-    <updated>2026-02-03T09:27:42Z</updated>
-    <link href="https://arxiv.org/abs/2602.04895v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.04895v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study privacy amplification by synthetic data release, a phenomenon in which differential privacy guarantees are improved by releasing only synthetic data rather than the private generative model itself. Recent work by Pierquin et al. (2025) established the first formal amplification guarantees for a linear generator, but they apply only in asymptotic regimes where the model dimension far exceeds the number of released synthetic records, limiting their practical relevance. In this work, we show a surprising result: under a bounded-parameter assumption, privacy amplification persists even when releasing an unbounded number of synthetic records, thereby improving upon the bounds of Pierquin et al. (2025). Our analysis provides structural insights that may guide the development of tighter privacy guarantees for more complex release mechanisms.</summary>
+    <updated>2026-11-27T12:35:15Z</updated>
+    <link href="https://arxiv.org/abs/2602.04895v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.04895v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study privacy amplification by synthetic data release, a phenomenon in which differential privacy guarantees improve when releasing only synthetic data rather than the private generative model itself. Recent work by Pierquin et al. (2025) established the first formal amplification guarantees for a linear generator, but they apply only in asymptotic regimes where the model dimension far exceeds the number of released synthetic records, limiting practical relevance. In this work, we show that this restriction is not fundamental and establish that, surprisingly, for linear generators, privacy amplification can persist even when releasing an unbounded number of synthetic records. To prove this result, we develop new analytical tools for characterizing the privacy loss induced by synthetic data release. In particular, we leverage a sufficient-statistics reduction to characterize privacy leakage, and introduce a novel criterion that upper bounds Rényi divergences in terms of Fisher information. Our analysis provides structural insights that may guide the development of tighter privacy guarantees for more complex release mechanisms. Finally, experiments with variational autoencoders trained using DP-SGD further support the relevance of our theory beyond the linear setting.</summary>
     <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-03T09:27:42Z</published>
+    <arxiv:comment>NeurIPS 2026</arxiv:comment>
     <arxiv:primary_category term="cs.CR"/>
     <author>
       <name>Clément Pierquin</name>
@@ -258,16 +259,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.03436v3</id>
-    <title>The Complexity of Maximal/Closed Frequent Tree Mining for Bounded Height Trees</title>
-    <updated>2026-05-20T01:38:56Z</updated>
-    <link href="https://arxiv.org/abs/2602.03436v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.03436v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Frequent tree mining asks us to enumerate tree patterns that occur frequently in a database of rooted trees. This problem is motivated by tree-structured data in bioinformatics, such as glycans and pseudoknot-free RNA secondary structures. A direct enumeration of all frequent trees is often highly redundant, because every subtree of a frequent tree is again frequent. Closed and maximal frequent trees are standard ways to reduce this redundancy, but their enumeration can still be computationally hard.
-  In this paper, we study the effect of bounding the height of the input trees. This is a natural restriction for rooted trees, since the height is the depth of the hierarchy. We ask whether closed/maximal frequent tree mining remains hard when every input tree has a small height. Our results show that the answer depends sharply on the model. For rooted unordered trees of height at most 2, we give a polynomial-delay algorithm for enumerating closed frequent trees. On the other hand, for rooted ordered trees of height at most 2, we show that an output-polynomial time algorithm for enumerating closed frequent trees would imply an output-polynomial time algorithm for Dualization. For maximal frequent tree enumeration, we prove that no output-polynomial time algorithm exists unless P = NP already for rooted ordered trees of height at most 2 and for rooted unordered trees of height at most 3.
-  Thus, even very small height bounds do not make the enumeration problems easy in general. At the same time, the unordered closed case of height at most 2 admits polynomial-delay enumeration. These results give a height-based classification of the complexity of closed and maximal frequent tree mining on shallow rooted trees.</summary>
+    <id>http://arxiv.org/abs/2602.03436v4</id>
+    <title>The Complexity of Maximal and Closed Frequent Tree Mining on Bounded Height Trees</title>
+    <updated>2026-11-27T10:58:33Z</updated>
+    <link href="https://arxiv.org/abs/2602.03436v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.03436v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We address the problem of enumerating all maximal and closed frequent trees. Although many practical algorithms have been developed for this problem, its complexity under "realistic assumptions" on tree height has not been clarified. More specifically, while it was known that the mining problem becomes hard when the tree height is at least 60, the complexity for cases where the tree height is smaller has not yet been clarified. We resolve this gap by establishing both tractability and hardness results for ordered and unordered rooted trees of bounded height. In particular, some variants admit polynomial-delay algorithms, while others remain hard even when the tree height is only 2 or 3.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-03T12:00:13Z</published>
+    <arxiv:comment>Appears in the Proceedings of the 52nd International Conference on Current Trends in Theory and Practice of Computer Science (Sofsem 2027)</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Kenta Komoto</name>
@@ -1010,11 +1010,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.06633v1</id>
+    <id>http://arxiv.org/abs/2602.06633v2</id>
     <title>Graph-Based Nearest-Neighbor Search without the Spread</title>
-    <updated>2026-02-06T11:46:20Z</updated>
-    <link href="https://arxiv.org/abs/2602.06633v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.06633v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-05T23:49:29Z</updated>
+    <link href="https://arxiv.org/abs/2602.06633v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.06633v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>$\renewcommand{\Re}{\mathbb{R}}$Recent work showed how to construct nearest-neighbor graphs of linear size, on a given set $P$ of $n$ points in $\Re^d$, such that one can answer approximate nearest-neighbor queries in logarithmic time in the spread. Unfortunately, the spread might be unbounded in $n$, and an interesting theoretical question is how to remove the dependency on the spread. Here, we show how to construct an external linear-size data structure that, combined with the linear-size graph, allows us to answer ANN queries in logarithmic time in $n$.</summary>
     <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
@@ -1273,16 +1273,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.07732v2</id>
-    <title>Efficient Adaptive Data Analysis over Dense Distributions</title>
-    <updated>2026-11-09T05:12:32Z</updated>
-    <link href="https://arxiv.org/abs/2602.07732v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.07732v2" rel="related" type="application/pdf" title="pdf"/>
+    <id>http://arxiv.org/abs/2602.07732v3</id>
+    <title>Efficient Adaptive Data Analysis over Dense Data Distributions</title>
+    <updated>2026-11-22T15:53:00Z</updated>
+    <link href="https://arxiv.org/abs/2602.07732v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.07732v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>Modern data workflows are inherently adaptive, repeatedly querying the same dataset to refine and validate sequential decisions, but such adaptivity can lead to overfitting and invalid statistical inference. Adaptive Data Analysis (ADA) mechanisms address this challenge; however, there is a fundamental tension between computational efficiency and sample complexity. For $T$ rounds of adaptive analysis, computationally efficient algorithms typically incur suboptimal $O(\sqrt{T})$ sample complexity, whereas for arbitrary distributions, algorithms with $O(\log T)$ sample complexity are computationally intractable under standard cryptographic assumptions. In this work, we shed light on this trade-off by identifying a natural class of data distributions under which both computational efficiency and logarithmic sample complexity in $T$ are achievable. We propose a computationally efficient ADA mechanism that attains $O(\log T)$ sample complexity, optimal in its dependence on $T$, when the data distribution is dense with respect to a known prior. This setting includes, in particular, feature-label data distributions arising in distribution-specific learning. As a consequence, our mechanism also yields a sample-efficient (i.e., $O(\log T)$ samples) statistical query oracle in the distribution-specific setting. Moreover, although our algorithm is not based on differential privacy, it satisfies a relaxed privacy notion known as Predicate Singling Out (PSO) security (Cohen and Nissim 2020) whenever the number of its possible update transcripts is polynomial in the sample size. Our results thus reveal an inherent connection between adaptive data analysis and privacy beyond differential privacy.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-07T23:44:09Z</published>
-    <arxiv:comment>20 pages, NeurIPS 2026 Camera-ready</arxiv:comment>
+    <arxiv:comment>20 pages, NeurIPS 2026 Camera-ready, arXiv title corrected</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Joon Suk Huh</name>
@@ -1327,20 +1327,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.08002v1</id>
+    <id>http://arxiv.org/abs/2602.08002v2</id>
     <title>Space Complexity Dichotomies for Subgraph Finding Problems in the Streaming Model</title>
-    <updated>2026-02-08T15:04:05Z</updated>
-    <link href="https://arxiv.org/abs/2602.08002v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.08002v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study the space complexity of four variants of the standard subgraph finding problem in the streaming model. Specifically, given an $n$-vertex input graph and a fixed-size pattern graph, we consider two settings: undirected simple graphs, denoted by $G$ and $H$, and oriented graphs, denoted by $\vec{G}$ and $\vec{H}$. Depending on the setting, the task is to decide whether $G$ contains $H$ as a subgraph or as an induced subgraph, or whether $\vec{G}$ contains $\vec{H}$ as a subgraph or as an induced subgraph. Let Sub$(H)$, IndSub$(H)$, Sub$(\vec{H})$, and IndSub$(\vec{H})$ denote these four variants, respectively.
-  An oriented graph is well-oriented if it admits a bipartition in which every arc is oriented from one part to the other, and a vertex is non-well-oriented if both its in-degree and out-degree are non-zero. For each variant, we obtain a complete dichotomy theorem, briefly summarized as follows.
-  (1) Sub$(H)$ can be solved by an $\tilde{O}(1)$-pass $n^{2-Ω(1)}$-space algorithm if and only if $H$ is bipartite.
-  (2) IndSub$(H)$ can be solved by an $\tilde{O}(1)$-pass $n^{2-Ω(1)}$-space algorithm if and only if $H \in \{P_3, P_4, co\mbox{-}P_3\}$.
-  (3) Sub$(\vec{H})$ can be solved by a single-pass $n^{2-Ω(1)}$-space algorithm if and only if every connected component of $\vec H$ is either a well-oriented bipartite graph or a tree containing at most one non-well-oriented vertex.
-  (4) IndSub$(\vec{H})$ can be solved by an $\tilde{O}(1)$-pass $n^{2-Ω(1)}$-space algorithm if and only if the underlying undirected simple graph $H$ is a $co\mbox{-}P_3$.</summary>
+    <updated>2026-11-25T05:31:46Z</updated>
+    <link href="https://arxiv.org/abs/2602.08002v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.08002v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the space complexity of four variants of the standard subgraph finding problem in the streaming model. Specifically, given an $n$-vertex input graph and a fixed pattern graph on at least three vertices, we consider two settings: undirected simple graphs, denoted by $G$ and $H$, and oriented graphs, denoted by $\vec{G}$ and $\vec{H}$. Depending on the setting, the task is to decide whether $G$ contains $H$ as a subgraph or as an induced subgraph, or whether $\vec{G}$ contains $\vec{H}$ as a subgraph or as an induced subgraph. Let $\textsc{Sub}(H)$, $\textsc{IndSub}(H)$, $\textsc{Sub}(\vec{H})$, and $\textsc{IndSub}(\vec{H})$ denote these four variants, respectively.
+  An oriented graph is well-oriented if it admits a bipartition in which every arc is oriented from the same part to the other, and a vertex is internal if both its in-degree and out-degree are non-zero. For each variant, we obtain a complete dichotomy theorem, briefly summarized as follows. \begin{itemize} \item $\textsc{Sub}(H)$ can be solved by an $\tilde{O}(1)$-pass $n^{2-Ω(1)}$-space algorithm if and only if $H$ is bipartite. \item $\textsc{IndSub}(H)$ can be solved by an $\tilde{O}(1)$-pass $n^{2-Ω(1)}$-space algorithm if and only if $H$ is $P_3$, $P_4$, or $\mbox{co-}P_3$. \item $\textsc{Sub}(\vec{H})$ can be solved by a deterministic single-pass $n^{2-Ω(1)}$-space algorithm if and only if every connected component of $\vec H$ is either a well-oriented bipartite graph or a tree containing at most one internal vertex. \item $\textsc{IndSub}(\vec{H})$ can be solved by an $\tilde{O}(1)$-pass $n^{2-Ω(1)}$-space algorithm if and only if the underlying undirected simple graph $H$ is a $\mbox{co-}P_3$. \end{itemize} All our upper bounds are attained by deterministic algorithms that find a copy, whereas all our lower bounds hold even for randomized algorithms that only detect one.S</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-08T15:04:05Z</published>
+    <arxiv:comment>55 pages, 8 figures. v2: substantially revised, with corrections and a reorganized presentation</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Yu-Sheng Shih</name>
@@ -1982,14 +1979,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.10781v1</id>
+    <id>http://arxiv.org/abs/2602.10781v2</id>
     <title>Data Reductions for the Strong Maximum Independent Set Problem in Hypergraphs</title>
-    <updated>2026-02-11T12:14:07Z</updated>
-    <link href="https://arxiv.org/abs/2602.10781v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.10781v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This work addresses the well-known Maximum Independent Set problem in the context of hypergraphs. While this problem has been extensively studied on graphs, we focus on its strong extension to hypergraphs, where edges may connect any number of vertices. A set of vertices in a hypergraph is strongly independent if there is at most one vertex per edge in the set. One application for this problem is to find perfect minimal hash functions. We propose nine new data reduction rules specifically designed for this problem. Our reduction routine can serve as a preprocessing step for any solver. We analyze the impact on the size of the reduced instances and the performance of several subsequent solvers when combined with this preprocessing. Our results demonstrate a significant reduction in instance size and improvements in running time for subsequent solvers. The preprocessing routine reduces instances, on average, to 22% of their original size in 6.76 seconds. When combining our reduction preprocessing with the best-performing exact solver, we observe an average speedup of 3.84x over not using the reduction rules. In some cases, we can achieve speedups of up to 53x. Additionally, one more instance becomes solvable by a method when combined with our preprocessing.</summary>
+    <updated>2026-12-07T09:40:02Z</updated>
+    <link href="https://arxiv.org/abs/2602.10781v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.10781v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This work addresses the strong Maximum Independent Set problem in hypergraphs, where an edge may connect any number of vertices. A set of vertices is strongly independent if it contains at most one vertex per edge. The problem connects to the Maximum Independent Set problem in graphs through the clique expansion, so the large body of methods developed there applies in theory. In practice, however, working on the expanded graph leads to longer running times and higher memory consumption and can be completely impractical in some cases. With this work, we make graph reduction techniques practical on hypergraphs. A data reduction shrinks the input instance while preserving optimality. We transfer reduction rules, develop efficient hypergraph-specific variants, analyze the cost of each one, and engineer a full preprocessing routine that works for any subsequent solver, on the hypergraph or the expanded graph. Reducing the hypergraph directly is at least as effective as reducing the expanded graph, but 4.8 times faster and needs 2.7 times less memory. Our preprocessing reduces the average instance size to 18 % at a shifted geometric mean running time of about a second, and solves 18 of 75 instances outright. With our default configuration, every solver we evaluate benefits. Compared to not using the reduction rules, the largest gain we measure is a speedup of 17.34 together with 14.01 times less peak memory on instances solved both ways. The ILP on the clique expansion becomes 8.33 times faster and solves 15 more instances than without preprocessing.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-11T12:14:07Z</published>
+    <arxiv:comment>Long version of the paper accepted at ACDA 2027 (SIAM Conference on Applied and Computational Discrete Algorithms)</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Ernestine Großmann</name>
@@ -2083,15 +2081,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.10948v2</id>
+    <id>http://arxiv.org/abs/2602.10948v4</id>
     <title>Parameterized Complexity of Finding a Maximum Common Vertex Subgraph Without Isolated Vertices</title>
-    <updated>2026-04-28T13:25:14Z</updated>
-    <link href="https://arxiv.org/abs/2602.10948v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.10948v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-04T10:33:45Z</updated>
+    <link href="https://arxiv.org/abs/2602.10948v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.10948v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this paper, we study the Maximum Common Vertex Subgraph problem: Given two input graphs $G_1,G_2$ and a non-negative integer $h$, is there a common subgraph $H$ on at least $h$ vertices such that there is no isolated vertex in $H$. In other words, each connected component of $H$ has at least $2$ vertices. This problem naturally arises in graph theory along with other variants of the well-studied Maximum Common Subgraph problem and also has applications in computational social choice. We show that this problem is NP-hard and provide an FPT algorithm when parameterized by $h$. Next, we conduct a study of the problem on common structural parameters like vertex cover number, maximum degree, treedepth, pathwidth and treewidth of one or both input graphs. We derive a complete dichotomy of parameterized results for our problem with respect to individual parameterizations as well as combinations of parameterizations from the above structural parameters. This provides us with a deep insight into the complexity theoretic and parameterized landscape of this problem.</summary>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-11T15:34:35Z</published>
+    <arxiv:comment>Appears in the Proceedings of the 52nd International Conference on Current Trends in Theory and Practice of Computer Science (SOFSEM 2027)</arxiv:comment>
     <arxiv:primary_category term="cs.CC"/>
     <author>
       <name>Palash Dey</name>
@@ -2968,13 +2967,13 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.13861v4</id>
+    <id>http://arxiv.org/abs/2602.13861v5</id>
     <title>Min-Max Connected Multiway Cut</title>
-    <updated>2026-11-17T20:14:43Z</updated>
-    <link href="https://arxiv.org/abs/2602.13861v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.13861v4" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We introduce a variant of the multiway cut that we call the min-max connected multiway cut. Given a graph $G=(V,E)$ and a set $Γ\subseteq V$ of $t$ terminals, partition $V$ into $t$ parts such that each part is connected and contains exactly one terminal; the objective is to minimize the maximum weight of the edges leaving any part of the partition. This problem is a natural modification of the standard multiway cut problem and it differs from it in two ways: first, the cost of a partition is defined to be the maximum size of the boundary of any part, as opposed to the sum of all boundaries, and second, the subgraph induced by each part is required to be connected. Although the modified objective function has been considered before in the literature under the name min-max multiway cut, the requirement on each component to be connected has not been studied as far as we know. Our main motivation for studying this problems is its close connection with the spanning tree congestion problem that has been extensively studied but on which little progress has been made.
-  We show various hardness results for this problem, including a proof of weak NP-hardness of the weighted version of the problem on graphs with treewidth two, and $W[1]$-hardness for the problem when parameterized by the treewidth of the graph. Complementing our lower bounds tightly, we also provide a pseudopolynomial time algorithm as well as an FPTAS for the weighted problem on graphs of bounded treewidth. As a consequence of our investigation we also show that the (unconstrained) min-max multiway cut problem is NP-hard even for three terminals, strengthening the known results.</summary>
+    <updated>2026-12-04T16:05:05Z</updated>
+    <link href="https://arxiv.org/abs/2602.13861v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.13861v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce a variant of the multiway cut that we call the min-max connected multiway cut. Given a graph $G=(V,E)$ and a set $Γ\subseteq V$ of $t$ terminals, partition $V$ into $t$ parts such that each part is connected and contains exactly one terminal; the objective is to minimize the maximum weight of the edges leaving any part of the partition. This problem is a natural modification of the standard multiway cut problem and it differs from it in two ways: first, the cost of a partition is defined to be the maximum size of the boundary of any part, as opposed to the sum of all boundaries, and second, the subgraph induced by each part is required to be connected. Although the modified objective function has been considered before in the literature under the name min-max multiway cut, the requirement on each component to be connected has not been studied as far as we know. Our main motivation for studying this problem is its close connection with the spanning tree congestion problem that has been extensively studied but on which little progress has been made.
+  We show various hardness results for this problem, including a proof of NP-hardness of the weighted version of the problem on graphs with treewidth two, and $W[1]$-hardness for the problem when parameterized by the treewidth of the graph. Complementing our lower bounds tightly, we also provide a pseudopolynomial time algorithm as well as an FPTAS for the weighted problem on graphs of bounded treewidth. As a consequence of our investigation we also show that the (unconstrained) weighted min-max multiway cut problem is NP-hard even for three terminals, strengthening the known results.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -4262,17 +4261,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.18114v1</id>
+    <id>http://arxiv.org/abs/2602.18114v2</id>
     <title>Non-Stationary Online Resource Allocation: Learning from a Single Sample</title>
-    <updated>2026-02-20T10:07:35Z</updated>
-    <link href="https://arxiv.org/abs/2602.18114v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.18114v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study online resource allocation under non-stationary demand with a minimum offline data requirement. In this problem, a decision-maker must allocate multiple types of resources to sequentially arriving queries over a finite horizon. Each query belongs to a finite set of types with fixed resource consumption and a stochastic reward drawn from an unknown, type-specific distribution. Critically, the environment exhibits arbitrary non-stationarity -- arrival distributions may shift unpredictably-while the algorithm requires only one historical sample per period to operate effectively. We distinguish two settings based on sample informativeness: (i) reward-observed samples containing both query type and reward realization, and (ii) the more challenging type-only samples revealing only query type information.
-  We propose a novel type-dependent quantile-based meta-policy that decouples the problem into modular components: reward distribution estimation, optimization of target service probabilities via fluid relaxation, and real-time decisions through dynamic acceptance thresholds. For reward-observed samples, our static threshold policy achieves $\tilde{O}(\sqrt{T})$ regret. For type-only samples, we first establish that sublinear regret is impossible without additional structure; under a mild minimum-arrival-probability assumption, we design both a partially adaptive policy attaining the same $\tilde{O}({T})$ bound and, more significantly, a fully adaptive resolving policy with careful rounding that achieves the first poly-logarithmic regret guarantee of $O((\log T)^3)$ for non-stationary multi-resource allocation. Our framework advances prior work by operating with minimal offline data (one sample per period), handling arbitrary non-stationarity without variation-budget assumptions, and supporting multiple resource constraints.</summary>
+    <updated>2026-12-04T10:56:02Z</updated>
+    <link href="https://arxiv.org/abs/2602.18114v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.18114v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study online multi-resource allocation with non-stationary arrivals and only one historical request-type observation per period without historical rewards. Each type has fixed resource requirements and an unknown continuous reward distribution that remains constant over time, while type-arrival probabilities may vary arbitrarily over time. We develop a quantile-based framework that converts fluid service probabilities into type-specific acceptance thresholds. With type-only samples, we establish that uniformly sublinear regret is impossible in general. Our main result shows that, under reward-density regularity conditions and a uniform positive lower bound on type-arrival probabilities, polylogarithmic regret is achievable even without historical reward observations. Specifically, our fully adaptive threshold policy combines online reward learning with remaining-horizon re-solving and boundary rounding, achieving $O((\log T)^2)$ regret relative to the hindsight optimum for fixed problem dimensions, resource geometry, and regularity parameters. Under the same assumptions, a partially adaptive threshold policy achieves $\widetilde{O}(\sqrt{T})$ regret. When historical samples include rewards, a static threshold policy achieves $\widetilde{O}(\sqrt{T})$ regret under weaker arrival conditions. Numerical experiments based on a data-calibrated hotel reservation problem further illustrate the effectiveness of our approach.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-20T10:07:35Z</published>
+    <arxiv:comment>50 pages, 1 figure. Substantially revised version with an improved regret bound from $O((\log T)^3)$ to $O((\log T)^2)$, refined model assumptions and theoretical analysis, new numerical experiments based on a data-calibrated hotel reservation problem, and an expanded discussion of related work</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Yiding Feng</name>
@@ -4806,21 +4805,25 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.20023v1</id>
+    <id>http://arxiv.org/abs/2602.20023v2</id>
     <title>Fast and simple multiplication of bounded twin-width matrices</title>
-    <updated>2026-02-23T16:32:29Z</updated>
-    <link href="https://arxiv.org/abs/2602.20023v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.20023v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Matrix multiplication is a fundamental task in almost all computational fields, including machine learning and optimization, computer graphics, signal processing, and graph algorithms (static and dynamic). Twin-width is a natural complexity measure of matrices (and more general structures) that has recently emerged as a unifying concept with important algorithmic applications. While the twin-width of a matrix is invariant to re-ordering rows and columns, most of its algorithmic applications to date assume that the input is given in a certain canonical ordering that yields a bounded twin-width contraction sequence. In general, efficiently finding such a sequence -- even for an approximate twin-width value -- remains a central and elusive open question.
-  In this paper we show that a binary $n \times n$ matrix of twin-width $d$ can be preprocessed in $\widetilde{\mathcal{O}}_d(n^2)$ time, so that its product with any vector can be computed in $\widetilde{\mathcal{O}}_d(n)$ time. Notably, the twin-width of the input matrix need not be known and no particular ordering of its rows and columns is assumed. If a canonical ordering is available, i.e., if the input matrix is $d$-twin-ordered, then the runtime of preprocessing and matrix-vector products can be further reduced to $\mathcal{O}(n^2+dn)$ and $\mathcal{O}(dn)$.
-  Consequently, we can multiply two $n \times n$ matrices in $\widetilde{\mathcal{O}}(n^2)$ time, when at least one of the matrices consists of 0/1 entries and has bounded twin-width. The results also extend to the case of bounded twin-width matrices with adversarial corruption. Our algorithms are significantly faster and simpler than earlier methods that involved first-order model checking and required both input matrices to be $d$-twin-ordered.</summary>
+    <updated>2026-11-27T07:53:42Z</updated>
+    <link href="https://arxiv.org/abs/2602.20023v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.20023v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Twin-width is a natural complexity measure of matrices (and more general structures) that has recently emerged as a unifying concept with important algorithmic applications. While the twin-width of a matrix is invariant to reordering rows and columns, most of its algorithmic applications to date assume that the input is given in a certain canonical ordering that yields a bounded twin-width contraction sequence. In general, efficiently finding such a sequence -- even for an approximate twin-width value -- remains a central and elusive open question.
+  In this paper we show that a binary $n \times n$ matrix of twin-width $d$ can be preprocessed in $\widetilde{\mathcal{O}}_d(n^2)$ time, so that its product with any vector can be computed in $\widetilde{\mathcal{O}}_d(n)$ time. Notably, the twin-width of the input matrix need not be known and no particular ordering of its rows and columns is assumed. If a canonical ordering is available, i.e., if the input matrix is $d$-twin-ordered, then the runtime of preprocessing and matrix-vector products can be further reduced to $\mathcal{O}(n^2)$ and $\mathcal{O}(dn)$.
+  Consequently, we can multiply two $n \times n$ matrices in $\widetilde{\mathcal{O}}(n^2)$ time, when \emph{at least one} of the matrices consists of 0/1 entries and has bounded twin-width. The results also extend to the case of bounded twin-width matrices with adversarial corruption. Our algorithms are significantly faster and simpler than earlier methods that involved first-order model checking and required both input matrices to be $d$-twin-ordered.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-23T16:32:29Z</published>
+    <arxiv:comment>19 pages. To appear in the proceedings of SOFSEM 2027</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>László Kozma</name>
+    </author>
+    <author>
+      <name>Jongseo Lee</name>
     </author>
     <author>
       <name>Michal Opler</name>
@@ -4961,6 +4964,26 @@
     </author>
     <author>
       <name>Samson Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.20929v2</id>
+    <title>Fair Division with Soft Conflicts</title>
+    <updated>2026-12-15T09:13:07Z</updated>
+    <link href="https://arxiv.org/abs/2602.20929v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.20929v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study fair division of indivisible goods with conflicts between pairs of goods, represented by a graph $G = (V, E)$. We consider "soft" conflicts: assigning two adjacent goods to the same agent is allowed, but we seek allocations that are envy-free up to one good (EF1) while keeping the number of such conflict violations small.
+  We propose a deterministic linear-time algorithm for general additive valuations that finds an EF1 allocation with at most $|E|/n + o(|E|)$ violations, for any constant number of agents $n \geq 3$. The leading term $|E|/n$ matches the worst-case bound on the number of violations. To solve this, we substantially extend the framework of Biswas and Barman (2018) and propose a novel framework, geometric balancer, that controls the number of violations by a geometric "closest points" argument. For identical additive valuations and general additive valuations with two agents, we propose a simple algorithm that finds an EF1 allocation with at most $|E|/n$ violations.</summary>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-24T14:07:51Z</published>
+    <arxiv:comment>23 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.GT"/>
+    <author>
+      <name>Hirotaka Yoneda</name>
+    </author>
+    <author>
+      <name>Masataka Yoneda</name>
     </author>
   </entry>
   <entry>
@@ -5294,17 +5317,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.22110v3</id>
+    <id>http://arxiv.org/abs/2602.22110v4</id>
     <title>Robust Permutation Flowshops Under Budgeted Uncertainty</title>
-    <updated>2026-05-24T08:57:52Z</updated>
-    <link href="https://arxiv.org/abs/2602.22110v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.22110v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-17T11:22:33Z</updated>
+    <link href="https://arxiv.org/abs/2602.22110v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.22110v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>We consider the robust permutation flowshop problem under the budgeted uncertainty model, where at most a given number of job processing times may deviate on each machine. We show that solutions for this problem can be determined by solving polynomially many instances of the corresponding nominal problem. As a direct consequence, our result implies that this robust flowshop problem can be solved in polynomial time for two machines, and can be approximated in polynomial time for any fixed number of machines. The reduction that is our main result follows from an analysis similar to Bertsimas and Sim (2003) except that dualization is applied to the terms of a min-max objective rather than to a linear objective function. Our result may be surprising considering that heuristic and exact integer programming based methods have been developed in the literature for solving the two-machine flowshop problem. Next, we show a logarithmic factor improvement in the overall running time implied by a naive reduction to nominal problems in the case of two machines and three machines. We conclude by noting that our reduction appears to have more general consequences for robust optimization problems under budgeted uncertainty having a similar form.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-25T16:57:43Z</published>
-    <arxiv:comment>Error in the analysis (proof of the main claim)</arxiv:comment>
+    <arxiv:comment>error in result/proof</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Noam Goldberg</name>

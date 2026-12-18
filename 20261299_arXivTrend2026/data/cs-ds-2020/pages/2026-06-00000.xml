@@ -2,22 +2,21 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/OAR3pfPBu7I3d8RW1Lyc0KGFtvg</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202606010000 TO 202606302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:20:18Z</updated>
+  <updated>2026-12-18T15:09:58Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202606010000+TO+202606302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>233</opensearch:totalResults>
   <opensearch:startIndex>0</opensearch:startIndex>
   <entry>
-    <id>http://arxiv.org/abs/2606.01693v1</id>
-    <title>Scalable Concurrent Queues for GPU</title>
-    <updated>2026-06-01T04:57:32Z</updated>
-    <link href="https://arxiv.org/abs/2606.01693v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2606.01693v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Concurrent queues can significantly impact supercomputing performance by being critical bottlenecks for task distribution, load balancing, and resource utilization. As HPC systems move beyond 10-million processor cores, the ability to rapidly move items between producer and consumer threads without excessive locking is essential for efficient queues, preventing idle cores, maximizing utilization, and achieving high parallel speedup. While concurrent queues are well studied on CPUs, they remain largely unexplored on modern GPUs, where SIMT execution, massive parallelism, and atomic contention reshape the design space. We present three linearizable GPU concurrent queues spanning from lock-free to wait-free guarantees: (1) G-WFQ-YMC, an adaptation of Yang and Mellor-Crummey's wait-free queue using preallocated segments; (2) G-LFQ, a bounded lock-free queue that uses wave-batched fast paths to maximize throughput; and (3) G-WFQ, a bounded wait-free queue that packs shared state into 64-bit compare-and-swap operations while preserving linearizability and bounded memory.</summary>
+    <id>http://arxiv.org/abs/2606.01693v2</id>
+    <title>Packed-Ring Queues: Lock-Free and Wait-Free Concurrent Queues on GPU</title>
+    <updated>2026-11-22T22:35:20Z</updated>
+    <link href="https://arxiv.org/abs/2606.01693v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.01693v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Concurrent queues are a foundational building block of parallel programming. On CPUs, decades of research have produced queue designs with well-understood correctness and progress guarantees -- from lock-free rings to wait-free constructions. On GPUs, where queues increasingly sit on the critical path of device-side task graphs and GPU-initiated I/O, no comparable foundation exists: SIMT execution serializes divergent retries across a warp; tens of thousands of threads contend on the same counter words; the double-width atomics that several CPU designs assume are absent; and GPU memory models are weakly ordered, so the classical algorithms do not transfer unchanged. We present the packed-ring queues (PRQs) -- two linearizable, bounded GPU queues that represent each compound atomic state in one native word of at most 64 bits: (1) PRQ-LF, a lock-free ring whose warp-batched fast path issues one atomic per warp on each of the queue's contended words, and (2) PRQ-WF, a wait-free ring in which peer threads cooperatively complete any operation that falls behind. To the best of our knowledge, PRQ-WF is the first GPU concurrent queue whose wait-freedom is proved as a theorem, with no assumption about how the GPU schedules threads. Across four GPUs from two vendors (NVIDIA A100 and GH200, AMD MI210 and MI300A), PRQ-LF outperforms the blocking Broker Queue by 5.0-20.4x at 32K threads, and PRQ-WF sustains throughput under producer/consumer imbalance where a prior design completes fewer than 0.1% of its attempts.</summary>
     <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-06-01T04:57:32Z</published>
-    <arxiv:comment>10 pages, 5 figures</arxiv:comment>
     <arxiv:primary_category term="cs.DC"/>
     <author>
       <name>Pratheek Prakash Shetty</name>
@@ -279,16 +278,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2606.03225v1</id>
+    <id>http://arxiv.org/abs/2606.03225v2</id>
     <title>HRNN: A Hybrid Graph Index for Approximate Reverse k-Nearest Neighbor Search on High-Dimensional Vectors</title>
-    <updated>2026-06-02T06:35:54Z</updated>
-    <link href="https://arxiv.org/abs/2606.03225v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2606.03225v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Reverse k-nearest neighbor (RkNN) search returns all data points that regard a query vector as one of their k-nearest neighbors (kNNs). Existing RkNN methods typically follow a filter-and-verification framework: vectors near the query vector are first collected as candidates and then verified against their kNN-radius (i.e., the distance to their k-th nearest neighbor). However, existing methods face two key limitations in high-dimensional spaces. First, nearby vectors often do not belong to the query's true RkNN set, resulting in excessive candidate expansion overhead. Second, existing methods compute kNN-radius online during verification, incurring substantial query-processing cost. To address these limitations, we propose HRNN, a hybrid graph index for approximate RkNN search. (1) Rather than directly treating nearby vectors as RkNN candidates, HRNN uses them as proxy points based on the assumption that a query's RkNN results can often be discovered through the RkNN results of its nearby vectors. (2) To reduce verification cost, HRNN materializes high-fidelity kNN-radius offline, eliminating expensive online reconstruction while preserving accuracy. HRNN combines a navigation graph, a ranked KNN graph, and reverse-neighbor lists into a hybrid index that supports efficient proxy retrieval, candidate generation, and kNN-radius access. We also develop efficient index construction and append-only maintenance algorithms. Extensive experiments show that HRNN consistently outperforms existing methods, achieving up to one order of magnitude higher throughput. Moreover, HRNN scales to datasets containing up to 10 million high-dimensional vectors while supporting efficient dynamic index maintenance.</summary>
+    <updated>2026-12-14T05:44:06Z</updated>
+    <link href="https://arxiv.org/abs/2606.03225v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.03225v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reverse k-nearest neighbor (RkNN) search returns all data vectors that regard a query vector as one of their k-nearest neighbors (kNNs). Existing RkNN methods typically follow a filter-and-verification framework: data vectors near the query vector are first collected as candidates and then verified against their kNN-radius (i.e., the distance to their k-th nearest neighbor). However, existing methods face two key limitations in high-dimensional spaces. First, nearby vectors often do not belong to the query's true RkNN set, resulting in excessive candidate expansion overhead. Second, existing methods compute kNN-radius online during verification, incurring substantial query-processing cost.
+  To address these limitations, we propose HRNN, a hybrid graph index for approximate RkNN search that combines a navigation graph, a ranked KNN graph, and reverse-neighbor lists for efficient candidate retrieval and verification. (1) Rather than directly treating nearby vectors as RkNN candidates, HRNN uses them as proxy vectors based on the assumption that a query's RkNN results can often be discovered through the RkNN results of its nearby vectors. (2) To reduce verification cost, HRNN materializes high-fidelity kNN-radius offline, eliminating expensive online reconstruction while preserving accuracy. Extensive experiments show that HRNN consistently outperforms existing methods, achieving up to one order of magnitude higher throughput. Moreover, HRNN scales to massive datasets containing millions of high-dimensional vectors while supporting efficient dynamic index maintenance.</summary>
     <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-06-02T06:35:54Z</published>
-    <arxiv:comment>technical report</arxiv:comment>
+    <arxiv:comment>Accept at VLDB 2027</arxiv:comment>
     <arxiv:primary_category term="cs.DB"/>
     <author>
       <name>Wenxuan Xia</name>
@@ -302,6 +302,8 @@
     <author>
       <name>Wei Wang</name>
     </author>
+    <arxiv:doi>10.14778/3872057.3872063</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.14778/3872057.3872063" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2606.03674v1</id>
@@ -651,16 +653,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2606.05380v1</id>
+    <id>http://arxiv.org/abs/2606.05380v2</id>
     <title>Learning-Augmented Online Minimization with Dual Predictions</title>
-    <updated>2026-06-03T19:29:31Z</updated>
-    <link href="https://arxiv.org/abs/2606.05380v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2606.05380v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-21T13:28:53Z</updated>
+    <link href="https://arxiv.org/abs/2606.05380v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.05380v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We present learning-augmented algorithms for two general classes of online minimization problems: metrical task systems and laminar set cover. Both algorithms achieve improved theoretical guarantees using machine-learned predictions of an optimal solution to the dual linear program. Unlike optimal primal solutions, which can change drastically under tiny instance perturbations, these dual solutions are much more stable, which ensures the existence of good (and learnable) predictions for families of similar instances. While previous work has used dual predictions in offline settings and for online maximization problems, our algorithms are, to the best of our knowledge, the first demonstration that such dual predictions can be effective for online minimization. Our theoretical results are complemented by experiments on the $k$-server problem and the parking permit problem.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-06-03T19:29:31Z</published>
     <arxiv:primary_category term="cs.DS"/>
+    <arxiv:journal_ref>Proceedings of the 43rd International Conference on Machine Learning, PMLR 306 (2026) 21020-21045</arxiv:journal_ref>
     <author>
       <name>Christian Coester</name>
     </author>
@@ -1006,13 +1009,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2606.07453v1</id>
+    <id>http://arxiv.org/abs/2606.07453v2</id>
     <title>Odd Cycle Transversal in $P_k$-Free Graphs</title>
-    <updated>2026-06-05T16:58:55Z</updated>
-    <link href="https://arxiv.org/abs/2606.07453v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2606.07453v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The Odd Cycle Transversal (OCT) problem, which asks for a minimum subset of vertices whose removal renders a graph bipartite, is a central problem in algorithmic graph theory. It is known to be NP-complete even on $P_k$-free graphs for $k \ge 6$. Furthermore, assuming the Unique Games Conjecture (UGC), OCT does not admit a constant-factor approximation algorithm on general graphs.
-  Motivated by these hardness results, we investigate the approximability of OCT on $P_k$-free graphs. We first establish that the problem becomes polynomial-time solvable on specific subclasses of $P_k$-free graphs, most notably $(P_6, C_3)$-free graphs, by exploiting a structural decomposition into rings of bipartite graphs. Leveraging these tractable substructures as a basis, we present a constant-factor approximation algorithm for OCT on general $P_k$-free graphs. We achieve an approximation ratio of $k-2$ when $k$ is odd and $k-3$ when $k$ is even. These results provide the first nontrivial constant-factor approximations for this class dependent on $k$, aligning with the UGC implication that no approximation factor independent of $k$ is likely to exist.</summary>
+    <updated>2026-12-03T20:07:25Z</updated>
+    <link href="https://arxiv.org/abs/2606.07453v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.07453v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Odd Cycle Transversal (OCT) problem asks for a minimum set of vertices whose removal makes a graph bipartite. It is NP-complete already on $P_6$-free graphs, and, assuming the Unique Games Conjecture (UGC), admits no constant-factor approximation on general graphs. It is therefore natural to ask whether $P_k$-free graphs admit approximation guarantees depending only on $k$.
+  A simple argument already gives such a guarantee. A shortest odd cycle is induced, and an induced cycle of length at least $k+1$ contains an induced $P_k$. Hence every non-bipartite $P_k$-free graph contains an odd cycle of length at most $k$, and of length at most $k-1$ when $k$ is even. Greedily removing the vertices of shortest odd cycles therefore gives a $k$-approximation when $k$ is odd and a $(k-1)$-approximation when $k$ is even, since every OCT must intersect each of the vertex-disjoint cycles removed in this process. We improve these ratios by two, obtaining a $(k-2)$-approximation for odd $k$ and a $(k-3)$-approximation for even $k$.
+  The improvement is based on a structural decomposition of the graph remaining after all sufficiently short odd cycles have been removed. We show that, under the resulting odd-girth condition, each non-bipartite component has a cyclic decomposition into independent sets, forming a ring, and that OCT on this structure reduces to minimum vertex cover computations in bipartite graphs. Combining this exact subroutine with the greedy packing of short odd cycles yields the stated approximation ratios in polynomial time, with the degree of the polynomial independent of $k$.
+  For $k=6$, we obtain a $3$-approximation, by appealing to the polynomial-time solvability of OCT on class of bounded clique-width graphs. We notice that $(P_6,C_3)$-free graphs have bounded clique-width.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-06-05T16:58:55Z</published>
@@ -1110,6 +1115,7 @@
     <published>2026-06-06T13:56:57Z</published>
     <arxiv:comment>ICML2026</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
+    <arxiv:journal_ref>Proceedings of the 43rd International Conference on Machine Learning, PMLR 306:13453-13489, 2026</arxiv:journal_ref>
     <author>
       <name>Xian Chen</name>
     </author>
@@ -1262,12 +1268,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2606.08662v1</id>
+    <id>http://arxiv.org/abs/2606.08662v2</id>
     <title>Uncertainty Principles for the Number Theoretic Transform</title>
-    <updated>2026-06-07T15:05:53Z</updated>
-    <link href="https://arxiv.org/abs/2606.08662v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2606.08662v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Motivated by polynomial identity testing with exponentials (Li and Wu, ITCS'26), we study uncertainty principles for the number-theoretic transform (NTT). We show that the NTT satisfies strong sparsity tradeoffs: For every fixed prime $q$ and for all but finitely many primes $p \equiv 1 \pmod q$ every nonzero $f\in \mathbb F_p^{\mathbb Z_q}$ and its number-theoretic transform $\hat f$ satisfy \[ |\mathrm{Supp}(f)| + |\mathrm{Supp}(\hat f)| \ge q+1. \] Thus, a $k$-sparse function has transform support at least $q-k+1$. As our main technical contribution, we prove a probabilistic version of the above uncertainty principle, averaged over primes $p$, in the regime $p=q^{O(1)}$.
+    <updated>2026-12-07T14:31:36Z</updated>
+    <link href="https://arxiv.org/abs/2606.08662v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.08662v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Motivated by polynomial identity testing with exponentials (Li and Wu, ITCS'26), we study uncertainty principles for the number-theoretic transform (NTT). We show that the NTT satisfies strong sparsity tradeoffs: For every fixed prime $q$ and for all but finitely many primes $p \equiv 1 \pmod q$ every nonzero $f\in \mathbb F_p^{q}$ and its number-theoretic transform $\hat f$ satisfy \[ |\mathrm{Supp}(f)| + |\mathrm{Supp}(\hat f)| \ge q+1. \] Thus, a $k$-sparse function has transform support at least $q-k+1$. As our main technical contribution, we prove a probabilistic version of the above uncertainty principle, averaged over primes $p$, in the regime $p=q^{O(1)}$.
   As an application, we obtain a black-box identity test for $k$-sparse exponential polynomials of degree at most $d$ with vanishing soundness error, for $q$ moderately larger than $k$.</summary>
     <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
@@ -1776,11 +1782,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2606.12692v1</id>
+    <id>http://arxiv.org/abs/2606.12692v2</id>
     <title>Random Proposals: A Softmax-Based Local-Improvement Framework for Maximum Weighted Matching</title>
-    <updated>2026-06-10T21:27:48Z</updated>
-    <link href="https://arxiv.org/abs/2606.12692v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2606.12692v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-07T10:29:30Z</updated>
+    <link href="https://arxiv.org/abs/2606.12692v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.12692v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We propose a randomized local-improvement algorithm for the Maximum Weighted Matching (MWM) problem. Our method introduces a softmax-based biased sampling mechanism that achieves local $\varepsilon$-dominance and yields an expected $\frac{1}{2}-\varepsilon$ approximation ratio. We prove convergence guarantees and show that the algorithm runs in $O\!\left(m\log(1/\varepsilon)/p_{\min}\right)$ time, where $p_{\min}$ is the minimum softmax proposal probability over all edges; under mild conditions on the bias parameter and weight range, this simplifies to $O(m\log(1/\varepsilon))$. The framework provides a tunable tradeoff between convergence speed and approximation quality.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
@@ -2555,19 +2561,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2606.16061v3</id>
+    <id>http://arxiv.org/abs/2606.16061v4</id>
     <title>Coresets for Continuous $k$-Center in Hyperbolic Space</title>
-    <updated>2026-11-01T12:56:54Z</updated>
-    <link href="https://arxiv.org/abs/2606.16061v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2606.16061v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study coresets for the continuous $k$-center problem in fixed-dimensional hyperbolic space $\mathbb H^D$, where centers may lie anywhere in the space. For an input set $P$ of $n$ points, we construct an unweighted coreset of size $(k/\varepsilon)^{O(kD)}$ in $O(nkD(k/\varepsilon)^{O(kD)})$ time, independent of the enclosing radius. Every exact optimal solution for the coreset is a $(1+\varepsilon)$-approximation for $P$. The same construction also yields a strong coreset after adjusting the accuracy parameter.
-  Our method combines local Euclidean grids at bounded scales with radial shells at larger scales. Hyperbolic balls induce spherical caps on representative spheres, whose multiplicative enlargement can be controlled by additive hyperbolic distance errors. A recursive ball-coverage certificate then selects a radius-independent set of input witnesses.
-  We establish lower bounds of $Ω_D(k\varepsilon^{-D})$ for $k\ge 8D$ and sufficiently small $\varepsilon$, and $2^{Ω(k)}$ for $D\ge2$ when $\varepsilon=Θ(1/k)$, ruling out bounds polynomial jointly in $k$ and $1/\varepsilon$.
-  For $k$ sufficiently separated clusters, we obtain simultaneous additive and multiplicative weak coreset guarantees, with optimal worst-case size $Θ_D(k\varepsilon^{-(D-1)/2})$ when both errors equal $\varepsilon$. In contrast, even under the same separation condition, no radius-independent additive weak coreset bound exists in the Euclidean plane for $k=2$.</summary>
+    <updated>2026-12-06T11:30:45Z</updated>
+    <link href="https://arxiv.org/abs/2606.16061v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.16061v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study continuous $k$-center coresets in fixed-dimensional hyperbolic space $\mathbb{H}^D$, with centers unrestricted in the ambient space. We construct an input subset of size $(k/\varepsilon)^{O(kD)}$ in $O\bigl(nkD(k/\varepsilon)^{O(kD)}\bigr)$ time, independently of the enclosing radius. The resulting subset is a strong $\varepsilon$-coreset. Consequently, every optimal set of centers for the subset covers the full input within $(1+\varepsilon)$ times the optimal radius. Our construction combines local grids with radial shells. A radius-independent shell reduction converts multiplicative coverage certificates for input directions into uniform additive hyperbolic cost guarantees. We prove lower bounds even for the weak requirement of transferring every exact optimum. For $k\ge8D$, some inputs require $Ω_D(k\varepsilon^{-D})$ points, and instances with $\varepsilon=Θ(1/k)$ require $2^{Ω(k)}$ points, already in $\mathbb H^2$. Thus no coreset-size bound polynomial jointly in $k$ and $1/\varepsilon$ is possible. For exactly $k\ge2$ sufficiently separated clusters in dimension $D\ge2$, simultaneous additive and multiplicative weak guarantees have optimal worst-case size $Θ_D(k\varepsilon^{-(D-1)/2})$ when both error parameters equal a sufficiently small $\varepsilon$. Even under the same separation assumption, there is no additive weak coreset-size bound in the Euclidean plane that depends only on $k$, $D$, and the additive error.</summary>
     <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-06-14T23:29:39Z</published>
-    <arxiv:comment>We extend the previous results with a strong coreset guarantee, improved lower bounds, tight bounds for well-separated clusters, and a separation between hyperbolic and Euclidean additive coresets</arxiv:comment>
     <arxiv:primary_category term="cs.CG"/>
     <author>
       <name>Eunku Park</name>
@@ -3226,11 +3228,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2606.18807v1</id>
+    <id>http://arxiv.org/abs/2606.18807v2</id>
     <title>Learning Augmented Exact Exponential Algorithms</title>
-    <updated>2026-06-17T08:23:42Z</updated>
-    <link href="https://arxiv.org/abs/2606.18807v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2606.18807v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-13T10:52:33Z</updated>
+    <link href="https://arxiv.org/abs/2606.18807v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.18807v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>The field of learning-augmented algorithms has demonstrated that machine-learned predictions can bypass worst-case lower bounds across a wide range of problems. So far, however, the focus has been almost exclusively on polynomial-time algorithms, where predictions improve competitive ratios, approximation guarantees, or running times. In this paper, we raise the question of whether predictions can push the frontier of exact exponential-time algorithms for NP-hard problems. We answer this question affirmatively by proposing a general approach that augments an entire family of state-of-the-art exact algorithms for a variety of subset selection problems. We show that a noisy predictor that is only marginally better than random guessing suffices to provably reduce the search space, and that the resulting runtime speedup scales smoothly with the prediction quality. Importantly, our algorithms require only pairwise independence of predictions or, alternatively, do not require the knowledge of the predictor's accuracy - both strictly weaker and more realistic settings than typically assumed.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
@@ -3421,23 +3423,26 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2606.21250v3</id>
-    <title>Counting and Sampling Anti-ferromagnetic Potts Models on Random Regular Bipartite Graphs in the Non-uniqueness Regime</title>
-    <updated>2026-08-02T08:57:03Z</updated>
-    <link href="https://arxiv.org/abs/2606.21250v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2606.21250v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The anti-ferromagnetic multi-state Potts model, a generalization of the Ising model, is one of the most fundamental models in statistical physics. It was conjectured by Kotecký (Phys. Rev. B, 1985) that the model undergoes a phase transition from a disordered phase at infinite temperature to an ordered phase at sufficiently low temperature on lattices. Such phase transitions are believed to play an important role in computational complexity theory and remain closely connected to the problem of approximating the partition function of the system. For proper three-coloring models (corresponding to the zero-temperature), torpid mixing of a family of local-update Markov chains on lattices was established by Galvin, Kahn, Randall and Sorkin (SIDMA, 2015), coinciding with the presence of phase coexistence following shown by Feldheim and Spinka (J. Eur. Math. Soc., 2019).
-  In this work, we study approximating the partition function of the anti-ferromagnetic multi-state Potts model at low temperature on random regular bipartite graphs, which are with high probability good bipartite expanders. On the negative side, we generalize the result by Geisler, Kang, Sarantis and Wdowinski (arXiv, 2026) for anti-ferromagnetic Ising models to show that when the temperature is sufficiently low relative to the degree of the underlying graph, the celebrated single-site Glauber dynamics has exponentially slow mixing time. On the positive side, we design a deterministic algorithm that yields an approximation to the partition function of the model via the framework of abstract polymer models as Jenssen, Keevash and Perkins (SICOMP, 2020), Liao, Lin, Lu and Mao (Theor. Comput. Sci., 2022), Galanis, Goldberg and Stewart (TOCT, 2021) and Geisler, Kang, Sarantis and Wdowinski (arXiv, 2026).</summary>
+    <id>http://arxiv.org/abs/2606.21250v4</id>
+    <title>Counting Anti-ferromagnetic Potts Models on Random Regular Bipartite Graphs</title>
+    <updated>2026-12-10T15:58:03Z</updated>
+    <link href="https://arxiv.org/abs/2606.21250v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.21250v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the antiferromagnetic $q$-state Potts model on a uniformly random simple $Δ$-regular bipartite graph with $n$ vertices on each side, where each monochromatic edge has weight $B\in[0,1]$ (with $B=0$ giving proper $q$-colorings). For any fixed $q,Δ\ge3$ and $B\in[0,1)$ satisfying $Δ(1-B)&gt;q$, we show that with high probability, every ergodic Markov chain with the Gibbs stationary distribution that updates at most a small constant fraction of vertices per step mixes exponentially slowly. In particular, single-site Glauber dynamics has exponential mixing time at positive temperature ($B&gt;0$), and also at zero temperature ($B=0$) whenever it is irreducible (and infinite mixing time otherwise).
+  In contrast, for every fixed $q\ge2$, $Δ\ge3$, and rational $B\in[0,1]$, we give a deterministic fully polynomial-time approximation scheme (FPTAS) for the partition function on a typical random $Δ$-regular bipartite graph. It covers all antiferromagnetic parameters---including the entire slow-mixing regime, the critical threshold $Δ(1-B)=q$, and proper $q$-colorings---without requiring large degree, even $q$, or a classification of dominant phases. On a single high-probability graph event, the approximation holds simultaneously for all accuracies $\varepsilon\in(0,1)$, and the running time is $(n/\varepsilon)^{O_{q,Δ,B} (1)}$ on every $Δ$-regular bipartite graph.
+  To achieve this, we isolate each of the finitely many dominant phases inside a small color-frequency window, form one averaged polynomial per window, and apply Barvinok's polynomial interpolation method. Fixing the vertex color frequencies on each side strengthens the second-moment contraction and centers the short-cycle limit, keeping each window polynomial zero-free near $[0,1]$ with high probability even at criticality.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-06-19T09:28:45Z</published>
-    <arxiv:comment>The tail bound Lemma 3.7 is improved under the help of AI, which leads to a better bound of our main results</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Zhidan Li</name>
     </author>
     <author>
       <name>Siyu Liu</name>
+    </author>
+    <author>
+      <name>Sihan Wang</name>
     </author>
     <author>
       <name>Kuan Yang</name>
@@ -3474,17 +3479,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2606.21497v2</id>
+    <id>http://arxiv.org/abs/2606.21497v3</id>
     <title>Breaking Chains with Trees: Model-Parallel Deep Learning with $\mathcal{O}(\log N)$ Time Complexity</title>
-    <updated>2026-08-14T07:52:55Z</updated>
-    <link href="https://arxiv.org/abs/2606.21497v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2606.21497v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Modern deep neural networks are trained using error backpropagation, which requires sequential forward and backward computations across network layers. As these networks become deeper, this introduces limitations, since layer-wise updates are strictly interdependent and cannot proceed in parallel. These constraints restrict training procedures to data-parallel schemes, thereby prohibiting model-parallel training. We propose TreeProp, an architecture-agnostic variational learning framework that organizes network layers into a tree-structured hierarchy. During training, TreeProp replaces sequential forward computations and backward gradient propagation with hierarchical computations. This allows intermediate representations and learning signals to be constructed in time complexity of $\mathcal{O}(\log N)$ for a network of $N$ layers. To the best of our knowledge, TreeProp is the first learning algorithm for deep neural networks with logarithmic parallel time complexity for both forward computation and backward gradient propagation during training. Furthermore, we show that multiple valid paths through the hierarchy exist, such that TreeProp implicitly learns subnetworks with different effective depths, but without additional training effort. We evaluate TreeProp on vision classification and autoregressive language modeling, matching the performance of conventional end-to-end training for a variety of tasks and outperforming previous contrastive training approaches. We further demonstrate the applicability of TreeProp to recurrent neural networks that otherwise rely on backpropagation through time.</summary>
+    <updated>2026-12-14T08:25:10Z</updated>
+    <link href="https://arxiv.org/abs/2606.21497v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.21497v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern deep neural networks are trained using error backpropagation, which requires sequential forward and backward computations across network layers. As these networks become deeper, this introduces limitations, since layer-wise updates are strictly interdependent and cannot proceed in parallel. These constraints restrict training procedures to data-parallel schemes, thereby prohibiting model-parallel training. We propose TreeProp, a variational learning framework that organizes network layers into a tree-structured hierarchy. During training, TreeProp replaces sequential forward computations and backward gradient propagation with hierarchical computations. This allows intermediate representations and learning signals to be constructed in time complexity of $\mathcal{O}(\log N)$ for a network of $N$ layers. To the best of our knowledge, TreeProp is the first architecture-agnostic learning algorithm for deep neural networks with logarithmic parallel time complexity for both forward computation and backward gradient propagation during training. Furthermore, we show that multiple valid paths through the hierarchy exist, such that TreeProp implicitly learns subnetworks with different effective depths, but without additional training effort. We evaluate TreeProp on vision classification and autoregressive language modeling, achieving comparable performance to conventional end-to-end training for a variety of tasks and outperforming previous contrastive training approaches. We further demonstrate the applicability of TreeProp to recurrent neural networks that otherwise rely on backpropagation through time.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-06-19T14:44:07Z</published>
-    <arxiv:comment>25 pages, 7 figures, 13 tables</arxiv:comment>
+    <arxiv:comment>Accepted at AAAI 2027. 26 pages, including supplementary material</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Neeraj Mohan Sushma</name>
@@ -4918,14 +4923,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2606.31597v1</id>
+    <id>http://arxiv.org/abs/2606.31597v2</id>
     <title>Orienting Unrooted Binary Networks Faster: Focus on the Generator</title>
-    <updated>2026-06-30T12:44:34Z</updated>
-    <link href="https://arxiv.org/abs/2606.31597v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2606.31597v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The problem of orienting an unrooted network to obtain a specific class of rooted phylogenetic networks is known to be NP-hard in many cases. In this paper, we introduce two algorithmic frameworks that yield significantly improved fixed-parameter tractable (FPT) algorithms parameterized by the network level $\ell$. Our first main contribution shows that for several prominent network classes, the core algorithmic difficulty lies in finding a directed spanning tree on the network's undirected generator. By enumerating these spanning trees in $O(5.3334^\ell + \ell)$ time and orienting all remaining edges in polynomial time, we solve the orientation problem in $O(5.3334^\ell \cdot n)$ time for tree-based networks and in $O(5.3334^\ell \cdot n^2)$ time for orchards, where $n$ is the number of vertices of the graph. Extending this approach with further branching yields $O(10.6667^\ell \cdot n^2)$-time algorithms for tree-child and normal networks. Our second technique bypasses spanning trees by directly guessing the placement of reticulations on the generator. This framework provides $O(12.2071^\ell \cdot n^2)$-time algorithms for temporal, reticulation-visible, and tree-sibling networks. Finally, we demonstrate the versatility of the reticulation-guessing framework by showing that even computing an orientation with minimum scanwidth is single-exponential FPT with respect to the level. Together, these results significantly improve the best-known running times for phylogenetic network orientation.</summary>
+    <updated>2026-12-02T11:03:14Z</updated>
+    <link href="https://arxiv.org/abs/2606.31597v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.31597v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The problem of orienting an unrooted phylogenetic network to obtain a rooted network belonging to a specific network class is NP-hard in many cases. In this paper, we introduce two algorithmic frameworks that yield significantly improved fixed-parameter tractable (FPT) algorithms parameterized by the network level $\ell$. We show that, for several prominent network classes, the core algorithmic difficulty lies in finding a directed spanning tree of the network's unrooted generator. By enumerating these spanning trees in $O(5.3334^\ell)$ time and orienting all remaining edges in polynomial time, we solve the orientation problem in $O(5.3334^\ell \cdot n)$ time for tree-based networks and in $O(5.3334^\ell \cdot n^2)$ time for orchards, where~$n$ is the number of vertices of the network. Extending this approach with further branching yields $O(10.6667^\ell \cdot n^2)$-time algorithms for tree-child and normal networks. Our second technique bypasses spanning trees by directly guessing the placement of reticulations on the generator. This framework provides $O(12.2071^\ell \cdot n^2)$-time algorithms for temporal, reticulation-visible, and tree-sibling networks. We further demonstrate the versatility of the reticulation guessing framework by showing that even computing an orientation with minimum scanwidth is single-exponential FPT with respect to the level.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-06-30T12:44:34Z</published>
+    <arxiv:comment>Appears in the Proceedings of the 52nd International Conference on Current Trends in Theory and Practice of Computer Science (SOFSEM 2027)</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Jannik Schestag</name>

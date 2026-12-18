@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/chXoFuMlyj8JkRCuJV+9+IxYxOA</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202310010000 TO 202310312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:44:33Z</updated>
+  <updated>2026-12-18T14:55:24Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202310010000+TO+202310312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>527</opensearch:totalResults>
@@ -3886,12 +3886,15 @@
     <published>2023-10-10T11:21:11Z</published>
     <arxiv:comment>13pp</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Convex Anal. 33 (2026) 75-90</arxiv:journal_ref>
     <author>
       <name>Ulrich Kohlenbach</name>
     </author>
     <author>
       <name>Pedro Pinto</name>
     </author>
+    <arxiv:doi>10.68381/jca33005</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca33005" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2310.06564v1</id>
@@ -8020,17 +8023,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2310.14168v3</id>
+    <id>http://arxiv.org/abs/2310.14168v4</id>
     <title>Randomized Forward Mode of Automatic Differentiation For Optimization Algorithms</title>
-    <updated>2024-02-01T20:33:02Z</updated>
-    <link href="https://arxiv.org/abs/2310.14168v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2310.14168v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We present a randomized forward mode gradient (RFG) as an alternative to backpropagation. RFG is a random estimator for the gradient that is constructed based on the directional derivative along a random vector. The forward mode automatic differentiation (AD) provides an efficient computation of RFG. The probability distribution of the random vector determines the statistical properties of RFG. Through the second moment analysis, we found that the distribution with the smallest kurtosis yields the smallest expected relative squared error. By replacing gradient with RFG, a class of RFG-based optimization algorithms is obtained. By focusing on gradient descent (GD) and Polyak's heavy ball (PHB) methods, we present a convergence analysis of RFG-based optimization algorithms for quadratic functions. Computational experiments are presented to demonstrate the performance of the proposed algorithms and verify the theoretical findings.</summary>
+    <updated>2026-11-23T20:49:54Z</updated>
+    <link href="https://arxiv.org/abs/2310.14168v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.14168v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reverse mode automatic differentiation (AD) computes a gradient in a single sweep, but at a memory cost that grows with the length of the computational graph. That cost becomes the binding constraint when the graph is long, as in parameter identification governed by differential equations or in training on memory-limited hardware. We study a randomized forward mode gradient (RFG) as an alternative to backpropagation in precisely this regime. RFG is a random gradient estimator built from the directional derivative along a random vector, a quantity that forward mode AD computes without storing a tape. Replacing the gradient with RFG yields a class of optimization algorithms; for RFG-based gradient descent (GD) and Polyak's heavy ball (PHB) methods, we establish convergence results on quadratic functions. The analysis reveals that using random vectors from a probability distribution with the smallest kurtosis yields the fastest rate of convergence. Computational experiments demonstrate the performance of the proposed algorithms and verify the theoretical findings, including beyond quadratic functions. We further characterize when RFG is computationally preferable to backpropagation. Since the variance of RFG grows with the parameter dimension $d$ while the memory required by the reverse mode grows with the length $\ell$ of the computational graph, the relevant figure of merit is the ratio $\ell/d$. We confirm this by measurement against reverse mode with checkpointing. For a physics-informed neural network, where $d$ is large and $\ell$ short, RFG is not competitive. For parameter identification governed by differential equations, where a handful of coefficients is recovered from a long time integration, RFG requires one to three orders of magnitude less memory. The price is a larger iteration count, which leaves its time to solution comparable to or worse than a well-tuned reverse mode.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-10-22T04:02:39Z</published>
-    <arxiv:comment>22 Pages, 7 Figures</arxiv:comment>
+    <arxiv:comment>38 Pages, 9 Figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Khemraj Shukla</name>
@@ -8842,11 +8845,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2310.16189v2</id>
+    <id>http://arxiv.org/abs/2310.16189v3</id>
     <title>Extended Set-based Tasks for Multi-task Execution and Prioritization</title>
-    <updated>2025-05-30T23:35:24Z</updated>
-    <link href="https://arxiv.org/abs/2310.16189v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2310.16189v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-23T19:50:10Z</updated>
+    <link href="https://arxiv.org/abs/2310.16189v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.16189v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>The ability of executing multiple tasks simultaneously is an important feature of redundant robotic systems. As a matter of fact, complex behaviors can often be obtained as a result of the execution of several tasks. Moreover, in safety-critical applications, tasks designed to ensure the safety of the robot and its surroundings have to be executed along with other nominal tasks. In such cases, it is also important to prioritize the former over the latter. In this paper, we formalize the definition of extended set-based tasks, i.e., tasks which can be executed by rendering subsets of the task space asymptotically stable or forward invariant using control barrier functions. We propose a formal mathematical representation of such tasks that allows for the execution of more complex and time-varying prioritized stacks of tasks using kinematic and dynamic robot models alike. We present an optimization-based framework which is computationally efficient, accounts for input bounds, and allows for the stable execution of time-varying prioritized stacks of extended set-based tasks. The proposed framework is validated using extensive simulations, quantitative comparisons to the state-of-the-art hierarchical quadratic programming, and experiments with robotic manipulators.</summary>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
@@ -10955,11 +10958,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2310.19548v4</id>
+    <id>http://arxiv.org/abs/2310.19548v5</id>
     <title>Approximation Theory, Computing, and Deep Learning on the Wasserstein Space</title>
-    <updated>2024-10-10T13:30:32Z</updated>
-    <link href="https://arxiv.org/abs/2310.19548v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2310.19548v4" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-10T13:42:55Z</updated>
+    <link href="https://arxiv.org/abs/2310.19548v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.19548v5" rel="related" type="application/pdf" title="pdf"/>
     <summary>The challenge of approximating functions in infinite-dimensional spaces from finite samples is widely regarded as formidable. We delve into the challenging problem of the numerical approximation of Sobolev-smooth functions defined on probability spaces. Our particular focus centers on the Wasserstein distance function, which serves as a relevant example. In contrast to the existing body of literature focused on approximating efficiently pointwise evaluations, we chart a new course to define functional approximants by adopting three machine learning-based approaches: 1. Solving a finite number of optimal transport problems and computing the corresponding Wasserstein potentials. 2. Employing empirical risk minimization with Tikhonov regularization in Wasserstein Sobolev spaces. 3. Addressing the problem through the saddle point formulation that characterizes the weak form of the Tikhonov functional's Euler-Lagrange equation. We furnish explicit and quantitative bounds on generalization errors for each of these solutions. We leverage the theory of metric Sobolev spaces and we combine it with techniques of optimal transport, variational calculus, and large deviation bounds. In our numerical implementation, we harness appropriately designed neural networks to serve as basis functions. These networks undergo training using diverse methodologies. This approach allows us to obtain approximating functions that can be rapidly evaluated after training. Our constructive solutions significantly enhance at equal accuracy the evaluation speed, surpassing that of state-of-the-art methods by several orders of magnitude. This allows evaluations over large datasets several times faster, including training, than traditional optimal transport algorithms. Our analytically designed deep learning architecture slightly outperforms the test error of state-of-the-art CNN architectures on datasets of images.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
@@ -11162,9 +11165,12 @@
     <published>2023-10-30T18:50:41Z</published>
     <arxiv:comment>37 pages, no figures</arxiv:comment>
     <arxiv:primary_category term="math.DG"/>
+    <arxiv:journal_ref>Analysis &amp; PDE 19 (2026) 1613-1654</arxiv:journal_ref>
     <author>
       <name>Christian Scharrer</name>
     </author>
+    <arxiv:doi>10.2140/apde.2026.19.1613</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.2140/apde.2026.19.1613" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2310.19997v1</id>

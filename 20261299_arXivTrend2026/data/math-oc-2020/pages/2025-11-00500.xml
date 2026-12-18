@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/stoOns8v3CugPBKSrEw3nWDKxa0</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202511010000 TO 202511302359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T23:10:02Z</updated>
+  <updated>2026-12-18T14:59:20Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202511010000+TO+202511302359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>600</opensearch:totalResults>
@@ -29,15 +29,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2511.19345v2</id>
+    <id>http://arxiv.org/abs/2511.19345v3</id>
     <title>An optimization-based approach to ranking aggregation with weak order outputs</title>
-    <updated>2026-07-28T14:09:51Z</updated>
-    <link href="https://arxiv.org/abs/2511.19345v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2511.19345v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Rank aggregation problems combine conflicting rankings of items into a single consensus ranking. In many applications, forcing all items into a strict order is too restrictive, since some items may be tied and placed in the same ordered group. This paper presents an optimization framework for rank aggregation problems in which the final ranking is a weak order, or bucket order. The framework uses binary variables to indicate whether one item is ranked before another or tied with it, and allows additional requirements to be added through linear constraints. We consider settings with an exact number of buckets, given bucket sizes, a ranking of the top items with the remaining items grouped in a final bucket, and fairness requirements for predefined groups in the upper part of the ranking. As a case study, we apply the framework to the Optimal Bucket Order Problem (OBOP), which we formulate for the first time as a mixed-integer linear programming problem. Experiments on benchmark instances derived from PrefLib and MovieLens evaluate the proposed formulation and its constrained versions. They also show that the new OBOP formulation allows us to confirm the optimality of most best-known heuristic solutions and improves some of them.</summary>
+    <updated>2026-12-07T09:23:29Z</updated>
+    <link href="https://arxiv.org/abs/2511.19345v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.19345v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Rank aggregation problems combine conflicting rankings of items into a single consensus ranking. In many applications, a strict order is too restrictive, since some items may be tied and placed in the same ordered group. This paper presents an optimization framework for rank aggregation with weak orders, also called bucket orders. We consider an exact number of buckets, prescribed bucket sizes, rankings of the top items with the remaining items placed in a final bucket, and fairness requirements for predefined groups in the upper part of the ranking. We present the first mixed-integer linear programming formulation for the Optimal Bucket Order Problem (OBOP). Experiments on benchmark instances derived from PrefLib and MovieLens evaluate the formulation and its constrained variants. The results improve some previously reported heuristic solutions and establish optimality in nearly all cases included in the comparison. Synthetic experiments assess scalability and identify substantial performance differences across the constrained variants. Three sports applications illustrate prescribed bucket capacities, upper-part selection, and group representation requirements.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-11-24T17:45:11Z</published>
-    <arxiv:comment>33 pages, 7 figures</arxiv:comment>
+    <arxiv:comment>30 pages, 3 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Juan A. Aledo</name>
@@ -86,11 +86,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2511.19637v2</id>
+    <id>http://arxiv.org/abs/2511.19637v3</id>
     <title>Extending Douglas-Rachford Splitting for Convex Optimization</title>
-    <updated>2025-12-11T16:03:18Z</updated>
-    <link href="https://arxiv.org/abs/2511.19637v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2511.19637v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-16T15:02:08Z</updated>
+    <link href="https://arxiv.org/abs/2511.19637v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.19637v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>The Douglas-Rachford splitting method is a classical and widely used algorithm for solving monotone inclusions involving the sum of two maximally monotone operators. It was recently shown to be the unique frugal, no-lifting resolvent-splitting method that is unconditionally convergent in the general two-operator setting. In this work, we show that this uniqueness does not hold in the convex optimization case: when the operators are subdifferentials of proper, closed, convex functions, a strictly larger class of frugal, no-lifting resolvent-splitting methods is unconditionally convergent. We provide a complete characterization of all such methods in the convex optimization setting and prove that this characterization is sharp: unconditional convergence holds exactly on the identified parameter regions. These results immediately yield new families of convergent ADMM-type and Chambolle-Pock-type methods obtained through their Douglas-Rachford reformulations.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-11-24T19:13:54Z</published>
@@ -831,12 +831,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2511.21219v1</id>
+    <id>http://arxiv.org/abs/2511.21219v2</id>
     <title>Conditional Generative Modeling of Stochastic LTI Systems: A Behavioral Approach</title>
-    <updated>2025-11-26T09:51:01Z</updated>
-    <link href="https://arxiv.org/abs/2511.21219v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2511.21219v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper presents a data-driven model for Linear Time-Invariant (LTI) stochastic systems by sampling from the conditional probability distribution of future outputs given past input-outputs and future inputs. It operates in a fully behavioral manner, relying solely on the current trajectory and pre-collected input-output data, without requiring explicit identification of system parameters. We refer to this model as a behavioral Conditional Generative Model (CGM). We prove the convergence of the distribution of samples generated by the CGM as the size of the trajectory library increases, with an explicit characterization of the convergence rate. Furthermore, we demonstrate that the gap between the asymptotic distribution of the proposed CGM and the true posterior distribution obtained by Kalman filter, which leverages the knowledge of all system parameters and all historical data, decreases exponentially with respect to the length of past samples. Finally, we integrate this generative model into predictive controllers for stochastic LTI systems. Numerical results verify the derived bounds and demonstrate the effectiveness of the controller equipped with the proposed behavioral CGM.</summary>
+    <updated>2026-12-11T08:59:31Z</updated>
+    <link href="https://arxiv.org/abs/2511.21219v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.21219v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents a data-driven model for Linear Time-Invariant (LTI) stochastic systems by sampling from the conditional probability distribution of future outputs given past input-outputs and future inputs. It operates in a fully behavioral manner, relying solely on the current trajectory and a behavior library of pre-collected system trajectories, without requiring explicit identification of system parameters. We refer to this model as a behavioral Conditional Generative Model (CGM). We prove the convergence of the distribution of samples generated by the CGM as the size of the behavior library increases, with an explicit characterization of the convergence rate. Furthermore, we demonstrate that the gap between the asymptotic distribution of the proposed CGM and the true posterior distribution obtained by Kalman filter, which leverages the knowledge of all system parameters and all historical data, decreases exponentially with respect to the length of past samples. Finally, we integrate this generative model into predictive controllers for stochastic LTI systems. Numerical results verify the derived bounds and demonstrate the effectiveness of the controller equipped with the proposed behavioral CGM.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-11-26T09:51:01Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -1361,17 +1361,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2511.22613v2</id>
+    <id>http://arxiv.org/abs/2511.22613v3</id>
     <title>Variational analysis of determinantal varieties</title>
-    <updated>2025-12-11T05:13:53Z</updated>
-    <link href="https://arxiv.org/abs/2511.22613v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2511.22613v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Determinantal varieties -- the sets of bounded-rank matrices or tensors -- have attracted growing interest in low-rank optimization. The tangent cone to low-rank sets is widely studied and underpins a range of geometric methods. The second-order geometry, which encodes curvature information, is more intricate. In this work, we develop a unified framework to derive explicit formulas for both first- and second-order tangent sets to various low-rank sets, including low-rank matrices, tensors, symmetric matrices, and positive semidefinite matrices. The framework also accommodates the intersection of a low-rank set and another set satisfying mild assumptions, thereby yielding a tangent intersection rule. Through the lens of tangent sets, we establish a necessary and sufficient condition under which a nonsmooth problem and its smooth parameterization share equivalent second-order stationary points. Moreover, we exploit tangent sets to characterize optimality conditions for low-rank optimization and prove that verifying second-order optimality is NP-hard. In a separate line of analysis, we investigate variational geometry of the graph of the normal cone to matrix varieties, deriving the explicit Bouligand tangent cone, Fréchet and Mordukhovich normal cones to the graph. These results are further applied to develop optimality conditions for low-rank bilevel programs.</summary>
+    <updated>2026-11-19T15:16:20Z</updated>
+    <link href="https://arxiv.org/abs/2511.22613v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.22613v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Determinantal varieties---the sets of bounded-rank matrices or tensors---have attracted growing interest in low-rank optimization. The tangent cone to low-rank sets is widely studied and underpins a range of geometric methods. The second-order geometry, which encodes curvature information, is more intricate. In this work, we develop a unified framework to derive explicit formulas for both first- and second-order tangent sets to various low-rank sets, including low-rank matrices, tensors, symmetric matrices, and positive semidefinite matrices. The framework also accommodates the intersection of a low-rank set and another set satisfying some assumptions, thereby yielding a tangent intersection rule. Through the lens of tangent sets, we establish a necessary and sufficient condition under which a nonsmooth problem and its smooth parameterization share equivalent second-order stationary points. As applications, we exploit tangent sets to characterize optimality conditions for low-rank optimization and prove that verifying second-order optimality is NP-hard. Moreover, for low-rank semidefinite programs, the Burer--Monteiro parameterization maps fourth-order stationary points of the parameterized problem to second-order stationary points of the original problem. In a separate line of analysis, we investigate variational geometry of the graph of the normal cone to matrix varieties, deriving the explicit Bouligand tangent cone, Fréchet and Mordukhovich normal cones to the graph. These results are further applied to develop optimality conditions for low-rank bilevel programs.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-11-27T16:48:07Z</published>
-    <arxiv:comment>76 pages, 6 figures, 2 tables</arxiv:comment>
+    <arxiv:comment>80 pages, 6 figures, 3 tables</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Yan Yang</name>
@@ -1673,12 +1673,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2511.23295v1</id>
+    <id>http://arxiv.org/abs/2511.23295v2</id>
     <title>Signature approach for pricing and hedging path-dependent options with frictions</title>
-    <updated>2025-11-28T15:52:04Z</updated>
-    <link href="https://arxiv.org/abs/2511.23295v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2511.23295v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We introduce a novel signature approach for pricing and hedging path-dependent options with instantaneous and permanent market impact under a mean-quadratic variation criterion. Leveraging the expressive power of signatures, we recast an inherently nonlinear and non-Markovian stochastic control problem into a tractable form, yielding hedging strategies in (possibly infinite) linear feedback form in the time-augmented signature of the control variables, with coefficients characterized by non-standard infinite-dimensional Riccati equations on the extended tensor algebra. Numerical experiments demonstrate the effectiveness of these signature-based strategies for pricing and hedging general path-dependent payoffs in the presence of frictions. In particular, market impact naturally smooths optimal trading strategies, making low-truncated signature approximations highly accurate and robust in frictional markets, contrary to the frictionless case.</summary>
+    <updated>2026-12-07T09:29:57Z</updated>
+    <link href="https://arxiv.org/abs/2511.23295v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.23295v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce a novel signature approach for pricing and hedging path-dependent options with instantaneous and permanent market impact under a mean-quadratic variation criterion. Leveraging the expressive power of signatures, we recast an inherently nonlinear and non-Markovian stochastic control problem into a tractable form, yielding hedging strategies in (possibly infinite) linear feedback form in the time-augmented signature of the control variables, with coefficients characterized by non-standard infinite-dimensional system of Riccati equations on the extended tensor algebra. Numerical experiments demonstrate the effectiveness of these signature strategies for pricing and hedging general path-dependent payoffs in the presence of frictions. In particular, market impact naturally smooths optimal trading strategies, making low-truncated signature approximations highly accurate and robust in frictional markets, contrary to the frictionless case.</summary>
     <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
@@ -1696,23 +1696,26 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2511.23336v1</id>
+    <id>http://arxiv.org/abs/2511.23336v2</id>
     <title>Two energy methods for distributed port-Hamiltonian systems and their application to stability analysis</title>
-    <updated>2025-11-28T16:44:28Z</updated>
-    <link href="https://arxiv.org/abs/2511.23336v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2511.23336v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-22T20:42:24Z</updated>
+    <link href="https://arxiv.org/abs/2511.23336v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.23336v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We develop two local energy methods for distributed parameter port-Hamiltonian (pH) systems on one-dimensional spatial domains. The methods are applied to derive a characterization of exponential stability directly in terms of the energy passing through the boundary over a given time horizon. The resulting condition is verified for a network of vibrating strings where existing sufficient conditions cannot be applied. Moreover, we use a local energy method to study the short-time behavior of pH systems with boundary damping which was recently studied in the context of hypocoercivity.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-11-28T16:44:28Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>IEEE Transactions on Automatic Control, 2026</arxiv:journal_ref>
     <author>
       <name>Marco Roschkowski</name>
     </author>
     <author>
       <name>Hannes Gernandt</name>
     </author>
+    <arxiv:doi>10.1109/TAC.2026.3751201</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TAC.2026.3751201" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2511.23424v1</id>

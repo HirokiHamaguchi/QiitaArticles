@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/WMhmP4TJwIKmoUbvt5t1W/oWB28</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202510010000 TO 202510312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:19:41Z</updated>
+  <updated>2026-12-18T15:09:19Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202510010000+TO+202510312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>262</opensearch:totalResults>
@@ -1226,16 +1226,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2510.06775v1</id>
+    <id>http://arxiv.org/abs/2510.06775v2</id>
     <title>Breaking the Treewidth Barrier in Quantum Circuit Simulation with Decision Diagrams</title>
-    <updated>2025-10-08T08:58:58Z</updated>
-    <link href="https://arxiv.org/abs/2510.06775v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2510.06775v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Classical simulation of quantum circuits is a critical tool for validating quantum hardware and probing the boundary between classical and quantum computational power. Existing state-of-the-art methods, notably tensor network approaches, have computational costs governed by the treewidth of the underlying circuit graph, making circuits with large treewidth intractable. This work rigorously analyzes FeynmanDD, a decision diagram-based simulation method proposed in CAV 2025 by a subset of the authors, and shows that the size of the multi-terminal decision diagram used in FeynmanDD is exponential in the linear rank-width of the circuit graph. As linear rank-width can be substantially smaller than treewidth and is at most larger than the treewidth by a logarithmic factor, our analysis demonstrates that FeynmanDD outperforms all tensor network-based methods for certain circuit families. We also show that the method remains efficient if we use the Solovay-Kitaev algorithm to expand arbitrary single-qubit gates to sequences of Hadamard and T gates, essentially removing the gate-set restriction posed by the method.</summary>
+    <updated>2026-11-30T08:30:47Z</updated>
+    <link href="https://arxiv.org/abs/2510.06775v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.06775v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Classical simulation of quantum circuits is a critical tool for validating quantum hardware and probing the boundary between classical and quantum computational power. Existing state-of-the-art methods, notably tensor network approaches, have computational costs governed by the treewidth of the underlying circuit graph, making circuits with large treewidth intractable. This work rigorously analyzes and extends FeynmanDD, a decision diagram-based simulation method proposed in CAV 2025 by a subset of the authors. FeynmanDD evaluates sum-of-powers (SOP) expressions for circuit quantities such as output amplitudes and marginal probabilities using decision diagrams as the computational engine. We first show that given a variable ordering of width $w$, the complexity for constructing the diagram and evaluating the corresponding SOP for circuits over $\{\mathrm{H},\mathrm{T},\mathrm{CZ}\}$ is exponential in the linear rank-width of the circuit graph. As linear rank-width can be substantially smaller than treewidth and is at most larger than the treewidth by a logarithmic factor, our analysis demonstrates that for certain circuit families, FeynmanDD runs in polynomial time while contracting the corresponding tensor network requires exponential time and space. Moreover, we extend the original FeynmanDD method with weighted model counting, reducing SOP evaluation to two weighted counts on a single binary decision diagram. This takes the method beyond its original discrete gate sets to circuits with arbitrary single-qubit gates, with at most a threefold increase in linear rank-width. Given the prevalence of weighted model counting problems, from partition-function evaluation in many-body physics to probabilistic inference in artificial intelligence, this suggests that FeynmanDD has potential applications well beyond quantum circuit simulation.</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-10-08T08:58:58Z</published>
-    <arxiv:comment>28 pages, 4 figures, 5 tables</arxiv:comment>
+    <arxiv:comment>28 pages, 7 figures, 4 tables, including Supplementary Information. Contributed talk at QIP 2026. Revised version: adds a weighted model counting formulation and expands the numerical benchmarks</arxiv:comment>
     <arxiv:primary_category term="quant-ph"/>
     <author>
       <name>Bin Cheng</name>

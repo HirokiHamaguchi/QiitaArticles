@@ -2,17 +2,44 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/bqlVWocvUP4qzo78NKCVCmFvnM4</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202605010000 TO 202605312359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T23:11:17Z</updated>
+  <updated>2026-12-18T15:00:33Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202605010000+TO+202605312359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
-  <opensearch:totalResults>783</opensearch:totalResults>
+  <opensearch:totalResults>784</opensearch:totalResults>
   <opensearch:startIndex>500</opensearch:startIndex>
   <entry>
-    <id>http://arxiv.org/abs/2605.19777v2</id>
+    <id>http://arxiv.org/abs/2605.19760v1</id>
+    <title>Heuristic approaches for solving a bilevel optimistic scheduling problem on parallel machines</title>
+    <updated>2026-05-19T12:36:50Z</updated>
+    <link href="https://arxiv.org/abs/2605.19760v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.19760v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This work addresses the uniform parallel machine scheduling problem within an optimistic bilevel optimization framework. The leader seeks to minimize the weighted number of tardy jobs, while the follower aims to minimize the total completion time across a set of uniform machines. The hierarchical decision-making process of the bilevel problem makes designing effective heuristics challenging. To tackle this, we exploit a property of the follower that enables the construction of optimal schedules. From this property, we derive an effective branching scheme that simultaneously accounts for both leader and follower decisions. This branching scheme allows us to design a Recovering Beam Search (RBS), which represents a significant contribution from a bilevel perspective. Then we propose a Multi-Start Local Search (MSLS) algorithm based on an innovative scheme that couples the RBS and a Local Search (LS). To the best of our knowledge, while hybridizing beam search with local search is known in other contexts, our approach of leveraging a bilevel-specific branching scheme to efficiently explore the search space is novel. Moreover, we propose an automated method for determining heuristic parameters via Bayesian optimization. This reduces computational resource requirements and yields better parameters than the usual empirical approach. Finally, computational experiments are presented for instances with up to 500 jobs and 10 machines.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-19T12:36:50Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Quentin Schau</name>
+      <arxiv:affiliation>LIFAT, DIGEP</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Federico Della Croce</name>
+      <arxiv:affiliation>DIGEP</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Olivier Ploton</name>
+      <arxiv:affiliation>LIFAT</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Vincent t'Kindt</name>
+      <arxiv:affiliation>LIFAT</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.19777v3</id>
     <title>Funnel control with input filter for nonlinear systems with arbitrary relative degree</title>
-    <updated>2026-09-22T09:25:08Z</updated>
-    <link href="https://arxiv.org/abs/2605.19777v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2605.19777v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-16T14:35:34Z</updated>
+    <link href="https://arxiv.org/abs/2605.19777v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.19777v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>This paper addresses output reference tracking with prescribed transient performance for unknown nonlinear multi-input multi-output systems of arbitrary relative degree. We propose a novel derivative-free extension of funnel control based on a set of auxiliary filter variables that estimate the output derivatives. The resulting controller ensures that the tracking error evolves within prescribed performance bounds, while avoiding differentiation of the output signal and maintaining a simple structure with only a small number of tuning parameters. The effectiveness of the proposed approach is validated by a numerical example.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-05-19T12:44:43Z</published>
@@ -24,6 +51,8 @@
     <author>
       <name>Thomas Berger</name>
     </author>
+    <arxiv:doi>10.1016/j.sysconle.2026.106689</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.sysconle.2026.106689" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2605.19784v1</id>
@@ -193,18 +222,19 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2605.20030v1</id>
+    <id>http://arxiv.org/abs/2605.20030v2</id>
     <title>Take It or Leave It: Intent-Controlled Partial Optimal Transport</title>
-    <updated>2026-05-19T15:52:59Z</updated>
-    <link href="https://arxiv.org/abs/2605.20030v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2605.20030v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>While optimal transport (OT) enforces a rigid constraint by requiring two measures to be matched exactly, partial optimal transport relaxes this requirement by allowing mass to remain unmatched through a global budget, scalar rebate, or uniform rejection rule. However, many applications call for more structured, pointwise rejection mechanisms, where the decision to leave mass unmatched depends on side-specific reliability, support geometry, or external information about which components should participate in the comparison. We introduce \emph{intent-controlled partial optimal transport} (IC-POT), a targeted generalization of partial transport that replaces the global rejection paradigm with pointwise rejection costs over both measures. We show that the resulting optimization problem admits a dual interpretation in terms of local acceptance thresholds and can be solved by recasting it as a balanced Kantorovich OT problem on an augmented support. Beyond theoretical analysis, we demonstrate the practical relevance of IC-POT in settings where rejection is driven by side information. In positive-unlabeled learning and open-partial domain adaptation, incorporating pointwise rejection rules that encode statistical structure improves fixed baseline pipelines. Finally, we motivate the use of IC-POT with a geophysical practical case: multi-modal satellite ocean measurements, for which physical and sensors priors naturally inform the rejection mechanism and define the retrieved comparable signal information.</summary>
+    <updated>2026-12-06T13:17:13Z</updated>
+    <link href="https://arxiv.org/abs/2605.20030v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20030v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While optimal transport (OT) enforces a rigid constraint by requiring two measures to be matched exactly, partial optimal transport relaxes this requirement by allowing mass to remain unmatched through a global budget, scalar rebate, or uniform rejection rule. However, many applications call for more structured, pointwise rejection mechanisms, where the decision to leave mass unmatched depends on side-specific reliability, support geometry, or external information about which components should participate in the comparison. We introduce \emph{intent-controlled partial optimal transport} (IC-POT), a targeted generalization of partial transport that replaces the global rejection paradigm with pointwise rejection costs over both measures. We show that the resulting optimization problem admits a dual interpretation in terms of local acceptance thresholds and is solved exactly on a sparse admissible support. Beyond theoretical analysis, we demonstrate the practical relevance of IC-POT in settings where rejection is driven by side information. In positive-unlabeled learning and open-partial domain adaptation, incorporating pointwise rejection rules that encode statistical structure improves fixed baseline pipelines. Finally, we motivate the use of IC-POT with a geophysical practical case: multi-modal satellite ocean measurements, for which physical and sensors priors naturally inform the rejection mechanism and define the retrieved comparable signal information.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-05-19T15:52:59Z</published>
+    <arxiv:comment>Accepted at NeurIPS 2026 (camera-ready). 39 pages, 12 figures, 11 tables. Code: https://github.com/oceandatalab/IC-POT</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
-      <name>Salil Parth Tripathi</name>
+      <name>Parth Tripathi</name>
     </author>
     <author>
       <name>Bertrand Chapron</name>
@@ -373,17 +403,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2605.20697v2</id>
-    <title>Uniform-in-time propagation of chaos for Second-Order Consensus-Based Optimization</title>
-    <updated>2026-05-28T17:24:57Z</updated>
-    <link href="https://arxiv.org/abs/2605.20697v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2605.20697v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study second-order Consensus-Based Optimization (CBO), a derivative-free global optimization algorithm in which the consensus force and the multiplicative exploratory noise act on particle velocities. We prove quantitative uniform-in-time propagation of chaos for the unmodified second-order CBO dynamics, together with an almost uniform-in-time stability estimate for the microscopic particle system. The proof is not a direct adaptation of the first-order CBO argument. Although both first- and second-order CBO have multiplicative noise that degenerates near consensus and a shift-invariant weighted interaction, the kinetic model has an additional structural obstruction: the consensus mechanism and the stochastic forcing act only on the velocity variable, while the position variable evolves by transport. Thus spatial concentration has to be recovered indirectly through velocity dissipation. Moreover, the shift-invariant interaction leaves a translation mode that is not directly damped by the consensus force, so a standard synchronous coupling in the Euclidean phase-space distance does not close uniformly in time. The main idea of the paper is to introduce shifted internal variables that separate the contracting fluctuation modes from the undamped translation mode. In these variables we build a Lyapunov functional with a position-velocity cross term and prove exponential decay of centered moments. This decay is the mechanism that makes the time-dependent coupling coefficient integrable. Combining it with uniform-in-time raw moment bounds, concentration inequalities, stability estimates for the weighted mean, and a Monte Carlo estimate, we obtain the classical Monte Carlo rate for propagation of chaos uniformly in time. The system-to-system stability estimate avoids the sampling error and yields the faster rate \(O(J^{-q})\).</summary>
+    <id>http://arxiv.org/abs/2605.20697v3</id>
+    <title>Uniform-in-time propagation of chaos for Kinetic Consensus-Based Optimization</title>
+    <updated>2026-12-14T16:06:19Z</updated>
+    <link href="https://arxiv.org/abs/2605.20697v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.20697v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study kinetic Consensus-Based Optimization (CBO), a second-order derivative-free optimization algorithm in which the consensus force and multiplicative noise act on velocities. We provide the first uniform-in-time propagation of chaos result for this algorithm, with quantitative rates in the number of particles, together with an almost uniform-in-time stability estimate for the particle system. The proof uses exponential decay of centered position--velocity moments, obtained from a carefully designed Lyapunov functional in centered and shifted variables. Moment bounds and concentration estimates then control the difference between the weighted consensus points and give a synchronous coupling inequality with coefficients integrable in time. Further, we provide a stability estimate for the particle system that avoids the mean-field sampling error and yields a rate of arbitrary polynomial order given bounded initial moments of sufficiently high order. We also prove that, for suitable mass and friction and sufficiently small noise, centered moments decay faster than in first-order CBO with the same friction scaling.</summary>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-05-20T04:50:40Z</published>
-    <arxiv:comment>77pages</arxiv:comment>
+    <arxiv:comment>Updated title, and polished writing overall</arxiv:comment>
     <arxiv:primary_category term="math.PR"/>
     <author>
       <name>Seung-Yeal Ha</name>
@@ -1291,12 +1321,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2605.23029v1</id>
+    <id>http://arxiv.org/abs/2605.23029v2</id>
     <title>Extremum seeking with exponential convergence via high-order Lie bracket approximations</title>
-    <updated>2026-05-21T20:51:05Z</updated>
-    <link href="https://arxiv.org/abs/2605.23029v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2605.23029v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper focuses on the further development of the Lie bracket approximation approach for optimization and control via extremum seeking systems. Classical results in this area provide algorithms with exponential convergence rates for quadratic-like cost functions, and polynomial decay rates for cost functions of higher degrees. This paper proposes a novel design that ensures the motion of the extremum seeking system along directions associated with higher-order Lie brackets, thereby achieving exponential convergence for cost functions that are "flat-bottomed", i.e., polynomial-like but of degree greater than two and unlike literature assumptions, we do not require Hessian information or strictly non zero Hessian at the minimum. Numerical simulations are presented to demonstrate the effectiveness of the proposed designs and their exponential convergence on fourth-, sixth-, and even eighth-degree cost functions. We include a comparison that shows our design outperforming a Newton-based method.</summary>
+    <updated>2026-12-15T10:58:23Z</updated>
+    <link href="https://arxiv.org/abs/2605.23029v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.23029v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper focuses on the further development of the Lie bracket approximation approach for optimization and control via extremum seeking systems. Classical results in this area provide algorithms with exponential convergence rates for quadratic-like cost functions, and polynomial decay rates for cost functions of higher degrees. This paper proposes a novel design that ensures the motion of the extremum seeking system along directions associated with higher-order Lie brackets, thereby achieving exponential convergence for cost functions that are ``flat-bottomed", i.e., exhibit non-quadratic local growth of polynomial order greater than two. Unlike existing approaches, we do not require Hessian information or a nonzero Hessian at the minimum. Numerical simulations are presented to demonstrate the effectiveness of the proposed designs and their exponential convergence on fourth-, sixth-, and even eighth-degree cost functions. We include a comparison that shows our design outperforming a Newton-based method.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-05-21T20:51:05Z</published>
     <arxiv:comment>arXiv admin note: substantial text overlap with arXiv:2504.01136</arxiv:comment>
@@ -1567,16 +1597,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2605.23671v1</id>
-    <title>A Non-Iterative Algorithm for Clearing Two-Layer Energy-Sharing Markets with Voltage Constraints</title>
-    <updated>2026-05-22T14:18:56Z</updated>
-    <link href="https://arxiv.org/abs/2605.23671v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2605.23671v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Real-time hierarchical energy-sharing markets are promising to coordinate large numbers of prosumers. Still, most existing clearing methods rely on linearized or DC power-flow models and do not explicitly handle reactive power or voltage-security constraints. With AC network constraints, the problem becomes a large-scale bilevel Mathematical Program with Equilibrium Constraints (MPEC) that is difficult to solve in real time. This paper develops a non-iterative clearing algorithm for two-layer energy-sharing markets with voltage constraints. We first derive an efficient best-response function for each lower-layer energy-sharing market and reduce the equilibrium search to one dimension by exploiting the pricing-coupling structure. We then embed this function into the upper-layer network-constrained problem and reformulate the bilevel MPEC as a single-level mixed-integer second-order cone program (MISOCP), which is computationally tractable. Case studies on the IEEE 123-bus system with 12,300 prosumers show that the proposed method preserves nodal voltages within prescribed limits and delivers solutions with maximum errors below 0.01\% in 0.829 s.</summary>
+    <id>http://arxiv.org/abs/2605.23671v2</id>
+    <title>Clearing Two-Layer Energy-Sharing Markets with Voltage Constraints via Explicit Best-Response Functions</title>
+    <updated>2026-12-15T12:39:03Z</updated>
+    <link href="https://arxiv.org/abs/2605.23671v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.23671v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Real-time hierarchical energy-sharing markets show promise for coordinating large numbers of prosumers. However, most existing clearing methods rely on linearized or DC power-flow models and do not explicitly handle reactive power or voltage-security constraints. Directly combining AC power-flow constraints with individual optimality conditions leads to a large-scale mathematical program with equilibrium constraints (MPEC) that is difficult to solve in real time. This paper derives explicit best-response functions for the lower-layer energy-sharing markets. Because these functions contain no network quantities, the lower-layer equilibria can be characterized independently of the network, allowing the upper-layer clearing program to be coupled with different power-flow models. We use these responses to reformulate the bilevel clearing problem as a single-level program, eliminating iterative coordination between the market and physical layers. With the AC branch-flow model adopted here, the resulting problem is a nonconvex mixed-integer quadratically constrained program (MIQCP). Case studies on the rescaled IEEE 123-bus system with up to 12,300 prosumers show that the proposed method maintains nodal voltages within prescribed limits. The proposed implementation clears the 12,300-prosumer case in an average computation time of 15.66s.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-05-22T14:18:56Z</published>
-    <arxiv:comment>10 pages, 6 figures; submitted to IEEE Transactions on Smart Grid</arxiv:comment>
+    <arxiv:comment>12 pages, 10 figures; submitted to IEEE Transactions on Energy Markets, Policy and Regulation</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Tonghua Liu</name>
@@ -1615,6 +1645,8 @@
     <author>
       <name>Han Hoogeveen</name>
     </author>
+    <arxiv:doi>10.1007/s10732-026-09611-7</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10732-026-09611-7" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2605.23678v1</id>
@@ -1915,12 +1947,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2605.24567v1</id>
-    <title>Orthant-Monotonic Norms and Additive D-Stability</title>
-    <updated>2026-05-23T13:02:26Z</updated>
-    <link href="https://arxiv.org/abs/2605.24567v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2605.24567v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Matrix measures induced by vector norms are widely used in contraction theory of nonlinear dynamical systems. A natural and important robustness question is whether negativity of a matrix measure is preserved under arbitrary nonnegative diagonal damping. Matrix measures with this property have been called admissible. We show that an induced matrix measure is admissible if and only if the underlying norm is orthant-monotonic. Equivalently, these are precisely the induced matrix measures satisfying $μ(D) = \max_i\{d_{ii} \}$ for every nonnegative diagonal matrix $D$. We further show that this class is maximal for uniform preservation of contraction under nonnegative diagonal perturbations. The result gives a new geometric characterization of admissibility and clarifies the role of orthant-monotonicity in additive $D$-stability and diffusion-induced instability.</summary>
+    <id>http://arxiv.org/abs/2605.24567v2</id>
+    <title>Orthant-Monotonic Norms and Admissible Matrix Measures</title>
+    <updated>2026-12-11T21:21:54Z</updated>
+    <link href="https://arxiv.org/abs/2605.24567v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.24567v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Matrix measures induced by vector norms are widely used to prove contraction in nonlinear dynamical systems. A natural and important robustness question is whether negativity of a matrix measure is preserved under arbitrary nonnegative diagonal damping. Matrix measures with this property are called admissible. We show that an induced matrix measure is admissible if and only if the underlying norm is orthant-monotonic. Equivalently, these are precisely the induced matrix measures satisfying $μ(D) = \max_i \{d_{ii}\}$ for every diagonal matrix $D$. We further show that this class is maximal for uniform preservation of contraction under nonnegative diagonal perturbations. The result gives a new geometric characterization of admissibility and clarifies the role of orthant-monotonicity in additive $D$-stability and diffusion-induced instability.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-05-23T13:02:26Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -2193,12 +2225,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2605.24939v1</id>
+    <id>http://arxiv.org/abs/2605.24939v2</id>
     <title>Global linear convergence of entropy-regularized softmax policy gradient beyond tabular MDPs</title>
-    <updated>2026-05-24T08:38:29Z</updated>
-    <link href="https://arxiv.org/abs/2605.24939v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2605.24939v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study the global convergence of policy gradient for infinite-horizon entropy-regularized Markov decision processes (MDPs) with continuous state and action spaces. We consider log-linear softmax policies with linear function approximation, which extend the tabular softmax parameterization while retaining a tractable policy class. Under $Q^π_τ$-realizability for the regularized state-action value function, we first establish a non-uniform Polyak--Łojasiewicz (PŁ) inequality. The non-uniformity arises through degeneracy of constants associated with the policy geometry, namely the Fisher information matrix or an uncentered feature covariance matrix. We then identify two feature regimes under which this non-uniform constant can be bounded along the gradient flow. For full-affine-span features, we prove radial unboundedness of the KL regularizer and show that the smallest eigenvalue of the Fisher information matrix remains bounded below by an initialization-dependent positive constant. For simplex-valued features, we prove an analogous radial unboundedness result in the subspace orthogonal to the all-ones vector and obtain a uniform lower bound for the smallest eigenvalue of the uncentered covariance matrix. These results imply global linear convergence of the regularized objective along the gradient flow, i.e. suboptimality decaying as $\mathcal{O}(e^{-Ct})$ for some $C&gt;0$. Our analysis extends the global convergence theory of entropy-regularized softmax policy gradient beyond the tabular setting of Agarwal et al. (2020); Bhandari and Russo (2024); Mei et al. (2020).</summary>
+    <updated>2026-11-25T09:30:26Z</updated>
+    <link href="https://arxiv.org/abs/2605.24939v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.24939v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the global convergence of policy gradient for infinite-horizon entropy-regularized Markov decision processes (MDPs) with continuous state and action spaces. We consider log-linear softmax policies with linear function approximation, which extend the tabular softmax parameterization while retaining a tractable policy class. Under $Q^π_τ$-realizability up to a state-dependent baseline for the regularized state-action value function, we establish a non-uniform Polyak-Lojasiewicz (PL) inequality for two different feature regimes. The non-uniformity arises through degeneracy of the state-averaged Fisher information matrix in the first feature regime and the uncentered feature second-moment matrix in the second. In both regimes we prove that these non-uniform constants can be bounded uniformly from below along the gradient flow. For full-affine-span features, we prove radial unboundedness of the KL regularizer and show that the state averaged smallest eigenvalue of the Fisher information matrix remains bounded below by an initialization-dependent positive constant. For simplex-valued features, we prove an analogous radial unboundedness result in the subspace orthogonal to the one vector and obtain an initialization dependent lower bound for the state averaged smallest eigenvalue of the uncentered second-moment matrix. These results imply global linear convergence of the regularized objective along the gradient flow, i.e., suboptimality decaying as $\mathcal{O}(e^{-Ct})$ for some $C&gt;0$. Our analysis complements the global convergence theory of entropy-regularized softmax policy gradient beyond the tabular setting of Agarwal et al. (2020); Bhandari and Russo (2024); Mei et al. (2020).</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-05-24T08:38:29Z</published>
@@ -2434,16 +2466,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2605.25319v1</id>
-    <title>A Scalable Bundle Method for Exact Reformulation of SDP in Three-Phase Power Flow Feasibility</title>
-    <updated>2026-05-25T00:53:16Z</updated>
-    <link href="https://arxiv.org/abs/2605.25319v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2605.25319v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Power flow feasibility assessment is computationally challenging for unbalanced three-phase distribution networks. This paper develops a vectorized semidefinite program (SDP) based on the bus injection model (BIM) and reformulates its dual as an exact-penalty problem, enabling us to develop a scalable three-cut proximal bundle method for feasibility assessment. The proposed bundle method is numerically over 400 times faster than MOSEK with less than 1/2000 of its memory; on the decomposed BIM-SDP, approximately 2 times faster with 75% less memory.</summary>
+    <id>http://arxiv.org/abs/2605.25319v2</id>
+    <title>A Scalable Bundle Method for Unbalanced Three-Phase Operational Feasibility Assessment</title>
+    <updated>2026-12-04T04:19:25Z</updated>
+    <link href="https://arxiv.org/abs/2605.25319v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.25319v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Determining whether an unbalanced three-phase distribution network admits a steady-state operating point within prescribed operational limits is computationally challenging. This paper derives a vectorized semidefinite program (SDP) based on the bus injection model (BIM), tailored to support efficient spectral computation, and reformulates its dual as an exact-penalty problem. Based on this reformulation, we develop a scalable three-cut proximal bundle method. The proposed bundle method is numerically over $400\times$ faster than MOSEK with less than $1/2000$ of its memory; on the decomposed BIM-SDP, it is approximately $2\times$ faster with 75% less memory.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-05-25T00:53:16Z</published>
-    <arxiv:comment>7 pages, 2 figures</arxiv:comment>
+    <arxiv:comment>10 pages, 7 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Bohang Fang</name>
@@ -2769,6 +2801,7 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-05-25T16:44:17Z</published>
     <arxiv:primary_category term="math.NA"/>
+    <arxiv:journal_ref>Inverse Problems and Imaging (2026)</arxiv:journal_ref>
     <author>
       <name>Jyrki Jauhiainen</name>
     </author>
@@ -2778,6 +2811,8 @@
     <author>
       <name>Tuomo Valkonen</name>
     </author>
+    <arxiv:doi>10.3934/ipi.2026077</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3934/ipi.2026077" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2605.26260v1</id>
@@ -4060,11 +4095,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2606.07588v1</id>
+    <id>http://arxiv.org/abs/2606.07588v2</id>
     <title>Information-Geometric Optimization on Spheres</title>
-    <updated>2026-05-27T20:51:53Z</updated>
-    <link href="https://arxiv.org/abs/2606.07588v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2606.07588v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-07T23:17:14Z</updated>
+    <link href="https://arxiv.org/abs/2606.07588v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.07588v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We consider the black-box optimization problem on a sphere. Two information-geometric optimization flows (IGO flows) are designed with rigorous calculation of natural search gradients based on hyperbolic (information) geometry of Poincar\' e and Bergman balls. We demonstrate that ensembles of generalized Kuramoto oscillators on spheres compute natural search gradients and realize IGO algorithms on both manifolds. The relationship between natural gradient policies in Bergman balls and quantum decision making is pointed out.</summary>
     <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
@@ -4111,18 +4146,19 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2605.29152v1</id>
+    <id>http://arxiv.org/abs/2605.29152v2</id>
     <title>Do Deep Networks Forget Initialization? A Forgetting-Time View of Practical Inductive Bias</title>
-    <updated>2026-05-27T22:30:39Z</updated>
-    <link href="https://arxiv.org/abs/2605.29152v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2605.29152v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Randomly initialized neural networks induce a prior over functions, but the predictor used in practice is produced only after training. We ask how much of this initial bias survives the training pipeline. To make the question measurable, we introduce initialization memory: the dependence of the validation-selected predictor on the scale of the random initialization. We perform controlled CIFAR-10 experiments on ResNets where initialization memory already sharply separates training regimes. Low-learning-rate SGD can interpolate while still remembering its initialization: on ResNet-9 with batch size $b=128$, test accuracy varies by $26.5$ percentage points across initialization scales despite $\ge99.5\%$ training accuracy. This is not undertraining: extending the same low-learning-rate regime to $5{,}000$ epochs leaves the spread essentially unchanged. In contrast, Adam-family methods largely erase the dependence. SGD can also be made to forget when larger learning rates are paired with explicit $L_2$ norm control. We interpret these findings in terms of the time scale of forgetting: gradient-flow-like dynamics can preserve initialization memory, whereas stochastic finite-step effects, explicit norm decay, and adaptive preconditioning erase it on scales governed by the size of explicit or implicit regularization. The practical inductive bias of a trained network is therefore not the architectural prior alone, but the architectural prior after being filtered by the forgetting dynamics of the training pipeline; and the same regularizers that improve generalization are precisely those that erase memory of initialization.</summary>
+    <updated>2026-12-10T19:23:45Z</updated>
+    <link href="https://arxiv.org/abs/2605.29152v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.29152v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Randomly initialized neural networks induce a prior over functions, but the predictor used in practice is produced only after training. We ask how much of this initial bias survives the training pipeline. To make the question measurable, we introduce initialization memory: the dependence of the validation-selected predictor on the scale of the random initialization. We perform controlled experiments on BatchNorm ResNet 9/56/110 (CIFAR-10) and NanoGPT (OpenWebText) where initialization memory already sharply separates training regimes. Low-learning-rate SGD interpolates while still remembering its initialization: ResNet-9 with batch size $b=128$, test accuracy varies by $26.5$ percentage points across initialization scales despite $\ge99.5\%$ training accuracy. In contrast, Adam-family methods largely erase the dependence. SGD can also be made to forget when larger learning rates are paired with explicit $L_2$ norm control. We interpret these findings in terms of the time scale of forgetting: gradient-flow-like dynamics can preserve initialization memory, whereas stochastic finite-step effects, explicit norm decay, and adaptive preconditioning erase it on scales governed by the size of explicit or implicit regularization. The practical inductive bias of a trained network is therefore not the architectural/initialization prior alone, but the architectural prior after being filtered by the forgetting dynamics of the training pipeline. On our grid, training procedures with stronger implicit or explicit regularization tend to both improve generalization and reduce the $σ_{w}$-spread.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-05-27T22:30:39Z</published>
-    <arxiv:comment>39 pages, 9 figures</arxiv:comment>
+    <arxiv:comment>51 pages, 9 figures</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>NeurIPS 2026</arxiv:journal_ref>
     <author>
       <name>Mohua Das</name>
     </author>
@@ -4585,14 +4621,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2605.30267v3</id>
+    <id>http://arxiv.org/abs/2605.30267v5</id>
     <title>Accelerating Sinkhorn for Entropy-Regularized Optimal Transport</title>
-    <updated>2026-11-02T07:26:18Z</updated>
-    <link href="https://arxiv.org/abs/2605.30267v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2605.30267v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Entropy-regularized optimal transport is widely used to compare and align data distributions, but Sinkhorn can converge slowly at small regularization. We introduce Acc-Sinkhorn, a two-state Hessian-driven Nesterov iteration built on the dual mirror geometry of the row-reduced Sinkhorn map. The method combines momentum acceleration with an inexpensive descent safeguard, sta- ble log-domain evaluation, and a prescribed homotopy schedule requiring neither line search nor curvature estimation. We prove global linear convergence of the safeguarded method, rule out con- secutive restarts, and establish local accelerated convergence for fixed parameters without restarts through spectral analysis. Numerical comparisons with six methods on synthetic problems, color transfer, and bilingual word alignment show runtime speedups of up to about 26 over Sinkhorn, with additional rendering-accuracy comparisons for color transfer.</summary>
+    <updated>2026-12-06T20:53:07Z</updated>
+    <link href="https://arxiv.org/abs/2605.30267v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.30267v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Entropy-regularized optimal transport is widely used to compare and align data distributions, but Sinkhorn can converge slowly at small regularization. We introduce Acc-Sinkhorn, a two-state Hessian-driven Nesterov iteration built on the dual mirror geometry of the row-reduced Sinkhorn map. The method combines momentum acceleration with an inexpensive descent safeguard, stable log-domain evaluation, and a prescribed homotopy schedule requiring neither line search nor curvature estimation. We prove global linear convergence of the safeguarded method, rule out consecutive restarts, and establish local accelerated convergence for fixed parameters without restarts through spectral analysis. Numerical comparisons with six methods on synthetic problems, color transfer, and bilingual word alignment show runtime speedups of up to about 26 over Sinkhorn, with additional rendering-accuracy comparisons for color transfer.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-05-28T17:29:12Z</published>
+    <arxiv:comment>30 pages. v5: added a reference</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Long Chen</name>
@@ -4684,15 +4721,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2605.30502v1</id>
-    <title>A Parameter-Free Restart Scheme with Only a Parallelizable $\log\log(1/ε)$ Overhead</title>
-    <updated>2026-05-28T19:36:26Z</updated>
-    <link href="https://arxiv.org/abs/2605.30502v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2605.30502v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>It is well-known that first-order methods can offer accelerated convergence rates in the presence of growth structures. Restarting schemes provide a general tool for such speed-ups. These schemes typically either require unrealistic problem knowledge, incur logarithmic overhead factors in oracle complexity, and/or have a nontrivial initial burn-in phase. We present a parameter-free approach for restarting any first-order method, avoiding these three drawbacks. Our approach dynamically deploys parallel instances of a given first-order method communicating progress in the style of Renegar and Grimmer. Our optimized scheme avoids expensive burn-ins and only requires $O(\log\log(1/ε))$ parallel processes when the accelerated rate is sublinear.</summary>
+    <id>http://arxiv.org/abs/2605.30502v2</id>
+    <title>A Parameter-Free Restart Scheme without Logarithmic Overheads in Sublinear Regimes</title>
+    <updated>2026-12-16T04:09:54Z</updated>
+    <link href="https://arxiv.org/abs/2605.30502v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.30502v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>It is well-known that first-order methods can offer accelerated convergence rates in the presence of growth structures. Restarting schemes provide a general tool for such speed-ups, but typically require unrealistic problem knowledge, incur logarithmic overhead factors in oracle complexity, and/or have a nontrivial initial burn-in phase. We present a parameter-free framework for restarting any first-order method, addressing these three drawbacks. Our approach dynamically deploys multiple instances of a given first-order method communicating progress in the style of Renegar and Grimmer, and assigns each instance its own decrement target and iteration period. Comparing to prior works, our optimized scheme avoids expensive burn-ins and removes logarithmic complexity overhead when the accelerated rate is sublinear. Our scheme runs without prior knowledge of the growth parameters and often attains optimal sublinear complexity guarantees with a single choice of decrement targets and iteration periods.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-05-28T19:36:26Z</published>
-    <arxiv:comment>23 pages</arxiv:comment>
+    <arxiv:comment>23 pages. This revision removes the $\log\log(1/ε)$ overhead in sublinear regimes. The title has been updated accordingly</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Yue Wu</name>
@@ -5075,16 +5112,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2605.31169v1</id>
-    <title>Sum-of-squares certificates for symmetric polynomials on the hypercube: a counterexample to a conjecture of De Klerk and Laurent</title>
-    <updated>2026-05-29T11:22:03Z</updated>
-    <link href="https://arxiv.org/abs/2605.31169v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2605.31169v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper studies sum-of-squares (SoS) representations of nonnegative polynomials over the hypercube $[0,1]^n$. De Klerk and Laurent (SIAM J. Optim., 2010) conjectured that the smallest constant $C_n$ such that the polynomial $x_1\cdots x_n +C_n$ is contained in the degree-$n$ truncated quadratic module $M_{n,n}(x_1-x_1^2,\ldots,x_n-x_n^2)$ of the hypercube is $C_n=1/(n(n+2))$, for $n$ even. We specialize symmetry reduction techniques for finding sum-of-squares certificates to the hypercube, where the generators $x_i-x_i^2$ are not individually invariant under the symmetric group but form an invariant set, and apply them to this conjecture. Combining this reduction with a further (heuristic) sparsity reduction, a rational rounding step, and an exact verification over $\mathbb{Q}$, we prove the bound $C_8\leq 11/1000 &lt;1/80$. In particular, this disproves the conjectured optimal value for $n=8$.</summary>
+    <id>http://arxiv.org/abs/2605.31169v2</id>
+    <title>Sum-of-squares certificates for symmetric polynomials on the hypercube: a counterexample to an optimality conjecture of De Klerk and Laurent</title>
+    <updated>2026-12-08T14:48:46Z</updated>
+    <link href="https://arxiv.org/abs/2605.31169v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.31169v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper studies sum-of-squares (SoS) representations of nonnegative polynomials over the hypercube $[0,1]^n$. De Klerk and Laurent (SIAM J. Optim., 2010) conjectured that the smallest constant $C_n$ such that the polynomial $x_1\cdots x_n +C_n$ is contained in the degree-$n$ truncated quadratic module $M_{n,n}(x_1-x_1^2,\ldots,x_n-x_n^2)$ of the hypercube is $C_n=1/(n(n+2))$, for $n$ even. We specialize symmetry reduction techniques for finding sum-of-squares certificates to the hypercube, where the generators $x_i-x_i^2$ are not individually invariant under the symmetric group but form an invariant set, and apply them to this conjecture. Combining this reduction with a further (heuristic) sparsity reduction, a rational rounding step, and an exact verification over $\mathbb{Q}$, we prove the bound $C_8 &lt; 11/1000 &lt;1/80$. In particular, this disproves the conjectured optimal value for $n=8$.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-05-29T11:22:03Z</published>
-    <arxiv:comment>14 pages</arxiv:comment>
+    <arxiv:comment>17 pages. Revisions have been made based on comments of the referees, including a resolution of the open problem in Section 6 of the first version</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Sven Polak</name>
@@ -5304,12 +5341,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2605.31426v2</id>
+    <id>http://arxiv.org/abs/2605.31426v3</id>
     <title>Self-Tuning Regularization for Image Scanning Microscopy</title>
-    <updated>2026-07-20T08:37:13Z</updated>
-    <link href="https://arxiv.org/abs/2605.31426v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2605.31426v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Image Scanning Microscopy (ISM) is a fluorescence imaging technique that combines detector-array acquisition and computational reconstruction to achieve the theoretical resolution of an ideal confocal microscope, i.e., one operating with an infinitesimally small pinhole, while maintaining high signal-to-noise ratio. Among the reconstruction methods for obtaining the super-resolved image, multi-image deconvolution (MID) and its extension aimed at preserving the optical sectioning capability of confocal microscopy, known as super-resolution sectioning ISM (s$^2$ISM), are among the most widely used approaches. Both methods rely on Richardson--Lucy-type iterative schemes, whose semi-convergent behavior requires early stopping and often leads to noise amplification and reconstruction artifacts. In this work, we introduce a self-tuning explicit regularization framework for both MID and s$^2$ISM reconstruction. Within a Bayesian maximum a posteriori formulation, we combine a multi-frame Poisson data fidelity term with explicit regularization, considering $\ell_1$ and smoothed total variation penalties as representative examples. We further develop an automatic and ground-truth-free strategy for regularization parameter selection by adapting the residual whiteness principle to the multi-frame Poisson setting and introducing a spectral high-pass extension tailored to s$^2$ISM. The resulting framework enables stable reconstructions without empirical stopping rules. To demonstrate the proposed framework, we consider first-order optimization schemes based on proximal gradient and mirror descent methods with adaptive backtracking strategies. Experiments on simulated and real fluorescence ISM datasets demonstrate improved reconstruction stability and image quality with respect to unregularized approaches, while enabling robust super-resolution and optical sectioning in low-photon conditions.</summary>
+    <updated>2026-12-08T14:41:01Z</updated>
+    <link href="https://arxiv.org/abs/2605.31426v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.31426v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Image Scanning Microscopy (ISM) exploits the complementary spatial information encoded in detector-array fluorescence measurements to reconstruct super-resolved images. Among model-based reconstruction approaches, maximum-likelihood Richardson-Lucy type updates such as Multi-Image Deconvolution (MID) enable super-resolution, while its extension, Super-resolution Sectioning ISM (s2ISM), additionally provides computational optical sectioning. Both approaches suffer from semi-convergence: while early iterations recover fine spatial details, later ones amplify noise and artifacts. In practice, quality depends on empirical early stopping, which is hard to tune without ground truth. We propose a self-tuning framework that explicitly regularizes the MID and s2ISM reconstruction problems. For each problem, we combine a multi-image Poisson data fidelity term with two illustrative priors: an l1 and a smoothed total variation penalty. The regularization weight is selected automatically, without ground truth, via the Residual Whiteness Principle adapted to this setting. The framework is compatible with different regularizers and first-order solvers, such as proximal-gradient and mirror-descent schemes with adaptive backtracking. Numerical experiments on both simulated and real ISM data show that the proposed framework stabilizes MID and s2ISM reconstruction and improves super-resolution and optical sectioning performance, particularly in low-photon regimes.</summary>
     <category term="eess.IV" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -5574,6 +5611,8 @@
     <author>
       <name>Dharik S. Mallapragada</name>
     </author>
+    <arxiv:doi>10.1021/acs.iecr.6c02723</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1021/acs.iecr.6c02723" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2606.00412v1</id>

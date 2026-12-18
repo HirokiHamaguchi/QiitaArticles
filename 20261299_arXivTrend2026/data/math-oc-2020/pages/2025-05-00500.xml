@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/MdjAmkZPmzPBMke2Vi+wqINRAD0</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202505010000 TO 202505312359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T23:00:45Z</updated>
+  <updated>2026-12-18T14:58:29Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202505010000+TO+202505312359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>627</opensearch:totalResults>
@@ -1630,12 +1630,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2505.22916v3</id>
+    <id>http://arxiv.org/abs/2505.22916v4</id>
     <title>On the Resolution of Stochastic MPECs over Networks: Distributed Implicit Zeroth-Order Gradient Tracking Methods</title>
-    <updated>2026-11-07T03:53:35Z</updated>
-    <link href="https://arxiv.org/abs/2505.22916v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2505.22916v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The mathematical program with equilibrium constraints (MPEC) is a powerful yet challenging class of constrained optimization problems, where the constraints are characterized by a parametrized variational inequality (VI) problem. While efficient algorithms for addressing MPECs and their stochastic variants (SMPECs) have been recently presented, distributed SMPECs over networks pose significant challenges. This work aims to develop fully iterative methods with complexity guarantees for resolving distributed SMPECs in two problem settings: (1) distributed single-stage SMPECs and (2) distributed two-stage SMPECs. In both cases, the global objective function is distributed among a network of agents that communicate cooperatively. Under the assumption that the parametrized VI is uniquely solvable, the resulting implicit problem in upper-level decisions is generally neither convex nor smooth. Under some standard assumptions, including the uniqueness of the solution to the VI problems and the Lipschitz continuity of the implicit global objective function, we propose single-stage and two-stage zeroth-order distributed gradient tracking optimization methods where the gradient of a smoothed implicit objective function is approximated using two (possibly inexact) evaluations of the lower-level VI solutions. In the exact setting of both the single-stage and two-stage problems, we achieve the best-known complexity bound for centralized nonsmooth nonconvex stochastic optimization. This complexity bound is also achieved (for the first time) for our method in addressing the inexact setting of the distributed two-stage SMPEC. In addressing the inexact setting of the single-stage problem, we derive an overall complexity bound, improving the dependence on the dimension compared to the existing results for the centralized SMPECs.</summary>
+    <updated>2026-12-10T21:15:44Z</updated>
+    <link href="https://arxiv.org/abs/2505.22916v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.22916v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The mathematical program with equilibrium constraints (MPEC) is a powerful yet challenging class of constrained optimization problems, where the constraints are characterized by a parametrized variational inequality (VI) problem. While efficient algorithms for addressing MPECs and their stochastic variants (SMPECs) have been recently presented, distributed SMPECs over networks pose significant challenges. This work aims to develop fully iterative methods with complexity guarantees for resolving distributed SMPECs in two problem settings: (1) distributed single-stage SMPECs and (2) distributed two-stage SMPECs. In both cases, the global objective function is distributed among a network of agents that communicate cooperatively. Under the assumption that the parametrized VI is uniquely solvable, the resulting implicit problem in upper-level decisions is generally neither convex nor smooth. Under some standard assumptions, including the uniqueness of the solution to the VI problems and the Lipschitz continuity of the implicit global objective function, we propose single-stage and two-stage zeroth-order distributed gradient tracking optimization methods where the gradient of a smoothed implicit objective function is approximated using two (possibly inexact) evaluations of the lower-level VI solutions. In the exact setting of both the single-stage and two-stage problems, we achieve the best-known complexity bound for decentralized nonsmooth nonconvex stochastic optimization. Importantly, our method also establishes a complexity guarantee for the inexact setting of the distributed two-stage SMPEC, which appears to be the first such guarantee for this class of problems over networks. In addressing the inexact setting of the single-stage problem, we derive an overall complexity bound, improving the dependence on the dimension compared to the existing results for the centralized SMPECs.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-05-28T22:37:27Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -2068,15 +2068,15 @@
     <link rel="related" href="https://doi.org/10.1016/j.jsv.2025.119101" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2505.23611v2</id>
+    <id>http://arxiv.org/abs/2505.23611v3</id>
     <title>Optimizing Flexible Complex Systems with Coupled and Co-Evolving Subsystems under Operational Uncertainties</title>
-    <updated>2025-10-30T16:03:19Z</updated>
-    <link href="https://arxiv.org/abs/2505.23611v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2505.23611v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The paper develops a novel design optimization framework and associated computational techniques for staged deployment optimization of complex systems under operational uncertainties. It proposes a local scenario discretization method that offers a computationally efficient approach to optimize staged co-deployment of multiple coupled subsystems by decoupling weak dynamic interaction among subsystems. The proposed method is applied to case studies and is demonstrated to provide an effective and scalable strategy to determine the optimal and flexible systems design under uncertainty. The developed optimization framework is expected to improve the staged deployment design of various complex engineering systems, such as water, energy, food, and other infrastructure systems.</summary>
+    <updated>2026-11-25T22:45:33Z</updated>
+    <link href="https://arxiv.org/abs/2505.23611v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.23611v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The paper develops a novel design optimization framework and associated computational techniques for staged-deployment optimization of complex systems under operational uncertainties. It proposes a local scenario discretization method that offers a computationally efficient approach to optimize staged co-deployment of multiple coupled subsystems by decoupling weak dynamic interaction among subsystems. With case studies, the proposed method is demonstrated to provide an effective and scalable optimization strategy to determine the flexible systems design under uncertainty. Extensions of the proposed method in the context of system partitioning are also explored. The developed optimization framework is expected to improve the staged-deployment design of various complex engineering systems, such as water, energy, food, and other infrastructure systems.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-05-29T16:19:12Z</published>
-    <arxiv:comment>18 pages; Under Review by Systems Engineering</arxiv:comment>
+    <arxiv:comment>19 pages; Accepted by Systems Engineering</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Koki Ho</name>
@@ -2882,11 +2882,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2506.00674v1</id>
+    <id>http://arxiv.org/abs/2506.00674v2</id>
     <title>Thinking Out of the Box: Hybrid SAT Solving by Unconstrained Continuous Optimization</title>
-    <updated>2025-05-31T18:58:33Z</updated>
-    <link href="https://arxiv.org/abs/2506.00674v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2506.00674v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-10T16:59:05Z</updated>
+    <link href="https://arxiv.org/abs/2506.00674v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.00674v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>The Boolean satisfiability (SAT) problem lies at the core of many applications in combinatorial optimization, software verification, cryptography, and machine learning. While state-of-the-art solvers have demonstrated high efficiency in handling conjunctive normal form (CNF) formulas, numerous applications require non-CNF (hybrid) constraints, such as XOR, cardinality, and Not-All-Equal constraints. Recent work leverages polynomial representations to represent such hybrid constraints, but it relies on box constraints that can limit the use of powerful unconstrained optimizers. In this paper, we propose unconstrained continuous optimization formulations for hybrid SAT solving by penalty terms. We provide theoretical insights into when these penalty terms are necessary and demonstrate empirically that unconstrained optimizers (e.g., Adam) can enhance SAT solving on hybrid benchmarks. Our results highlight the potential of combining continuous optimization and machine-learning-based methods for effective hybrid SAT solving.</summary>
     <category term="cs.LO" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>

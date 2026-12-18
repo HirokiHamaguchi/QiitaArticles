@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/HuIyrO4c793l0fmNj93vXIbg3Lk</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202311010000 TO 202311302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:44:46Z</updated>
+  <updated>2026-12-18T14:55:34Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202311010000+TO+202311302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>557</opensearch:totalResults>
@@ -6558,6 +6558,7 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-11-16T13:25:37Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Convex Anal. 33 (2026) 1077-1094</arxiv:journal_ref>
     <author>
       <name>Zhou Wei</name>
     </author>
@@ -6567,6 +6568,8 @@
     <author>
       <name>Jen-Chih Yao</name>
     </author>
+    <arxiv:doi>10.68381/jca33057</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca33057" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2311.09911v2</id>
@@ -6708,17 +6711,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2311.10053v2</id>
+    <id>http://arxiv.org/abs/2311.10053v3</id>
     <title>Near-optimal Closed-loop Method via Lyapunov Damping for Convex Optimization</title>
-    <updated>2024-04-15T16:37:57Z</updated>
-    <link href="https://arxiv.org/abs/2311.10053v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2311.10053v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-08T11:04:52Z</updated>
+    <link href="https://arxiv.org/abs/2311.10053v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.10053v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We introduce an autonomous system with closed-loop damping for first-order convex optimization. While, to this day, optimal rates of convergence are almost exclusively achieved by non-autonomous methods via open-loop damping (e.g., Nesterov's algorithm), we show that our system, featuring a closed-loop damping, exhibits a rate arbitrarily close to the optimal one. We do so by coupling the damping and the speed of convergence of the system via a well-chosen Lyapunov function. By discretizing our system we then derive an algorithm and present numerical experiments supporting our theoretical findings.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-11-16T17:48:06Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>Maier, S., Castera, C. &amp; Ochs, P. Near-optimal Closed-loop Method via Lyapunov Damping. Journal of Optimization Theory and Applications 208, 93 (2026)</arxiv:journal_ref>
     <author>
       <name>Severin Maier</name>
     </author>
@@ -6728,6 +6732,8 @@
     <author>
       <name>Peter Ochs</name>
     </author>
+    <arxiv:doi>10.1007/s10957-025-02906-y</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10957-025-02906-y" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2311.10077v1</id>
@@ -7657,15 +7663,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2311.11489v4</id>
+    <id>http://arxiv.org/abs/2311.11489v5</id>
     <title>Beyond Nonconvexity: A Universal Trust-Region Method with New Analyses</title>
-    <updated>2026-01-23T17:36:07Z</updated>
-    <link href="https://arxiv.org/abs/2311.11489v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2311.11489v4" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-29T06:21:09Z</updated>
+    <link href="https://arxiv.org/abs/2311.11489v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.11489v5" rel="related" type="application/pdf" title="pdf"/>
     <summary>The trust-region (TR) method is renowned historically for its robustness in nonconvex problems and extraordinary numerical performance, but the study of its performance in convex optimization is somehow limited. This paper complements the existing literature by presenting a universal trust-region method that simultaneously incorporates the quadratic regularization and ball constraint. In particular, we introduce a novel descent property tailored for trust-region-type algorithms, enabling us to unify and streamline the analysis for both convex and nonconvex optimization. Our method exhibits an iteration complexity of $\tilde O(ε^{-3/2})$ to find an $ε$-approximate second-order stationary point for nonconvex optimization. Meanwhile, the analysis reveals that the universal method attains an $O(ε^{-1/2})$ complexity bound for convex optimization. Finally, we develop an adaptive universal method to address practical implementations. The numerical results show the effectiveness of our method in both nonconvex and convex problems.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-11-20T02:15:36Z</published>
-    <arxiv:comment>Accepted by Journal of Scientific Computing, 2026</arxiv:comment>
+    <arxiv:comment>Accepted by Journal of Scientific Computing, 2026; we reimplemented the experiments in this version</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Yuntian Jiang</name>
@@ -9480,15 +9486,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2311.14944v3</id>
+    <id>http://arxiv.org/abs/2311.14944v4</id>
     <title>Dynamical State Feedback Control for Linear Input Delay Systems, Part I: Dissipative Stabilization via Semidefinite Programming</title>
-    <updated>2025-12-01T15:39:38Z</updated>
-    <link href="https://arxiv.org/abs/2311.14944v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2311.14944v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We propose an SDP-based framework to address the stabilization of input delay systems while taking into account dissipative constraints. A key to our approach is the introduction of the concept of parameterized linear dynamical state feedbacks (LDSFs), which draws inspiration from recent advancements in the analyses of distributed delays. The parameterized LDSFs generalize conventional predictor controllers, where the interpretation of state prediction is concealed and their degree of parameterization can be increased by adjusting the integral kernels. A sufficient condition for the existence of dissipative LDSFs is formulated as matrix inequalities by constructing a complete type Krasovskiĭ functional. To solve the bilinear matrix inequality in the synthesis condition, we employ an off-line inner convex approximation algorithm that can be initialized using the gains of predictor controllers obtained via explicit construction. So the unknowns of our LTDS can be computed by solving convex semidefinite programs. Numerical examples and simulations were experimented to demonstrate the validity and effectiveness of our methodology.</summary>
+    <updated>2026-12-07T09:04:12Z</updated>
+    <link href="https://arxiv.org/abs/2311.14944v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.14944v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose an SDP-based framework to address the stabilization of input delay systems while taking into account dissipativity. Central to our approach is the concept of parameterized linear dynamical state feedbacks (LDSFs), which draws inspiration from recent advancements in the analysis of distributed delays. The parameterized LDSFs generalize conventional predictor controllers, where an interpretation of state prediction is not required and their degree of parameterization can be increased by adjusting the integral kernels. A sufficient condition for the existence of dissipative LDSFs is formulated as matrix inequalities by constructing a complete-type Krasovskiĭ functional. To solve the resulting bilinear matrix inequality, we employ an offline inner convex-approximation algorithm initialized from an explicitly constructed predictor controller. Hence, the controller parameters can then be computed through a sequence of convex semidefinite programs. Numerical results illustrate the validity and effectiveness of the proposed method.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-11-25T06:37:03Z</published>
+    <arxiv:comment>Accepted by Systems &amp; Control Letters</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Qian Feng</name>
@@ -10249,6 +10256,7 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-11-27T13:43:23Z</published>
     <arxiv:primary_category term="math.FA"/>
+    <arxiv:journal_ref>Optimization (2026) 75:1</arxiv:journal_ref>
     <author>
       <name>Syamantak Das</name>
     </author>

@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/crO9stgqLhxT5y3u/uk5SPA0vPM</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202404010000 TO 202404302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:45:51Z</updated>
+  <updated>2026-12-18T14:56:17Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202404010000+TO+202404302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>458</opensearch:totalResults>
@@ -638,12 +638,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2404.02006v1</id>
-    <title>An MILP-Based Solution Scheme for Factored and Robust Factored Markov Decision Processes</title>
-    <updated>2024-04-02T14:48:20Z</updated>
-    <link href="https://arxiv.org/abs/2404.02006v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2404.02006v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Factored Markov decision processes (MDPs) are a prominent paradigm within the artificial intelligence community for modeling and solving large-scale MDPs whose rewards and dynamics decompose into smaller, loosely interacting components. Through the use of dynamic Bayesian networks and context-specific independence, factored MDPs can achieve an exponential reduction in the state space of an MDP and thus scale to problem sizes that are beyond the reach of classical MDP algorithms. However, factored MDPs are typically solved using custom-designed algorithms that can require meticulous implementations and considerable fine-tuning. In this paper, we propose a mathematical programming approach to solving factored MDPs. In contrast to existing solution schemes, our approach leverages off-the-shelf solvers, which allows for a streamlined implementation and maintenance; it effectively capitalizes on the factored structure present in both state and action spaces; and it readily extends to the largely unexplored class of robust factored MDPs, whose transition kernels are only known to reside in a pre-specified ambiguity set. Our numerical experiments demonstrate the potential of our approach.</summary>
+    <id>http://arxiv.org/abs/2404.02006v2</id>
+    <title>An MILP-Based Solution Scheme for Factored Markov Decision Processes</title>
+    <updated>2026-12-10T09:43:17Z</updated>
+    <link href="https://arxiv.org/abs/2404.02006v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.02006v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Factored Markov decision processes (MDPs) are a prominent paradigm within the artificial intelligence community for modeling and solving large-scale MDPs whose rewards and dynamics decompose into smaller, loosely interacting components. Through the use of value function approximations, dynamic Bayesian networks and context-specific independence, factored MDPs can achieve an exponential reduction in the state space of an MDP and thus scale to problem sizes that are beyond the reach of classical MDP algorithms. However, factored MDPs are typically solved using custom-designed algorithms that can require meticulous implementations and considerable fine-tuning. In this paper, we propose a mathematical programming approach to solving factored MDPs. Unlike existing solution schemes, our approach leverages off-the-shelf solvers, which enables streamlined implementation and maintenance. Moreover, we exploit the factored structure in both state and action spaces, and we employ feature representations to unify existing methods while taking advantage of context-specific independence in problem classes that other approaches cannot solve efficiently. To further enhance scalability, we introduce a feature learning scheme that automatically identifies informative features and a dynamic basis approximation scheme that adaptively refines our value function approximations. Our numerical experiments demonstrate the potential of our approach.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-04-02T14:48:20Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -2146,6 +2146,7 @@
     <published>2024-04-05T02:06:38Z</published>
     <arxiv:comment>21 pages, 1 figure. To appear in the Journal of Convex Analysis. The question at the end was solved by Hideto Nakashima and we included some comments on the solution. Dedicated to Prof. R.T. Rockafellar on the occasion of his 90th birthday</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Convex Anal. 33 (2026) 227-242</arxiv:journal_ref>
     <author>
       <name>João Gouveia</name>
     </author>
@@ -2155,6 +2156,8 @@
     <author>
       <name>Bruno F. Lourenço</name>
     </author>
+    <arxiv:doi>10.68381/jca33015</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca33015" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2404.04304v1</id>
@@ -8878,18 +8881,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2405.00065v4</id>
-    <title>From Linear to Linearizable Optimization: A Novel Framework with Applications to Stationary and Non-stationary DR-submodular Optimization</title>
-    <updated>2026-09-13T02:47:31Z</updated>
-    <link href="https://arxiv.org/abs/2405.00065v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2405.00065v4" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper introduces the notion of upper-linearizable/quadratizable functions, a class that extends concavity and DR-submodularity in various settings, including monotone and non-monotone cases. A general meta-algorithm is devised to convert algorithms for linear/quadratic maximization into ones that optimize upper-linearizable/quadratizable functions, offering a unified approach to tackling concave and DR-submodular optimization problems. The paper extends these results to multiple feedback settings, facilitating conversions between semi-bandit/first-order feedback and bandit/zeroth-order feedback, as well as between first/zeroth-order feedback and semi-bandit/bandit feedback. Leveraging this framework, new algorithms are derived using existing results as base algorithms for convex optimization, improving upon state-of-the-art results in various cases. Dynamic and adaptive regret guarantees are obtained for DR-submodular maximization, marking the first algorithms to achieve such guarantees in these settings. Notably, the paper achieves these advancements with fewer assumptions compared to existing state-of-the-art results, underscoring its broad applicability and theoretical contributions to non-convex optimization.</summary>
+    <id>http://arxiv.org/abs/2405.00065v5</id>
+    <title>From Linear to Linearizable Online Optimization: Random Actions, Adaptive Adversaries, and Feedback Models</title>
+    <updated>2026-12-12T08:18:24Z</updated>
+    <link href="https://arxiv.org/abs/2405.00065v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.00065v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A function class is upper-linearizable if, after a suitable action is played at the current point, the reward of every comparison point is bounded by a linear function built at that point, up to an approximation factor. Concave functions and many classes of up-concave and DR-submodular functions have this property, and it reduces online maximization of such rewards to online linear maximization. We develop this framework when the played action may be random and the rewards may take either sign. One transfer theorem converts the regret of any online linear learner whose guarantee holds for all comparator sequences at once into approximation regret for the original rewards. It holds against adversaries that react to past actions and observations, for comparators chosen in hindsight, and for static, dynamic, interval, and offline benchmarks. We then describe the observations that each construction requires and obtain regret bounds under first-order, zeroth-order, semi-bandit, and bandit feedback. A projected base learner adapts at once to the horizon, the path length of the comparator, the scale of the gradients, and heavy-tailed noise. The examples include concave functions, monotone and non-monotone up-concave functions, DR-submodular functions over down-closed sets with random actions, quadratic and cubic DR-submodular polynomials, weakly $θ$-up-concave functions, and tilted-convex functions with rewards of either sign. We also show that the nonnegativity assumption of the DR-submodular examples cannot be dropped in general, and we give a baseline-relative guarantee that covers signed rewards in those classes.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-04-27T06:19:30Z</published>
-    <arxiv:comment>Revised version of the paper published at the 38th Conference on Neural Information Processing Systems (NeurIPS 2024)</arxiv:comment>
+    <arxiv:comment>A generalized version of the paper published at the 38th Conference on Neural Information Processing Systems (NeurIPS 2024), which extends the results to random actions, adaptive adversaries, etc</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Mohammad Pedramfar</name>
@@ -9696,11 +9699,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2404.19206v1</id>
+    <id>http://arxiv.org/abs/2404.19206v2</id>
     <title>Periodic Event-Triggered Boundary Control of Neuron Growth with Actuation at Soma</title>
-    <updated>2024-04-30T02:16:15Z</updated>
-    <link href="https://arxiv.org/abs/2404.19206v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2404.19206v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-14T05:27:33Z</updated>
+    <link href="https://arxiv.org/abs/2404.19206v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.19206v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Exploring novel strategies for the regulation of axon growth, we introduce a periodic event-triggered control (PETC) to enhance the practical implementation of the associated PDE backstepping control law. Neurological injuries may impair neuronal function, but therapies like Chondroitinase ABC (ChABC) have shown promise in improving axon elongation by influencing the extracellular matrix. This matrix, composed of extracellular macromolecules and minerals, regulates tubulin protein concentration, potentially aiding in neuronal recovery. The concentration and spatial distribution of tubulin influence axon elongation dynamics. Recent research explores feedback control strategies for this model, leading to the development of an event-triggering control (CETC) approach. In this approach, the control law updates when the monitored triggering condition is met, reducing actuation resource consumption. Through the meticulous redesign of the triggering mechanism, we introduce a periodic event-triggering control (PETC), updating control inputs at specific intervals, but evaluating the event-trigger only periodically, an ideal tool for standard time-sliced actuators like ChABC. PETC is a step forward to the design of practically feasible feedback laws for the neuron growth process. The PETC strategy establishes an upper bound on event triggers between periodic examinations, ensuring convergence and preventing Zeno behavior. Through Lyapunov analysis, we demonstrate the local exponential convergence of the system with the periodic event-triggering mechanism in the $L^2$-norm sense. Numerical examples are presented to confirm the theoretical findings.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>

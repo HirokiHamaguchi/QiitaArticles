@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/u1Lak9QTs/riKB2/W7A95KuwBHA</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202305010000 TO 202305312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:43:59Z</updated>
+  <updated>2026-12-18T14:54:56Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202305010000+TO+202305312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>497</opensearch:totalResults>
@@ -257,11 +257,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2305.01055v2</id>
+    <id>http://arxiv.org/abs/2305.01055v3</id>
     <title>An Augmented Lagrangian Approach to Composite Problems with a Random Linear Operator</title>
-    <updated>2024-11-28T13:18:47Z</updated>
-    <link href="https://arxiv.org/abs/2305.01055v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2305.01055v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-26T07:57:01Z</updated>
+    <link href="https://arxiv.org/abs/2305.01055v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.01055v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We consider the minimization of a sum of a smooth function with a nonsmooth composite function, where the composition is applied on a random linear mapping. This random composite model encompasses many problems, and can especially capture realistic scenarios in which the data is sampled during the optimization process. We propose and analyze a method that combines the classical Augmented Lagrangian framework with a sampling mechanism and adaptive update of the penalty parameter. We show that every accumulation point of the sequence produced by our algorithm is almost surely a critical point.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-05-01T19:39:45Z</published>
@@ -807,12 +807,12 @@ an asset has a default probability in case of a log utility.</summary>
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2305.02167v2</id>
+    <id>http://arxiv.org/abs/2305.02167v3</id>
     <title>Distributionally robust chance constrained Markov decision process with Kullback-Leibler divergence</title>
-    <updated>2023-07-29T11:57:25Z</updated>
-    <link href="https://arxiv.org/abs/2305.02167v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2305.02167v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper considers the distributionally robust chance constrained Markov decision process with random reward and ambiguous reward distribution. We consider individual and joint chance constraint cases with Kullback-Leibler divergence based ambiguity sets centered at elliptical distributions or elliptical mixture distributions, respectively. We derive tractable reformulations of the distributionally robust individual chance constrained Markov decision process problems and design a new hybrid algorithm based on the sequential convex approximation and line search method for the joint case. We carry out numerical tests with a machine replacement problem.</summary>
+    <updated>2026-12-16T03:09:27Z</updated>
+    <link href="https://arxiv.org/abs/2305.02167v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.02167v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In many practical sequential decision-making problems, it is often required to balance long-term performance with probabilistic requirements despite imperfectly known reward distributions. This paper studies the distributionally robust chance-constrained Markov decision process (MDP) with random reward and ambiguous reward distribution. We consider both individual and joint chance constraint cases with Kullback-Leibler (K-L) divergence based ambiguity sets centered at elliptical distributions, which accommodate non-Gaussian features. We further extend the joint formulation to elliptical mixture refer- ence distributions to accommodate more flexible distributional shapes. We derive tractable reformulations of the distributionally robust individual and joint chance-constrained MDP problems, and design a new hybrid algorithm based on the sequential convex approx- imation and binary search method for the joint chance-constrained case. Numerical experiments on a machine replacement problem validate the advantages of the studied MDP models, the elliptical reference distributions, and the proposed algorithms.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-05-03T14:59:31Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -2362,17 +2362,18 @@ an asset has a default probability in case of a log utility.</summary>
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2305.05512v1</id>
+    <id>http://arxiv.org/abs/2305.05512v2</id>
     <title>On Measurement Disturbances in Distributed Least Squares Solvers for Linear Equations</title>
-    <updated>2023-05-09T14:58:50Z</updated>
-    <link href="https://arxiv.org/abs/2305.05512v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2305.05512v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-13T03:43:48Z</updated>
+    <link href="https://arxiv.org/abs/2305.05512v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.05512v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>This paper aims at distributed algorithms for solving a system of linear algebraic equations. Different from most existing formulations for this problem, we assume that the local data at each node is not accurately measured but subject to some disturbances. To be specific, the local measurement consists of two parts: a nominal value and a multiple sinusoidal disturbance. By introducing an identifier-enhanced observer to estimate the disturbance, we present a novel distributed least squares solver for the linear equations using noisy measurements. The proposed solver is proven to be able to recover the least squares solution to the linear equations associated with the nominal values irrespective of any multi-sinusoidal disturbance even with unknown frequencies. We also show the robustness of the distributed solvers under standard conditions against unstructured perturbations. The effectiveness of our design is verified by a numerical example.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-05-09T14:58:50Z</published>
-    <arxiv:comment>8 pages, 4 figures</arxiv:comment>
+    <arxiv:comment>24 pages, 5 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>Systems &amp; Control Letters, 220: 106667, 2027</arxiv:journal_ref>
     <author>
       <name>Yutao Tang</name>
     </author>
@@ -2385,6 +2386,8 @@ an asset has a default probability in case of a log utility.</summary>
     <author>
       <name>Xinghu Wang</name>
     </author>
+    <arxiv:doi>10.1016/j.sysconle.2026.106667</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.sysconle.2026.106667" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2305.05565v1</id>
@@ -2761,12 +2764,12 @@ an asset has a default probability in case of a log utility.</summary>
     <link rel="related" href="https://doi.org/10.1080/02331934.2024.2314241" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2305.06584v2</id>
+    <id>http://arxiv.org/abs/2305.06584v3</id>
     <title>Active Learning For Contextual Linear Optimization: A Margin-Based Approach</title>
-    <updated>2025-01-30T04:08:58Z</updated>
-    <link href="https://arxiv.org/abs/2305.06584v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2305.06584v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We develop the first active learning method for contextual linear optimization. Specifically, we introduce a label acquisition algorithm that sequentially decides whether to request the ``labels'' of feature samples from an unlabeled data stream, where the labels correspond to the coefficients of the objective in the linear optimization. Our method is the first to be directly informed by the decision loss induced by the predicted coefficients, referred to as the Smart Predict-then-Optimize (SPO) loss. Motivated by the structure of the SPO loss, our algorithm adopts a margin-based criterion utilizing the concept of distance to degeneracy. In particular, we design an efficient active learning algorithm with theoretical excess risk (i.e., generalization) guarantees. We derive upper bounds on the label complexity, defined as the number of samples whose labels are acquired to achieve a desired small level of SPO risk. These bounds show that our algorithm has a much smaller label complexity than the naive supervised learning approach that labels all samples, particularly when the SPO loss is minimized directly on the collected data. To address the discontinuity and nonconvexity of the SPO loss, we derive label complexity bounds under tractable surrogate loss functions. Under natural margin conditions, these bounds also outperform naive supervised learning. Using the SPO+ loss, a specialized surrogate of the SPO loss, we establish even tighter bounds under separability conditions. Finally, we present numerical evidence showing the practical value of our algorithms in settings such as personalized pricing and the shortest path problem.</summary>
+    <updated>2026-11-18T21:10:53Z</updated>
+    <link href="https://arxiv.org/abs/2305.06584v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.06584v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop the first active learning method for contextual linear optimization. Specifically, we introduce a label acquisition algorithm that sequentially decides whether to request the ``labels'' of feature samples arriving in an unlabeled data stream, where the labels correspond to the objective coefficients in the linear optimization problem. The label acquisition rule is guided by the decision loss induced by the predicted coefficients, known as the Smart Predict-then-Optimize (SPO) loss. Motivated by the structure of the SPO loss, our algorithm uses the distance to degeneracy as a margin-based criterion for label acquisition. The algorithm processes incoming feature samples in batches, acquiring within each batch only the labels of samples whose distance to degeneracy falls below a rejection threshold. We derive non-asymptotic bounds for direct SPO-loss minimization over a general hypothesis class and for surrogate-loss minimization over a linear prediction class. These bounds demonstrate that, under certain natural conditions, our margin-based active learning algorithm requires fewer labels than supervised learning to achieve the same excess population risk for the chosen training loss. We provide concrete examples in which these conditions hold under continuous (sub-)Gaussian noise. Finally, we present numerical evidence demonstrating the practical value of our approach in applications such as personalized pricing and shortest-path problems.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
@@ -7466,11 +7469,11 @@ an asset has a default probability in case of a log utility.</summary>
     <link rel="related" href="https://doi.org/10.1109/TAC.2023.3272871" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2305.14604v2</id>
+    <id>http://arxiv.org/abs/2305.14604v3</id>
     <title>Automated Market Making and Arbitrage Profits in the Presence of Fees</title>
-    <updated>2025-07-23T15:39:32Z</updated>
-    <link href="https://arxiv.org/abs/2305.14604v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2305.14604v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-06T01:50:51Z</updated>
+    <link href="https://arxiv.org/abs/2305.14604v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.14604v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We consider the impact of trading fees on the profits of arbitrageurs trading against an automated market maker (AMM) or, equivalently, on the adverse selection incurred by liquidity providers (LPs) due to arbitrage. We extend the model of Milionis et al. [2022] for a general class of two asset AMMs to introduce both fees and discrete Poisson block generation times. In our setting, we are able to compute the expected instantaneous rate of arbitrage profit in closed form. When the fees are low, in the fast block asymptotic regime, the impact of fees takes a particularly simple form: fees simply scale down arbitrage profits by the fraction of blocks which present profitable trading opportunities to arbitrageurs. This fraction decreases with an increasing block rate, hence our model yields an important practical insight: faster blockchains will result in reduced LP losses. Further introducing gas fees (fixed costs) in our model, we show that, in the fast block asymptotic regime, lower gas fees lead to smaller losses for LPs.</summary>
     <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -7478,7 +7481,7 @@ an asset has a default probability in case of a log utility.</summary>
     <category term="q-fin.PR" scheme="http://arxiv.org/schemas/atom"/>
     <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-05-24T00:59:32Z</published>
-    <arxiv:comment>47 pages</arxiv:comment>
+    <arxiv:comment>64 pages</arxiv:comment>
     <arxiv:primary_category term="q-fin.MF"/>
     <author>
       <name>Jason Milionis</name>
@@ -10109,18 +10112,19 @@ an asset has a default probability in case of a log utility.</summary>
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2305.18258v2</id>
-    <title>Maximize to Explore: One Objective Function Fusing Estimation, Planning, and Exploration</title>
-    <updated>2023-10-25T14:59:32Z</updated>
-    <link href="https://arxiv.org/abs/2305.18258v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2305.18258v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In online reinforcement learning (online RL), balancing exploration and exploitation is crucial for finding an optimal policy in a sample-efficient way. To achieve this, existing sample-efficient online RL algorithms typically consist of three components: estimation, planning, and exploration. However, in order to cope with general function approximators, most of them involve impractical algorithmic components to incentivize exploration, such as optimization within data-dependent level-sets or complicated sampling procedures. To address this challenge, we propose an easy-to-implement RL framework called \textit{Maximize to Explore} (\texttt{MEX}), which only needs to optimize \emph{unconstrainedly} a single objective that integrates the estimation and planning components while balancing exploration and exploitation automatically. Theoretically, we prove that \texttt{MEX} achieves a sublinear regret with general function approximations for Markov decision processes (MDP) and is further extendable to two-player zero-sum Markov games (MG). Meanwhile, we adapt deep RL baselines to design practical versions of \texttt{MEX}, in both model-free and model-based manners, which can outperform baselines by a stable margin in various MuJoCo environments with sparse rewards. Compared with existing sample-efficient online RL algorithms with general function approximations, \texttt{MEX} achieves similar sample efficiency while enjoying a lower computational cost and is more compatible with modern deep RL methods.</summary>
+    <id>http://arxiv.org/abs/2305.18258v3</id>
+    <title>Bridging Optimism and Pessimism via Optimization: A Unified Framework for Online and Offline RL</title>
+    <updated>2026-12-08T00:22:45Z</updated>
+    <link href="https://arxiv.org/abs/2305.18258v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.18258v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A central challenge in reinforcement learning (RL) is data coverage. In online RL, exploration is crucial for collecting informative data, while in offline RL, conservatism is necessary to mitigate risks associated with limited data coverage. Existing approaches rely on optimism for online RL and pessimism for offline RL, but they often involve constrained optimization or posterior sampling, which become computationally intractable under general function approximation. This paper introduces two novel frameworks: MEX (Maximize to Explore) for online RL and MAC (Maximin to Conserve) for offline RL that unify estimation and planning through a single unconstrained optimization objective. MEX balances exploration and exploitation by maximizing a weighted sum of estimated return and estimation accuracy, while MAC ensures conservative learning from offline data by optimizing a similar objective. Both avoid additional optimization loops and are suitable for deep learning implementations. Theoretically, we prove that MEX achieves a $\widetilde{\mathcal{O}}(\sqrt{K})$ regret bound for the policies recommended over $K$ update rounds under general function approximation in Markov decision processes (MDPs). Extending MEX to two-player zero-sum Markov games, we also provide a similar sample efficiency guarantee. For offline RL, we establish that MAC attains global convergence at a rate of $\widetilde{\mathcal{O}}(1/\sqrt{n})$ under a partial coverage assumption, where $n$ is the size of the offline dataset. Empirical results demonstrate that both MEX and MAC outperform existing baselines in various MuJoCo tasks with a stable margin. Furthermore, in an inventory-constrained dynamic pricing problem calibrated to retail sales data, MEX with a neural network demand model substantially reduces regret compared with certainty-equivalent, Thompson sampling, and confidence-set approaches.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-05-29T17:25:26Z</published>
+    <arxiv:comment>72 pages, 8 figures, 11 tables</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Zhihan Liu</name>
@@ -10129,13 +10133,13 @@ an asset has a default probability in case of a log utility.</summary>
       <name>Miao Lu</name>
     </author>
     <author>
+      <name>Hao Hu</name>
+    </author>
+    <author>
       <name>Wei Xiong</name>
     </author>
     <author>
       <name>Han Zhong</name>
-    </author>
-    <author>
-      <name>Hao Hu</name>
     </author>
     <author>
       <name>Shenao Zhang</name>
@@ -10145,6 +10149,9 @@ an asset has a default probability in case of a log utility.</summary>
     </author>
     <author>
       <name>Zhuoran Yang</name>
+    </author>
+    <author>
+      <name>Jose Blanchet</name>
     </author>
     <author>
       <name>Zhaoran Wang</name>
@@ -10375,11 +10382,11 @@ an asset has a default probability in case of a log utility.</summary>
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2305.18768v1</id>
+    <id>http://arxiv.org/abs/2305.18768v2</id>
     <title>Infinite-dimensional moment-SOS hierarchy for nonlinear partial differential equations</title>
-    <updated>2023-05-30T05:59:00Z</updated>
-    <link href="https://arxiv.org/abs/2305.18768v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2305.18768v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-14T17:15:41Z</updated>
+    <link href="https://arxiv.org/abs/2305.18768v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.18768v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We formulate a class of nonlinear {evolution} partial differential equations (PDEs) as linear optimization problems on moments of positive measures supported on infinite-dimensional vector spaces. Using sums of squares (SOS) representations of polynomials in these spaces, we can prove convergence of a hierarchy of finite-dimensional semidefinite relaxations solving approximately these infinite-dimensional optimization problems. As an illustration, we report on numerical experiments for solving the heat equation subject to a nonlinear perturbation.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>

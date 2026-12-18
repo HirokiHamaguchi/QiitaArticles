@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/zTs7iD8pWgZXnwErUeqLDevQhAw</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202405010000 TO 202405312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:18:19Z</updated>
+  <updated>2026-12-18T15:07:56Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202405010000+TO+202405312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>200</opensearch:totalResults>
@@ -49,11 +49,11 @@
     <link rel="related" href="https://doi.org/10.1109/SP61157.2025.00101" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2405.00329v1</id>
+    <id>http://arxiv.org/abs/2405.00329v2</id>
     <title>Metric geometry of the privacy-utility tradeoff</title>
-    <updated>2024-05-01T05:31:53Z</updated>
-    <link href="https://arxiv.org/abs/2405.00329v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2405.00329v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-07T20:00:03Z</updated>
+    <link href="https://arxiv.org/abs/2405.00329v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.00329v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Synthetic data are an attractive concept to enable privacy in data sharing. A fundamental question is how similar the privacy-preserving synthetic data are compared to the true data. Using metric privacy, an effective generalization of differential privacy beyond the discrete setting, we raise the problem of characterizing the optimal privacy-accuracy tradeoff by the metric geometry of the underlying space. We provide a partial solution to this problem in terms of the "entropic scale", a quantity that captures the multiscale geometry of a metric space via the behavior of its packing numbers. We illustrate the applicability of our privacy-accuracy tradeoff framework via a diverse set of examples of metric spaces.</summary>
     <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
@@ -1374,12 +1374,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2405.05544v2</id>
+    <id>http://arxiv.org/abs/2405.05544v3</id>
     <title>Partially Ordered Sets Corresponding to the Partition Problem</title>
-    <updated>2026-07-11T08:59:17Z</updated>
-    <link href="https://arxiv.org/abs/2405.05544v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2405.05544v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The partition problem is a well-known NP-complete problem. We focus on its optimization version. We propose two partially ordered sets (posets) corresponding to the partition problem and develop an order-theoretic framework for solving it. The first poset is order-isomorphic to a well-known poset whose structure is related to solutions of the subset sum problem, while the second is a subposet of the first and plays a crucial role in this paper. The partial order characterizes the dominance relations between subsets that hold uniformly across all instances. We first show several properties of the two posets, such as size, height, and width (the size of the largest antichain, i.e., the largest set of pairwise incomparable elements). The two posets have the same width, which is $Θ(2^n / n^{3/2})$ for $n$ congruent to $0$ or $3$ modulo $4$; this exponential width indicates the hardness of the partition problem. We then prove that the initial candidate solutions are the elements of the second poset, whose size is $2^{n} - 2 \binom{n}{\lfloor n/2 \rfloor}$. Since a partition corresponds to two elements of the poset, the number of initial candidate partitions is half of that, i.e., $2^{n-1} - \binom{n}{\lfloor n/2 \rfloor}$. We prove that the candidate solutions can be further reduced based on the partial order, and we establish a necessary and sufficient condition, phrased in terms of the second poset, for a subset to attain the optimal value. Building on this optimality criterion, we finally derive several polynomially solvable cases from the structure of the second poset. %considering the minimal and maximal elements of the second poset. Our approach offers a useful tool for structural analysis of the partition problem.</summary>
+    <updated>2026-12-04T22:26:20Z</updated>
+    <link href="https://arxiv.org/abs/2405.05544v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.05544v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The partition problem is a well-known NP-complete problem. We focus on its optimization version. We propose two partially ordered sets (posets) corresponding to the partition problem and develop an order-theoretic framework for solving it. The first poset is order-isomorphic to a well-known poset whose structure is related to solutions of the subset sum problem, while the second is a subposet of the first and plays a crucial role in this paper. The partial order characterizes the dominance relations between subsets that hold uniformly across all instances. We first show several properties of the two posets, such as size, height, and width (the size of the largest antichain, i.e., the largest set of pairwise incomparable elements). The two posets have the same width, which is $Θ(2^n / n^{3/2})$ for $n$ congruent to $0$ or $3$ modulo $4$; this exponential width indicates the hardness of the partition problem. We then prove that the initial candidate solutions are the elements of the second poset, whose size is $2^{n} - 2 \binom{n}{\lfloor n/2 \rfloor}$. Since a partition corresponds to two elements of the poset, the number of initial candidate partitions is half of that, i.e., $2^{n-1} - \binom{n}{\lfloor n/2 \rfloor}$. We prove that the candidate solutions can be further reduced based on the partial order, and we establish a necessary and sufficient condition, phrased in terms of the second poset, for a subset to attain the optimal value. Building on this optimality criterion, we finally derive several polynomially solvable cases from the structure of the second poset.</summary>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-05-09T05:06:50Z</published>

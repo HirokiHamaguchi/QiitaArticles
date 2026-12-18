@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/chBuQgbRqN6KkY/aX6ZcRWU1QiA</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202412010000 TO 202412312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:46:56Z</updated>
+  <updated>2026-12-18T14:57:34Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202412010000+TO+202412312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>546</opensearch:totalResults>
@@ -586,12 +586,12 @@
     <link rel="related" href="https://doi.org/10.1109/TSMC.2025.3559591" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2412.01481v4</id>
+    <id>http://arxiv.org/abs/2412.01481v5</id>
     <title>Differential estimates for fast first-order multilevel nonconvex optimisation</title>
-    <updated>2026-03-31T20:54:49Z</updated>
-    <link href="https://arxiv.org/abs/2412.01481v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2412.01481v4" rel="related" type="application/pdf" title="pdf"/>
-    <summary>With a view on bilevel and PDE-constrained optimisation, we develop iterative estimates $\widetilde{F'}(x^k)$ of $F'(x^k)$ for composite functions $F :=J \circ S$, where $S$ is the solution mapping of the inner optimisation problem or PDE. The idea is to form a single-loop method by interweaving updates of the iterate $x^k$ by an outer optimisation method, with updates of the estimate by single steps of standard optimisation methods and linear system solvers. When the inner methods satisfy simple tracking inequalities, the differential estimates can almost directly be employed in standard convergence proofs for general forward-backward type methods. We adapt those proofs to a general inexact setting in normed spaces, that, besides our differential estimates, also covers mismatched adjoints and unreachable optimality conditions in measure spaces. As a side product of these efforts, we provide improved convergence results for nonconvex Primal-Dual Proximal Splitting (PDPS). We numerically evaluate our methods on Electrical Impedance Tomography (EIT) and minimal surface control.</summary>
+    <updated>2026-12-02T14:42:43Z</updated>
+    <link href="https://arxiv.org/abs/2412.01481v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.01481v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With a view on bilevel and PDE-constrained optimisation, we develop iterative estimates $\widetilde{F'}(x^k)$ of $F'(x^k)$ for composite functions $F :=J \circ S$, where $S$ is the solution mapping of the inner optimisation problem or PDE. The latter is seen in this work as a special case of the former. The idea is to form a single-loop method by interweaving updates of the iterate $x^k$ by an outer optimisation method, with updates of the estimate by single steps of standard optimisation methods and linear system solvers. When the inner methods satisfy simple tracking inequalities, the differential estimates can almost directly be employed in standard convergence proofs for general forward-backward type methods. As a side product of these efforts, we provide improved convergence results for nonconvex Primal-Dual Proximal Splitting (PDPS). We numerically evaluate our methods on Electrical Impedance Tomography (EIT) and minimal surface control.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-12-02T13:30:53Z</published>
@@ -1627,11 +1627,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2412.03195v1</id>
+    <id>http://arxiv.org/abs/2412.03195v2</id>
     <title>Koopman Based Trajectory Optimization with Mixed Boundaries</title>
-    <updated>2024-12-04T10:34:47Z</updated>
-    <link href="https://arxiv.org/abs/2412.03195v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2412.03195v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-11T13:52:00Z</updated>
+    <link href="https://arxiv.org/abs/2412.03195v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.03195v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Trajectory optimization is a widely used tool in the design and control of dynamical systems. Typically, not only nonlinear dynamics, but also couplings of the initial and final condition through implicit boundary constraints render the optimization problem non-convex. This paper investigates how the Koopman operator framework can be utilized to solve trajectory optimization problems in a (partially) convex fashion. While the Koopman operator has already been successfully employed in model predictive control, the challenge of addressing mixed boundary constraints within the Koopman framework has remained an open question. We first address this issue by explaining why a complete convexification of the problem is not possible. Secondly, we propose a method where we transform the trajectory optimization problem into a bilevel problem in which we are then able to convexify the high-dimensional lower-level problem. This separation yields a low-dimensional upper-level problem, which could be exploited in global optimization algorithms. Lastly, we demonstrate the effectiveness of the method on two example systems: the mathematical pendulum and the compass-gait walker.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
@@ -1744,6 +1744,7 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-12-04T13:31:14Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Convex Anal. 34 (2027) 77-95</arxiv:journal_ref>
     <author>
       <name>Cristian Mendico</name>
     </author>
@@ -1753,6 +1754,8 @@
     <author>
       <name>Yuchen Xu</name>
     </author>
+    <arxiv:doi>10.68381/jca34006</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca34006" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2412.03319v1</id>
@@ -4958,6 +4961,7 @@
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-12-13T09:04:38Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>Transportmetrica A: Transport Science 2026</arxiv:journal_ref>
     <author>
       <name>Tai-Yu Ma</name>
     </author>
@@ -4967,6 +4971,8 @@
     <author>
       <name>Francesco Viti</name>
     </author>
+    <arxiv:doi>10.1080/23249935.2026.2763429</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/23249935.2026.2763429" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2412.10014v1</id>
@@ -5992,11 +5998,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2412.11630v2</id>
+    <id>http://arxiv.org/abs/2412.11630v3</id>
     <title>A multilevel stochastic regularized first-order method with application to finite sum minimization</title>
-    <updated>2025-11-26T16:22:15Z</updated>
-    <link href="https://arxiv.org/abs/2412.11630v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2412.11630v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-10T08:39:18Z</updated>
+    <link href="https://arxiv.org/abs/2412.11630v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.11630v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this paper, we propose a multilevel stochastic framework for the solution of nonconvex unconstrained optimization problems. The proposed approach uses random regularized first-order models that exploit an available hierarchical description of the problem, being either in the classical variable space or in the function space, meaning that different levels of accuracy for the objective function are available. We propose a convergence analysis showing an almost sure global convergence of the method to a first order stationary point. The numerical behavior is tested on the solution of finite sum minimization problems. Differently from classical deterministic multilevel schemes, our stochastic method does not require the finest approximation to coincide with the original objective function along all the optimization process. This allows for significantly decreasing their cost, for instance in data-fitting problems, where considering all the data at each iteration can be avoided.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
@@ -6296,11 +6302,11 @@
     <link rel="related" href="https://doi.org/10.1007/978-3-031-92366-1_27" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2412.12321v2</id>
+    <id>http://arxiv.org/abs/2412.12321v3</id>
     <title>Online Allocation of Throughput-Constrained Resources Using Proxy Assignments</title>
-    <updated>2025-09-15T19:50:52Z</updated>
-    <link href="https://arxiv.org/abs/2412.12321v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2412.12321v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-07T18:02:07Z</updated>
+    <link href="https://arxiv.org/abs/2412.12321v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.12321v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study a variation of the canonical online resource allocation problem in which resources are throughput, rather than budget, constrained. As in the classical setting, the decision-maker must assign sequentially arriving jobs to one of multiple available resources. However, in addition to the assignment costs incurred from these decisions, the decision-maker is also penalized for deviating from exogenous, time-varying target assignment rates for each resource, which represent the resources' respective throughput capacities throughout the horizon. The goal is to minimize the total expected assignment and deviation penalty costs incurred throughout the horizon when the distribution of assignment costs is unknown. We first show that naive extensions of state-of-the-art algorithms for classical budget-constrained resource allocation problems can fail dramatically when applied to throughput-constrained resource allocation. We then propose a novel ``proxy assignment" primal-dual algorithm that uses current arrivals to simulate the effect of future arrivals. We prove that our algorithm achieves the optimal $O(\sqrt{T})$ regret bound when the assignment costs of the arriving jobs are drawn i.i.d. from a fixed distribution. We demonstrate the practical performance of our approach by conducting numerical experiments on synthetic datasets, as well as real-world datasets from retail fulfillment operations.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-12-16T19:40:17Z</published>
@@ -7948,15 +7954,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2412.15008v2</id>
+    <id>http://arxiv.org/abs/2412.15008v3</id>
     <title>Some Unified Theory for Variance Reduced Prox-Linear Methods</title>
-    <updated>2025-10-14T21:55:10Z</updated>
-    <link href="https://arxiv.org/abs/2412.15008v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2412.15008v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-16T04:32:57Z</updated>
+    <link href="https://arxiv.org/abs/2412.15008v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.15008v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>This work considers the nonconvex, nonsmooth problem of minimizing a composite objective of the form $f(g(x))+h(x)$ where the inner mapping $g$ is a smooth finite summation or expectation amenable to variance reduction. In such settings, prox-linear methods can enjoy variance-reduced speed-ups despite the existence of nonsmoothness. We provide a unified convergence theory applicable to a wide range of common variance-reduced vector and Jacobian constructions. All the technical conditions we required for variance-reduced methods can be summarized in a single unified assumption. Our theory (i) only requires operator norm bounds on Jacobians (whereas prior works used potentially much larger Frobenius norms), (ii) provides state-of-the-art high probability guarantees, and (iii) allows inexactness in proximal computations.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-12-19T16:21:54Z</published>
-    <arxiv:comment>26 pages</arxiv:comment>
+    <arxiv:comment>27 pages, published in SIAM Journal on Optimization</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Yue Wu</name>
@@ -8402,11 +8408,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2412.16331v2</id>
+    <id>http://arxiv.org/abs/2412.16331v3</id>
     <title>Efficient points in a sum of sets of alternatives</title>
-    <updated>2025-10-27T13:44:45Z</updated>
-    <link href="https://arxiv.org/abs/2412.16331v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2412.16331v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-14T19:16:07Z</updated>
+    <link href="https://arxiv.org/abs/2412.16331v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.16331v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>The concept of efficiency plays a prominent role in the formal solution of decision problems that involve incomparable alternatives. This paper develops necessary and sufficient conditions for the efficient points in a sum of sets of alternatives to be identical to the efficient points in one of the summands. Some of the conditions cover both finite and infinite sets; others are shown to hold only for finite sets. Examples are provided that illustrate these results.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-12-20T20:42:12Z</published>
@@ -10647,12 +10653,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2412.19892v2</id>
+    <id>http://arxiv.org/abs/2412.19892v3</id>
     <title>Asymptotic behavior of Carleman weight functions and application to controllability</title>
-    <updated>2026-03-15T21:33:42Z</updated>
-    <link href="https://arxiv.org/abs/2412.19892v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2412.19892v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In the development of controllability and inverse problem results for semi-discrete systems, by using Carleman estimates, it is required to estimate of the discrete operators applied to Carleman weight functions. This work aims to establish the asymptotic behavior of Carleman weight functions under these discrete operators. We provide a characterization of the error term in arbitrary order and dimension, extending previously known results. This generalization is of independent interest due to its applications in deriving Carleman estimates for semi-discrete stochastic operators. The aforementioned estimates hold for Carleman weight functions used for parabolic, hyperbolic, and elliptic operators, which are applied to obtain control and inverse problems results for those operators. We apply these results to obtain $φ$-controllability result for a fully discrete parabolic operator, which is based on a Carleman estimate for a fully-discrete parabolic operator.</summary>
+    <updated>2026-12-02T17:16:06Z</updated>
+    <link href="https://arxiv.org/abs/2412.19892v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.19892v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the development of controllability and inverse problem results for semi-discrete systems, by using Carleman estimates, it is required to estimate of the discrete operators applied to Carleman weight functions. This work aims to establish the asymptotic behavior of Carleman weight functions under these discrete operators. We provide a characterization of the error term in arbitrary order and dimension, extending previously known results. This generalization is of independent interest due to its applications in deriving Carleman estimates for semi-discrete deterministic and stochastic operators. The aforementioned estimates hold for Carleman weight functions used for parabolic, hyperbolic, and elliptic operators, which are applied to obtain control and inverse problems results for those operators. As an application, we derive a Carleman estimate for an adjoint fully discrete parabolic operator in arbitrary dimension, from which a relaxed observability inequality and a $φ$-null controllability result, with controls bounded uniformly with respect to the discretization parameters, are obtained.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-12-27T19:00:59Z</published>
     <arxiv:primary_category term="math.OC"/>

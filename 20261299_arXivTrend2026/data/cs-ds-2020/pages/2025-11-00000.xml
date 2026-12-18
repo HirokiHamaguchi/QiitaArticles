@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/wKddnG5xBdEM896lv2/ZWEWRDt8</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202511010000 TO 202511302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:19:46Z</updated>
+  <updated>2026-12-18T15:09:24Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202511010000+TO+202511302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>224</opensearch:totalResults>
@@ -396,11 +396,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2511.02960v6</id>
+    <id>http://arxiv.org/abs/2511.02960v7</id>
     <title>The Contiguous Art Gallery Problem is in Θ(n log n)</title>
-    <updated>2026-07-09T08:04:52Z</updated>
-    <link href="https://arxiv.org/abs/2511.02960v6" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2511.02960v6" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-09T12:39:34Z</updated>
+    <link href="https://arxiv.org/abs/2511.02960v7" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.02960v7" rel="related" type="application/pdf" title="pdf"/>
     <summary>Recently, a natural variant of the Art Gallery problem, known as the \emph{Contiguous Art Gallery problem} was proposed. Given a simple polygon $P$, the goal is to partition its boundary $\partial P$ into the smallest number of contiguous segments such that each segment is completely visible from some point in $P$. Unlike the classical Art Gallery problem, which is NP-hard, this variant is polynomial-time solvable. At SoCG~2025, three independent works presented algorithms for this problem, each achieving a running time of $O(k n^5 \log n)$ (or $O(n^6\log n)$), where $k$ is the size of an optimal solution. Interestingly, these results were obtained using entirely different approaches, yet all led to roughly the same asymptotic complexity, suggesting that such a running time might be inherent to the problem.
   We show that this is not the case. In the real RAM-model, the prevalent model in computational geometry, we present an $O(n \log n)$-time algorithm, achieving an $O(k n^4)$ factor speed-up over the previous state-of-the-art. We also give a straightforward sorting-based lower bound by reducing from the set intersection problem. We thus show that the Contiguous Art Gallery problem is in $Θ(n \log n)$.</summary>
     <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
@@ -441,11 +441,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2511.03752v1</id>
+    <id>http://arxiv.org/abs/2511.03752v2</id>
     <title>Attractors Is All You Need: Parity Games In Polynomial Time</title>
-    <updated>2025-11-04T21:54:11Z</updated>
-    <link href="https://arxiv.org/abs/2511.03752v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2511.03752v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-22T17:04:38Z</updated>
+    <link href="https://arxiv.org/abs/2511.03752v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.03752v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>This paper provides a polynomial-time algorithm for solving parity games that runs in $\mathcal{O}(n^{2}\cdot(n + m))$ time-ending a search that has taken decades. Unlike previous attractor-based algorithms, the presented algorithm only removes regions with a determined winner. The paper introduces a new type of attractor that can guarantee finding the minimal dominion of a parity game. The attractor runs in polynomial time and can peel the graph empty.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
@@ -453,6 +453,7 @@
     <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LO" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-11-04T21:54:11Z</published>
+    <arxiv:comment>I withdraw this preprint because the algorithm is incorrect. Tom van Dijk provided a four-vertex counterexample, Odd owns all four vertices, labelled by priority. The moves $0\to1\to2\to4$ are forced; from 4, Odd chooses 0 or 2. Even wins every play, yet for d=4 the first pruning step discards the entire Even dominion, contradicting Lemma 3. The claimed polynomial-time result does not follow</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Rick van der Heijden</name>
@@ -4229,16 +4230,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2511.20376v5</id>
+    <id>http://arxiv.org/abs/2511.20376v6</id>
     <title>Robust Algorithms for Finding Cliques in Random Intersection Graphs via Sum-of-Squares</title>
-    <updated>2026-04-10T10:46:59Z</updated>
-    <link href="https://arxiv.org/abs/2511.20376v5" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2511.20376v5" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-26T22:48:39Z</updated>
+    <link href="https://arxiv.org/abs/2511.20376v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.20376v6" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study efficient algorithms for recovering cliques in dense random intersection graphs (RIGs). In this model, $d = n^{Ω(1)}$ cliques of size approximately $k$ are randomly planted by choosing the vertices to participate in each clique independently with probability $δ$. While there has been extensive work on recovering one, or multiple disjointly planted cliques in random graphs, the natural extension of this question to recovering overlapping cliques has been, surprisingly, largely unexplored. Moreover, because every vertex can be part of polynomially many cliques, this task is significantly more challenging than in case of disjointly planted cliques (as recently studied by Kothari, Vempala, Wein and Xu [COLT'23]).
   In this work we obtain the first efficient algorithms for recovering the community structure of RIGs both from the perspective of exact and approximate recovery. Our algorithms are further robust to noise, monotone adversaries, and a certain, optimal number of edge corruptions. They work whenever $k \gg \sqrt{n \log(n)}$. Our techniques follow the proofs-to-algorithms framework utilizing the sum-of-squares hierarchy.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-11-25T14:58:24Z</published>
-    <arxiv:comment>Corrected definition 1.1 of random intersection graphs on page 1. Of course, we have p &gt; q, not p &lt; q. This was a typo in previous versions</arxiv:comment>
+    <arxiv:comment>removed a duplicate paragraph</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Andreas Göbel</name>
@@ -5085,19 +5086,19 @@
     <link rel="related" href="https://doi.org/10.1016/j.cor.2026.107461" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2512.01113v2</id>
+    <id>http://arxiv.org/abs/2512.01113v3</id>
     <title>Efficiently Learning Branching Networks for Multitask Algorithmic Reasoning</title>
-    <updated>2026-07-13T20:34:04Z</updated>
-    <link href="https://arxiv.org/abs/2512.01113v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2512.01113v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Algorithmic reasoning -- the ability to perform step-by-step logical inference -- is a synthetic benchmark for evaluating multi-step reasoning abilities, designed for graph neural networks and also for transformer models. Prior work has evaluated reasoning for executing a single algorithmic task, whereas a more desirable objective is to perform multiple algorithmic reasoning tasks simultaneously. We start by noting that this is inherently difficult due to differences arising from the execution traces of the algorithms (such as depth- vs. breadth-first search), which cause interference when they are trained together.
-  In this paper, we introduce {branching neural networks}, a new architecture for multitask algorithmic reasoning. The main idea is to search for a recursive tree-structured partition of $n$ algorithmic tasks into a $k$-ary tree (divided into $L$ layers). Naive search requires $O(k^{nL})$ complexity; we develop an algorithm that reduces this to $O(nL)$ by solving a convex relaxation at each layer to approximate an optimal partition. Our approach clusters these tasks using gradient-based affinity and can be used on top of any base model.
-  We validate our approach on algorithmic reasoning benchmarks and their extensions with text descriptions. We show that gradient-based affinity scores help estimate true performance with less than 5% error, measured across eight different architectures with up to 34 billion parameters. On the CLRS benchmark, our approach outperforms existing graph neural networks by 3.7% and baselines by 1.2%, while reducing runtime by 48% and memory usage by 26%. The learned branching structure shows a hierarchical clustering of related algorithms. On three text-based graph reasoning benchmarks, our approach improves over baseline methods by 3.2%. Finally, we validate our approach for overlapping community detection.</summary>
+    <updated>2026-11-28T16:22:48Z</updated>
+    <link href="https://arxiv.org/abs/2512.01113v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.01113v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Algorithmic reasoning---the ability to perform step-by-step logical inference---is a synthetic benchmark for evaluating multi-step reasoning abilities, designed for graph neural networks and also for transformer models. Prior work has evaluated reasoning for executing a single algorithmic task, whereas a more desirable objective is to perform multiple algorithmic reasoning tasks simultaneously. We start by noting that this is inherently difficult due to differences arising from the execution traces of the algorithms (such as depth- vs. breadth-first search), which cause interference when they are trained together.
+  In this paper, we introduce branching neural networks, a new architecture for multitask algorithmic reasoning. The main idea is to search for a recursive tree-structured partition of $n$ algorithmic tasks into a $k$-ary tree (divided into $L$ layers). Naive search requires $O(k^{nL})$ complexity; we develop an algorithm that reduces this to $O(nL)$ by solving a convex relaxation at each layer to approximate an optimal partition. Our approach clusters these tasks using gradient-based affinity and can be used on top of any base model.
+  We validate our approach on algorithmic reasoning benchmarks and extensions with text descriptions. We show that gradient-based affinity scores help estimate true performance with less than 5% error, measured across eight architectures with up to 34 billion parameters. On the CLRS benchmark, our approach outperforms existing graph neural networks by 3.7% and baselines by 1.2%, while reducing runtime by 48% and memory usage by 26%. The learned branching structure shows a hierarchical clustering of related algorithms. On three text-based graph reasoning benchmarks, our approach improves over baseline methods by 3.2%. Finally, on a graph with 21 million edges and 500 labelings, we show a 28% accuracy gain and 4.5$times$ runtime reduction.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-11-30T22:19:55Z</published>
-    <arxiv:comment>31 pages. Modified the experiments section and improved exposition</arxiv:comment>
+    <arxiv:comment>32 pages. Fixed an issue in Figure 2 and added a discussion</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Dongyue Li</name>

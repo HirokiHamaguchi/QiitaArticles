@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/S2lV03HognMYKB2MJfjTV7DwN/g</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202501010000 TO 202501312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:18:58Z</updated>
+  <updated>2026-12-18T15:08:35Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202501010000+TO+202501312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>118</opensearch:totalResults>
@@ -941,13 +941,14 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2501.07503v1</id>
+    <id>http://arxiv.org/abs/2501.07503v2</id>
     <title>Big Atomics</title>
-    <updated>2025-01-13T17:19:38Z</updated>
-    <link href="https://arxiv.org/abs/2501.07503v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2501.07503v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In this paper, we give theoretically and practically efficient implementations of Big Atomics, i.e., $k$-word linearizable registers that support the load, store, and compare-and-swap (CAS) operations. While modern hardware supports $k = 1$ and sometimes $k = 2$ (e.g., double-width compare-and-swap in x86), our implementations support arbitrary $k$. Big Atomics are useful in many applications, including atomic manipulation of tuples, version lists, and implementing load-linked/store-conditional (LL/SC). We design fast, lock-free implementations of big atomics based on a novel fast-path-slow-path approach we develop. We then use them to develop an efficient concurrent hash table, as evidence of their utility.
-  We experimentally validate the approach by comparing a variety of implementations of big atomics under a variety of workloads (thread counts, load/store ratios, contention, oversubscription, and number of atomics). The experiments compare two of our lock-free variants with C++ std::atomic, a lock-based version, a version using sequence locks, and an indirect version. The results show that our approach is close to the fastest under all conditions and far outperforms others under oversubscription. We also compare our big atomics based concurrent hash table to a variety of other state-of-the-art hash tables that support arbitrary length keys and values, including implementations from Intel's TBB, Facebook's Folly, libcuckoo, and a recent release from Boost. The results show that our approach of using big atomics in the design of hash tables is a promising direction.</summary>
+    <updated>2026-12-03T16:21:39Z</updated>
+    <link href="https://arxiv.org/abs/2501.07503v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.07503v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Atomic operations, such as load, store, and compare-and-swap (CAS), on single words form the basis of multiprocessor programming. Atomics on multiple adjacent words, i.e., Big Atomics, are a powerful construct with wide utility in concurrent programming and algorithm design. Unfortunately, there are no existing algorithms for big atomics that are simultaneously efficient in theory and practice. Algorithms based on sequence locks work well in practice when processes are not interrupted, but are blocking, and hence not theoretically efficient, nor efficient in practice under contention and oversubscription. On the other hand, theoretically efficient non-blocking solutions (wait-free or lock-free) require a level of indirection and suffer a significant practical cost.
+  In this paper, we present two new algorithms for big atomics, which are non-blocking, but avoid indirection in most cases. The first algorithm is wait-free and supports operations in time proportional to the size of the atomic, but requires storing two copies of each object. The second is lock-free and its memory usage is optimal within low-order terms. Both use a practical caching scheme, in which updated values are temporarily stored using a level of indirection and then are replaced with the direct value.
+  We experimentally evaluate our algorithms, comparing them to traditional locks, sequence locks, hardware transactional memory (HTM), and indirection (wait-free). Comparisons are across a broad set of workloads. Our experiments show that our algorithms, and our lock-free memory-efficient algorithm in particular, perform competitively with the best blocking solution (sequence lock) in friendly conditions, but are significantly better when there are more software threads than hardware threads (oversubscription). We also measure the performance of big atomics as part of ParlayHash, a state-of-the-art concurrent hash map.</summary>
     <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-01-13T17:19:38Z</published>
@@ -959,8 +960,13 @@
       <name>Guy E. Blelloch</name>
     </author>
     <author>
+      <name>Zak Kent</name>
+    </author>
+    <author>
       <name>Siddhartha Jayanti</name>
     </author>
+    <arxiv:doi>10.1145/3816782.3819220</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3816782.3819220" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2501.07745v1</id>
@@ -1181,14 +1187,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2501.09293v7</id>
+    <id>http://arxiv.org/abs/2501.09293v8</id>
     <title>Non-Splitting Coflow Scheduling with Provable Guarantees in Heterogeneous Parallel Networks</title>
-    <updated>2026-06-18T13:28:35Z</updated>
-    <link href="https://arxiv.org/abs/2501.09293v7" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2501.09293v7" rel="related" type="application/pdf" title="pdf"/>
-    <summary>As a prominent network abstraction, coflow models efficiently capture communication patterns in data centers. Since coflow scheduling in large-scale data centers is $\mathcal{NP}$-hard, the existing literature has predominantly focused on limited environments with $m=2$ network cores, relying on flow splitting, which introduces substantial operational overhead. Crucially, no approximation algorithm with provable performance guarantees has been proposed for the more practical, non-splitting coflow scheduling problem, even for the $m=2$ case, let alone for general hybrid architectures. To bridge this critical gap, this paper investigates the non-splitting problem within a hybrid, heterogeneous parallel network featuring multiple network cores ($m \ge 2$) composed of Electronic Packet Switches (EPS), not-all-stop Optical Circuit Switches (OCS), and all-stop OCS. We propose three unified polynomial-time approximation algorithms that minimize the makespan and the total weighted coflow completion time across this hybrid environment without incurring any splitting overhead. Let $τ$ denote the maximum flow degree across all ports in the network, and let $m$ be the number of network cores. To minimize the makespan, our algorithm achieves an approximation ratio of $2\min\left\{2τ-1, m+τ-1\right\}$ in the hybrid architecture. To minimize the total weighted coflow completion time, our algorithm achieves an approximation ratio of $16\min\left\{2τ-1, 2m+τ-1\right\}$ in the hybrid architecture. Moreover, we characterize the approximation ratios of our algorithm under different architectural combinations.</summary>
+    <updated>2026-12-01T09:02:18Z</updated>
+    <link href="https://arxiv.org/abs/2501.09293v8" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.09293v8" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A coflow is a collection of parallel flows whose completion time is that of its last flow. Data centers increasingly operate several switching fabrics in parallel, combining Electronic Packet Switches (EPS) with Optical Circuit Switches (OCS) whose circuits are reconfigured either asynchronously (not-all-stop) or synchronously (all-stop). Existing approximation algorithms for hybrid EPS/OCS fabrics consider two cores and split flows across them, while existing non-splitting algorithms for multiple cores consider cores of a single type. This paper studies non-splitting coflow scheduling on $m \ge 2$ heterogeneous cores of all three types, where every flow is transmitted through one core and a circuit may carry several flows. We formulate a linear program (LP) that charges reconfiguration delays per circuit, prove that it is a relaxation, and compute its optimal makespan bound exactly in polynomial time. A heavy-core rounding assigns flows to cores, and single-core schedulers order the traffic on each core. Let $τ$ be the maximum number of flows incident to a port. For the makespan, we prove bounds of $\min\{τ, m\}$, $2\min\{τ, m\}$, and $2\min\{2τ-1, m+τ-1, 2m\}$ for EPS, not-all-stop OCS, and all-stop OCS cores; a hybrid network inherits the bound of its weakest core type, which is at most $4m$. For the total weighted coflow completion time, an interval-indexed LP and a group schedule yield $8R$ for zero and $8R+4$ for arbitrary release times, where $R \le 8m$ is the per-group factor. We also show that assignment heuristics that ignore reconfiguration delays have unbounded ratios, and that our algorithms can be combined with any heuristic without losing their guarantees. In simulations, the LP-based schemes outperform schemes that ignore reconfiguration delays, and LP-Greedy matches reconfiguration-aware heuristics on average and does better on adversarial instances.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-01-16T05:01:22Z</published>
+    <arxiv:comment>36 pages, 9 figures, 11 tables. Source code and raw simulation results are available as ancillary files</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Chi-Yeh Chen</name>
@@ -2300,18 +2307,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2501.16419v4</id>
+    <id>http://arxiv.org/abs/2501.16419v5</id>
     <title>Near-Optimal Parameter Tuning of Level-1 QAOA for Ising Models</title>
-    <updated>2026-07-03T05:10:24Z</updated>
-    <link href="https://arxiv.org/abs/2501.16419v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2501.16419v4" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-27T08:08:34Z</updated>
+    <link href="https://arxiv.org/abs/2501.16419v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.16419v5" rel="related" type="application/pdf" title="pdf"/>
     <summary>The Quantum Approximate Optimisation Algorithm (QAOA) tackles combinatorial optimisation problems by encoding their solutions into the ground state of an Ising Hamiltonian prepared by a $p$-level parameterised circuit, with the angles tuned classically. Parameter optimisation is widely regarded as a central bottleneck, even for the shallowest circuits. Focusing on QAOA at $p=1$ (QAOA$_1$), we show that tuning the two angles $(γ, β)$ for weighted Ising models is not a black-box search but a structured signal-processing problem. We prove that the QAOA$_1$ expectation value is a partial Fourier series in $γ$ whose frequencies are determined explicitly by the problem's couplings and fields, giving instance-wise bandwidth bounds and, via the Nyquist--Shannon theorem, the sampling resolution needed to avoid the aliasing that causes coarse-grid searches to return spurious optima. We then eliminate the mixer angle analytically, computing $β^*(γ)$ in closed form to reduce the search to one dimension, and apply a subdivision algorithm that locates the globally optimal $γ$ in polynomial time with a certificate of optimality when the weights are commensurable and bounded. For regular weighted graphs, we further prove the conventional wisdom that the globally optimal $γ^* \in \mathbb{R}^+$ concentrates near zero and coincides with the first local optimum, giving a rigorous account of the empirical success of small-angle initialisation and allowing gradient descent to replace exhaustive line searches. Validated within Recursive QAOA (RQAOA) on weighted instances of 128 and 256 qubits, our method consistently outperforms both coarsely optimised RQAOA and semidefinite programming.</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-01-27T19:00:00Z</published>
-    <arxiv:comment>64 pages, 7 Figures, Updated Abstract, Accepted into Quantum</arxiv:comment>
+    <arxiv:comment>64 pages, 7 Figures, Accepted into Quantum, Updated Funding Information</arxiv:comment>
     <arxiv:primary_category term="quant-ph"/>
     <arxiv:journal_ref>Quantum 10, 2158 (2026)</arxiv:journal_ref>
     <author>
@@ -2582,15 +2589,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2501.18010v1</id>
+    <id>http://arxiv.org/abs/2501.18010v2</id>
     <title>Sequential Testing with Subadditive Costs</title>
-    <updated>2025-01-29T21:53:54Z</updated>
-    <link href="https://arxiv.org/abs/2501.18010v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2501.18010v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In the classic sequential testing problem, we are given a system with several components each of which fails with some independent probability. The goal is to identify whether or not some component has failed. When the test costs are additive, it is well known that a greedy algorithm finds an optimal solution. We consider a much more general setting with subadditive cost functions and provide a $(4ρ+γ)$-approximation algorithm, assuming a $γ$-approximate value oracle (that computes the cost of any subset) and a $ρ$-approximate ratio oracle (that finds a subset with minimum ratio of cost to failure probability). While the natural greedy algorithm has a poor approximation ratio in the subadditive case, we show that a suitable truncation achieves the above guarantee. Our analysis is based on a connection to the minimum sum set cover problem. As applications, we obtain the first approximation algorithms for sequential testing under various cost-structures: $(5+ε)$-approximation for tree-based costs, $9.5$-approximation for routing costs and $(4+\ln n)$ for machine activation costs. We also show that sequential testing under submodular costs does not admit any poly-logarithmic approximation (assuming the exponential time hypothesis).</summary>
+    <updated>2026-11-25T20:44:31Z</updated>
+    <link href="https://arxiv.org/abs/2501.18010v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.18010v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the classic sequential testing problem, we are given a system with several components each of which fails with some independent probability. The goal is to identify whether or not some component has failed. When the test costs are additive, it is well known that a greedy algorithm finds an optimal solution. We consider a much more general setting with subadditive cost functions and provide a $(4ρ+γ)$-approximation algorithm, assuming a $γ$-approximate value oracle (that computes the cost of any subset) and a $ρ$-approximate ratio oracle (that finds a subset with minimum ratio of cost to failure probability). While the natural greedy algorithm has a poor approximation ratio in the subadditive case, we show that a suitable truncation achieves the above guarantee. Our analysis is based on a connection to the minimum sum set cover problem. As applications, we obtain the first approximation algorithms for sequential testing under various cost-structures: $(5+ε)$-approximation for tree-based costs, $9.5$-approximation for routing costs and $(4+\ln n)$ for machine activation costs. We complement these algorithmic results with some hardness results: (i) sequential testing under submodular costs does not admit any poly-logarithmic approximation (assuming the exponential time hypothesis), and (ii) sequential testing under batch costs is NP-hard.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-01-29T21:53:54Z</published>
-    <arxiv:comment>21 pages, 3 figures</arxiv:comment>
+    <arxiv:comment>24 pages, 3 figures</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Blake Harris</name>

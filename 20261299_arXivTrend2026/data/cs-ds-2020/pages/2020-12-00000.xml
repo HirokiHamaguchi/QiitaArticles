@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/3iH5sFIPEyH7IUE0bjIvmm2LBmo</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202012010000 TO 202012312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:15:07Z</updated>
+  <updated>2026-12-18T15:03:44Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202012010000+TO+202012312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>156</opensearch:totalResults>
@@ -925,17 +925,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2012.03906v2</id>
+    <id>http://arxiv.org/abs/2012.03906v3</id>
     <title>Breaking the Barrier of 2 for the Competitiveness of Longest Queue Drop</title>
-    <updated>2024-05-15T08:55:10Z</updated>
-    <link href="https://arxiv.org/abs/2012.03906v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2012.03906v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-09T16:13:02Z</updated>
+    <link href="https://arxiv.org/abs/2012.03906v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2012.03906v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We consider the problem of managing the buffer of a shared-memory switch that transmits packets of unit value. A shared-memory switch consists of an input port, a number of output ports, and a buffer with a specific capacity. In each time step, an arbitrary number of packets arrive at the input port, each packet designated for one output port. Each packet is added to the queue of the respective output port. If the total number of packets exceeds the capacity of the buffer, some packets have to be irrevocably evicted. At the end of each time step, each output port transmits a packet in its queue and the goal is to maximize the number of transmitted packets.
-  The Longest Queue Drop (LQD) online algorithm accepts any arriving packet to the buffer. However, if this results in the buffer exceeding its memory capacity, then LQD drops a packet from whichever queue is currently the longest, breaking ties arbitrarily. The LQD algorithm was first introduced in 1991, and is known to be $2$-competitive since 2001. Although LQD remains the best known online algorithm for the problem and is of practical interest, determining its true competitiveness is a long-standing open problem. We show that LQD is 1.6918-competitive, establishing the first $(2-\varepsilon)$ upper bound for the competitive ratio of LQD, for a constant $\varepsilon&gt;0$.</summary>
+  The Longest Queue Drop (LQD) online algorithm accepts any arriving packet to the buffer. However, if this results in the buffer exceeding its memory capacity, then LQD drops a packet from whichever queue is currently the longest, breaking ties arbitrarily. The LQD algorithm was first introduced in 1991, and is known to be $2$-competitive since 2001. Although LQD remains the best known online algorithm for the problem and is of practical interest, determining its true competitiveness is a long-standing open problem. We show that LQD is 1.6748-competitive, establishing the first $(2-\varepsilon)$ upper bound for the competitive ratio of LQD, for a constant $\varepsilon&gt;0$.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2020-12-07T18:35:15Z</published>
-    <arxiv:comment>A preliminary version appeared at ICALP 2021. This version contains an improved analysis which yields a slightly better upper bound. 30 pages</arxiv:comment>
+    <arxiv:comment>A preliminary version appeared at ICALP 2021, the paper is published at TALG. This version contains an improved and simplified analysis which yields a slightly better upper bound, and also fixes an issue in Lemma 6.5 of the TALG paper, pointed out by Davydow and Nikolenko in arXiv:2609.19157. 30 pages</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
+    <arxiv:journal_ref>ACM Trans. Algorithms 20(4): 38:1-38:29 (2024)</arxiv:journal_ref>
     <author>
       <name>Antonios Antoniadis</name>
     </author>
@@ -948,6 +949,8 @@
     <author>
       <name>Pavel Veselý</name>
     </author>
+    <arxiv:doi>10.1145/3676887</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3676887" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2012.03923v1</id>

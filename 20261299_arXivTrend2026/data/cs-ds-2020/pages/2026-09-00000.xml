@@ -2,10 +2,10 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/jI7KblPeXpYDVLpAr8Ky2wibzyU</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202609010000 TO 202609302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:20:33Z</updated>
+  <updated>2026-12-18T15:10:14Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202609010000+TO+202609302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
-  <opensearch:totalResults>463</opensearch:totalResults>
+  <opensearch:totalResults>464</opensearch:totalResults>
   <opensearch:startIndex>0</opensearch:startIndex>
   <entry>
     <id>http://arxiv.org/abs/2609.00678v2</id>
@@ -215,11 +215,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.02498v1</id>
+    <id>http://arxiv.org/abs/2609.02498v2</id>
     <title>The Price of Almost Navigability</title>
-    <updated>2026-09-02T12:05:47Z</updated>
-    <link href="https://arxiv.org/abs/2609.02498v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.02498v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-01T09:26:21Z</updated>
+    <link href="https://arxiv.org/abs/2609.02498v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.02498v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Navigability is a fundamental property of graph-based search structures and plays an important role in the analysis of nearest-neighbor algorithms. Informally, a graph is navigable if, from any current point and toward any desired target, there is always an outgoing edge that moves strictly closer to that target. While this property provides a strong guarantee for greedy search, it can be inherently expensive: in the worst case, navigable graphs require $Ω(n^{3/2})$ edges, where $n$ is the size of the dataset.
   Recently, Avi and Musco introduced $(1-ε)$-almost navigability, a natural relaxation in which, from every current point, such a progress-making edge is required for almost all targets, while an $ε$ fraction of targets may fail this condition \cite{avimusco2026almost}. They showed that every dataset admits such a graph with $O(n/ε)$ edges.
   In this work, we prove a matching lower bound, establishing the optimality of their construction and giving a complete characterization of the sparsity achievable by almost-navigable graphs. For most values of $ε$, our hard instances lie in Euclidean spaces of polylogarithmic dimension, across the full worst-case range of $ε$, dimension $d=O(\sqrt{n}\log^{3/2} n)$ suffices. The same construction also sharpens our understanding of ordinary navigability: in the latter dimension, we exhibit datasets for which every navigable graph has $Ω(n^{3/2})$ edges.
@@ -559,15 +559,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.04505v1</id>
+    <id>http://arxiv.org/abs/2609.04505v2</id>
     <title>Statistics of Similarity Graphs in Node-Arrival Streams</title>
-    <updated>2026-09-03T21:47:41Z</updated>
-    <link href="https://arxiv.org/abs/2609.04505v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.04505v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-08T22:30:52Z</updated>
+    <link href="https://arxiv.org/abs/2609.04505v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.04505v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this paper, we study several statistical problems on similarity graphs in the node-arrival streaming model, including degree moments, diversity index, degree-moment sampling, and diversity sampling. We develop constant-pass, sublinear-space streaming algorithms for these problems and establish space lower bounds that nearly match the upper bounds in their dependence on the stream length.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-09-03T21:47:41Z</published>
-    <arxiv:comment>27 pages</arxiv:comment>
+    <arxiv:comment>Accepted at ICDT 2027</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Kaiwen Liu</name>
@@ -1843,17 +1843,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.09837v1</id>
+    <id>http://arxiv.org/abs/2609.09837v2</id>
     <title>On the Parameterized Complexity of Coloring Discovery</title>
-    <updated>2026-09-09T07:43:57Z</updated>
-    <link href="https://arxiv.org/abs/2609.09837v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.09837v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-24T21:55:39Z</updated>
+    <link href="https://arxiv.org/abs/2609.09837v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.09837v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Coloring Discovery asks whether a possibly improper initial coloring can be made proper within a prescribed number of allowed changes. We study the parameterized complexity of three modification step models that were studied previously in the literature: recoloring one vertex (color flipping), swapping the colors of arbitrary vertices (color swapping), and swapping colors only across an edge (color sliding). For color flipping, we give exact fixed-parameter algorithms for the parameters vertex cover and distance to complete. For color swapping, we obtain fixed-parameter tractability for the parameter vertex cover plus the number of colors. Our lower bounds show W[1]-hardness for treedepth plus feedback vertex set in the color flipping model and for the number of colors plus bandwidth or distance to disjoint paths in the swapping and sliding models. All three variants remain NP-complete with four colors on graphs of diameter two.</summary>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-09-09T07:43:57Z</published>
-    <arxiv:comment>22 pages, 4 figures, submitted to SOFSEM 2027</arxiv:comment>
+    <arxiv:comment>22 pages, 4 figures. Appears in the Proceedings of the 52nd International Conference on Current Trends in Theory and Practice of Computer Science (Sofsem 2027)</arxiv:comment>
     <arxiv:primary_category term="cs.CC"/>
     <author>
       <name>Eric Decker</name>
@@ -2258,17 +2258,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.12076v1</id>
-    <title>Accelerating the Local Push Primitive for PageRank Computation</title>
-    <updated>2026-09-10T18:05:23Z</updated>
-    <link href="https://arxiv.org/abs/2609.12076v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.12076v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We propose a local algorithm that computes an $\varepsilon$-approximate PageRank vector in the sense of Andersen, Chung, and Lang (ACL; Internet Math. 2007) with teleportation parameter $α$ in $\widetilde{O}\bigl(1 / \bigl(\sqrtα \, \varepsilon\bigr)\bigr)$ time with high probability, improving the $O\bigl(1/(α\varepsilon)\bigr)$ running time of their original local push method. Our method also applies to the $\ell_1$-regularized PageRank problem with a running time of $\widetilde{O}\bigl(1 / \bigl(\sqrtα \, ρ\bigr)\bigr)$ for regularization parameter $ρ$, giving a positive answer to the open problem posed by Fountoulakis and Yang (COLT 2022).
-  Our faster primitive has the potential to improve a broad range of graph algorithms that rely on local push. For example, substituting our primitive into the ACL framework directly yields faster PageRank-based local graph clustering, and we also develop reductions that lead to faster algorithms for effective resistance estimation.
-  Our main technical contribution is a potential-function analysis of a refinement of the active-set method of Wei and Yang (preprint 2026), which repeatedly invokes an SDD solver on the current active set of nodes and expands the set. We relate the potential decreases over consecutive blocks of expansions to show that the number of expansions is bounded by $\widetilde{O}\bigl(1 / \sqrtα\bigr)$.</summary>
+    <id>http://arxiv.org/abs/2609.12076v2</id>
+    <title>Revisiting Local Push: Faster Algorithms and Optimal Query Complexity for PageRank and Effective Resistance</title>
+    <updated>2026-12-14T15:18:05Z</updated>
+    <link href="https://arxiv.org/abs/2609.12076v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.12076v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The classic local push primitive by Andersen, Chung, and Lang (ACL; Internet Math. 2007) computes an ACL $\varepsilon$-approximate PageRank vector in $O(1 / (α\varepsilon))$ time using $O(1/\varepsilon)$ graph queries, where $α\in(0,1)$ is the teleportation parameter of PageRank. We give a randomized algorithm that improves the time complexity to $\widetilde{O}(\min\{1/(\sqrtα\varepsilon),1/\varepsilon^2\})$ while maintaining the $O(1/\varepsilon)$ query complexity. This primitive yields faster algorithms for PageRank-based local graph clustering and single-pair PageRank estimation. Our method also resolves the open problem posed by Fountoulakis and Yang (COLT 2022) on accelerating $\ell_1$-regularized PageRank computation.
+  Our primitive is based on a conceptual process that maintains a growing active set of nodes: it performs the classic push operations on the current set until convergence, and then expands the set and repeats the process if necessary. We show that for each active set, the limiting state can be approximated in $\widetilde{O}(1/\varepsilon)$ time by solving a symmetric diagonally dominant linear system on the set. We also show that the number of expansions is $\widetilde{O}\bigl(1/\sqrtα\bigr)$ by analyzing the decreases in a potential function over consecutive blocks of expansions.
+  We further study single-pair effective resistance estimation and give a new approach that combines successive calls to the local push primitive with random-walk sampling. Even with the original local push method, this approach improves the dependence on the spectral gap in existing running-time bounds, and using our faster primitive yields an additional speedup. We also establish lower bounds to show that our query complexities for single-pair PageRank and effective resistance estimation are nearly optimal.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-09-10T18:05:23Z</published>
-    <arxiv:comment>32 pages</arxiv:comment>
+    <arxiv:comment>62 pages, 6 figures; v2: merged with arXiv:2608.16339, added query lower bounds, and revised the presentation throughout</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Guanyu Cui</name>
@@ -2401,17 +2401,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.12508v1</id>
+    <id>http://arxiv.org/abs/2609.12508v2</id>
     <title>Differential Privacy Meets Fixed Parameter Tractability: Algorithms and Lower Bounds</title>
-    <updated>2026-09-11T07:13:24Z</updated>
-    <link href="https://arxiv.org/abs/2609.12508v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.12508v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study combinatorial optimization problems under the constraint of $ε$-differential privacy ($ε$-DP). Given the strong lower bounds for explicitly outputting solutions, we work within the implicit representation framework of Gupta et al. (SODA 2010), where a private polynomial-time randomized "encoder" generates a representation of a solution, and a "decoder" uses this representation along with the input to extract a valid final solution.
+    <updated>2026-12-09T19:35:42Z</updated>
+    <link href="https://arxiv.org/abs/2609.12508v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.12508v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study combinatorial optimization problems under the constraint of $\varepsilon$-differential privacy ($\varepsilon$-DP). Given the strong lower bounds for explicitly outputting solutions, we work within the implicit representation framework of Gupta et al. (SODA 2010), where a private polynomial-time randomized "encoder" generates a representation of a solution, and a "decoder" uses this representation along with the input to extract a valid final solution.
   In this work, we generalize this framework by allowing the encoder to run in fixed-parameter tractable time. This circumvents approximation barriers inherent to polynomial-time algorithms and obtains improved guarantees for many fundamental combinatorial optimization problems.
-  Finally, we establish the first representation-independent lower bounds for our framework. Assuming a non-uniform variant of the Gap Exponential Time Hypothesis, for sufficiently small $ε&gt; 0$, we prove that no $ε$-DP encoder-decoder pair can achieve certain approximation guarantees, if the decoder runs in subexponential time. We further provide representation-dependent lower bounds that hold even for larger $ε$.</summary>
+  Finally, we establish the first representation-independent lower bounds for our framework. To this end, we propose the Exponential Probability Hypothesis (EPH)---which postulates that no randomized polynomial-time algorithm can output a satisfying assignment of a satisfiable $N$-variable 3-CNF formula with probability $2^{-o(N)}$---and its gap variant (Gap-EPH). Assuming a non-uniform variant of Gap-EPH, for sufficiently small $\varepsilon &gt; 0$, we prove that no $\varepsilon$-DP encoder--decoder pair (with a polynomial-time decoder) can achieve certain approximation guarantees, regardless of the encoder's running time. We further provide representation-dependent lower bounds that hold even for larger $\varepsilon$.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-09-11T07:13:24Z</published>
+    <arxiv:comment>Following the refutation of ETH, we replace ETH-related assumptions with the newly proposed Gap Exponential Probability Hypothesis (Gap-EPH) in our representation-independent lower bounds</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Pritish Kamath</name>
@@ -3111,11 +3112,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.15247v1</id>
+    <id>http://arxiv.org/abs/2609.15247v2</id>
     <title>A Faster Undirected Single-Source Shortest Path Algorithm</title>
-    <updated>2026-09-14T09:05:49Z</updated>
-    <link href="https://arxiv.org/abs/2609.15247v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.15247v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-01T09:34:40Z</updated>
+    <link href="https://arxiv.org/abs/2609.15247v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.15247v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>The single-source shortest paths (SSSP) problem in graphs with non-negative edge weights is one of the most classic problems in algorithms. For decades, the best known running time in the comparison-addition model was the $O(m+n\log n)$ bound of Dijkstra's algorithm with Fibonacci heaps.
   Recently, Duan, Mao, Shu, and Yin (FOCS'23) gave a randomized $O(m\log^{1/2} n \log\log^{1/2} n)$-time algorithm for SSSP in weighted undirected graphs. For weighted directed graphs, Duan, Mao, Mao, Shu, and Yin (STOC'25) gave an $O(m\log^{2/3} n)$-time algorithm for SSSP. Very recently, Duan, Mao, Shu, and Yin (ICALP'26) obtained an algorithm for directed graphs whose running time matches the $O(m\log^{1/2} n \log\log^{1/2} n)$ time of the undirected case.
   In this paper, we present a faster algorithm for SSSP in weighted undirected graphs, giving the first improvement in running time since the FOCS'23 breakthrough of Duan, Mao, Shu, and Yin. Our algorithm runs in $O(m\log^{1/2} n \log\log^{1/4} n \log\log\log^{1/4} n)$ time, improving the previous running time by a factor of $(\frac{\log\log n}{\log\log\log n})^{1/4}$.
@@ -3186,12 +3187,13 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.15510v1</id>
-    <title>Perfectly Guarding Straits: Exact Algorithms for Weak Visibility Polygons</title>
-    <updated>2026-09-14T13:02:04Z</updated>
-    <link href="https://arxiv.org/abs/2609.15510v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.15510v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The Art Gallery Problem (AGP) asks for the fewest guards that see all of a simple polygon. It is $\exists\mathbb{R}$-complete, hence NP-hard. We show that for a particular class of polygons, confining guards to a single edge makes AGP exactly and efficiently solvable. We call this the Strait Guarding Problem (SGP). Its input is a weak visibility polygon (WVP): a simple polygon where every point is seen from some point of one fixed edge, the base. SGP places the fewest guards on the base that jointly see the whole polygon. First, a structural fact: guards on the base edge that cover the boundary already cover the entire interior, turning a two-dimensional covering problem into a one-dimensional one. Our main result is the Witness-Guard Algorithm, which solves SGP exactly in $O((n + \mathrm{OPT} \cdot ρ)(\log n + \log \mathrm{OPT}))$ time, where $ρ$ is the number of reflex vertices in the WVP and OPT is the minimum number of guards. It is output-sensitive and certifies optimality by a witness set of size OPT derived from its output. We also study the guarding-the-vertex version and prove a tight $Θ(n \log n)$ bound, with the lower bound following from Sorting. As a corollary of SGP, we obtain two results for altitude terrain guarding (ATG), a special case that SGP generalizes. We give a linear-time perfect-guarding algorithm, improving the previous $O(n^2 \log n)$ bound of Daescu, Friedrichs, Malik, Polishchuk and Schmidt. We also resolve their problem on the minimum guarding altitude, in $O(nk + k^2 \log k)$ time, improving on the $O(k^2 λ_{k-1}(n) \log n)$ bound of Kang, Kim and Ahn.</summary>
+    <id>http://arxiv.org/abs/2609.15510v2</id>
+    <title>Perfectly Guarding Straits: Exact Algorithms for Guarding Weak Visibility Polygons from Their Base</title>
+    <updated>2026-12-03T09:28:58Z</updated>
+    <link href="https://arxiv.org/abs/2609.15510v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.15510v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Abrahamsen, Adamaszek, and Miltzow showed that the Art Gallery Problem is $\exists\mathbb{R}$-complete (JACM 2022). We show that it becomes exactly solvable when all guards must lie on the base of a weak visibility polygon. Every point of such a polygon is seen from some point of its base. We call this problem the Strait Guarding Problem (SGP). The points of the base that see a given point form an interval. Yet SGP is not a finite interval-stabbing problem. The minimum number $\mathrm{OPT}$ of guards can be arbitrarily large even for six-vertex polygons. Hence no function of the number $n$ of vertices bounds $\mathrm{OPT}$. A candidate set whose size depends only on $n$ cannot always contain an optimal solution.
+  Our algorithm for SGP runs in $O((n + \mathrm{OPT}\cdotρ)(\log n + \log\mathrm{OPT}))$ time. Here $ρ$ is the number of reflex vertices. Each guard is determined by one of $O(n)$ points fixed in advance or by a shadow point of the previous guard. A shadow point is a boundary point where the view of a guard is cut off by a reflex vertex. One ray-shooting query finds it. The algorithm also returns $\mathrm{OPT}$ boundary points such that no point of the base sees two of them. This witness set proves that the guard set is optimal. So every weak visibility polygon is perfect with respect to its base. Altitude terrain guarding is a special case of SGP with guards on a horizontal line above a terrain. At a fixed height, we compute an optimal guard set and a matching witness set in $O(n)$ time. Computing such a witness set previously took $O(n^2\log n)$ time (CGTA 2019). We also find the least height at which $m$ guards suffice. This takes $O(nm\log n\log(m+1) + nm^2)$ time and improves the bound based on Davenport-Schinzel sequences (IWOCA 2025) for every $m \ge 4$. Guarding only the vertices takes $Θ(n\log n)$ time in the algebraic computation-tree model.</summary>
     <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
@@ -3895,19 +3897,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.17782v2</id>
+    <id>http://arxiv.org/abs/2609.17782v3</id>
     <title>A 3.1462-Competitive Algorithm for Matroid Secretary</title>
-    <updated>2026-09-20T18:30:37Z</updated>
-    <link href="https://arxiv.org/abs/2609.17782v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.17782v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The matroid secretary problem asks an online algorithm to select a high-weight independent set from elements arriving in uniformly random order, with immediate and irrevocable decisions. Singla (2026) recently gave a $4$-competitive algorithm for arbitrary matroids using only the number of elements and independence queries on already-arrived elements. Following his approach of maintaining a dynamically updated reference set, we introduce random deletions and a time-dependent acceptance rule, improving the competitive ratio to $C_*\approx3.1462$ in the same information model, where $C_*-\log C_*=2$. Our ordinal algorithm accepts every element of a fixed canonical optimum with probability exactly $1/C_*$ and uses $O(n^2)$ independence queries. The algorithm maintains a greedy reference solution, protects only accepted elements, and randomly deletes unaccepted reference-basis elements. A time-dependent acceptance rule makes the accepted set, conditional on the reference set, an independent thinning of its greedy basis. The resulting guarantee has a direct analytic proof.</summary>
+    <updated>2026-12-02T12:55:16Z</updated>
+    <link href="https://arxiv.org/abs/2609.17782v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.17782v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the matroid secretary problem, a set of elements arrives one at a time in a uniformly random order, and the weight of each element is revealed only when it arrives. The goal is to maximize the total weight of the selected elements, subject to the constraint that they form an independent set of a given matroid. An online algorithm must decide immediately and irrevocably whether to select each arriving element. Singla (2026) recently resolved the long-standing open question of whether a constant competitive ratio is achievable for every matroid by giving a $4$-competitive algorithm. His algorithm requires only the number of elements and the ability to ask, for any set of already-arrived elements, whether that set is independent in the matroid.
+  With access to the same information, we provide an algorithm, Dynamic Thinning, with an improved competitive ratio of $C_*\approx3.1462$, where $C_*-\log C_*=2$. Like Singla's algorithm, it maintains a set of previously seen elements and accepts an arriving element only if it belongs to the maximum-weight independent subset of the maintained set together with that element. In addition, between consecutive arrivals, the algorithm may randomly remove unselected elements from the maintained set, and in certain cases it accepts an arriving element with a probability that depends on when it arrives. The frequency of these removals and the acceptance probabilities are chosen so that each element of a fixed maximum-weight independent set is selected with probability exactly $\frac{1}{C_*}$, which immediately yields the competitive ratio.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-09-15T19:46:04Z</published>
     <arxiv:primary_category term="cs.DS"/>
-    <author>
-      <name>Hau Chan</name>
-    </author>
     <author>
       <name>Jianan Lin</name>
     </author>
@@ -4368,19 +4368,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.18833v1</id>
+    <id>http://arxiv.org/abs/2609.18833v2</id>
     <title>Optimizing Both Checking and Update Costs in Random Walk Search</title>
-    <updated>2026-09-16T15:41:08Z</updated>
-    <link href="https://arxiv.org/abs/2609.18833v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.18833v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Random walks are a standard tool for search problems in which a state can be updated locally and tested for being marked. When updating the state and checking whether it is marked have different costs, two classical strategies optimize different parts of the cost: checking after every step is optimal in the number of updates, while repeatedly checking only after mixing is optimal in the number of checks. For a single marked state $m$ and a walk started from its stationary distribution $π$, Dohotaru and Høyer stated that both guarantees can be matched simultaneously, for a walk that checks after blocks of a fixed length; their argument is sketched through quantum walks, and they observe that they know of no classical proof. We give a short and self-contained classical proof of such a tradeoff, for arbitrary irreducible Markov chains. The algorithm replaces the original transition matrix $P$ by the averaged walk $
-  \overline P_τ= \frac{1}τ\sum_{k=1}^τ P^k, $ where $τ$ is of order $π(m)HT(m)$. Using a coupling with the original walk and Kac's lemma, we prove directly that the averaged walk hits the marked state in $O(1/π(m))$ checks in expectation. The resulting search cost is \[
-  S + O(HT(m))U + O(1/π(m))C \] in expectation, where $S$, $U$, and $C$ denote setup, update, and checking costs.</summary>
+    <updated>2026-12-01T18:16:40Z</updated>
+    <link href="https://arxiv.org/abs/2609.18833v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.18833v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Random walks are a standard tool for search problems in which a state can be updated locally and tested for being marked. When updating the state and checking whether it is marked have different costs, two classical strategies optimize different parts of the cost: checking after every step is optimal in the number of updates, while repeatedly checking only after mixing is optimal in the number of checks. For a single marked state $m$ and a walk started from its stationary distribution $π$, Dohotaru and Høyer gave an algorithm optimal for both costs, which checks after blocks of a fixed length; their argument is sketched through quantum walks, and they observe that they know of no classical proof. We give a short and self-contained classical proof of such a tradeoff, for arbitrary irreducible Markov chains. The algorithm replaces the original transition matrix $P$ by the averaged walk $\overline{P}τ=\frac{1}τ\sum{k=1}^τP^{k}$, where $τ$ is of order $π(m)\mathrm{HT}(m)$, with $π(m)$ the stationary probability of $m$ and $\mathrm{HT}(m)$ the expected number of steps to reach $m$ from stationarity. Using a coupling with the original walk and Kac's lemma, we prove directly that the averaged walk hits the marked state in $O(1/π(m))$ checks in expectation. The resulting search cost is $S+O(\mathrm{HT}(m))U+O(1/π(m))C$ in expectation, where $S$, $U$, and $C$ denote setup, update, and checking costs.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-09-16T15:41:08Z</published>
+    <arxiv:comment>Appears in the Proceedings of the 52nd International Conference on Current Trends in Theory and Practice of Computer Science (Sofsem 2027)</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Simon Apers</name>
@@ -5118,11 +5117,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.21245v1</id>
+    <id>http://arxiv.org/abs/2609.21245v2</id>
     <title>The Complexity of Computing Class Probabilities in BID Probabilistic Databases</title>
-    <updated>2026-09-18T02:42:52Z</updated>
-    <link href="https://arxiv.org/abs/2609.21245v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.21245v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-22T15:11:48Z</updated>
+    <link href="https://arxiv.org/abs/2609.21245v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.21245v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study the problem of computing class probabilities in block-independent disjoint (BID) probabilistic databases. Given the probability with which each block in the database realizes each feasible tuple type, the goal is to compute the probability of a class of worlds specified by a given tuple multiplicity vector, thus grouping together worlds with the same bag (multiset) of realized tuple types. For this problem, we prove $\#\mathsf{P}$-hardness even for very restricted and structured inputs. On the other hand, we show that it admits an FPRAS, as well as $\mathsf{XP}$-time algorithms parameterized by the number of tuple types and the treewidth of an incidence graph modeling the connections between blocks and tuples. Finally, we show that augmenting the problem with certain compatibility constraints between block realizations renders it $\#\mathsf{XLP}$- and $\#\mathsf{XALP}$-hard parameterized by pathwidth and treewidth respectively, ruling out $\mathsf{FPT}$ algorithms under standard assumptions. We leave as an open question whether this also holds in the absence of compatibility constraints.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-09-18T02:42:52Z</published>
@@ -5423,17 +5422,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.22605v1</id>
+    <id>http://arxiv.org/abs/2609.22605v2</id>
     <title>Hardness of Online Directed Steiner Network</title>
-    <updated>2026-09-18T21:47:56Z</updated>
-    <link href="https://arxiv.org/abs/2609.22605v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.22605v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-08T21:27:36Z</updated>
+    <link href="https://arxiv.org/abs/2609.22605v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.22605v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>In the Directed Steiner Network (DSN) problem we are given a directed graph and a set of demands $(s_i,t_i)$, and asked to find a cheap subgraph connecting each terminal pair. In its online version, the demands arrive online and must be served by buying edges irrevocably.
   DSN is a fundamental hard problem in network design, heavily studied in both the offline and the online setting. Offline, it has a superpolylogarithmic hardness of approximation. However, offline hardness says nothing about online algorithms, which are computationally unrestricted. It has been an open question whether uncertainty itself (needing to commit to a solution without knowing future demands) rules out polylogarithmic-competitive online algorithms.
   In this work, we show the first such unconditional, information-theoretic hardness. Namely, we give an $\exp\!\bigl(Ω(\sqrt{\log n})\bigr)$ bound on the competitive ratio, which holds even for randomized algorithms against an oblivious adversary, and on unit-cost DAGs.
   Our proof uses a novel connection between online network design and algebraic coding theory. We encode requests using a hidden low-degree polynomial, whose past evaluations reveal nothing about future ones. We then use list-recovery bounds to show that an algorithm cannot make cheaply reusable decisions without knowing those future evaluations.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-09-18T21:47:56Z</published>
+    <arxiv:comment>ITCS 2027</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Gary Hoppenworth</name>
@@ -5510,16 +5510,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.22958v1</id>
+    <id>http://arxiv.org/abs/2609.22958v2</id>
     <title>Moving Geometric Objects to Render Their Intersection Graph Connected or Locally Dense</title>
-    <updated>2026-09-19T11:17:08Z</updated>
-    <link href="https://arxiv.org/abs/2609.22958v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.22958v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In this paper, we study graph editing problems on geometric intersection graphs. For a tuple $\mathcal{S}=(S_1,\dots,S_n)$ of geometric objects in some Euclidean space, let $G_\mathcal{S}$ be their intersection graph. We study the problem of finding a tuple $D=(d_1,\dots,d_n)$ of movement vectors such that the resulting intersection graph $G_{\mathcal{S}+D}$ (after moving, for every $i \in \{1,\dots,n\}$, object $S_i$ by $d_i$) has a predefined property and the total movement distance $|D|$ is minimum. In the weighted version, we are also given a weight vector $w=(w_1,\dots,w_n)$ with positive entries, and the objective is to minimise the total weighted movement distance $|w \cdot D|$.
+    <updated>2026-11-24T10:57:58Z</updated>
+    <link href="https://arxiv.org/abs/2609.22958v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.22958v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we study graph editing problems on geometric intersection graphs. For a tuple $\mathcal S=(S_1,\dots,S_n)$ of geometric objects in some Euclidean space, let $G_{\mathcal S}$ be their intersection graph. We study the problem of finding a tuple $D=(d_1,\dots,d_n)$ of movement vectors such that the resulting intersection graph $G_{\mathcal{S}+D}$ (after moving, for every $i \in \{1,\dots,n\}$, object $S_i$ by $d_i$) has a predefined property and the total moving distance $\|D\|$ is minimum. In the weighted version, we are also given a weight vector $w=(w_1,\dots,w_n)$ with positive entries, and the objective is to minimise the total weighted moving distance $\|w \cdot D\|$.
   We first consider the property locally dense, which we define as containment of a $k$-clique. Given $n$ weighted intervals, we solve the problem with respect to this property in $O(k^{1/3} n \log^{1+\varepsilon} n)$ time for any $\varepsilon&gt;0$. We then consider $k$-connectivity for $1\le k \le n-1$. Given $n$ unweighted unit intervals, we solve the problem in $O(n^2 \log n)$ time and, for $k=1$, in $O(n\log n)$ time. For $k=1$, we prove strong NP-hardness on intervals of arbitrary length and on weighted unit disks (with only two distinct weights), and weak NP-hardness on weighted intervals (even when lengths equal weights).</summary>
     <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-09-19T11:17:08Z</published>
+    <arxiv:comment>Appears in the Proceedings of the 52nd International Conference on Current Trends in Theory and Practice of Computer Science (SOFSEM 2027)</arxiv:comment>
     <arxiv:primary_category term="cs.CG"/>
     <author>
       <name>Tesshu Hanaka</name>
@@ -5538,13 +5539,13 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.23197v1</id>
+    <id>http://arxiv.org/abs/2609.23197v2</id>
     <title>Busy Time Minimization with Preemption, Migration, and One Resource Requirement</title>
-    <updated>2026-09-19T19:48:18Z</updated>
-    <link href="https://arxiv.org/abs/2609.23197v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.23197v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-19T23:48:36Z</updated>
+    <link href="https://arxiv.org/abs/2609.23197v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.23197v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study the Busy Machine Time with Preemption and Migration and One Resource Requirement problem, motivated by energy minimization in cloud data centers. Given unlimited identical-capacity machines and jobs with release times, deadlines, processing times, and resource requirements, we allow free preemption and migration at integer times and seek to minimize total machine busy time. The problem is NP-hard, and previous results consist of a 2-approximation, 2-competitive algorithm for the case of uniform heights.
-  We obtain a 22/9 &lt; 2.445-approximation algorithm and a 2.5-competitive online algorithm, both running in O(n^2 log n) time. Our methods are based on new non-asymptotic performance bounds for the First Fit Decreasing algorithm for Bin Packing, and a new generalization of Span Minimization, the Huge-Tiny Busy Time problem, for which we present an exact offline algorithm and an optimal (3/2)-competitive deterministic online algorithm.</summary>
+  We obtain a 5671/2340 &lt; 2.424-approximation algorithm and a 2.5-competitive online algorithm, both running in O(n^2 log n) time. Our methods are based on new non-asymptotic performance bounds for the First Fit Decreasing algorithm for Bin Packing, and a new generalization of Span Minimization, the Huge-Tiny Busy Time problem, for which we present an exact offline algorithm and an optimal (3/2)-competitive deterministic online algorithm.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-09-19T19:48:18Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -5700,11 +5701,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.23680v1</id>
+    <id>http://arxiv.org/abs/2609.23680v2</id>
     <title>Smoothed Analysis of Inconsistent A*</title>
-    <updated>2026-09-20T14:42:01Z</updated>
-    <link href="https://arxiv.org/abs/2609.23680v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.23680v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-06T08:58:40Z</updated>
+    <link href="https://arxiv.org/abs/2609.23680v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.23680v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>The A* search is a fundamental path-finding algorithm in artificial intelligence. While admissible and consistent heuristics guarantee efficient performance by expanding each state at most once, modern search applications frequently employ powerful but inconsistent heuristics derived from machine learning, randomized evaluations, etc. A long-standing theoretical barrier to using these inconsistent heuristics is the risk of catastrophic node re-expansion, which yields a worst-case exponential time complexity of $Ω(2^n)$. However, empirical observations contradict this pessimistic bound, demonstrating that inconsistent A* operates highly efficiently in practice.
   To bridge this significant gap between theory and practice, this paper presents the first smoothed analysis of the A* algorithm using inconsistent heuristics. We model typical real-world noise by applying slight random perturbations to the edge weights of worst-case search graphs. Our main result proves that the expected smoothed time complexity of inconsistent A* is bounded by a polynomial, specifically a total iteration number of $O(n^2 m κ)$, where $n$ is the number of nodes, $m$ is the number of edges, and $κ$ controls the scale of random perturbations. Furthermore, we also show that this result naturally extends to the functionally equivalent problem of Dijkstra's algorithm on negative-weight graphs.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
@@ -6144,17 +6145,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.25292v2</id>
-    <title>Near-Optimal Online Metric Matching on $Δ$-ary HST</title>
-    <updated>2026-10-14T01:11:50Z</updated>
-    <link href="https://arxiv.org/abs/2609.25292v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.25292v2" rel="related" type="application/pdf" title="pdf"/>
+    <id>http://arxiv.org/abs/2609.25292v3</id>
+    <title>Near-Optimal Online Metric Matching on $Δ$-ary HSTs</title>
+    <updated>2026-11-26T23:21:23Z</updated>
+    <link href="https://arxiv.org/abs/2609.25292v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.25292v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>In the online metric matching problem, we have $n$ servers with known locations in some metric space. Requests arrive one-by-one at certain locations, and upon arrival a request must be matched to a server that was not matched to a previous request. The goal is to minimize the matching cost. For randomized algorithms with an oblivious adversary, the best known competitive ratio is obtained by embedding the metric space into an HST, and then solving the problem in the setting where the metric space is defined by the HST.
-  Bansal et al. (Algorithmica, 2014) introduced a framework for online metric matching where one develops an algorithm in a restricted reassignment model, and then transforms this into a true online algorithm. Using this framework, they obtained an expected competitive ratio of $O(\log n)$ for HSTs; this also gives the best known competitive ratio of $O(\log^2 n)$ for general metrics. In this paper, we revisit this framework with the aim of developing new algorithms. For HSTs where each node has at most $Δ$ children, we develop an algorithm via this framework with an expected competitive ratio of $O((\log\log Δ) \cdot \log Δ)$. In particular, this ratio is independent of $n$, the number of servers/requests. It is near-optimal, as the expected competitive ratio of any algorithm is $Ω(\log Δ)$.</summary>
+  Bansal et al. (Algorithmica, 2014) introduced a framework for online metric matching where one can develop an algorithm in a restricted reassignment model, and then transform this into a true online algorithm. Using this framework, they obtained an expected competitive ratio of $O(\log n)$ for HSTs; this also gives the best known competitive ratio of $O(\log^2 n)$ for general metrics. In this paper, we revisit this framework with the aim of developing new algorithms. For HSTs where each node has at most $Δ$ children, we develop an algorithm via this framework with an expected competitive ratio of $O((\log\log Δ) \cdot \log Δ)$. In particular, this ratio is independent of $n$, the number of servers/requests. It is near-optimal, as the expected competitive ratio of any algorithm is $Ω(\log Δ)$.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-09-21T18:35:24Z</published>
+    <arxiv:comment>Appears in the Proceedings of the 52nd International Conference on Current Trends in Theory and Practice of Computer Science (Sofsem 2027)</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Parth Gor</name>
@@ -6489,16 +6491,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.26873v1</id>
+    <id>http://arxiv.org/abs/2609.26873v2</id>
     <title>Silver Rate Is (Almost) Optimal for Gradient Descent: The Strongly Convex Case</title>
-    <updated>2026-09-22T17:55:28Z</updated>
-    <link href="https://arxiv.org/abs/2609.26873v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.26873v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-23T18:44:47Z</updated>
+    <link href="https://arxiv.org/abs/2609.26873v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.26873v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study gradient descent with predetermined nonnegative stepsizes on smooth strongly convex functions. Let $p_{\mathrm{sil}}=\log_2(1+\sqrt2)$ and $κ$ be the condition number. We prove the iteration lower bound $Ω\left(κ^{\frac{1}{p_{\mathrm{sil}}}-o(1)}\log\frac1δ\right)$ for both relative squared distance and relative function error, uniformly over $0&lt;δ&lt;1$ and sufficiently large $κ$. This matches the polynomial exponent of $κ$ for the Silver stepsize schedule established in [Altschuler and Parrilo, 2025].</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-09-22T17:55:28Z</published>
-    <arxiv:comment>47 pages, 4 figures</arxiv:comment>
+    <arxiv:comment>50 pages, 6 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Kaizhao Liu</name>
@@ -6897,15 +6899,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.29259v1</id>
+    <id>http://arxiv.org/abs/2609.29259v2</id>
     <title>Parameterized Complexity of Spanner Problems with Independent Weights and Lengths</title>
-    <updated>2026-09-24T09:00:11Z</updated>
-    <link href="https://arxiv.org/abs/2609.29259v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.29259v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-20T10:33:49Z</updated>
+    <link href="https://arxiv.org/abs/2609.29259v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29259v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this paper, the parameterized complexity of the multiplicative $α$-spanner problem with independent weights and lengths on undirected graphs is considered for the first time. All prior FPT results (except one on DAGs) assume basic instances (i.e., with unit weights and lengths) and are parameterized in the stretch factor $α$ and the (in practice typically non-constant) number of removed edges.
   We show that several parameterizations do not allow FPT algorithms. However, our exclusion approach generalizes an existing algorithm for basic instances to arbitrary weights and lengths. It is parameterized by the total removed weight and a new tightness parameter. The latter is more precise than $α$ and allows us to also improve the best known result for basic instances. Our second algorithm, called inclusion approach, uses the natural parameterization in the spanner's total weight. We prove that this sole parameter leaves a W[2]-hard problem, but also show FPT algorithms exist when augmented with secondary parameters.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-09-24T09:00:11Z</published>
+    <arxiv:comment>Conference version to be published in Proceedings of WALCOM 2027</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Marius Bächler</name>
@@ -6985,11 +6988,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.29881v1</id>
+    <id>http://arxiv.org/abs/2609.29881v2</id>
     <title>A New Gap Sequence for Shellsort: RL-Driven Algorithm Discovery Beyond $N^{4/3}$</title>
-    <updated>2026-09-24T14:33:05Z</updated>
-    <link href="https://arxiv.org/abs/2609.29881v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.29881v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-09T07:21:01Z</updated>
+    <link href="https://arxiv.org/abs/2609.29881v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29881v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Choosing Shellsort gaps is a well-known open problem. For over sixty years, successful sequences have relied on human-designed formulas, numerical searches, or number-theoretic constructions. Although stronger general bounds exist for dense or mainly theoretical families, the worst-case upper bound for a short, sparse, and practically competitive construction has not advanced beyond $N^{4/3}$ for decades. We ask whether the sequence itself can instead be learned from execution. We present an RL-driven, self-supervised system that searches over executable gap generators. Every proposal is valid by construction, and executed candidates return exact comparison and move counts; no classical sequence is used as a target. Across five independent searches, the system discovers a common rational-geometric family. A second self-supervised stage tunes only a finite prefix, producing the practical sequence $1,3,8,20,47,116,300,585,1416,3303,\ldots$. Once frozen, it obtains the lowest equal-task average operation count among seven classical baselines on 25 large tasks with $10^7&lt;N\leq 10^8$. We complete the learned tail without changing its practical behavior: only beyond $10^{1000}$, a zero-density set of unit companions $h_s+1$ removes the remaining congruence barriers. The resulting sparse sequence has matching polynomial upper and lower exponents, up to polylogarithmic factors: $Ω(N^{1.024296451657\ldots}) \leq T(N) \leq O(N^{1.024296451657\ldots}\operatorname{polylog} N)$. The lower bound follows from Zang's recent theorem for rational-geometric sequences; our contribution is the matching upper bound. Thus one exact sequence connects self-supervised discovery, large-scale practical performance, and a substantial step below the classical $N^{4/3}$ bound for sparse practical Shellsort sequences.</summary>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
@@ -6999,6 +7002,9 @@
     <arxiv:primary_category term="cs.CC"/>
     <author>
       <name>Bo Liu</name>
+    </author>
+    <author>
+      <name>Yuan Xie</name>
     </author>
   </entry>
   <entry>
@@ -7580,16 +7586,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.32260v1</id>
+    <id>http://arxiv.org/abs/2609.32260v2</id>
     <title>Tree Search With Distributional Predictions</title>
-    <updated>2026-09-26T05:30:41Z</updated>
-    <link href="https://arxiv.org/abs/2609.32260v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.32260v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-17T14:48:59Z</updated>
+    <link href="https://arxiv.org/abs/2609.32260v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.32260v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Learning-augmented algorithms use machine-learned predictions to improve classical algorithmic guarantees when the predictions are accurate, while retaining rigorous performance guarantees when they are not. We study this paradigm for search on trees. Given a tree $T$ containing an unknown target vertex $t$, an algorithm may query any vertex $v$ and learn which neighbor of $v$ lies on the unique path from $v$ to $t$. The goal is to find $t$ using as few queries as possible.
   We consider the distributional setting, in which the target is drawn from an unknown distribution $p$ and the algorithm is given a predicted distribution $\widehat p$ of unknown quality. We give an algorithm with expected query complexity $O\left(H(p)+k\log η\right)$, where $H(p)$ is the Shannon entropy of the true distribution and $η$ is the earth mover's distance between $p$ and $\widehat p$ in the tree metric. We also provide a matching lower bound that shows our algorithm is asymptotically tight.
   Finally, experiments on real-world and synthetic trees show that our prediction-based algorithm can use substantially fewer queries than a simple baseline that trusts the prediction completely.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-09-26T05:30:41Z</published>
+    <arxiv:comment>Accepted to ICLR 2027</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Michael Dinitz</name>
@@ -7810,11 +7817,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.32824v2</id>
+    <id>http://arxiv.org/abs/2609.32824v3</id>
     <title>Unlocking Geodesic Gromov-Wasserstein Distances for 3D Modeling</title>
-    <updated>2026-10-02T14:51:01Z</updated>
-    <link href="https://arxiv.org/abs/2609.32824v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.32824v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-26T17:41:23Z</updated>
+    <link href="https://arxiv.org/abs/2609.32824v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.32824v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>\textit{Gromov-Wasserstein Distances} (GWDs) provide quantitative ways of comparing probabilistic distributions defined on different metric spaces by applying techniques from the optimal transport theory. As such, GWD can be potentially useful in a large variety of applications ranging from graph matching problems to 3D object detection. However its practical use at scale is significantly limited by cubic time complexity computations involving dense intra-space distance matrices. Even though in the Euclidean metric spaces several techniques (e.g. involving scalable kernel methods) were proposed to address it, to the best of our knowledge, analogous techniques for general geodesic distances on manifolds, or shortest-path distance on graphs in their discretized variants, were not developed. In this paper, we present \textbf{E}fficient \textbf{G}eodesic \textbf{Gro}mov-\textbf{W}asserstein methods (EGGroW), a new class of efficient algorithms designed to calculate geodesic Gromov-Wasserstein distances with entropic Sinkhorn-like approaches, leveraging recently introduced \textit{GenusSink} methods \citep{genussink} and the theory of random features. We provide important downstream applications, namely: 3D pose estimation and 3D template detection. In the latter setting, we formulate a partial 3D template recovery as a staged problem: capacity-constrained scene selection is followed by semi-relaxed recovery of template visibility and correspondence. Our empirical findings show that EGGroW provides accurate solutions when standard Euclidean-based techniques fail and is characterized by light computational footprint, as our theoretical analysis predicts.</summary>
     <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
@@ -7942,15 +7949,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.33292v1</id>
+    <id>http://arxiv.org/abs/2609.33292v3</id>
     <title>On the Complexity of Forcing and Anti-Forcing Minimum Cuts</title>
-    <updated>2026-09-27T06:53:13Z</updated>
-    <link href="https://arxiv.org/abs/2609.33292v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.33292v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-26T13:20:02Z</updated>
+    <link href="https://arxiv.org/abs/2609.33292v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.33292v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>For an instance of a combinatorial optimization problem, a \emph{forcing set} is a set of elements such that there is a unique optimal solution including it. Symmetrically, an \emph{anti-forcing set} is a set of elements such that there is a unique optimal solution excluding it. In this paper, we study the problems of computing smallest forcing and anti-forcing sets for two classical cut problems, \textsc{Global Min Cut} and \textsc{Min $s$--$t$ Cut}. We also consider variants in which the optimal cut to be uniquely determined is given as input. For each of these problems, we either give a polynomial-time algorithm or prove \NP-completeness.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-09-27T06:53:13Z</published>
-    <arxiv:comment>24 pages, 4 figures</arxiv:comment>
+    <arxiv:comment>25 pages, 4 figures. Appears in the Proceedings of the 52nd International Conference on Current Trends in Theory and Practice of Computer Science (Sofsem 2027)</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Tatsuya Gima</name>
@@ -9306,15 +9313,16 @@
     <link rel="related" href="https://doi.org/10.1137/1.9781611978971.128" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.39656v1</id>
+    <id>http://arxiv.org/abs/2609.39656v2</id>
     <title>Testing Induced-Subgraph Freeness in Outerplanar Graphs under the Random-Neighbor Oracle</title>
-    <updated>2026-09-30T12:57:46Z</updated>
-    <link href="https://arxiv.org/abs/2609.39656v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.39656v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-28T15:17:57Z</updated>
+    <link href="https://arxiv.org/abs/2609.39656v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.39656v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We prove that, for every fixed nonempty graph $H$, induced-$H$-freeness is testable with $\varepsilon^{-O_H(1)}$ queries on outerplanar graphs with no maximum-degree bound in the $\textit{random-neighbor model}$, where each query at a vertex returns a uniformly random neighbor. Thus, the query complexity is polynomial in $1/\varepsilon$ and independent of the number $n$ of vertices. Previously, the best bound known for this problem was the $\operatorname{poly}(\log n)$-query guarantee that follows from the general outerplanar-graph tester of Babu, Khoury, and Newman (2016) in the stronger $\textit{adjacency-list model}$, which provides exact degree queries and indexed access to neighbors.
   Our tester has $\textit{two-sided error}$, which is necessary in general: induced-$P_3$-freeness has no one-sided constant-query tester in the random-neighbor model, even on outerplanar graphs of maximum degree two.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-09-30T12:57:46Z</published>
+    <arxiv:comment>Revised version incorporating reviewers' feedback. Accepted to ITCS 2027</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Pan Peng</name>
@@ -9481,17 +9489,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.40147v2</id>
-    <title>Policy Iteration Is Not Strongly Polynomial for Deterministic Markov Decision Processes: The Price of Algorithmic Anarchy</title>
-    <updated>2026-10-13T17:27:12Z</updated>
-    <link href="https://arxiv.org/abs/2609.40147v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.40147v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We establish exponential iteration lower bounds in the number of states for Howard's policy iteration on deterministic discounted and average-reward Markov decision processes (MDPs), with a constant number of actions per state. This rules out strong polynomiality of Howard's policy iteration in both settings. We further prove that a Dantzig counterpart of Howard's policy iteration runs in strongly polynomial time on deterministic average-reward MDPs. Together with the known strongly polynomial bound for Dantzig's rule on deterministic discounted MDPs, these results establish an exponential separation between the two algorithms in both settings. This separation between Howard's decentralized and simultaneous selfish improvements and Dantzig's coordinated selection of a single action with the largest improvement across all states reveals a ``price'' of algorithmic anarchy.</summary>
+    <id>http://arxiv.org/abs/2609.40147v3</id>
+    <title>Policy Iteration Is Not Polynomial for Deterministic Markov Decision Processes: The Price of Algorithmic Anarchy</title>
+    <updated>2026-11-25T12:23:27Z</updated>
+    <link href="https://arxiv.org/abs/2609.40147v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.40147v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We establish exponential iteration lower bounds in the number of states for Howard's policy iteration on deterministic discounted and average-reward Markov decision processes (MDPs), with a constant number of actions per state. This rules out polynomial-time complexity of Howard's policy iteration in both settings. We further prove that a Dantzig counterpart of Howard's policy iteration runs in strongly polynomial time on deterministic average-reward MDPs. Together with the known strongly polynomial bound for Dantzig's rule on deterministic discounted MDPs, these results establish an exponential separation between the two algorithms in both settings. This separation between Howard's decentralized and simultaneous selfish improvements and Dantzig's coordinated selection of a single action with the largest improvement across all states reveals a "price" of algorithmic anarchy.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-09-30T16:53:19Z</published>
-    <arxiv:comment>Added results on average-reward MDPs and extended the discounted lower bounds to constant-bit integer rewards</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Han Zhong</name>
@@ -9677,12 +9684,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.40299v3</id>
+    <id>http://arxiv.org/abs/2609.40299v6</id>
     <title>More RLBWT Tricks</title>
-    <updated>2026-11-15T04:11:59Z</updated>
-    <link href="https://arxiv.org/abs/2609.40299v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.40299v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Indexes based on $k$-mers can beat BWT-based indexes when the former take advantage of unitigs in de Bruijn graphs. In this paper we consider ways in which BWT-based indexes can do that as well, or even better. In particular, we consider MEM-finding between human chromosome 19s, where we can achieve a five- to sevenfold speedup over plain backward search, for less than twice the space.</summary>
+    <updated>2026-12-07T04:14:47Z</updated>
+    <link href="https://arxiv.org/abs/2609.40299v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.40299v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Indexes based on $k$-mers can beat BWT-based indexes when the former take advantage of unitigs in de Bruijn graphs. In this paper we consider ways in which BWT-based indexes can do that as well, or even better. In particular, we consider MEM-finding between human chromosome 19s with Boyer--Moore--Li, where we can achieve a five- to sevenfold speedup over plain backward search, or a two- to threefold speedup over plain backward search with latency hiding, for about twice the space. We also show that two-level indexing can be fast without an index of the text: without one, MEM-finding is seven to eight times faster than plain backward search in slightly less space, and locating every occurrence of every MEM from the parse alone adds only about 5\% to that search's time and 3 to 10\% to its space.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-09-30T17:50:57Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -9713,6 +9720,29 @@
     </author>
     <author>
       <name>Francisca Vasconcelos</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.40314v2</id>
+    <title>Quantum Sampling of Random Spanning Trees via Amortized Data Structures</title>
+    <updated>2026-12-08T11:39:16Z</updated>
+    <link href="https://arxiv.org/abs/2609.40314v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.40314v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a quantum algorithm that generates a uniform superposition over the spanning trees of a graph -- also known as a q-sample -- using only a sub-linear number of queries to the graph. This goes beyond previous work that focuses on generating classical samples, including a recent quantum algorithm by Apers, Gao, Ji, and Liu [ICALP 2025]. For an $n$-vertex, $m$-edge graph, our algorithm admits a pre-processing step of $\tilde{O}(\sqrt{mn} + m^{1-δ})$, after which each q-sample can be generated in $\tilde{O}(n^{1+2δ})$ for any $δ$. Alternatively, $k$ independent q-samples can be generated at a total cost of $\tilde{O}(\sqrt{kmn})$. We also prove a matching lower bound up to logarithmic factors, showing that our algorithm is essentially optimal. Further tradeoffs are given in the paper. In comparison, the optimal classical algorithms (Anari, Liu and Vuong [FOCS 2022]) need an $\tilde{O}(m)$ pre-processing step, after which each sample costs $\tilde{O}(n)$ operations. These results yield faster quantum walk-based algorithms for counting spanning trees or finding a marked one.
+  Our result is obtained via quantum walk sampling over a sequence of slowly-changing Markov chains. Each chain is an isotropized up-down walk that mixes rapidly to the spanning tree distribution of the input graph. A key ingredient is an amortized data structure supporting fast implementation of the associated quantum walk operators throughout the sequence. This data structure maintains access to a spectral sparsifier and a leverage score sampler that evolve with the underlying graph.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-30T17:53:36Z</published>
+    <arxiv:comment>45 pages, 1 figure. v2: Minor corrections and improved exposition</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Yassine Hamoudi</name>
+    </author>
+    <author>
+      <name>Adrian Tanasa</name>
+    </author>
+    <author>
+      <name>Shrinidhi Teganahally Sridhara</name>
     </author>
   </entry>
   <entry>

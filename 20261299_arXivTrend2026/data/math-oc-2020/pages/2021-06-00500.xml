@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/Xe+xbvlLdth4YwOyrjrazcOXYwU</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202106010000 TO 202106302359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T22:41:18Z</updated>
+  <updated>2026-12-18T14:52:47Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202106010000+TO+202106302359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>535</opensearch:totalResults>

@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/AvSElyImVnHg1VELT1VxWwk5IOM</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202011010000 TO 202011302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:15:03Z</updated>
+  <updated>2026-12-18T15:03:38Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202011010000+TO+202011302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>221</opensearch:totalResults>
@@ -3397,18 +3397,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2011.09823v3</id>
+    <id>http://arxiv.org/abs/2011.09823v4</id>
     <title>Quantum complexity of minimum cut</title>
-    <updated>2021-05-24T13:22:26Z</updated>
-    <link href="https://arxiv.org/abs/2011.09823v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2011.09823v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The minimum cut problem in an undirected and weighted graph $G$ is to find the minimum total weight of a set of edges whose removal disconnects $G$. We completely characterize the quantum query and time complexity of the minimum cut problem in the adjacency matrix model. If $G$ has $n$ vertices and edge weights at least $1$ and at most $τ$, we give a quantum algorithm to solve the minimum cut problem using $\tilde O(n^{3/2}\sqrtτ)$ queries and time. Moreover, for every integer $1 \le τ\le n$ we give an example of a graph $G$ with edge weights $1$ and $τ$ such that solving the minimum cut problem on $G$ requires $Ω(n^{3/2}\sqrtτ)$ many queries to the adjacency matrix of $G$. These results contrast with the classical randomized case where $Ω(n^2)$ queries to the adjacency matrix are needed in the worst case even to decide if an unweighted graph is connected or not.
-  In the adjacency array model, when $G$ has $m$ edges the classical randomized complexity of the minimum cut problem is $\tilde Θ(m)$. We show that the quantum query and time complexity are $\tilde O(\sqrt{mnτ})$ and $\tilde O(\sqrt{mnτ} + n^{3/2})$, respectively, where again the edge weights are between $1$ and $τ$. For dense graphs we give lower bounds on the quantum query complexity of $Ω(n^{3/2})$ for $τ&gt; 1$ and $Ω(τn)$ for any $1 \leq τ\leq n$.
-  Our query algorithm uses a quantum algorithm for graph sparsification by Apers and de Wolf (FOCS 2020) and results on the structure of near-minimum cuts by Kawarabayashi and Thorup (STOC 2015) and Rubinstein, Schramm and Weinberg (ITCS 2018). Our time efficient implementation builds on Karger's tree packing technique (STOC 1996).</summary>
+    <updated>2026-12-10T06:24:45Z</updated>
+    <link href="https://arxiv.org/abs/2011.09823v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2011.09823v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The minimum cut problem in an undirected and weighted graph $G$ is to find the minimum total weight of a set of edges whose removal disconnects $G$. We completely characterize the quantum query and time complexity of the minimum cut problem in the adjacency matrix model. If $G$ has $n$ vertices and edge weights at least $1$ and at most $τ$, we give a quantum algorithm to solve the minimum cut problem using $\tilde O(n^{3/2}\sqrtτ)$ queries and time. Moreover, for every integer $1 \le τ&lt; n$ we show that solving the minimum cut problem on a graph with edge weights $1$ and $τ$ requires $\widetildeΩ(n^{3/2}\sqrtτ)$ queries to its adjacency matrix. These results contrast with the classical randomized case where $Ω(n^2)$ queries to the adjacency matrix are needed in the worst case even to decide if an unweighted graph is connected or not.
+  In the adjacency array model, when $G$ has $m$ edges the classical randomized complexity of the minimum cut problem is $\tilde Θ(m)$. We show that the quantum time complexity is $\tilde O(\sqrt{mnτ})$ when again the edge weights are between $1$ and $τ$. For dense graphs we give a matching lower bound on the quantum query complexity of $Ω(n^{3/2} \sqrtτ)$ for any $1 \leq τ&lt; n$. Our algorithm uses a quantum algorithm for graph sparsification by Apers and de Wolf (FOCS 2020) and results on the structure of near-minimum cuts by Kawarabayashi and Thorup (STOC 2015) and Rubinstein, Schramm and Weinberg (ITCS 2018).</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2020-11-19T13:51:49Z</published>
-    <arxiv:comment>15 pages; v2: improved bounds on query and time complexity; v3: fixes typos, accepted to CCC 2021</arxiv:comment>
+    <arxiv:comment>34 pages; v2: improved bounds on query and time complexity; v3: fixes typos, accepted to CCC 2021; v4 adds adds a tight lower bound in the adjacency array model, and refers to a Lean 4 formalization of the query bounds</arxiv:comment>
     <arxiv:primary_category term="quant-ph"/>
     <author>
       <name>Simon Apers</name>

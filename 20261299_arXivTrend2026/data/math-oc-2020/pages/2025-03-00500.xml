@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/VsaKzUcntncB8p6oSPuzJGPPabE</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202503010000 TO 202503312359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T22:47:37Z</updated>
+  <updated>2026-12-18T14:58:09Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202503010000+TO+202503312359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>618</opensearch:totalResults>
@@ -1087,12 +1087,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2503.22779v3</id>
-    <title>Policy Optimization and Multi-agent Reinforcement Learning for Mean-variance Team Stochastic Games</title>
-    <updated>2025-11-26T01:58:27Z</updated>
-    <link href="https://arxiv.org/abs/2503.22779v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2503.22779v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study a long-run mean-variance team stochastic game (MV-TSG), where each agent shares a common mean-variance objective for the system and takes actions independently to maximize it. MV-TSG has two main challenges. First, the variance metric is neither additive nor Markovian in a dynamic setting. Second, simultaneous policy updates of all agents lead to a non-stationary environment for each individual agent. Both challenges make dynamic programming inapplicable. In this paper, we study MV-TSGs from the perspective of sensitivity-based optimization. The performance difference and performance derivative formulas for joint policies are derived, which provide optimization information for MV-TSGs. We prove the existence of a deterministic Nash policy for this problem. Subsequently, we propose a Mean-Variance Multi-Agent Policy Iteration (MV-MAPI) algorithm with a sequential update scheme, where individual agent policies are updated one by one in a given order. We prove that the MV-MAPI algorithm converges to a first-order stationary point of the objective function. By analyzing the local geometry of stationary points, we derive specific conditions for stationary points to be (local) Nash equilibria, and further, strict local optima. To solve large-scale MV-TSGs in scenarios with unknown environmental parameters, we extend the idea of trust region methods to MV-MAPI and develop a multi-agent reinforcement learning algorithm named Mean-Variance Multi-Agent Trust Region Policy Optimization (MV-MATRPO). We derive a performance lower bound for each update of joint policies. Finally, numerical experiments on energy management in multiple microgrid systems are conducted.</summary>
+    <id>http://arxiv.org/abs/2503.22779v4</id>
+    <title>Mean-Variance Team Stochastic Games: Policy Optimization and Multi-Agent Reinforcement Learning</title>
+    <updated>2026-12-16T14:11:34Z</updated>
+    <link href="https://arxiv.org/abs/2503.22779v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.22779v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study long-run mean-variance team stochastic games (MV-TSGs), in which agents act independently while sharing a long-run mean-variance objective. Solving MV-TSGs poses two challenges: (1) the dependence of the variance-adjusted one-step reward on the long-run mean renders standard Bellman optimality equations inapplicable; and (2) simultaneous policy updates by all agents make it difficult to guarantee monotonic policy improvement. To address these challenges, we propose a mean-variance multi-agent policy iteration (MV-MAPI) algorithm that combines sensitivity-based optimization with sequential policy updates. We establish monotonic convergence of MV-MAPI to a first-order stationary point and characterize when such points are local Nash equilibria (NEs) or non-equilibrium breakpoints. We then develop a modified MV-MAPI algorithm that escapes breakpoints and provably converges to a local NE by exploiting a pathwise mean-variance invariance property. We also prove that strict local NEs coincide with strict joint local maxima. For large-scale MV-TSGs with unknown environment dynamics, we extend trust-region optimization to the multi-agent mean-variance setting and develop a reinforcement learning algorithm with a theoretical performance improvement lower bound for each joint policy update. Numerical experiments on cooperative energy management across multiple microgrids demonstrate the effectiveness of the proposed algorithms. To the best of our knowledge, this is the first work to develop algorithms with rigorous theoretical guarantees for MV-TSGs.</summary>
     <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>

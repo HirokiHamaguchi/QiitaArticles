@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/39vtvJQ1Tw0uHk+XsPgPhh8OROU</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202505010000 TO 202505312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T23:00:31Z</updated>
+  <updated>2026-12-18T14:58:24Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202505010000+TO+202505312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>627</opensearch:totalResults>
@@ -96,12 +96,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2505.00349v3</id>
+    <id>http://arxiv.org/abs/2505.00349v4</id>
     <title>Burer-Monteiro factorizability of nuclear norm regularized optimization</title>
-    <updated>2026-06-26T04:18:02Z</updated>
-    <link href="https://arxiv.org/abs/2505.00349v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2505.00349v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper studies the relationship between the nuclear norm-regularized minimization problem, which minimizes the sum of a $C^2$ function $h$ and a positive multiple of the nuclear norm, denoted by $f$, and its factorized problem obtained by the Burer-Monteiro technique. We are interested in deriving conditions that ensure every second-order stationary point of the factorized problem corresponds to a global minimizer of $f$, a property we call the $r$-factorizability of $f$ in this paper. Under suitable restricted isometry property (RIP) type assumptions on $h$, we prove the $r$-factorizability of $f$. Moreover, the RIP constant in our paper is tight, in the sense that concrete non-$r$-factorizable $f$ can be constructed when the RIP-type assumption fails to hold. Our technique for constructing such examples is novel and may be of independent interest: specifically, we use a variant of the Von Neumann's trace inequality and relate the existence of such examples to the optimal value of a quadratic program involving the RIP constant, then we explicitly solve this optimization problem to identify the parameter regimes in which such worst-case counterexamples can be constructed.</summary>
+    <updated>2026-12-10T12:53:22Z</updated>
+    <link href="https://arxiv.org/abs/2505.00349v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.00349v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper studies the relationship between the nuclear norm-regularized minimization problem, which minimizes the sum of a $C^2$ function $h$ and a positive multiple of the nuclear norm, denoted by $f$, and its factorized problem obtained by the Burer-Monteiro technique. We are interested in deriving conditions that ensure every second-order stationary point of the factorized problem corresponds to a global minimizer of $f$, a property we call the $r$-factorizability of $f$ in this paper. Under suitable restricted isometry property (RIP) type assumptions on $h$, we prove the $r$-factorizability of $f$. Moreover, the RIP constant in our paper is tight, in the sense that concrete non-$r$-factorizable $f$ can be constructed when the RIP-type assumption fails to hold. Our technique for constructing such examples is novel and may be of independent interest: specifically, we use a variant of the von Neumann's trace inequality and relate the existence of such examples to the optimal value of a quadratic program involving the RIP constant, then we explicitly solve this optimization problem to identify the parameter regimes in which such worst-case counterexamples can be constructed.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-05-01T06:50:07Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -1159,12 +1159,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2505.02170v3</id>
+    <id>http://arxiv.org/abs/2505.02170v4</id>
     <title>A data-driven framework for team selection in Fantasy Premier League</title>
-    <updated>2026-01-03T02:03:20Z</updated>
-    <link href="https://arxiv.org/abs/2505.02170v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2505.02170v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Fantasy football is a billion-dollar industry with millions of participants. Under a fixed budget, managers select squads to maximize future Fantasy Premier League (FPL) points. This study formulates lineup selection as data-driven optimization and develops deterministic and robust mixed-integer linear programs that choose the starting eleven, bench, and captain under budget, formation, and club-quota constraints (maximum three players per club). The objective is parameterized by a hybrid scoring metric that combines realized FPL points with predictions from a linear regression model trained on match-performance features identified using exploratory data analysis techniques. The study benchmarks alternative objectives and cost estimators, including simple and recency-weighted averages, exponential smoothing, autoregressive integrated moving average (ARIMA), and Monte Carlo simulation. Experiments on the 2023/24 Premier League season show that ARIMA with a constrained budget and a rolling window yields the most consistent out-of-sample performance; weighted averages and Monte Carlo are also competitive. Robust variants and hybrid scoring metrics improve some objectives but are not uniformly superior. The framework provides transparent decision support for fantasy roster construction and extends to FPL chips, multi-week rolling-horizon transfer planning, and week-by-week dynamic captaincy.</summary>
+    <updated>2026-11-26T11:06:26Z</updated>
+    <link href="https://arxiv.org/abs/2505.02170v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.02170v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fantasy Premier League (FPL) requires managers to allocate a £100m budget across a 15-player squad and choose a legal starting eleven, captain, and bench under uncertainty about future player points. We integrate player-level forecasts with mixed-integer linear programming (MILP) and compare a two-stage heuristic, which selects starters before reserves, with a joint 15-player model that allocates expenditure endogenously between starters and the bench. An epsilon-constraint frontier characterizes the predicted starter--bench trade-off. Using Gameweeks (GWs) 1--26 of the 2023/24 season for model construction and GWs 27--38 for evaluation, the static policy retains the initial lineup and bench order, whereas the fixed-squad sequential policy updates only the starting eleven and bench order; squad membership and captaincy remain fixed. Under autoregressive integrated moving average (ARIMA) forecasts with order $(1,0,0)$, joint selection scores 743 static and 741 sequential points, compared with 643 under both policies for the heuristic £83.5m/£16.5m split. Under weighted averaging, the joint and actual-remainder two-stage designs coincide, scoring 721 static and 728 sequential points. Additional analyses examine robust objectives, regularization, coefficient stability, and player availability. The framework supports transparent one-time squad construction and fixed-squad lineup management rather than season-long transfer planning.</summary>
     <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
@@ -2214,17 +2214,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2505.05502v2</id>
+    <id>http://arxiv.org/abs/2505.05502v3</id>
     <title>Feasibility Analysis and Constraint Selection in Optimization-Based Controllers</title>
-    <updated>2026-03-19T21:06:43Z</updated>
-    <link href="https://arxiv.org/abs/2505.05502v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2505.05502v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Control synthesis under constraints is at the forefront of research on autonomous systems, in part due to its broad application from low-level control to high-level planning, where computing control inputs is typically cast as a constrained optimization problem. Assessing feasibility of the constraints and selecting among subsets of feasible constraints is a challenging yet crucial problem. In this work, we provide a novel theoretical analysis that yields necessary and sufficient conditions for feasibility assessment of linear constraints and based on this analysis, we develop novel methods for feasible constraint selection in the context of control of autonomous systems. Through a series of simulations, we demonstrate that our algorithms achieve performance comparable to state-of-the-art methods while offering improved computational efficiency. Importantly, our analysis provides a novel theoretical framework for assessing, analyzing and handling constraint infeasibility.</summary>
+    <updated>2026-11-30T15:09:22Z</updated>
+    <link href="https://arxiv.org/abs/2505.05502v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.05502v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Control synthesis under constraints is at the forefront of research on autonomous systems, in part due to its broad application from low-level control to high-level planning, where computing control inputs is typically cast as a constrained optimization problem. Assessing feasibility of the constraints and selecting among subsets of feasible constraints is a challenging yet crucial problem. In this work, we provide a novel theoretical analysis that yields necessary and sufficient conditions for pointwise feasibility assessment of linear constraints and based on this analysis, we develop novel methods for feasible constraint selection for control of autonomous systems. Through a series of simulations, we demonstrate that our algorithms achieve performance comparable to state-of-the-art methods while offering improved computational efficiency. Our analysis provides a novel theoretical framework for assessing, analyzing and handling constraint infeasibility.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-05-06T19:55:18Z</published>
-    <arxiv:comment>13 pages, 4 figures, submitted to IEEE Transactions on Automatic Control</arxiv:comment>
+    <arxiv:comment>14 pages, 5 figures, submitted to IEEE Transactions on Automatic Control</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Panagiotis Rousseas</name>
@@ -2522,16 +2522,16 @@
     <link rel="related" href="https://doi.org/10.1007/s42496-025-00265-5" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2505.04274v1</id>
+    <id>http://arxiv.org/abs/2505.04274v2</id>
     <title>Integrated Airline Fleet and Crew Recovery through Local Search</title>
-    <updated>2025-05-07T09:24:06Z</updated>
-    <link href="https://arxiv.org/abs/2505.04274v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2505.04274v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Airline operations are prone to delays and disruptions, since the schedules are generally tight and depend on a lot of resources. When disruptions occur, the flight schedule needs to be adjusted such that the operation can continue. Since this happens during the day of operations, this needs to be done as close to real time as possible, posing a challenge with respect to computation time. Moreover, to limit the impact of disruptions, we want a solution with minimal cost and passenger impact. Since airline operations include many interlinked decisions, an integrated approach leads to better overall solutions. We specifically look at resolving these disruptions in both the aircraft and crew schedules. Resolving these disruptions is complex, especially when it is done in an integrated way, i.e. including multiple different resources.
-  To solve this problem in an integrated manner, we developed a fast simulated annealing approach. To the best of our knowledge, we are the first to develop a local search approach to resolve airline disruptions in an integrated way. This approach is compared with traditional approaches, and an experimental study is done to evaluate different neighbour generation methods, and to investigate different recovery scenarios and strategies. The comparison is done using real world data from KLM Royal Dutch Airlines. Here, we show that our approach resolves disruptions quickly and in a cost-efficient manner, and that it outperforms traditional approaches. Compared to naive delay propagation, our method saves 40% in non-performance costs. Moreover, while most airlines use tools that consider resources separately, our approach shows that integrated disruption management is possible within 30 seconds.</summary>
+    <updated>2026-11-27T22:12:23Z</updated>
+    <link href="https://arxiv.org/abs/2505.04274v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.04274v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Airline operations are prone to delays and disruptions, since the schedules are generally tight and depend on many resources. When disruptions occur, the flight schedule needs to be adjusted such that the operation can continue. Since this happens during theday of operations, this needs to be done as close to real time as possible, posing a challenge with respect to computation time. Moreover, to limit the impact of disruptions, we want a solution with minimal cost and passenger impact. Since airline operations include many interlinked decisions, an integrated approach leads to better overall solutions. We specifically look at resolving these disruptions in both the aircraft and crew schedules. Resolving these disruptions is complex, especially when it is done in an integrated way, i.e. including multiple different resources.
+  To solve this problem in an integrated manner, we developed a fast simulated annealing approach. This approach is compared with traditional approaches, and an experimental study is done to evaluate different neighbour generation methods, and to investigate different recovery scenarios and strategies. The comparison is done using real-world data from KLM Royal Dutch Airlines. Here, we show that our approach resolves disruptions quickly and in a cost-efficient manner, and that it outperforms traditional approaches. Compared to naive delay propagation, our method saves 40% in non-performance costs. Moreover, while most airlines use tools that consider resources separately, our approach shows that integrated disruption management is possible within 30 seconds.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-05-07T09:24:06Z</published>
-    <arxiv:comment>25 pages, 11 figures, submitted to Computers and Operations Research</arxiv:comment>
+    <arxiv:comment>36 pages, 12 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Philip de Bruin</name>
@@ -2544,9 +2544,6 @@
     </author>
     <author>
       <name>Lisanne Heuseveldt</name>
-    </author>
-    <author>
-      <name>Marc Paelinck</name>
     </author>
   </entry>
   <entry>
@@ -3933,12 +3930,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2505.06805v1</id>
+    <id>http://arxiv.org/abs/2505.06805v2</id>
     <title>A stochastic gradient method for trilevel optimization</title>
-    <updated>2025-05-11T01:05:29Z</updated>
-    <link href="https://arxiv.org/abs/2505.06805v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2505.06805v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>With the success that the field of bilevel optimization has seen in recent years, similar methodologies have started being applied to solving more difficult applications that arise in trilevel optimization. At the helm of these applications are new machine learning formulations that have been proposed in the trilevel context and, as a result, efficient and theoretically sound stochastic methods are required. In this work, we propose the first-ever stochastic gradient descent method for solving unconstrained trilevel optimization problems and provide a convergence theory that covers all forms of inexactness of the trilevel adjoint gradient, such as the inexact solutions of the middle-level and lower-level problems, inexact computation of the trilevel adjoint formula, and noisy estimates of the gradients, Hessians, Jacobians, and tensors of third-order derivatives involved. We also demonstrate the promise of our approach by providing numerical results on both synthetic trilevel problems and trilevel formulations for hyperparameter adversarial tuning.</summary>
+    <updated>2026-12-16T16:27:12Z</updated>
+    <link href="https://arxiv.org/abs/2505.06805v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.06805v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the success that the field of bilevel optimization has seen in recent years, similar methodologies have started being applied to solving more difficult applications that arise in trilevel optimization. At the helm of these applications are new machine learning formulations that have been proposed in the trilevel context, which give rise to unconstrained trilevel problems in which the objective at each level may depend on variables from all three levels. However, practical stochastic methods for solving such problems remain limited. In this work, we propose the first general stochastic gradient method for smooth trilevel problems that allows for inexact solutions of the middle-level and lower-level problems, inexact computation of the trilevel adjoint formula, and noisy estimates of the gradients, Hessians, Jacobians, and tensors of third-order derivatives involved. Further, we develop two practical implementations that avoid explicitly forming second- and third-order derivatives and demonstrate the promise of our approach by providing numerical results on both synthetic trilevel problems and trilevel formulations for hyperparameter adversarial tuning. In the latter experiments, our trilevel formulation yields the most consistently robust performance across the tested datasets compared with corresponding bilevel formulations. We hope these results will encourage further research into the benefits of general trilevel problems.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
@@ -4028,17 +4025,16 @@
     <link rel="related" href="https://doi.org/10.1016/j.apnum.2025.12.007" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2505.06927v2</id>
+    <id>http://arxiv.org/abs/2505.06927v3</id>
     <title>Stability Regularized Cross-Validation</title>
-    <updated>2026-02-03T08:42:48Z</updated>
-    <link href="https://arxiv.org/abs/2505.06927v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2505.06927v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We revisit the problem of ensuring strong test set performance via cross-validation, and propose a nested k-fold cross-validation scheme that selects hyperparameters by minimizing a weighted sum of the usual cross-validation metric and an empirical model-stability measure. The weight on the stability term is itself chosen via a nested cross-validation procedure. This reduces the risk of strong validation set performance and poor test set performance due to instability. We benchmark our procedure on a suite of $13$ real-world datasets, and find that, compared to $k$-fold cross-validation over the same hyperparameters, it improves the out-of-sample MSE for sparse ridge regression and CART by $4\%$ and $2\%$ respectively on average, but has no impact on XGBoost. It also reduces the user's out-of-sample disappointment, sometimes significantly. For instance, for sparse ridge regression, the nested k-fold cross-validation error is on average $0.9\%$ lower than the test set error, while the $k$-fold cross-validation error is $21.8\%$ lower than the test error. Thus, for unstable models such as sparse regression and CART, our approach improves test set performance and reduces out-of-sample disappointment.</summary>
+    <updated>2026-11-25T11:03:14Z</updated>
+    <link href="https://arxiv.org/abs/2505.06927v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.06927v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study hyperparameter selection via cross-validation, motivated by settings in which the selected $k$-fold cross-validation error underestimates the selected model's test error. We propose a nested $k$-fold cross-validation scheme that minimizes a weighted sum of the standard cross-validation error and empirical hypothesis stability, with the stability weight selected by an outer cross-validation loop. We derive a generalization bound that controls test error using the cross-validation error and empirical hypothesis stability, together with correction terms common to every candidate. In a stylized ridge regression setting, we then show that whether the stability weight improves expected test-set performance depends on the signal-to-noise ratio, with the greatest improvement when the signal-to-noise ratio is small. On $13$ real-world regression datasets, the procedure reduces the average out-of-sample MSE relative to $k$-fold cross-validation by $5.6\%$ for sparse regression and by $6.8\%$ for CART. A side benefit of an outer cross-validation loop is that the selected error estimates are better calibrated than those from ordinary $k$-fold cross-validation: the error estimate moves from 12.3\% below the selected test-set MSE to 5.8\% above it for sparse regression and from 10.3\% below to 0.2\% above it for CART.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-05-11T10:06:59Z</published>
-    <arxiv:comment>Some of this material previously appeared in 2306.14851v2, which we have split into two papers (this one and 2306.14851v3), because it contained two ideas that need separate papers</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Ryan Cory-Wright</name>
@@ -5102,18 +5098,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2505.08909v2</id>
+    <id>http://arxiv.org/abs/2505.08909v3</id>
     <title>Learning Cocoercive Conservative Denoisers via Helmholtz Decomposition for Poisson Inverse Problems</title>
-    <updated>2025-10-18T00:52:51Z</updated>
-    <link href="https://arxiv.org/abs/2505.08909v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2505.08909v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Plug-and-play (PnP) methods with deep denoisers have shown impressive results in imaging problems. They typically require strong convexity or smoothness of the fidelity term and a (residual) non-expansive denoiser for convergence. These assumptions, however, are violated in Poisson inverse problems, and non-expansiveness can hinder denoising performance. To address these challenges, we propose a cocoercive conservative (CoCo) denoiser, which may be (residual) expansive, leading to improved denoising. By leveraging the generalized Helmholtz decomposition, we introduce a novel training strategy that combines Hamiltonian regularization to promote conservativeness and spectral regularization to ensure cocoerciveness. We prove that CoCo denoiser is a proximal operator of a weakly convex function, enabling a restoration model with an implicit weakly convex prior. The global convergence of PnP methods to a stationary point of this restoration model is established. Extensive experimental results demonstrate that our approach outperforms closely related methods in both visual quality and quantitative metrics.</summary>
+    <updated>2026-11-29T17:44:58Z</updated>
+    <link href="https://arxiv.org/abs/2505.08909v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.08909v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Plug-and-play (PnP) methods with deep denoisers have shown impressive results in imaging problems. They typically require strong convexity or smoothness of the fidelity term and a (residual) non-expansive denoiser for convergence. These assumptions, however, are violated in Poisson inverse problems, and non-expansiveness can hinder denoising performance. To address these challenges, we propose a cocoercive conservative (CoCo) denoiser, which may be (residual) expansive, leading to improved denoising. Motivated by Helmholtz decomposition, we introduce a training strategy that combines antisymmetric-Jacobian regularization to encourage conservativeness and spectral regularization to encourage cocoercivity. We prove that CoCo denoiser is a proximal operator of a weakly convex function, enabling a restoration model with an implicit weakly convex prior. Convergence of CoCo-ADMM and CoCo-PEGD to stationary points is established under the stated assumptions. Extensive experimental results demonstrate that our approach outperforms closely related methods in both visual quality and quantitative metrics.</summary>
     <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-05-13T19:00:55Z</published>
-    <arxiv:comment>31 pages. This paper has been accepted by NeurIPs 2025</arxiv:comment>
+    <arxiv:comment>31 pages. Accepted at NeurIPS 2025. v3 includes corrections and clarifications addressing issues raised by Minhao Liu in the ELVIA analysis. Changes are highlighted in blue</arxiv:comment>
     <arxiv:primary_category term="cs.CV"/>
     <author>
       <name>Deliang Wei</name>
@@ -5592,18 +5588,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2505.09725v3</id>
-    <title>Branched harmonic majorants: representations for multidimensional optimal stopping</title>
-    <updated>2026-04-30T18:55:01Z</updated>
-    <link href="https://arxiv.org/abs/2505.09725v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2505.09725v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We construct the least superharmonic majorant of a continuous function $g$ on the $d$-dimensional unit ball ($d \geq 2$) via a canonical sequential scheme. While classical theory identifies this majorant with the value function of the optimal stopping problem for Brownian motion absorbed at the domain boundary, no comparable constructive approximation scheme has been available.
-  We introduce branched harmonic majorants, obtained by arranging classical harmonic functions on smoothly bounded domains in a finite, depth-indexed branching structure, and prove two main results. First, the optimal stopping region is identified as the contact set between the gain function $g$ and the pointwise infimum of this family; the value function is recovered as the expected gain at the first exit time from the non-contact set. This yields a multidimensional generalisation of the Dynkin--Yushkevich concave-envelope theorem in which affine functions are replaced by branched harmonic majorants. Second, truncation in the branching depth produces a decreasing sequence of envelopes that converges pointwise to this infimum, yielding an explicit approximation scheme not present in classical formulations.
-  Analytically, the branching structure relaxes the global majorisation constraint to a local constraint imposed on a decreasing sequence of non-contact sets, yielding a representation of the Perron envelope in terms of harmonic functions on smoothly bounded domains. Probabilistically, the construction corresponds to the sequential composition of stopping times and overcomes the localisation obstruction arising from the thinness of Brownian paths in dimensions $d \geq 2$.</summary>
+    <id>http://arxiv.org/abs/2505.09725v4</id>
+    <title>Iterated harmonic envelopes for multidimensional optimal stopping</title>
+    <updated>2026-11-25T16:10:10Z</updated>
+    <link href="https://arxiv.org/abs/2505.09725v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.09725v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Motivated by the contrast between the classical least-concave-majorant representation of Dynkin and Yushkevich in one dimension and the substantially more complicated potential-theoretic structure of optimal stopping in higher dimensions, we identify a fundamental barrier: a localisation obstruction caused by the geometry of Brownian paths in dimensions $d\ge2$. We overcome it with an iterative construction based on harmonic-function envelopes, each an infimum of harmonic replacements on subdomains of the current non-contact set, with the previous envelope as boundary data. From a continuous gain function $g$, this produces a decreasing sequence of upper bounds $w_n$ converging uniformly to the value function $V$ of optimal stopping. The process may be Brownian motion or, more generally, any diffusion with a short list of properties, including polarity of points. For Brownian motion, every iterate inherits the modulus of continuity of the data. Exponential discounting may be included, and the state space may be a bounded regular domain with absorption at the boundary, or the whole space under a condition at infinity. Equivalently, the iterates converge to the solution of the associated obstacle problem. At each iteration an explicit stopping rule gives a lower bound for $V$. Both bounds are computed from the construction alone, without knowledge of $V$, and their gap falls below any given threshold after finitely many iterations. The first exit time from the limit non-contact set is optimal.</summary>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-05-14T18:33:57Z</published>
-    <arxiv:comment>28 pages, 3 figures</arxiv:comment>
+    <arxiv:comment>36 pages, 1 figure. Substantially revised and retitled</arxiv:comment>
     <arxiv:primary_category term="math.PR"/>
     <author>
       <name>John Moriarty</name>
@@ -6238,11 +6232,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2505.10830v1</id>
+    <id>http://arxiv.org/abs/2505.10830v2</id>
     <title>A Discretization Approach for Bilevel Optimization with Low-Dimensional and Non-Convex Lower-Level</title>
-    <updated>2025-05-16T04:00:31Z</updated>
-    <link href="https://arxiv.org/abs/2505.10830v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2505.10830v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-14T06:48:01Z</updated>
+    <link href="https://arxiv.org/abs/2505.10830v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.10830v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Bilevel optimization (BLO) problem, where two optimization problems (referred to as upper- and lower-level problems) are coupled hierarchically, has wide applications in areas such as machine learning and operations research. Recently, many first-order algorithms have been developed for solving bilevel problems with strongly convex and/or unconstrained lower-level problems; this special structure of the lower-level problem is needed to ensure the tractability of gradient computation (among other reasons). In this work, we deal with a class of more challenging BLO problems where the lower-level problem is non-convex and constrained. We propose a novel approach that approximates the value function of the lower-level problem by first sampling a set of feasible solutions and then constructing an equivalent convex optimization problem. This convexified value function is then used to construct a penalty function for the original BLO problem. We analyze the properties of the original BLO problem and the newly constructed penalized problem by characterizing the relation between their KKT points, as well as the local and global minima of the two problems. We then develop a gradient descent-based algorithm to solve the reformulated problem, and establish its finite-time convergence guarantees. Finally, we conduct numerical experiments to corroborate the theoretical performance of the proposed algorithm.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-05-16T04:00:31Z</published>
@@ -7140,30 +7134,25 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2505.12354v1</id>
+    <id>http://arxiv.org/abs/2505.12354v2</id>
     <title>A universal policy wrapper with guarantees</title>
-    <updated>2025-05-18T10:37:27Z</updated>
-    <link href="https://arxiv.org/abs/2505.12354v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2505.12354v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We introduce a universal policy wrapper for reinforcement learning agents that ensures formal goal-reaching guarantees. In contrast to standard reinforcement learning algorithms that excel in performance but lack rigorous safety assurances, our wrapper selectively switches between a high-performing base policy -- derived from any existing RL method -- and a fallback policy with known convergence properties. Base policy's value function supervises this switching process, determining when the fallback policy should override the base policy to ensure the system remains on a stable path. The analysis proves that our wrapper inherits the fallback policy's goal-reaching guarantees while preserving or improving upon the performance of the base policy. Notably, it operates without needing additional system knowledge or online constrained optimization, making it readily deployable across diverse reinforcement learning architectures and tasks.</summary>
+    <updated>2026-12-16T10:09:59Z</updated>
+    <link href="https://arxiv.org/abs/2505.12354v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.12354v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many control tasks require driving the system into a prescribed goal set and subsequently keeping it there. The considered setting assumes that a working controller is available that provably reaches and maintains the goal, albeit with suboptimal performance. This controller is referred to as the fallback policy. Conversely, although state-of-the-art reinforcement-learning (RL) algorithms can discover policies with impressive empirical performance, the neural networks at their core act as opaque black boxes learned through data-driven exploration and, as such, provide no theoretical mechanism to guarantee that the system will ever reach---and stay within---the prescribed goal set. This article presents CALF-Wrapper, a method that combines the fallback policy with a pretrained RL base policy and uses the critic estimate associated with the base policy to select between them during deployment. The theoretical analysis establishes that CALF-Wrapper inherits the goal-reaching property of the fallback policy under the stated assumptions and provides probability bounds for the settling time and the maximum distance from the goal set over a prescribed time interval. The experimental study evaluates CALF-Wrapper in four simulated control environments of different complexity. Comparisons include the base policy, fallback policy, and constrained reinforcement-learning methods formulated for the same objective. Sensitivity and ablation studies provide direct hyperparameter recommendations. The experiments show how CALF-Wrapper can provide effective task performance while attaining the maximum possible observed goal-reaching rate. CALF-Wrapper requires no additional dynamics model, online learning, or constrained optimization during execution.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-05-18T10:37:27Z</published>
+    <arxiv:comment>Previously this version appeared as arXiv:2611.02888 which was submitted as a new work by accident</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
-    <author>
-      <name>Anton Bolychev</name>
-    </author>
     <author>
       <name>Georgiy Malaniya</name>
     </author>
     <author>
-      <name>Grigory Yaremenko</name>
-    </author>
-    <author>
-      <name>Anastasia Krasnaya</name>
+      <name>Anton Bolychev</name>
     </author>
     <author>
       <name>Pavel Osinenko</name>
@@ -7621,11 +7610,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2505.13122v3</id>
+    <id>http://arxiv.org/abs/2505.13122v4</id>
     <title>When majority rules, minority loses: bias amplification of gradient descent</title>
-    <updated>2026-09-15T15:25:18Z</updated>
-    <link href="https://arxiv.org/abs/2505.13122v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2505.13122v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-23T15:26:28Z</updated>
+    <link href="https://arxiv.org/abs/2505.13122v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.13122v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>Despite growing empirical evidence of bias amplification in machine learning, its theoretical foundations remain poorly understood. We develop a formal framework for majority-minority learning tasks, showing how standard training can favor majority groups and produce stereotypical predictors that neglect minority-specific features. Assuming population and variance imbalance, our analysis reveals three key findings: (i) the close proximity between ``full-data'' and stereotypical predictors, (ii) the dominance of a region where training the entire model tends to merely learn the majority traits, and (iii) a lower bound on the additional training required. Our results are illustrated through experiments in deep learning for tabular and image classification tasks.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
@@ -7638,7 +7627,7 @@
       <arxiv:affiliation>LPP</arxiv:affiliation>
     </author>
     <author>
-      <name>Jérôme Bolte</name>
+      <name>J{é}r{ô}me Bolte</name>
       <arxiv:affiliation>TSE-R</arxiv:affiliation>
     </author>
     <author>
@@ -8672,12 +8661,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2505.15114v1</id>
-    <title>Adaptive Inertial Method</title>
-    <updated>2025-05-21T05:06:52Z</updated>
-    <link href="https://arxiv.org/abs/2505.15114v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2505.15114v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In this paper, we introduce the Adaptive Inertial Method (AIM), a novel framework for accelerated first-order methods through a customizable inertial term. We provide a rigorous convergence analysis establishing a global convergence rate of O(1/k) under mild conditions, requiring only convexity and local Lipschitz differentiability of the objective function. Our method enables adaptive parameter selection for the inertial term without manual tuning. Furthermore, we derive the particular form of the inertial term that transforms AIM into a new Quasi-Newton method. Notably, under specific circumstances, AIM coincides with the regularized Newton method, achieving an accelerated rate of O(1/k^2) without Hessian inversions. Through extensive numerical experiments, we demonstrate that AIM exhibits superior performance across diverse optimization problems, highlighting its practical effectiveness.</summary>
+    <id>http://arxiv.org/abs/2505.15114v2</id>
+    <title>AIM: An Adaptive Inertial Method with a Customizable Inertial Term</title>
+    <updated>2026-12-16T15:57:01Z</updated>
+    <link href="https://arxiv.org/abs/2505.15114v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.15114v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose the Adaptive Inertial Method (AIM) for unconstrained convex minimization with a globally Lipschitz-continuous gradient. An orthogonal projection isolates the component of the gradient step along a freely chosen direction, and the inertial weight determines the fraction of this component that is removed. The correction is invariant under rescaling of the direction and extends to subspaces that may change from one iteration to the next. The directional line search requires no estimate of the Lipschitz constant. We bound the sum of squared displacements even when the step sizes increase and derive a Euclidean distance estimate whose multiplicative error is quadratic in the weight. If the minimum is attained, square-summable weights ensure that the iterates converge to a minimizer and that the objective gaps are summable. We give an explicit $O(1/k)$ bound on the objective gap at the last iterate and prove that this gap is $o(1/k)$. The first $k$ line searches require $O(k)$ gradient evaluations in total. The final displacement admits a fixed positive weight. We derive adaptive weight conditions for gradient differences, normalized secants, and finite-difference Hessian--gradient products. Numerical experiments show that a suitable choice of inertia in AIM can substantially reduce the number of gradient evaluations.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-05-21T05:06:52Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -9166,11 +9155,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2505.15775v1</id>
+    <id>http://arxiv.org/abs/2505.15775v2</id>
     <title>New Understandings and Computation on Augmented Lagrangian Methods for Low-Rank Semidefinite Programming</title>
-    <updated>2025-05-21T17:27:04Z</updated>
-    <link href="https://arxiv.org/abs/2505.15775v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2505.15775v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-01T00:04:43Z</updated>
+    <link href="https://arxiv.org/abs/2505.15775v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.15775v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Augmented Lagrangian Method (ALM) combined with Burer-Monteiro (BM) factorization, dubbed ALM-BM, offers a powerful approach for solving large-scale low-rank semidefinite programs (SDPs). Despite its empirical success, the theoretical understandings of the resulting non-convex ALM-BM subproblems, particularly concerning their structural properties and efficient subproblem solvability by first-order methods, still remain limited. This work addresses these notable gaps by providing a rigorous theoretical analysis. We demonstrate that, under appropriate regularity of the original SDP, termed as primal simplicity, ALM subproblems inherit crucial properties such as low-rankness and strict complementarity when the dual variable is localized. Furthermore, ALM subproblems are shown to enjoy a quadratic growth condition, building on which we prove that the non-convex ALM-BM subproblems can be solved to global optimality by gradient descent, achieving linear convergence under conditions of local initialization and dual variable proximity. Through illustrative examples, we further establish the necessity of these local assumptions, revealing them as inherent characteristics of the problem structure. Motivated by these theoretical insights, we propose ALORA, a rank-adaptive augmented Lagrangian method that builds upon the ALM-BM framework, which dynamically adjusts the rank using spectral information and explores negative curvature directions to navigate the nonconvex landscape. Exploiting modern GPU computing architectures, ALORA exhibits strong numerical performance, solving SDPs with tens of millions of dimensions in hundreds of seconds.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-05-21T17:27:04Z</published>
@@ -9745,7 +9734,7 @@
     <published>2025-05-22T19:59:47Z</published>
     <arxiv:comment>Accepted to Journal of Guidance, Control, and Dynamics</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
-    <arxiv:journal_ref>Journal of Guidance, Control, and Dynamics (2026)</arxiv:journal_ref>
+    <arxiv:journal_ref>J. Guid. Control Dyn., Vol. 49, No. 12, 2026, pp. 3604-3619</arxiv:journal_ref>
     <author>
       <name>Purnanand Elango</name>
     </author>
@@ -11036,11 +11025,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2505.19664v3</id>
+    <id>http://arxiv.org/abs/2505.19664v4</id>
     <title>Probabilistic Analysis of Graphon Mean Field Control</title>
-    <updated>2025-12-18T09:29:16Z</updated>
-    <link href="https://arxiv.org/abs/2505.19664v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2505.19664v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-30T08:21:54Z</updated>
+    <link href="https://arxiv.org/abs/2505.19664v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.19664v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>Motivated by recent interest in graphon mean field games and their applications, this paper provides a comprehensive probabilistic analysis of graphon mean field control (GMFC) problems, where the controlled dynamics are governed by a graphon mean field stochastic differential equation with heterogeneous mean field interactions. We formulate the GMFC problem with general graphon mean field dependence and establish the existence and uniqueness of the associated graphon mean field forward-backward stochastic differential equations (FBSDEs). We then derive a version of the Pontryagin stochastic maximum principle tailored to GMFC problems. Furthermore, we analyze the solvability of the GMFC problem for linear dynamics and study the continuity and stability of the graphon mean field FBSDEs under the optimal control profile. Finally, we show that the solution to the GMFC problem provides an approximately optimal solution for large systems with heterogeneous mean field interactions, based on a propagation of chaos result.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>

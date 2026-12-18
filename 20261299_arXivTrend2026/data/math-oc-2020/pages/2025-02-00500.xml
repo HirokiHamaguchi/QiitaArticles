@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/ACShMRrx33SDbEBL5Ko+LVuDa4I</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202502010000 TO 202502282359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T22:47:23Z</updated>
+  <updated>2026-12-18T14:57:59Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202502010000+TO+202502282359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>515</opensearch:totalResults>
@@ -72,17 +72,16 @@ Here, $\mathbf{K}$ is a closed convex subset of a real Hilbert space $\mathcal{H
     <link rel="related" href="https://doi.org/10.1109/TAC.2026.3724422" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2502.21099v4</id>
+    <id>http://arxiv.org/abs/2502.21099v5</id>
     <title>Adaptive Lipschitz-Free Proximal Gradient Methods for Stochastic Composite Nonconvex Optimization</title>
-    <updated>2026-09-26T12:26:26Z</updated>
-    <link href="https://arxiv.org/abs/2502.21099v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2502.21099v4" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We propose {\sf ALFPG}, an Adaptive Lipschitz-Free Proximal Gradient framework for stochastic composite nonconvex minimization. The framework adapts its stepsizes using information collected along the optimization trajectory, without requiring prior knowledge of smoothness constants or performing line search. For finite-sum problems, ALFPG-FS combines coordinate-wise stepsizes, Nesterov's extrapolation, and the SPIDER estimator, with ALFPG-D as its full-batch specialization. Under component-wise smoothness and a bounded effective domain, ALFPG-FS achieves $ε$-stationarity in expectation using $\mathcal O(N+\sqrt{N}ε^{-2})$ component-gradient evaluations. For expectation problems, we develop ALFPG-MVR1 and {\sf ALFPG-MVR2}, where MVR stands for momentum-based variance reduction. Both use one fresh sample per iteration: ALFPG-MVR1 uses one stochastic-gradient evaluation, whereas {\sf ALFPG-MVR2} uses at most two evaluations at different points with the same sample. ALFPG-MVR1 requires smoothness of the expected loss; {\sf ALFPG-MVR2} additionally requires uniformly smooth sample losses. When the regularizer is convex or Lipschitz continuous on its effective domain, and stochastic gradients are almost surely bounded, the two methods achieve $ε$-stationarity in expectation using $\widetilde{\mathcal O}(σ^2ε^{-4}+ε^{-2})$ and $\widetilde{\mathcal O}(σε^{-3}+ε^{-2})$ stochastic-gradient evaluations, respectively. Here, $N$ is the number of component functions, $σ^2$ bounds the gradient noise variance, and $\widetilde{\mathcal O}$ hides logarithmic factors. Neither expectation variant requires prior knowledge of $σ$, and both recover $\widetilde{\mathcal O}(ε^{-2})$ complexity in the zero-noise regime.</summary>
+    <updated>2026-11-20T14:02:37Z</updated>
+    <link href="https://arxiv.org/abs/2502.21099v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.21099v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose {\sf ALFPG}, an Adaptive Lipschitz-Free Proximal Gradient framework for stochastic composite nonconvex minimization. It adapts stepsizes from the optimization trajectory without requiring smoothness constants or line search. For finite-sum problems, {\sf ALFPG-FS} combines coordinate-wise stepsizes, Nesterov extrapolation, and a SPIDER estimator; {\sf ALFPG-D} is its full-batch specialization. Under component-wise smoothness, bounded sublevel sets, and separate lower bounds on $f$ and $h$, {\sf ALFPG-FS} achieves expected $ε$-stationarity with $\mathcal O(N+\sqrt N ε^{-2})$ component-gradient evaluations. For expectation problems, we develop {\sf ALFPG-MVR1} and {\sf ALFPG-MVR2} (MVR: Momentum-based Variance Reduction). Both use one fresh sample per iteration. MVR1 uses one stochastic-gradient evaluation; MVR2 uses at most two evaluations at different points with the same sample. MVR1 requires smoothness of the expected loss; MVR2 additionally requires uniformly smooth sample losses. When the regularizer is convex or Lipschitz continuous on its effective domain and stochastic gradients are almost surely bounded, both methods achieve expected $ε$-stationarity using $\widetilde{\mathcal O}(σ^2ε^{-4}+ε^{-2})$ and $\widetilde{\mathcal O}(σε^{-3}+ε^{-2})$ stochastic-gradient evaluations, respectively. Here, $N$ is the number of component functions, $σ^2$ bounds the gradient noise variance, and $\widetilde{\mathcal O}$ hides polylogarithmic factors. Neither expectation variant requires prior knowledge of $σ$, and both recover $\widetilde{\mathcal O}(ε^{-2})$ complexity in the zero-noise regime. Numerical experiments on sparse phase retrieval, linear eigenvalue problems, and neural network regression show that all four ALFPG variants generally outperform state-of-the-art proximal-gradient baselines.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-02-28T14:37:56Z</published>
-    <arxiv:comment>Substantially revised and extended, with a new title. Added ALFPG-MVR1 and ALFPG-MVR2 for expectation problems, together with noise-adaptive complexity guarantees</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Ganzhao Yuan</name>

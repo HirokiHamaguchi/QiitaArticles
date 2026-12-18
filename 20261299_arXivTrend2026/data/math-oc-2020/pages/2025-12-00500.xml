@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/X7SZaajHNNCa2Cav7uZeWftXOHY</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202512010000 TO 202512312359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T23:10:13Z</updated>
+  <updated>2026-12-18T14:59:30Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202512010000+TO+202512312359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>548</opensearch:totalResults>
@@ -533,12 +533,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2512.24291v1</id>
-    <title>Adaptive Algorithms for Nonconvex Bilevel Optimization under PŁ Conditions</title>
-    <updated>2025-12-30T15:28:37Z</updated>
-    <link href="https://arxiv.org/abs/2512.24291v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2512.24291v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Existing methods for nonconvex bilevel optimization (NBO) require prior knowledge of first- and second-order problem-specific parameters (e.g., Lipschitz constants and the Polyak-Łojasiewicz (PŁ) parameters) to set step sizes, a requirement that poses practical limitations when such parameters are unknown or computationally expensive. We introduce the Adaptive Fully First-order Bilevel Approximation (AF${}^2$BA) algorithm and its accelerated variant, A${}^2$F${}^2$BA, for solving NBO problems under the PŁ conditions. To our knowledge, these are the first methods to employ fully adaptive step size strategies, eliminating the need for any problem-specific parameters in NBO. We prove that both algorithms achieve $\mathcal{O}(1/ε^2)$ iteration complexity for finding an $ε$-stationary point, matching the iteration complexity of existing well-tuned methods. Furthermore, we show that A${}^2$F${}^2$BA enjoys a near-optimal first-order oracle complexity of $\tilde{\mathcal{O}}(1/ε^2)$, matching the oracle complexity of existing well-tuned methods, and aligning with the complexity of gradient descent for smooth nonconvex single-level optimization when ignoring the logarithmic factors.</summary>
+    <id>http://arxiv.org/abs/2512.24291v2</id>
+    <title>An Adaptive Algorithm for Nonconvex Bilevel Optimization under the Uniform Polyak--Łojasiewicz Condition</title>
+    <updated>2026-12-03T08:17:46Z</updated>
+    <link href="https://arxiv.org/abs/2512.24291v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.24291v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Existing methods for nonconvex bilevel optimization (NBO) require prior knowledge of problem-specific parameters, such as Lipschitz moduli and the Polyak--Łojasiewicz (PŁ) constant, to configure stepsizes. This requirement severely limits the practical applicability as these parameters are often unknown or prohibitively expensive to estimate. To circumvent this limitation, we propose an adaptive first-order algorithm, named Adaptive Fully First-order Bilevel Approximation (AF${}^2$BA), for solving NBO problems under the uniform PŁ condition. The algorithm combines an outer backtracking mechanism based on inexact hyperobjective values with an adaptive auto-conditioned gradient method that converges linearly for the inner PŁ problems. We prove that AF${}^2$BA generates an $ε$-stationary point with a $\widetilde{\mathcal{O}}(\ellκ^4ε^{-2})$ first-order oracle complexity, which is near-optimal in its dependence on $ε$: up to logarithmic factors, it matches the first-order lower bounds for nonconvex smooth optimization and nonconvex--strongly-convex smooth bilevel optimization. Moreover, the condition-number dependence of this complexity also matches that of the well-tuned F${}^2$BA algorithm under the uniform PŁ condition, without requiring problem-specific constants in stepsize selection. Experiments demonstrate that AF${}^2$BA achieves comparable performance to existing well-tuned algorithms while exhibiting better robustness.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-12-30T15:28:37Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -550,6 +550,9 @@
     </author>
     <author>
       <name>Rufeng Xiao</name>
+    </author>
+    <author>
+      <name>Man-Chung Yue</name>
     </author>
     <author>
       <name>Rujun Jiang</name>
@@ -708,12 +711,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2512.24552v2</id>
-    <title>OCP-GN: A Scalable Second-order Optimizer for Stochastic Optimization</title>
-    <updated>2026-05-10T01:15:20Z</updated>
-    <link href="https://arxiv.org/abs/2512.24552v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2512.24552v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper proposes a novel second-order optimization algorithm based on the Optimal Control Principle (OCP), applicable to large-scale optimization problems in neural network training. The algorithm has a computational complexity of O(d) and strong robustness. Extensive experiments on multiple benchmarks demonstrate the significant superiority of the proposed method.</summary>
+    <id>http://arxiv.org/abs/2512.24552v3</id>
+    <title>OCP-GN: A Novel Second-order Optimizer for Deep Learning</title>
+    <updated>2026-12-05T08:18:07Z</updated>
+    <link href="https://arxiv.org/abs/2512.24552v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.24552v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Numerical optimization algorithms for deep neural networks must balance convergence speed, generalization, and computational cost. We propose OCPGN, a second-order algorithm for deep learning distinguished by its use of the optimal control principle (OCP) method. The OCP method is a second-order optimization algorithm derived from the optimal control principle and offers fast convergence and broad applicability. To reduce the computational cost of using the Hessian in neural network training, OCPGN draws on the Gauss,Newton,Bartlett (GNB) method and constructs a diagonal Hessian approximation from the element-wise square of the stochastic mini-batch gradient computed using the dataset labels. This approximation reuses the standard training gradient, eliminating the additional backward pass for sampled labels and improving computational efficiency. Under stated assumptions, we derive an explicit linear convergence rate for the idealized deterministic OCP update underlying OCPGN. Experiments on CIFAR10 and CIFAR100 with ResNet34 and Vision Transformer show that OCPGN makes faster progress during training and achieves higher test accuracy than AdamW. These results motivate further evaluation of OCPGN on largerscale training tasks.</summary>
     <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-12-31T01:21:08Z</published>
@@ -726,6 +729,9 @@
     </author>
     <author>
       <name>Zhaorong Zhang</name>
+    </author>
+    <author>
+      <name>Hongxia Wang</name>
     </author>
     <author>
       <name>Huanshui Zhang</name>
@@ -924,7 +930,7 @@
       <name>Christian Bayer</name>
     </author>
     <author>
-      <name>Saifeddine Ben naamia</name>
+      <name>Saifeddine Ben Naamia</name>
     </author>
     <author>
       <name>Erik von Schwerin</name>

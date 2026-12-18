@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/ymrit/n1ksVdMHBTBaJNie6bq1U</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202509010000 TO 202509302359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T23:08:42Z</updated>
+  <updated>2026-12-18T14:58:59Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202509010000+TO+202509302359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>614</opensearch:totalResults>
@@ -334,12 +334,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2509.22815v1</id>
-    <title>Teleoperator-Aware and Safety-Critical Adaptive Nonlinear MPC for Shared Autonomy in Obstacle Avoidance of Legged Robots</title>
-    <updated>2025-09-26T18:21:13Z</updated>
-    <link href="https://arxiv.org/abs/2509.22815v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2509.22815v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Ensuring safe and effective collaboration between humans and autonomous legged robots is a fundamental challenge in shared autonomy, particularly for teleoperated systems navigating cluttered environments. Conventional shared-control approaches often rely on fixed blending strategies that fail to capture the dynamics of legged locomotion and may compromise safety. This paper presents a teleoperator-aware, safety-critical, adaptive nonlinear model predictive control (ANMPC) framework for shared autonomy of quadrupedal robots in obstacle-avoidance tasks. The framework employs a fixed arbitration weight between human and robot actions but enhances this scheme by modeling the human input with a noisily rational Boltzmann model, whose parameters are adapted online using a projected gradient descent (PGD) law from observed joystick commands. Safety is enforced through control barrier function (CBF) constraints integrated into a computationally efficient NMPC, ensuring forward invariance of safe sets despite uncertainty in human behavior. The control architecture is hierarchical: a high-level CBF-based ANMPC (10 Hz) generates blended human-robot velocity references, a mid-level dynamics-aware NMPC (60 Hz) enforces reduced-order single rigid body (SRB) dynamics to track these references, and a low-level nonlinear whole-body controller (500 Hz) imposes the full-order dynamics via quadratic programming to track the mid-level trajectories. Extensive numerical and hardware experiments, together with a user study, on a Unitree Go2 quadrupedal robot validate the framework, demonstrating real-time obstacle avoidance, online learning of human intent parameters, and safe teleoperator collaboration.</summary>
+    <id>http://arxiv.org/abs/2509.22815v2</id>
+    <title>Teleoperator-Aware and CBF-Based Adaptive Nonlinear MPC for Shared Autonomy in Obstacle Avoidance of Legged Robots</title>
+    <updated>2026-11-21T23:01:32Z</updated>
+    <link href="https://arxiv.org/abs/2509.22815v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.22815v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Safe and effective collaboration between humans and autonomous legged robots is a fundamental challenge in shared autonomy, particularly for teleoperated systems navigating cluttered environments. Shared autonomy for legged robots remains challenging due to uncertain human commands, collision-avoidance requirements, and the need to coordinate high-level planning with dynamically feasible locomotion. This paper presents a teleoperator-aware, control barrier function (CBF)-based, adaptive nonlinear model predictive control (ANMPC) framework for shared autonomy of quadrupedal robots in obstacle-avoidance tasks. The framework employs a prescribed arbitration weight between human and robot actions while modeling human inputs using a noisily rational Boltzmann model, whose parameters are adapted online through a projected gradient descent (PGD) law based on observed joystick commands. CBF constraints are incorporated into a computationally efficient NMPC formulation to promote obstacle avoidance while accounting for predicted human actions. The hierarchical architecture integrates high-level CBF-based ANMPC (10 Hz), mid-level dynamics-aware NMPC (60 Hz) enforcing single rigid body (SRB) dynamics, and low-level nonlinear whole-body control (500 Hz). Human-in-the-loop hardware experiments with ten participants on a Unitree Go2 quadruped demonstrate real-time feasibility and collision-free navigation across 50 trials. Shared autonomy reduced average human control effort by 51% and joystick activity from 88% to 42% of trial time, with comparable obstacle clearance and significantly higher perceived assistance than manual operation. Simulation-based ablation studies demonstrate improved obstacle clearance across operator rationality levels and up to a 66% reduction in median human-action prediction error through online adaptation.</summary>
     <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-09-26T18:21:13Z</published>
@@ -475,12 +475,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2509.23072v2</id>
-    <title>A Constrained Optimization Approach for Constructing Rigid Bar Frameworks with Higher-order Rigidity</title>
-    <updated>2025-10-29T20:19:38Z</updated>
-    <link href="https://arxiv.org/abs/2509.23072v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2509.23072v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We present a systematic approach for constructing bar frameworks that are rigid but not first-order rigid, using constrained optimization. We show that prestress stable (but not first-order rigid) frameworks arise as the solution to a simple optimization problem, which asks to maximize or minimize the length of one edge while keep the other edge lengths fixed. By starting with a random first-order rigid framework, we can thus design a wide variety of prestress stable frameworks, which, unlike many examples known in the literature, have no special symmetries. We then show how to incorporate a bifurcation method to design frameworks that are third-order rigid. Our results highlight connections between concepts in rigidity theory and constrained optimization, offering new insights into the construction and analysis of bar frameworks with higher-order rigidity.</summary>
+    <id>http://arxiv.org/abs/2509.23072v3</id>
+    <title>Constrained optimization and higher-order rigidity of bar frameworks</title>
+    <updated>2026-11-30T15:18:43Z</updated>
+    <link href="https://arxiv.org/abs/2509.23072v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.23072v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We establish a connection between constrained optimization problems, and conditions for higher-order rigidity of bar frameworks. We then use this connection to design an optimization algorithm to construct isostatic and under-constrained bar frameworks that are rigid but not first-order rigid. Specifically, prestress stable frameworks arise as the solution to a simple optimization problem, which asks to maximize or minimize the length of one edge while keep the other edge lengths fixed. By starting with a random first-order rigid framework, we can thus design a wide variety of prestress stable frameworks. We then present a bifurcation method to design frameworks that are third-order rigid. Our results highlight connections between concepts in rigidity theory and constrained optimization, offering new insights into the construction and analysis of bar frameworks with higher-order rigidity.</summary>
     <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-09-27T02:54:37Z</published>
@@ -770,22 +770,25 @@
     <link rel="related" href="https://doi.org/10.1016/j.cor.2026.107445" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2509.23516v4</id>
-    <title>Network-Optimised Spiking Neural Network for Event-Driven Networking</title>
-    <updated>2026-01-24T00:07:45Z</updated>
-    <link href="https://arxiv.org/abs/2509.23516v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2509.23516v4" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Delay-coupled systems often require low-latency decisions from sparse telemetry, where dense fixed-step neural inference is wasteful and can degrade near stability margins. We introduce Network-Optimised Spiking (NOS), a trainable two-state event-driven dynamical unit for delayed, graph-coupled streams, whose states map to a fast load variable and a slower recovery resource. NOS uses bounded excitability for finite buffers, explicit leak terms for service and damping, and graph-local coupling with per-link gates and communication delays, with differentiable resets compatible with surrogate-gradient training and neuromorphic execution. We prove existence and uniqueness of subthreshold equilibria, derive Jacobian-based stability conditions, and obtain a scalar network stability threshold that separates topology from node dynamics via a Perron-mode spectral condition. A stochastic arrival model aligned with telemetry smoothing explains increased variability as systems approach stability boundaries. On delayed graph forecasting and early-warning tasks from queue telemetry, NOS improves detection F1 and detection latency over MLP, RNN/GRU, and temporal GNN baselines under a common residual-based protocol, while providing calibration rules for resource-constrained deployments. Code and Demos: https://mbilal84.github.io/nos-snn-networking/</summary>
+    <id>http://arxiv.org/abs/2509.23516v5</id>
+    <title>Network-Optimised Spiking Neural Network for Topology-Mediated Early Congestion Warning</title>
+    <updated>2026-12-17T09:51:51Z</updated>
+    <link href="https://arxiv.org/abs/2509.23516v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.23516v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Early congestion warning is possible when upstream queue telemetry contains precursor information before a target queue crosses an operational limit. The challenge is to retain this information and communicate timely warnings through sparse event signalling. We introduce the Network-Optimised Spiking (NOS) unit, a new bounded queue-state spiking neural unit designed for network telemetry. Its evidence and recovery states remain distinct from the physical packet queue. One NOS unit is associated with each monitored queue, while graph coupling allows upstream evidence to influence downstream warnings. The formulation combines a training-only observation map, bounded state dynamics and explicit warning delays. We specify canonical event-reset and Pullback forms, alongside a separate smooth approximation for local stability analysis. Evaluation combines controlled packet experiments, matched-input ns-3 studies and a local-only assessment on external measured queue traces. In controlled packet-level simulations across leaf--spine and fat-tree networks under multiple traffic loads, Pullback Graph NOS achieves 98.55% recall, 0.188 false alarms per monitored queue-hour and a 1.0-second median warning lead. The adaptive LIF achieves higher recall (99.74%) and the same median lead; NOS produces approximately 75% fewer false alarms and half as many source warnings. At a one-second warning deadline, NOS covers 82.4% of events, compared with 78.6% for matched-input adaptive LIF and 82.0% for the dense GRU reference. Removing graph coupling sharply reduces recall and shifts the median warning after onset, demonstrating the contribution of upstream precursor information. Under the evaluated workloads and stated telemetry interface, these results establish a favourable early-warning operating point: propagate route-specific evidence, combining high recall and sparse warning-message communication.</summary>
     <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-09-27T22:31:24Z</published>
-    <arxiv:comment>56 pages, 16 figures, 9 tables</arxiv:comment>
+    <arxiv:comment>51 pages, 9 figures, 19 tables</arxiv:comment>
     <arxiv:primary_category term="cs.NE"/>
+    <arxiv:journal_ref>Computer Networks, 113006, ISSN 1389-1286</arxiv:journal_ref>
     <author>
       <name>Muhammad Bilal</name>
     </author>
+    <arxiv:doi>10.1016/j.comnet.2026.113006</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.comnet.2026.113006" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2509.23682v1</id>
@@ -820,17 +823,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2509.23696v1</id>
+    <id>http://arxiv.org/abs/2509.23696v2</id>
     <title>On Computing the Copositive Minimum and its Representatives</title>
-    <updated>2025-09-28T07:08:38Z</updated>
-    <link href="https://arxiv.org/abs/2509.23696v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2509.23696v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Computing the copositive minimum of a strictly copositive quadratic form is a natural generalization of computing the arithmetical minimum of a positive definite one. In this paper we show that this generalized problem is NP-complete. Moreover, we describe a practical method to calculate all shortest vectors using the LDLT-decomposition in a big class of special cases. Our numerical tests show that our method performs significantly better than previous approaches.</summary>
+    <updated>2026-12-10T14:18:34Z</updated>
+    <link href="https://arxiv.org/abs/2509.23696v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.23696v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Computing the copositive minimum of a strictly copositive quadratic form is a natural generalization of computing the arithmetical minimum of a positive definite one. In this paper we show that this generalized problem is NP-complete. Moreover, we describe a practical method to calculate all shortest vectors using the LDLT-decomposition. Our numerical tests show that our method performs significantly better than previous approaches.</summary>
     <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-09-28T07:08:38Z</published>
-    <arxiv:comment>19 pages, 2 figures</arxiv:comment>
+    <arxiv:comment>25 pages, 2 figures Added new algorithm, corrected small errors, improved presentation</arxiv:comment>
     <arxiv:primary_category term="math.NT"/>
     <author>
       <name>Alexander Oertel</name>
@@ -840,11 +843,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2509.23711v2</id>
-    <title>Deterministic Policy Gradient for Reinforcement Learning with Continuous Time and State</title>
-    <updated>2026-03-16T00:09:34Z</updated>
-    <link href="https://arxiv.org/abs/2509.23711v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2509.23711v2" rel="related" type="application/pdf" title="pdf"/>
+    <id>http://arxiv.org/abs/2509.23711v3</id>
+    <title>Deterministic Policy Gradient for Reinforcement Learning with Continuous Time and Space</title>
+    <updated>2026-12-13T02:44:49Z</updated>
+    <link href="https://arxiv.org/abs/2509.23711v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.23711v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>The theory of continuous-time reinforcement learning (RL) has progressed rapidly in recent years. While the ultimate objective of RL is typically to learn deterministic control policies, most existing continuous-time RL methods rely on stochastic policies. Such approaches often require sampling actions at very high frequencies, and involve computationally expensive expectations over continuous action spaces, resulting in high-variance gradient estimates and slow convergence.
   In this paper, we introduce and develop deterministic policy gradient (DPG) methods for continuous-time RL. We derive a continuous-time policy gradient formula expressed as the expected gradient of an advantage rate function and establish a martingale characterization for both the value function and the advantage rate. These theoretical results provide tractable estimators for deterministic policy gradients in continuous-time RL. Building on this foundation, we propose a model-free continuous-time Deep Deterministic Policy Gradient (CT-DDPG) algorithm that enables stable learning for general reinforcement learning problems with continuous time-and-state. Numerical experiments show that CT-DDPG achieves superior stability and faster convergence compared to existing stochastic-policy methods, across a wide range of learning tasks with varying time discretizations and noise levels.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
@@ -2285,11 +2288,11 @@
     <link rel="related" href="https://doi.org/10.1109/LRA.2025.3643297" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2509.26442v2</id>
+    <id>http://arxiv.org/abs/2509.26442v3</id>
     <title>Extensions of Robbins-Siegmund Theorem with Applications in Reinforcement Learning</title>
-    <updated>2026-05-27T13:53:12Z</updated>
-    <link href="https://arxiv.org/abs/2509.26442v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2509.26442v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-19T17:33:55Z</updated>
+    <link href="https://arxiv.org/abs/2509.26442v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.26442v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>The Robbins-Siegmund theorem establishes the convergence of stochastic processes that are almost supermartingales and is one of the most commonly used approaches for analyzing stochastic iterative algorithms in stochastic approximation and reinforcement learning (RL). However, its original form has a significant limitation as it requires the zero-order term to be summable. In many important RL applications, this summable condition, however, cannot be met. This limitation motivates us to extend the Robbins-Siegmund theorem for almost supermartingales where the zero-order term is not summable, but only square-summable. In particular, we introduce a novel and mild assumption on the increments of the stochastic processes. This together with the square-summable condition enables an almost sure convergence to a bounded set. Additionally, we further provide almost sure convergence rates, high probability concentration bounds, and $L^p$ convergence rates. We then apply the new results to stochastic approximation and RL. Notably, we obtain the first almost sure convergence rate, the first high probability concentration bound, and the first $L^p$ convergence rate for $Q$-learning with linear function approximation.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>

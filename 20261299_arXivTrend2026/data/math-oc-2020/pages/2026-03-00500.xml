@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/bnTK0U/0wkNT0D6kxqLRIzticMY</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202603010000 TO 202603312359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T23:10:48Z</updated>
+  <updated>2026-12-18T14:59:59Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202603010000+TO+202603312359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>709</opensearch:totalResults>
@@ -798,6 +798,8 @@
     <author>
       <name>Artur M. Schweidtmann</name>
     </author>
+    <arxiv:doi>10.1016/j.compchemeng.2026.109972</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.compchemeng.2026.109972" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2603.23303v2</id>
@@ -824,17 +826,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2603.23312v1</id>
+    <id>http://arxiv.org/abs/2603.23312v2</id>
     <title>Time-Delay Systems with Discrete and Distributed delays: Discontinuous Initial Conditions and Reachability Sets</title>
-    <updated>2026-03-24T15:14:41Z</updated>
-    <link href="https://arxiv.org/abs/2603.23312v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2603.23312v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-10T16:57:47Z</updated>
+    <link href="https://arxiv.org/abs/2603.23312v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.23312v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Time-invariant finite-dimensional systems, under reasonable continuity assumptions, exhibit the property that if solutions exist for all future times, the set of vectors reachable from a bounded set of initial conditions over bounded time intervals is also bounded. This property can be summarized as follows: forward completeness implies bounded reachability sets. By contrast, this property does not necessarily hold for infinite-dimensional systems in general, and time-delay systems in particular. Sufficient conditions for this property to hold that can be directly tested on the function defining the system dynamics are only known in the case of systems with pointwise (or discrete) delays. This paper develops novel sufficient conditions for the boundedness of the reachability sets of time-delay systems involving mixed pointwise and distributed delays. Broad classes of systems satisfying these conditions are identified.</summary>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-03-24T15:14:41Z</published>
-    <arxiv:comment>Submitted to IEEE Transactions on Automatic Control</arxiv:comment>
+    <arxiv:comment>Accepted for IEEE Transactions on Automatic Control</arxiv:comment>
     <arxiv:primary_category term="eess.SY"/>
     <author>
       <name>Hernan Haimovich</name>
@@ -1393,12 +1395,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2603.24756v2</id>
+    <id>http://arxiv.org/abs/2603.24756v3</id>
     <title>Nested Extremum Seeking Converges to Stackelberg Equilibrium</title>
-    <updated>2026-03-31T19:18:02Z</updated>
-    <link href="https://arxiv.org/abs/2603.24756v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2603.24756v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The nested Extremum Seeking (nES) algorithm is a model-free optimization method that has been shown to converge to a neighborhood of a Nash equilibrium. In this work, we demonstrate that the same nES dynamics can instead be made to converge to a neighborhood of a Stackelberg (leader--follower) equilibrium by imposing a different scaling law on the algorithm's design parameters. For the two--level nested case, using Lie--bracket averaging and singular perturbation arguments, we provide a rigorous stability proof showing semi-global practical asymptotic convergence to a Stackelberg equilibrium under appropriate time-scale separation. The results reveal that equilibrium selection, Nash versus Stackelberg, depends not on modifying the closed-loop dynamics, but on the hierarchical scaling of design parameters and the induced time-scale structure. We demonstrate this effect using a simple quadratic example and the canonical Fish War game. The Stackelberg variant of nES provides a model-free framework for hierarchical optimization in multi-time-scale systems, with potential applications in power grids, networked dynamical systems, and tuning of particle accelerators.</summary>
+    <updated>2026-12-07T16:00:31Z</updated>
+    <link href="https://arxiv.org/abs/2603.24756v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.24756v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The nested Extremum Seeking (nES) algorithm is a model-free optimization method that has been shown to converge to a neighborhood of a Nash equilibrium. In this work, we demonstrate that the same nES dynamics can instead be made to converge to a neighborhood of a Stackelberg (leader--follower) equilibrium by imposing a different scaling law on the algorithm's parameters. For the two--level nested case, using Lie--bracket averaging and singular perturbation arguments, we provide a rigorous stability proof showing semi-global practical asymptotic convergence to a Stackelberg equilibrium. The results reveal that equilibrium selection, Nash versus Stackelberg, depends on the hierarchical scaling of parameters and the induced time-scale structure. We demonstrate the effect using a simple quadratic example and the canonical Fish War game. The Stackelberg variant of nES provides a model-free framework for hierarchical optimization in multi-time-scale systems, with potential applications in power grids, networked dynamical systems, and tuning of particle accelerators.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-03-25T19:27:22Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -1500,17 +1502,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2603.24974v2</id>
+    <id>http://arxiv.org/abs/2603.24974v3</id>
     <title>The Value of Information in Resource-Constrained Pricing</title>
-    <updated>2026-10-03T02:51:01Z</updated>
-    <link href="https://arxiv.org/abs/2603.24974v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2603.24974v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Firms that price perishable resources -- airline seats, hotel rooms, seasonal inventory -- now routinely use demand predictions, but these predictions vary widely in quality. Under hard capacity constraints, acting on an inaccurate prediction can irreversibly deplete inventory needed for future periods. We study how prediction uncertainty propagates into dynamic pricing decisions with linear demand, stochastic noise, and finite capacity. A certified demand forecast with known error bound~$ε^0$ specifies where the system should operate: it shifts regret from $O(\sqrt{T})$ to $O(\log T)$ when $ε^0 \lesssim T^{-1/4}$, and we prove this threshold is tight. A misspecified surrogate model -- biased but correlated with true demand -- cannot set prices directly but reduces learning variance by a factor of $(1-ρ^2)$ through control variates. The two mechanisms compose: the forecast determines the regret regime; the surrogate tightens estimation within it. All algorithms rest on a boundary attraction mechanism that stabilizes pricing near degenerate capacity boundaries without requiring non-degeneracy assumptions. Experiments confirm the phase transition threshold, the variance reduction from surrogates, and robustness across problem instances.</summary>
+    <updated>2026-11-19T07:48:17Z</updated>
+    <link href="https://arxiv.org/abs/2603.24974v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.24974v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dynamic pricing with resource constraints requires balancing exploration of unknown demand patterns against exploitation of known information to maximize revenue. We develop algorithms for this problem across different information regimes. Products share perishable resources, and the firm posts prices and observes the realized requests, which may exceed the remaining capacity. In the full-information setting, a residual-correction policy that solves the fluid problem once attains $O(\log T)$ regret with bounded prices and arbitrary-rank resource matrices. In the no-information setting, deterministic exploration followed by a certainty-equivalent policy attains $O(\sqrt T)$ regret when the limiting fluid solution is nondegenerate. In the informed-price setting, given an initial price-demand estimate, a feedback controller learns the implementing prices without estimating the slope matrix if the slope matrix is symmetric, a set containing it is known in advance, the informed price is aligned with the resource constraints, and an inverse-image condition holds. A selector chooses between the informed-price algorithm and the no-information algorithm from historical data. Its regret bound includes observation error, misalignment, inventory exits, and periods on the fixed price. We further show how offline surrogate models reduce the regret of the learning policy through variance reduction, even when misspecified. The bound includes calibration and screen failures, and the regret is reduced for all sufficiently large horizons. We finally demonstrate the empirical performances of our policies through complete numerical experiments.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-03-26T03:06:57Z</published>
-    <arxiv:comment>I find some error in the proof and will fix it in months</arxiv:comment>
+    <arxiv:comment>90 pages</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Ruicheng Ao</name>
@@ -1599,6 +1601,8 @@
     <author>
       <name>Bart Besselink</name>
     </author>
+    <arxiv:doi>10.1109/DESTION71208.2026.00009</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/DESTION71208.2026.00009" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2603.25276v1</id>
@@ -1675,16 +1679,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2603.25396v2</id>
+    <id>http://arxiv.org/abs/2603.25396v3</id>
     <title>Optimization on Weak Riemannian Manifolds</title>
-    <updated>2026-04-20T13:42:55Z</updated>
-    <link href="https://arxiv.org/abs/2603.25396v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2603.25396v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-03T22:24:33Z</updated>
+    <link href="https://arxiv.org/abs/2603.25396v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.25396v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>Riemannian structures on infinite-dimensional manifolds arise naturally in shape analysis and shape optimization. These applications lead to optimization problems on manifolds which are not modeled on Banach spaces. The present article develops the basic framework for optimization via gradient descent on weak Riemannian manifolds leading to the notion of a Hesse manifold. Further, foundational properties for optimization are established for several classes of weak Riemannian manifolds connected to shape analysis and shape optimization.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-03-26T12:42:14Z</published>
-    <arxiv:comment>28 pages, 2 figures, uses TikZ, v2: corrected typos and inaccuracies, main results remain unchanged</arxiv:comment>
+    <arxiv:comment>32 pages, 2 figures, uses TikZ, v3: major revision, corrected typos and added missing assumption to Proposition 4.2, strengthened several results, most main results remain unchanged</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Valentina Zalbertus</name>
@@ -2106,15 +2110,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2603.26305v3</id>
+    <id>http://arxiv.org/abs/2603.26305v4</id>
     <title>A Solution Concept for Convex Vector Optimization Problems based on a User-defined Region of Interest</title>
-    <updated>2026-07-15T13:54:48Z</updated>
-    <link href="https://arxiv.org/abs/2603.26305v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2603.26305v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This work addresses arbitrary convex vector optimization problems, which constitute a general framework for multi-criteria decision-making in diverse real-world applications. Due to their complexity, such problems are typically tackled using polyhedral approximation. Existing solution concepts rely on additional assumptions, such as boundedness, polyhedrality of the ordering cone, or existence of interior points in the ordering cone, and typically focus on absolute error measures. We introduce a solution concept based on the homogenization of the upper image that employs relative error measures and avoids additional structural assumptions. Although minimality is not explicitly required, a form of approximate minimality is implicitly ensured. The concept is straightforward, requiring only a single precision parameter and, owing to relative errors, remains robust under scaling of the target functions. Homogenization also eliminates the need for the binary distinction between points far from the origin and directions which can lead to numerical difficulties. Furthermore, in practice decision-makers often identify a region where preferred solutions are expected. Our concept supports both a global overview of the upper image and a refined local perspective within such a user-defined region of interest (RoI).We present a decision-making procedure enabling iterative refinement of this region and the associated preferences.</summary>
+    <updated>2026-11-25T13:50:19Z</updated>
+    <link href="https://arxiv.org/abs/2603.26305v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.26305v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This work addresses arbitrary convex vector optimization problems, which constitute a general framework for multi-criteria decision-making in diverse real-world applications. Due to their complexity, such problems are typically tackled using polyhedral approximation. Existing solution concepts rely on additional assumptions, such as boundedness, polyhedrality of the ordering cone, or existence of interior points in the ordering cone, and typically focus on absolute error measures. We introduce a solution concept based on the homogenization of the upper image that employs relative error measures and avoids additional structural assumptions. Although minimality is not explicitly required, a form of approximate weak minimality is implicitly ensured under attainability. The concept is straightforward, requiring only a single precision parameter and, owing to relative errors, remains robust under scaling of the target functions. Homogenization also eliminates the need for the binary distinction between points far from the origin and directions which can lead to numerical difficulties. Furthermore, in practice decision-makers often identify a region where preferred solutions are expected. Our concept supports both a global overview of the upper image and a refined local perspective within such a user-defined region of interest (RoI). We present a decision-making procedure enabling iterative refinement of this region and the associated preferences.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-03-27T11:16:34Z</published>
-    <arxiv:comment>26 pages, 13 figures. Proofs in Section 6 substantially revised for clarity and rigor, added explicit remark on translation of reference points, fixed typos and sign errors fixed</arxiv:comment>
+    <arxiv:comment>26 pages, 13 figures. Proofs in Section 6 corrected and substantially revised for clarity and rigor, example added to Remark 3.6, Declaration of Generative AI included</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Daniel Dörfler</name>
@@ -2159,12 +2163,13 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2603.26414v1</id>
+    <id>http://arxiv.org/abs/2603.26414v2</id>
     <title>Random Walks with Traversal Costs: Variance-Aware Performance Analysis and Network Optimization</title>
-    <updated>2026-03-27T13:41:58Z</updated>
-    <link href="https://arxiv.org/abs/2603.26414v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2603.26414v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We introduce weighted Markovian graphs, a random walk model that decouples the transition dynamics of a Markov chain from (random) edge weights representing the cost of traversing each edge. This decoupling allows us to study the accumulated weight along a path independently of the routing behavior. Crucially, we derive closed-form expressions for the mean and variance of weighted first passage times and weighted Kemeny constants, together with their partial derivatives with respect to both the weight and transition matrices. These results hold for both deterministic and stochastic weights with no distributional assumptions. We demonstrate the framework through two applications, highlighting the dual role of variance. In surveillance networks, we introduce the surprise index, a coefficient-of-variation metric quantifying patrol unpredictability, and show how maximizing it yields policies that are both efficient and hard to anticipate. In traffic networks subject to cascading edge failures, we develop a minimal-intervention framework that adjusts speed limits to preserve connectivity under three increasingly flexible regulatory policies.</summary>
+    <updated>2026-12-14T16:10:19Z</updated>
+    <link href="https://arxiv.org/abs/2603.26414v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.26414v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce a variance-aware optimization framework for Markovian graphs with random edge traversal costs drawn from any distribution with finite first and second moments. Building on Markov renewal theory and generalized inverses, we derive closed-form, distribution-free expressions and analytical gradients for the mean and variance of weighted first-passage times with respect to transition probabilities and the first two weight moments. We establish smoothness on feasible domains, which enables constrained gradient-based optimization that jointly accounts for mean performance and dispersion, treating variance as either an asset to leverage or a risk to control.
+  We illustrate our framework across two applications with contrasting roles for variance. In surveillance patrolling, where unpredictability is an asset, maximizing a coefficient-of-variation-type surprise index under coverage and mean-passage-time bounds increases patrol unpredictability by roughly 250\% to over 400\% relative to a maximum-entropy benchmark while maintaining or improving mean first-passage times. In traffic networks subjected to sequential link failures, where travel-time variability is a risk, imposing a variance constraint alongside speed-limit adjustments prevents variance spikes that occur when only the mean is controlled. On the Sioux Falls network, restoring only the mean leaves passage-time variance above its pre-failure level in 96\% of simulated failure sequences. Adding a variance constraint eliminates these violations and lowers mean travel times even further as a by-product.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-03-27T13:41:58Z</published>
@@ -2216,11 +2221,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2603.26431v3</id>
+    <id>http://arxiv.org/abs/2603.26431v4</id>
     <title>Adjoint-Compatible Surrogates of the Expected Information Gain for Optimal Experimental Design</title>
-    <updated>2026-08-17T09:16:01Z</updated>
-    <link href="https://arxiv.org/abs/2603.26431v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2603.26431v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-10T11:49:09Z</updated>
+    <link href="https://arxiv.org/abs/2603.26431v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.26431v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>We consider optimal experimental design for parameter estimation in dynamical systems governed by controlled ordinary differential equations. In such problems, Fisher-based criteria are attractive because they lead to time-additive objectives compatible with adjoint-based optimal control, but they remain intrinsically local and may perform poorly under strong nonlinearities or non-Gaussian prior uncertainty. By contrast, the expected information gain (EIG) provides a principled Bayesian objective, yet it is typically too costly to evaluate and does not naturally admit an adjoint-compatible formulation. In this work, we introduce adjoint-compatible surrogates of the EIG based on an exact chain-rule decomposition and tractable approximations of the posterior distribution of the unknown parameter. This leads to two surrogate criteria: an instantaneous surrogate, obtained by replacing the posterior with the prior, and a Gaussian tilting surrogate, obtained by reweighting the prior through a design-driven quadratic information factor. We establish theoretical properties of these surrogates, including exactness of the Gaussian tilting surrogate in the linear-Gaussian setting, and illustrate their behavior on benchmark controlled dynamical systems. The results show that the proposed surrogates remain competitive in nearly Gaussian regimes and provide clearer benefits over Fisher-based designs when prior uncertainty is non-Gaussian or multimodal.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-03-27T14:01:26Z</published>
@@ -3006,15 +3011,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2603.27972v1</id>
+    <id>http://arxiv.org/abs/2603.27972v2</id>
     <title>A Framework for Exploring Social Interactions in Multiagent Decision-Making for Two-Queue Systems</title>
-    <updated>2026-03-30T02:48:39Z</updated>
-    <link href="https://arxiv.org/abs/2603.27972v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2603.27972v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-30T23:02:41Z</updated>
+    <link href="https://arxiv.org/abs/2603.27972v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.27972v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We introduce a new framework for multiagent decision-making in queueing systems that leverages the agility and robustness of nonlinear opinion dynamics to break indecision during queue selection and to capture the influence of social interactions on collective behavior. Queueing models are central to understanding multiagent behavior in service settings. Many prior models assume that each agent's decision-making process is optimization-based and governed by rational responses to changes in the queueing system. Instead, we introduce an internal opinion state, driven by nonlinear opinion dynamics, that represents the evolving strength of the agent's preference between two available queues. The opinion state is influenced by social interactions, which can modify purely rational responses. We propose a new subclass of queueing models in which each agent's behavioral decisions (e.g., joining or switching queues) are determined by this evolving opinion state. We prove a sufficient parameter condition that guarantees the Markov chain describing the evolving opinion and queueing system states reaches the Nash equilibrium of an underlying congestion game in finite expected time. We then explore the richness of the new framework through numerical simulations that illustrate the role of social interactions and an individual's access to system information in shaping collective behavior.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-03-30T02:48:39Z</published>
-    <arxiv:comment>Submitted to the 2026 IEEE Conference on Decision and Control</arxiv:comment>
+    <arxiv:comment>Accepted for publication and presentation at the 2026 IEEE Conference on Decision and Control</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Mallory E. Gaspard</name>
@@ -3275,6 +3280,7 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-03-30T14:19:09Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>Computational Optimization and Applications (2026)</arxiv:journal_ref>
     <author>
       <name>Guido Tapia-Riera</name>
     </author>
@@ -3284,6 +3290,8 @@
     <author>
       <name>Nicolas Papadakis</name>
     </author>
+    <arxiv:doi>10.1007/s10589-026-00865-2</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10589-026-00865-2" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2605.16267v1</id>
@@ -3590,16 +3598,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2603.29083v1</id>
+    <id>http://arxiv.org/abs/2603.29083v2</id>
     <title>Scalable Co-Design via Linear Design Problems: Compositional Theory and Algorithms</title>
-    <updated>2026-03-30T23:48:41Z</updated>
-    <link href="https://arxiv.org/abs/2603.29083v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2603.29083v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Designing complex engineered systems requires managing tightly coupled trade-offs between subsystem capabilities and resource requirements. Monotone co-design provides a compositional language for such problems, but its generality does not by itself reveal which problem classes admit exact and scalable computation. This paper isolates such a class by introducing Linear Design Problems (LDPs): design problems whose feasible functionality--resource relations are polyhedra over Euclidean posets. We show that queries on LDPs reduce exactly to Multi-Objective Linear Programs (MOLPs), thereby connecting monotone co-design semantics with polyhedral multiobjective optimization. We further prove that LDPs are closed under the fundamental co-design interconnections, implying that any interconnection of linear components induces a system-level LDP. To compute the resulting feasible sets, we develop two complementary constructions: a monolithic lifted formulation that preserves block-angular sparsity, and a compositional formulation that incrementally eliminates internal variables through polyhedral projection. Beyond the exact linear setting, we show that convex co-design resource queries admit arbitrarily accurate polyhedral outer approximations, with recession-cone error identically zero for standard nonnegative resource cones. Numerical studies on synthetic series-chain benchmarks, a gripper, and a rover co-design validate the theory.</summary>
+    <updated>2026-12-08T20:10:27Z</updated>
+    <link href="https://arxiv.org/abs/2603.29083v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.29083v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Designing complex engineered systems requires managing tightly coupled trade-offs between subsystem capabilities and resource requirements. Monotone co-design provides a compositional language for such problems, but its generality does not by itself reveal which problem classes admit exact and scalable computation. This paper isolates such a class by introducing linear design problems (LDPs): design problems whose feasible functionality-resource relations are polyhedra over Euclidean posets. We show that queries on LDPs reduce exactly to Multi-Objective Linear Programs (MOLPs), thereby connecting monotone co-design semantics with polyhedral multiobjective optimization. We further prove that LDPs are closed under the fundamental co-design interconnections, implying that any interconnection of linear components induces a system-level LDP. Building on this closure property, we develop two complementary constructions to compute the resulting feasible sets. The monolithic lifted formulation preserves block-angular sparsity, and the compositional formulation incrementally eliminates internal variables through polyhedral projection. Beyond the exact linear setting, we show that convex co-design resource queries admit arbitrarily accurate polyhedral inner and outer approximations. Retaining the orthant in the outer approximation guarantees zero recession-cone error. Numerical studies on synthetic series-chain benchmarks and a coupled gripper-rover co-design illustrate when the monolithic or compositional algorithm is advantageous and provide empirical support for the theory.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-03-30T23:48:41Z</published>
-    <arxiv:comment>17 pages, 7 figures, 4 tables</arxiv:comment>
+    <arxiv:comment>19 pages, 5 figures, 4 tables</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Yubo Cai</name>
@@ -3748,16 +3756,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2603.29265v2</id>
-    <title>Bilevel MPC for Linear Systems: A Tractable Reduction and Continuous Connection to Hierarchical MPC</title>
-    <updated>2026-09-07T18:10:19Z</updated>
-    <link href="https://arxiv.org/abs/2603.29265v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2603.29265v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Model predictive control (MPC) has been widely used in many fields, often in hierarchical architectures that combine controllers and decision-making layers at different levels. However, when such architectures are cast as bilevel optimization problems, standard KKT-based reformulations often introduce nonconvex and potentially nonsmooth structures that are undesirable for real-time verifiable control. In this paper, we study a bilevel MPC architecture composed of (i) an upper layer that selects the reference sequence and (ii) a lower-level linear MPC that tracks such reference sequence. We propose a smooth single-level reduction that does not degrade performance under a verifiable block-matrix nonsingularity condition. In addition, when the problem is convex, its solution is unique and equivalent to a corresponding centralized MPC, enabling the inheritance of closed-loop properties. We further show that bilevel MPC is a natural extension of standard hierarchical MPC, and introduce an interpolation framework that continuously connects the two via move-blocking. This framework reveals optimal-value ordering among the resulting formulations and provides inexpensive a posteriori degradation certificates, thereby enabling a principled performance-computational efficiency trade-off.</summary>
+    <id>http://arxiv.org/abs/2603.29265v3</id>
+    <title>Bilevel MPC for Linear Systems</title>
+    <updated>2026-12-17T17:14:48Z</updated>
+    <link href="https://arxiv.org/abs/2603.29265v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.29265v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Model predictive control (MPC) is widely used in hierarchical architectures that separate system-level decision-making from real-time plant control. When such architectures are cast as bilevel optimization problems, standard KKT-based reformulations introduce nonconvex structures that are undesirable for verifiable real-time control. This paper studies a bilevel MPC (BMPC) architecture in which an upper layer selects a reference sequence tracked by a lower-level linear MPC. We derive a single-level representation that avoids these nonconvex structures and, under a verifiable block-matrix nonsingularity condition, reproduces the feasible input trajectories and optimal value of a corresponding centralized MPC through the lower-level interface. We also connect BMPC to standard hierarchical MPC (HMPC) via move-blocking, yielding an interpolation framework with optimal-value ordering and inexpensive a posteriori degradation certificates to quantify trade-offs between performance and computational efficiency. Finally, we establish conditions for stability inheritance from centralized MPC and develop a hierarchical design that preserves the lower-level MPC's stability guarantee. In a quadrotor case study, the stability-preserving move-blocked controller satisfies upper-level constraints violated by conventional HMPC at a 5.6% increase in mean trial-wise maximum execution time and achieves convergence not attained by unstabilized full BMPC at a 4.2% increase in realized cost.</summary>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-03-31T05:01:07Z</published>
-    <arxiv:comment>Accepted to CDC 2026. Code: https://github.com/StanfordASL/Reduced_BMPC</arxiv:comment>
+    <arxiv:comment>A preliminary draft for IEEE TAC. Code &amp; API: https://github.com/StanfordASL/BilevelMPC</arxiv:comment>
     <arxiv:primary_category term="eess.SY"/>
     <author>
       <name>Ryuta Moriyasu</name>
@@ -3918,19 +3926,20 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2603.29499v2</id>
+    <id>http://arxiv.org/abs/2603.29499v3</id>
     <title>Model Predictive Path Integral PID Control for Learning-Based Path Following</title>
-    <updated>2026-07-06T11:49:30Z</updated>
-    <link href="https://arxiv.org/abs/2603.29499v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2603.29499v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-11T01:52:02Z</updated>
+    <link href="https://arxiv.org/abs/2603.29499v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.29499v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>Classical proportional--integral--derivative (PID) control remains widely used in industrial control systems, while model predictive control (MPC) is actively studied to achieve higher performance for systems with nonlinear dynamics. Model predictive path integral (MPPI) control is a sampling-based MPC method that optimizes control inputs without gradient calculations and can handle non-differentiable models and objective functions. However, conventional MPPI directly samples control-input sequences, which can produce large temporal input increments and causes the optimization dimension to grow with the prediction horizon. This study proposes MPPI--PID control, which uses MPPI to optimize PID gains online instead of directly optimizing the control-input sequences. By replacing high-dimensional input-sequence optimization with low-dimensional gain-space optimization while retaining the PID structure, the proposed formulation improves sampling efficiency and promotes smoother control inputs. Theoretical analyses are provided for a unified path-integral update, the relation between optimization dimension and effective sample size, and the temporal correlation of input perturbations induced by the PID structure. The method is evaluated on a learning-based path following of a mini forklift using a residual-learning dynamics model that combines a physical model and a neural network identified from real-machine driving data. Numerical results show that MPPI--PID improves tracking performance over fixed-gain PID, yields smaller input increments than conventional MPPI, and maintains favorable performance under reduced sampling budgets.</summary>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-03-31T09:41:45Z</published>
-    <arxiv:comment>Submitted to IFAC Journal of Systems and Control</arxiv:comment>
+    <arxiv:comment>Published in IFAC Journal of Systems and Control</arxiv:comment>
     <arxiv:primary_category term="eess.SY"/>
+    <arxiv:journal_ref>IFAC Journal of Systems and Control, 39 (2027), 100464</arxiv:journal_ref>
     <author>
       <name>Teruki Kato</name>
     </author>
@@ -3940,6 +3949,8 @@
     <author>
       <name>Seigo Ito</name>
     </author>
+    <arxiv:doi>10.1016/j.ifacsc.2026.100464</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.ifacsc.2026.100464" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2603.29560v1</id>
@@ -4369,12 +4380,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.00178v1</id>
+    <id>http://arxiv.org/abs/2604.00178v2</id>
     <title>Stratified adaptive sampling for derivative-free stochastic trust-region optimization</title>
-    <updated>2026-03-31T19:30:32Z</updated>
-    <link href="https://arxiv.org/abs/2604.00178v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.00178v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>There is emerging evidence that trust-region (TR) algorithms are very effective at solving derivative-free nonconvex stochastic optimization problems in which the objective function is a Monte Carlo (MC) estimate. A recent strand of methodologies adaptively adjusts the sample size of the MC estimates by keeping the estimation error below a measure of stationarity induced from the TR radius. In this work we explore stratified adaptive sampling strategies to equip the TR framework with accurate estimates of the objective function, thus optimizing the required number of MC samples to reach a given ε-accuracy of the solution. We prove a reduced sample complexity, confirm a superior efficiency via numerical tests and applications, and explore inexpensive implementations in high dimension.</summary>
+    <updated>2026-12-07T10:32:07Z</updated>
+    <link href="https://arxiv.org/abs/2604.00178v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.00178v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>There is emerging evidence that trust-region (TR) algorithms are very effective at solving derivative-free nonconvex stochastic optimization problems in which the objective function is a Monte Carlo (MC) estimate. A recent strand of methodologies adaptively adjusts the sample size of the MC estimates by keeping the estimation error below a measure of stationarity induced from the TR radius. In this work we explore stratified adaptive sampling strategies to equip the TR framework with accurate estimates of the objective function, thus optimizing the required number of MC samples to reach a given \emph{$ε$-accuracy} of the solution. For a $q$-dimensional random input, when the sampled objective is a Lipschitz function of the stratified uniform variates, we prove that stratification lowers the almost sure sample complexity bound from $\tilde{\mathcal{O}}(ε^{-6})$ to $\tilde{\mathcal{O}}(ε^{-(6q+4)/(q+2)})$, that is, $\tilde{\mathcal{O}}(ε^{-10/3})$ for $q=1$ and $\tilde{\mathcal{O}}(ε^{-4})$ for $q=2$. When common random numbers can also be used and a mixed Lipschitz condition holds, the two variance reductions combine and the bound becomes $\tilde{\mathcal{O}}(ε^{-(4q+4)/(q+2)})$, that is, $\tilde{\mathcal{O}}(ε^{-8/3})$ for $q=1$ and $\tilde{\mathcal{O}}(ε^{-3})$ for $q=2$, against $\tilde{\mathcal{O}}(ε^{-4})$ for common random numbers alone. For polynomial and exponential objective functions, we also obtain improvements over finite-variance sampling bounds for Gaussian and exponential inputs and for broader classes satisfying suitable Lipschitz transport conditions. Numerical experiments illustrate the benefits of stratification, including in an inexpensive data-driven implementation for high-dimensional inputs.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-03-31T19:30:32Z</published>
@@ -4543,12 +4554,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.00278v3</id>
-    <title>A Gradient Sampling Algorithm for Noisy Nonsmooth Nonconvex Optimization</title>
-    <updated>2026-10-19T17:13:35Z</updated>
-    <link href="https://arxiv.org/abs/2604.00278v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.00278v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>An algorithm is proposed, analyzed, and tested for minimizing locally Lipschitz objective functions that may be nonconvex and/or nonsmooth. The algorithm, which is built upon the gradient-sampling methodology, is designed specifically for cases when objective and generalized gradient values might be subject to bounded, uncontrollable errors. A novel assumption pertaining to such errors in nonsmooth settings is introduced that decouples the noise that may be present due to typical errors in derivative estimates with noise that may be due to misidentification of segments of differentiability of the objective. Similarly to state-of-the-art guarantees for noisy smooth optimization, it is proved for the algorithm that, with probability one, either the sequence of objective values will decrease without bound or the algorithm will generate an iterate at which a measure of stationarity is below a threshold that depends proportionally on the error bounds for the objective function and generalized gradient values. The results of numerical experiments are presented, which show that the algorithm can indeed perform approximate optimization robustly despite errors in objective and generalized gradient values.</summary>
+    <id>http://arxiv.org/abs/2604.00278v4</id>
+    <title>Gradient Sampling for Noisy Nonsmooth Nonconvex Optimization</title>
+    <updated>2026-12-03T18:12:36Z</updated>
+    <link href="https://arxiv.org/abs/2604.00278v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.00278v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>An algorithm is proposed, analyzed, and tested for minimizing locally Lipschitz objective functions that may be nonconvex and/or nonsmooth. The algorithm is built upon the gradient-sampling methodology and designed specifically for cases when objective and generalized gradient values are subject to bounded errors that might not be controllable by the algorithm (say, due to a computational budget). A novel assumption pertaining to such errors is introduced that decouples the noise that is present due to typical derivative estimates from noise that is due to misidentification of segments of differentiability. It is proved that, with probability one, either the sequence of objective values will decrease without bound or the algorithm will terminate finitely at a point at which a measure of stationarity is below a threshold that is determined by, and vanishes with, the error bounds for the objective and generalized gradients. The results of several numerical experiments are presented, most notably for a fixed-order $H_\infty$ controller design problem and a PDE-constrained optimal control problem, where in both cases errors arise due to computational noise. The results show that the algorithm optimizes reliably despite these errors.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-03-31T22:11:12Z</published>
     <arxiv:primary_category term="math.OC"/>

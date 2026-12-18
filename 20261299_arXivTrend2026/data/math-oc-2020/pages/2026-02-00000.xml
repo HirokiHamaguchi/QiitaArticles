@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/27YxiTNYDnQpJW7By9mWxXAJa9k</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202602010000 TO 202602282359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T23:10:29Z</updated>
+  <updated>2026-12-18T14:59:44Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202602010000+TO+202602282359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>591</opensearch:totalResults>
@@ -192,15 +192,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.01315v1</id>
+    <id>http://arxiv.org/abs/2602.01315v2</id>
     <title>Finite element theta schemes for the viscous Burgers' equation with nonlinear Neumann boundary feedback control</title>
-    <updated>2026-02-01T16:16:26Z</updated>
-    <link href="https://arxiv.org/abs/2602.01315v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.01315v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In this article, we develop a fully discrete numerical scheme for the one-dimensional (1D) and two-dimensional (2D) viscous Burgers equations with nonlinear Neumann boundary feedback control. The temporal discretization employs a $θ$-scheme, while a conforming finite element method is used for the spatial approximation. The existence and uniqueness of the fully discrete solution are established. We further prove that the scheme is unconditionally exponentially stable for $θ\in [1/2, 1]$, thereby ensuring that the stabilization property of the continuous model is retained at the discrete level. In addition, optimal error estimates are obtained for both the state variable and the boundary control inputs in 1D and 2D frameworks. Finally, several numerical experiments are presented to validate our theoretical findings and to demonstrate the effectiveness of the proposed stabilization strategy under varying model parameters.</summary>
+    <updated>2026-12-12T13:03:56Z</updated>
+    <link href="https://arxiv.org/abs/2602.01315v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.01315v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this article, we develop a fully discrete numerical scheme for the one-dimensional (1D) and two-dimensional (2D) viscous Burgers equations with nonlinear Neumann boundary feedback control. A $C^{0}$-conforming finite element method is used for the spatial discretization while the temporal discretization employs the so called $θ$-scheme. The existence and uniqueness of the fully discrete solution are established. We further prove that the scheme is exponentially stable for $θ\in \left(2-\sqrt{2}, 1\right]$ with decay rate $α$, thereby ensuring that the stabilization property of the continuous model is retained at the discrete level. In addition, error estimates are optimal for the state variable in the 1D and 2D frameworks. Finally, several numerical experiments are presented to validate our theoretical findings and to demonstrate the effectiveness of the proposed stabilization strategy under varying model parameters.</summary>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-01T16:16:26Z</published>
+    <arxiv:comment>Accepted in Computers and Mathematics with Applications</arxiv:comment>
     <arxiv:primary_category term="math.NA"/>
     <author>
       <name>Shishu Pal Singh</name>
@@ -795,17 +796,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.02814v1</id>
+    <id>http://arxiv.org/abs/2602.02814v2</id>
     <title>Sub-optimality bounds for certainty equivalent policies in partially observed systems</title>
-    <updated>2026-02-02T21:12:13Z</updated>
-    <link href="https://arxiv.org/abs/2602.02814v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.02814v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-17T00:31:15Z</updated>
+    <link href="https://arxiv.org/abs/2602.02814v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.02814v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this paper, we present a generalization of the certainty equivalence principle of stochastic control. One interpretation of the classical certainty equivalence principle for linear systems with output feedback and quadratic costs is as follows: the optimal action at each time is obtained by evaluating the optimal state-feedback policy of the stochastic linear system at the minimum mean square error (MMSE) estimate of the state. Motivated by this interpretation, we consider certainty equivalent policies for general (non-linear) partially observed stochastic systems that allow for any state estimate rather than restricting to MMSE estimates. In such settings, the certainty equivalent policy is not optimal. For models where the cost and the dynamics are smooth in an appropriate sense, we derive upper bounds on the sub-optimality of certainty equivalent policies. We present several examples to illustrate the results.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-02T21:12:13Z</published>
-    <arxiv:comment>12 pages, 0 figures</arxiv:comment>
+    <arxiv:comment>14 pages, 0 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Berk Bozkurt</name>
@@ -821,17 +822,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.02816v2</id>
+    <id>http://arxiv.org/abs/2602.02816v3</id>
     <title>Habit Formation, Labor Supply, and the Dynamics of Retirement and Annuitization</title>
-    <updated>2026-02-04T07:14:15Z</updated>
-    <link href="https://arxiv.org/abs/2602.02816v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.02816v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The decision to annuitize wealth in retirement planning has become increasingly complex due to rising longevity risk and changing retirement patterns, including increased labor force participation at older ages. While an extensive literature studies consumption, labor, and annuitization decisions, these elements are typically examined in isolation. This paper develops a unified stochastic control and optimal stopping framework in which habit formation and endogenous labor supply shape retirement and annuitization decisions under age-dependent mortality. We derive optimal consumption, labor, portfolio, and annuitization policies in a continuous-time lifecycle model. The solution is characterized via dynamic programming and a Hamilton-Jacobi-Bellman variational inequality. Our results reveal a rich sequence of retirement dynamics. When wealth is low relative to habit, labor is supplied defensively to protect consumption standards. As wealth increases, agents enter a work-to-retire phase in which labor is supplied at its maximum level to accelerate access to retirement. Human capital acts as a stabilizing asset, justifying a more aggressive pre-retirement investment portfolio, followed by abrupt de-risking upon annuitization. Subjective mortality beliefs are a key determinant in shaping retirement dynamics. Agents with pessimistic longevity beliefs rationally perceive annuities as unattractive, leading them to avoid or delay annuitization. This framework provides a behavior-based explanation for low annuity demand and offers guidance for retirement planning jointly linking labor supply, portfolio choice, and the timing of annuitization.</summary>
+    <updated>2026-12-14T21:14:47Z</updated>
+    <link href="https://arxiv.org/abs/2602.02816v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.02816v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the joint determination of consumption, labor supply, portfolio choice, and optimal annuitization when preferences exhibit internal habit formation and mortality follows a deterministic age-dependent (Gompertz) law. The problem is a combined stochastic control and optimal stopping problem. For the frozen-hazard benchmark, we derive the variational inequality and give sufficient conditions for a candidate policy to be optimal. Under the hypotheses of the verification theorem, the optimal policies are characterized by the value function and the retirement threshold. Before annuitization, labor supply is given by the constrained optimality conditions and may take the maximum value, an interior value, or zero. At annuitization, labor income ceases and wealth is converted into a lifetime income, so the risky share of the portfolio falls to zero. Subjective mortality beliefs enter without altering the annuity's price: the insurer prices the payout on the objective survival curve, while the agent's subjective survival governs both the effective rate at which it discounts pre-annuitization utility and the valuation it places on the annuitized income. The reported thresholds are trial values, and none satisfies the stopping-region condition of the variational inequality. A feasible policy in which wages fund consumption shows that immediate annuitization is suboptimal over a range of wealth-to-habit ratios above the reported trial thresholds, under every reported calibration of the benchmark. The framework highlights the interaction between consumption habits, labor flexibility, subjective mortality beliefs, and the timing of retirement.</summary>
     <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-02T21:13:27Z</published>
-    <arxiv:comment>34 pages, 9 figures (v2: no changes to paper or files, only corrected arXiv metadata author name spelling)</arxiv:comment>
+    <arxiv:comment>29 pages, 2 figures, 3 tables (v3)</arxiv:comment>
     <arxiv:primary_category term="q-fin.MF"/>
     <author>
       <name>Criscent Birungi</name>
@@ -954,12 +955,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.03082v2</id>
+    <id>http://arxiv.org/abs/2602.03082v3</id>
     <title>Geometry-Preserving Neural Architectures on Manifolds with Boundary</title>
-    <updated>2026-07-01T15:13:00Z</updated>
-    <link href="https://arxiv.org/abs/2602.03082v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.03082v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>A growing number of neural architectures have been proposed to enforce geometric constraints, including projection-based networks, exponential-map updates, constrained output layers, and manifold neural ODEs. We provide a unified framework for these geometry-preserving architectures by organizing them according to where and how constraints are enforced, either throughout the intermediate layers or only at the final output. This perspective reveals several gaps in the existing theory. To address these gaps, we prove high-level approximation theorems for projected neural ODEs, intermediate augmented architectures, and final augmented architectures on prox-regular constraint sets, including smooth manifolds with boundary. Numerical experiments on synthetic dynamics over S^2, the disk, SO(3), together with real-world protein backbone data on SE(3), demonstrate exact feasibility for analytic updates and show that the final augmentation have simpler architecture and outperform in most tasks considered. When the constraint set is unknown, we learn projections via small-time heat-kernel limits, showing diffusion/flow-matching can be used as data-based projections. Moreover, we also the demonstrate the usefulness of the architectures that enforce non-convex constraints for path planning on manifolds with boundary.</summary>
+    <updated>2026-11-20T04:39:17Z</updated>
+    <link href="https://arxiv.org/abs/2602.03082v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.03082v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A growing number of neural architectures have been developed to enforce geometric constraints, including projection-based networks, exponential-map updates, and manifold neural ODEs. In this paper, we study several such architectures, with the goal of understanding their approximation-theoretic properties and trade-offs. We distinguish between architectures that enforce constraints at intermediate layers and those that enforce constraints only at the output. For projected neural ODEs on uniformly prox-regular sets, we establish stability estimates and derive universal approximation results on compact smooth manifolds, including manifolds with boundary. In particular, we establish universal approximation of measurable manifold-valued maps in the $L^2$ topology. In contrast, architectures that enforce constraints only at the output can admit uniform approximation guarantees for continuous target maps under suitable geometric assumptions. We further investigate how the choice of constraint-enforcing map, namely metric projection or the Riemannian exponential map, affects these guarantees. While both constructions can be used to preserve constraints at intermediate layers, their use at the output leads to different approximation properties. In particular, exponential-map output architectures can encounter topological obstructions to uniform approximation, motivating approximation guarantees in $L^2$. On the other hand, metric projection-based output architectures can retain uniform approximation guarantees when the constraint set has positive reach. Our study raises the broader question of when the additional complexity of enforcing constraints at intermediate layers, as motivated by neural ODE approaches, and different choices of constraint-enforcing map are justified by the resulting benefits in approximation and learning performance.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -1039,13 +1040,13 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.03329v1</id>
+    <id>http://arxiv.org/abs/2602.03329v2</id>
     <title>From Inexact Gradients to Byzantine Robustness: Acceleration and Optimization under Similarity</title>
-    <updated>2026-02-03T09:56:23Z</updated>
-    <link href="https://arxiv.org/abs/2602.03329v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.03329v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Standard federated learning algorithms are vulnerable to adversarial nodes, a.k.a. Byzantine failures. To solve this issue, robust distributed learning algorithms have been developed, which typically replace parameter averaging by robust aggregations. While generic conditions on these aggregations exist to guarantee the convergence of (Stochastic) Gradient Descent (SGD), the analyses remain rather ad-hoc. This hinders the development of more complex robust algorithms, such as accelerated ones. In this work, we show that Byzantine-robust distributed optimization can, under standard generic assumptions, be cast as a general optimization with inexact gradient oracles (with both additive and multiplicative error terms), an active field of research.
-  This allows for instance to directly show that GD on top of standard robust aggregation procedures obtains optimal asymptotic error in the Byzantine setting. Going further, we propose two optimization schemes to speed up the convergence. The first one is a Nesterov-type accelerated scheme whose proof directly derives from accelerated inexact gradient results applied to our formulation. The second one hinges on Optimization under Similarity, in which the server leverages an auxiliary loss function that approximates the global loss. Both approaches allow to drastically reduce the communication complexity compared to previous methods, as we show theoretically and empirically.</summary>
+    <updated>2026-11-23T16:44:44Z</updated>
+    <link href="https://arxiv.org/abs/2602.03329v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.03329v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Distributed learning algorithms are vulnerable to adversarial nodes, a.k.a. Byzantine failures. To solve this issue, robust algorithms have been developed, which typically replace parameter averaging with robust aggregations. While generic conditions on these aggregations exist to guarantee the convergence of (Stochastic) Gradient Descent (SGD), the analyses remain rather ad hoc. This hinders the development of more complex robust algorithms, such as accelerated ones. In this work, we show that Byzantine-robust distributed optimization can, under standard generic assumptions, be cast as a general optimization with inexact gradient oracles, an active field of research. This allows us to obtain state-of-the-art results for Byzantine-robust optimization from general inexact first-order analyses.
+  We first show that inexact GD on top of standard robust aggregation procedures obtains optimal asymptotic error in the Byzantine setting. Going further, we study an algorithm for Optimization under Similarity, in which the server leverages an auxiliary loss function that approximates the global loss. Then, we introduce an Accelerated Extra-gradient method that yields acceleration in both the standard and similarity settings. We first give new general convergence results for these inexact schemes, improving the tolerance level of acceleration to a relative error term by a $κ^{1/2}$ factor over previous analysis, and then instantiate these results in the Byzantine setting through our reduction. Both algorithms drastically reduce the communication complexity, as we show theoretically and empirically.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-03T09:56:23Z</published>
@@ -1926,11 +1927,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.04984v2</id>
+    <id>http://arxiv.org/abs/2602.04984v3</id>
     <title>Branch-and-price strikes back for the k-vertex cut problem</title>
-    <updated>2026-06-05T13:45:21Z</updated>
-    <link href="https://arxiv.org/abs/2602.04984v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.04984v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-16T23:15:29Z</updated>
+    <link href="https://arxiv.org/abs/2602.04984v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.04984v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>Given an undirected graph, the k-vertex cut problem (k-VCP) asks for a minimum-cost set of vertices whose removal yields at least k connected components in the resulting graph. The k-VCP is an important problem in network optimization, with applications in infrastructure protection and epidemic containment. We present a new extended integer linear programming (ILP) formulation that unifies and strengthens existing models and serves as the foundation for a new branch-and-price algorithm for the k-VCP. An in-depth theoretical study enables us to devise algorithmic components such as tailored branching rules that preserve the structure of the pricing problems, as well as valid inequalities and symmetry-handling techniques. We also show that our new model dominates all previous ILP formulations of the k-VCP in terms of their linear relaxations, which theoretically justifies the computational effectiveness of our approach. Extensive computational experiments against state-of-the-art methods demonstrate substantially improved performance, both in terms of instances solved to proven optimality and running times.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-04T19:16:08Z</published>
@@ -2382,17 +2383,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.05489v1</id>
+    <id>http://arxiv.org/abs/2602.05489v2</id>
     <title>Convergence Rate of the Last Iterate of Stochastic Proximal Algorithms</title>
-    <updated>2026-02-05T09:50:06Z</updated>
-    <link href="https://arxiv.org/abs/2602.05489v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.05489v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We analyze two classical algorithms for solving additively composite convex optimization problems where the objective is the sum of a smooth term and a nonsmooth regularizer: proximal stochastic gradient method for a single regularizer; and the randomized incremental proximal method, which uses the proximal operator of a randomly selected function when the regularizer is given as the sum of many nonsmooth functions. We focus on relaxing the bounded variance assumption that is common, yet stringent, for getting last iterate convergence rates. We prove the $\widetilde{O}(1/\sqrt{T})$ rate of convergence for the last iterate of both algorithms under componentwise convexity and smoothness, which is optimal up to log terms. Our results apply directly to graph-guided regularizers that arise in multi-task and federated learning, where the regularizer decomposes as a sum over edges of a collaboration graph.</summary>
+    <updated>2026-11-19T20:22:37Z</updated>
+    <link href="https://arxiv.org/abs/2602.05489v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.05489v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We analyze two classical algorithms for solving additively composite convex optimization problems where the objective is the sum of a smooth term and a nonsmooth regularizer. The first algorithm is the proximal stochastic gradient method for a single regularizer; the second is the randomized incremental proximal method, which uses the proximal operator of a randomly selected function when the regularizer is given as the sum of many nonsmooth functions. We focus on relaxing the bounded variance assumption that is common, yet stringent, for getting last iterate convergence rates. We prove the $\widetilde{O}(1/\sqrt{T})$ rate of convergence for the last iterate of both algorithms under componentwise convexity and smoothness, which is optimal up to log terms. Our results apply directly to graph-guided regularizers that arise in multi-task and federated learning, where the regularizer decomposes as a sum over edges of a collaboration graph.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-05T09:50:06Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>Proceedings of the 43rd International Conference on Machine Learning, PMLR 306:123254-123278, 2026</arxiv:journal_ref>
     <author>
       <name>Kevin Kurian Thomas Vaidyan</name>
     </author>
@@ -2602,17 +2604,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.05725v3</id>
+    <id>http://arxiv.org/abs/2602.05725v4</id>
     <title>Muon in Associative Memory Learning: Training Dynamics and Scaling Laws</title>
-    <updated>2026-06-03T16:40:26Z</updated>
-    <link href="https://arxiv.org/abs/2602.05725v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.05725v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-16T19:29:20Z</updated>
+    <link href="https://arxiv.org/abs/2602.05725v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.05725v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>Muon updates matrix parameters via the matrix sign of the gradient and has shown strong empirical gains, yet its dynamics and scaling behavior remain unclear in theory. We study Muon in a linear associative memory model with softmax retrieval and a hierarchical frequency spectrum over query-answer pairs, with and without label noise. In this setting, we show that Gradient Descent (GD) learns frequency components at highly imbalanced rates, leading to slow convergence bottlenecked by low-frequency components. In contrast, the Muon optimizer mitigates this imbalance, leading to faster and more uniform progress. Specifically, in the noiseless case, Muon achieves an exponential speedup over GD; in the noisy case with a power-law frequency spectrum, we derive Muon's scaling law and demonstrate its superior scaling efficiency over GD. Furthermore, we show that Muon can be interpreted as an implicit matrix preconditioner arising from adaptive task alignment and block-symmetric gradient structure. In contrast, the preconditioner with coordinate-wise sign operator could match Muon under oracle access to unknown task representations, which is infeasible for SignGD in practice. Experiments on synthetic long-tail classification and LLaMA-style pre-training corroborate the theory.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-05T14:49:40Z</published>
-    <arxiv:comment>Published as a conference paper at ICML 2026; 53 pages</arxiv:comment>
+    <arxiv:comment>Published as a conference paper at ICML 2026; 43 pages</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Binghui Li</name>
@@ -2766,11 +2768,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2603.00033v2</id>
+    <id>http://arxiv.org/abs/2603.00033v3</id>
     <title>Iterative Data-Consistent Inversion with Multiple Push-forward Constraints</title>
-    <updated>2026-04-18T17:04:44Z</updated>
-    <link href="https://arxiv.org/abs/2603.00033v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2603.00033v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-30T21:42:34Z</updated>
+    <link href="https://arxiv.org/abs/2603.00033v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.00033v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>A foundational challenge in uncertainty quantification involves estimating a probability measure on the space of uncertain parameters such that its push-forward through a computational model matches an observed probability measure on the output data associated with quantities of interest (QoI). When multiple, distinct sets of observational data are available, the desired parameter measure should simultaneously satisfy multiple push-forward constraints associated with various subsets of the QoI. In this work, we present a convergent measure-theoretic framework for solving this problem based on an iterative application of Data-Consistent Inversion (DCI). We first rigorously establish the theoretical optimality of the DCI solution to the standard problem, proving that it minimizes the $f$-divergence over the space of all possible pullback measures that satisfy the push-forward constraint. This optimality property provides the foundation for our iterative DCI scheme, which is shown to converge to a solution of the multiple push-forward constraint problem. This iterative solution minimizes the cumulative $f$-divergence across all constraints and, under uniform initializations, represents the maximal entropy solution (the I-projection) onto the intersection of the solution sets. We provide a rigorous convergence analysis for the proposed method and demonstrate its practical utility through numerical examples, including a high-dimensional parameter space governed by partial differential equations, where the iterative approach robustly avoids the complexities associated with approximating high-dimensional joint observed measures.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
@@ -3015,12 +3017,12 @@ We introduce the concept of the ecological reproduction number, a threshold that
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.06398v1</id>
+    <id>http://arxiv.org/abs/2602.06398v2</id>
     <title>D-ripALM: A Tuning-friendly Decentralized Relative-Type Inexact Proximal Augmented Lagrangian Method</title>
-    <updated>2026-02-06T05:36:47Z</updated>
-    <link href="https://arxiv.org/abs/2602.06398v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.06398v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper proposes D-ripALM, a Decentralized relative-type inexact proximal Augmented Lagrangian Method for consensus convex optimization over multi-agent networks. D-ripALM adopts a double-loop distributed optimization framework that accommodates a wide range of inner solvers, enabling efficient treatment of both smooth and nonsmooth objectives. In contrast to existing double-loop distributed augmented Lagrangian methods, D-ripALM employs a relative-type error criterion to regulate the switching between inner and outer iterations, resulting in a more practical and tuning-friendly algorithmic framework with enhanced numerical robustness. Moreover, we establish rigorous convergence guarantees for D-ripALM under general convexity assumptions, without requiring smoothness or strong convexity conditions commonly imposed in the distributed optimization literature. Numerical experiments further demonstrate the tuning-friendly nature of D-ripALM and its efficiency in attaining high-precision solutions with fewer communication rounds.</summary>
+    <updated>2026-11-19T14:09:59Z</updated>
+    <link href="https://arxiv.org/abs/2602.06398v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.06398v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper proposes D-ripALM, a Decentralized relative-type inexact proximal Augmented Lagrangian Method for consensus convex optimization over multi-agent networks. D-ripALM adopts a double-loop distributed optimization framework that accommodates a wide range of inner solvers, enabling efficient treatment of both smooth and nonsmooth objectives. D-ripALM employs a relative-type error criterion to regulate the switching between inner and outer iterations, replacing a prescribed absolute tolerance sequence with a single relative tolerance parameter. Moreover, we establish rigorous convergence guarantees for D-ripALM under general convexity assumptions, without requiring smoothness or strong convexity conditions commonly imposed in the distributed optimization literature. Numerical experiments on synthetic and real datasets demonstrate that a restarted variant of D-ripALM achieves competitive computational efficiency and solution accuracy relative to representative decentralized algorithms.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-06T05:36:47Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -3382,11 +3384,11 @@ We introduce the concept of the ecological reproduction number, a threshold that
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.07217v3</id>
+    <id>http://arxiv.org/abs/2602.07217v4</id>
     <title>Dynamic Interval Scheduling with Random Start and End Times</title>
-    <updated>2026-09-26T14:27:02Z</updated>
-    <link href="https://arxiv.org/abs/2602.07217v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.07217v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-10T16:10:39Z</updated>
+    <link href="https://arxiv.org/abs/2602.07217v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.07217v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study sequential interval scheduling with random task start and end times. Task weights and the discrete distributions of task intervals are known, but each task's realized interval is revealed only upon commitment; this also eliminates tasks that conflict with the committed task. The objective is to maximize the expected weight of a conflict-free schedule. We propose two models that differ in how conflicts are enforced, develop relaxations and bounds for each, and present a computational study.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-06T21:57:02Z</published>
@@ -3430,12 +3432,12 @@ We introduce the concept of the ecological reproduction number, a threshold that
     <link rel="related" href="https://doi.org/10.3934/ammc.2026006" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.07286v1</id>
-    <title>Solving contextual chance-constrained programming under decision-dependent uncertainty</title>
-    <updated>2026-02-07T00:27:12Z</updated>
-    <link href="https://arxiv.org/abs/2602.07286v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.07286v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study contextual chance-constrained programming under decision-dependent uncertainty. In this setting, a decision not only needs to satisfy constraints but also alters the distribution of uncertain outcomes. This dependency makes the problem particularly difficult: because feasibility probabilities vary with decisions, it creates both statistical endogeneity and computational intractability. To address this, we propose a nonparametric approximation method based on Contextual Cluster Weights (CCW). For any given decision and context, CCW constructs a local neighborhood (cluster) of ``similar" historical observations and assigns them equal weight. This approach successfully renders both the objective and chance constraints tractable, while providing uniform-in-decision consistency guarantees. Furthermore, we develop reformulations that use pre-calculated clusters. We show that under a specific nestedness condition, these reformulations yield a convex feasible region, which allows for efficient solving. Experiments, including a case study with JD.com, demonstrate that our method outperforms benchmarks in solution quality, feasibility reliability, and runtime. This framework offers a scalable and data-driven approach for firms to make reliable operational decisions when their actions influence uncertainty. It effectively balances performance, risk, and robustness, while remaining interpretable and implementable in practice.</summary>
+    <id>http://arxiv.org/abs/2602.07286v2</id>
+    <title>Contextual Cluster Weights for Chance Constrained Optimization under Decision-Dependent Uncertainty</title>
+    <updated>2026-12-14T11:54:02Z</updated>
+    <link href="https://arxiv.org/abs/2602.07286v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.07286v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Operational decisions often alter the distribution of uncertain outcomes while requiring probabilistic service or risk guarantees. We study contextual chance-constrained programming under decision-dependent uncertainty. To handle this coupling, we use contextual cluster weights (CCW) to estimate expected loss and constraint-satisfaction probabilities across candidate decisions. For nearest-neighbor and fixed-radius cluster rules, we establish uniform finite-sample error bounds over decisions. These bounds yield a provable reliability margin for population feasibility and a finite-sample regret guarantee. On finite candidate sets, we propose a logic-based Benders decomposition (LBD) acceleration framework with cluster-overlap feasibility cuts. These cuts allow a single subproblem solve to prune multiple infeasible candidates simultaneously. When scenario feasible sets are nested, each chance constraint reduces to one critical scenario. This reduction turns mixed-integer subproblems into convex programs and yields a polynomial-time closed-form algorithm for the price-setting newsvendor. Extensive numerical experiments show that CCW achieves competitive reliability and profitability relative to state-of-the-art benchmarks. Computationally, the proposed LBD framework and nesting reduction deliver substantial speedups over direct and precomputed mixed-integer formulations.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-07T00:27:12Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -4077,13 +4079,13 @@ We introduce the concept of the ecological reproduction number, a threshold that
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.08122v1</id>
+    <id>http://arxiv.org/abs/2602.08122v2</id>
     <title>Efficient $k$-Sign Consistency Verification of Hankel Matrices via Schur Polynomials</title>
-    <updated>2026-02-08T21:00:39Z</updated>
-    <link href="https://arxiv.org/abs/2602.08122v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.08122v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We consider the problem of certifying (strict) $k$-sign consistency of a matrix, that is, whether all of its $k$-th order minors share the same (strict) sign. Although this problem is generally of combinatorial complexity, we show that for Hankel matrices it can be significantly simplified: our sufficient condition requires checking only the $k$-th order minors of a reshaped Hankel matrix with $k$ rows. Remarkably, when applied to the Hankel operator, this sufficient condition is also necessary. Comparable results were known only in the setting of (strictly) $k$-positive Hankel matrices and operators, in which all minors of order up to $k$ have the same (strict) sign.
-  More concretely, we derive a formula expressing the $k$-th order minors of Hankel matrices as nonnegative integer linear combinations of $k$-th order minors with consecutive row indices. Our derivation uses Schur polynomial theory to show that the $k$-th order minors of any matrix are nonnegative integer linear combinations of row-consecutive $k$-th order minors, meaning minors formed from distinct columns whose consecutive row indices need not coincide across columns. For Hankel matrices, these minors coincide -- up to sign changes arising from column swaps -- with the usual $k$-th order minors with consecutive row indices. Our main result then follows by showing that the sum of certain signed nonnegative integer coefficients equals the corresponding Littlewood--Richardson coefficients. In our problem, the nonnegativity of these coefficients ensures that negatively signed column permutations are cancelled by positively signed ones. Our results also extend naturally to Toeplitz matrices and operators, and we present a partial analogue for circulant matrices.</summary>
+    <updated>2026-12-04T14:57:43Z</updated>
+    <link href="https://arxiv.org/abs/2602.08122v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.08122v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the problem of certifying (strict) $k$-sign consistency of a matrix, that is, whether all its $k$-th order minors share the same (strict) sign. Although this problem is generally of combinatorial complexity, we show that for Hankel matrices it can be significantly simplified: our sufficient condition requires checking only the $k$-th order minors of a reshaped Hankel matrix with $k$ rows. Remarkably, when applied to the Hankel operator, this sufficient condition is also necessary. Comparable results were known only in the setting of (strictly) $k$-positive Hankel matrices and operators, in which all minors of order up to $k$ have the same (strict) sign.
+  More concretely, we derive a formula expressing the $k$-th order minors of Hankel matrices as nonnegative integer linear combinations of $k$-th order minors with consecutive row indices. Our derivation uses Schur polynomial theory to show that the $k$-th order minors of any matrix are nonnegative integer linear combinations of row-consecutive $k$-th order minors, meaning minors formed from distinct columns whose consecutive row indices need not coincide across columns. For Hankel matrices, these minors coincide --- up to sign changes arising from column swaps --- with the usual $k$-th order minors with consecutive row indices. Our main result then follows by showing that the sum of certain signed nonnegative integer coefficients equals the corresponding Littlewood--Richardson coefficients. In our problem, the nonnegativity of these coefficients ensures that negatively signed column permutations are cancelled by positively signed ones. Our results also extend naturally to Toeplitz matrices and operators, and we present a partial analogue for circulant matrices.</summary>
     <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -4111,6 +4113,8 @@ We introduce the concept of the ecological reproduction number, a threshold that
     <author>
       <name>Nicholas Pischke</name>
     </author>
+    <arxiv:doi>10.4153/S0008414X26102740</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.4153/S0008414X26102740" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2602.08161v1</id>
@@ -4464,12 +4468,12 @@ We introduce the concept of the ecological reproduction number, a threshold that
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.08881v1</id>
-    <title>Quantum Riemannian Cubics with Obstacle Avoidance for Quantum Geometric Model Predictive Control</title>
-    <updated>2026-02-09T16:43:11Z</updated>
-    <link href="https://arxiv.org/abs/2602.08881v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.08881v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We propose a geometric model predictive control framework for quantum systems subject to smoothness and state constraints. By formulating quantum state evolution intrinsically on the projective Hilbert space, we penalize covariant accelerations to generate smooth trajectories in the form of Riemannian cubics, while incorporating state-dependent constraints through potential functions. A structure-preserving variational discretization enables receding-horizon implementation, and a Lyapunov-type stability result is established for the closed-loop system. The approach is illustrated on the Bloch sphere for a two-level quantum system, providing a viable pathway toward predictive feedback control of constrained quantum dynamics.</summary>
+    <id>http://arxiv.org/abs/2602.08881v2</id>
+    <title>Quantum Riemannian Cubics with Population Constraints and Geometric Predictive Control</title>
+    <updated>2026-12-14T10:41:29Z</updated>
+    <link href="https://arxiv.org/abs/2602.08881v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.08881v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We formulate quantum-state steering with population constraints as a second-order variational problem on the complex projective space endowed with the Fubini-Study metric. The cost penalizes the covariant acceleration of the ray rather than the variation of the Hamiltonian generator. We establish existence of minimizers in nonempty Hamiltonian-admissible classes and derive quantitative population-excess bounds and sufficient penalty weights. For a qubit with fixed drift and bounded transverse controls, a necessary reachability condition is complemented by a constructive criterion for admissible rest-to-rest transfers within connected regions of stationary admissibility. We express the state acceleration using unitary lifts and show that the geometric and pulse-variation objectives can have disjoint minimizers. A sharp bound relates the acceleration integral to the error of prediction from two state samples by geodesic reflection. For nominal model-based predictive control with a terminal rest condition, we establish recursive feasibility and local exponential stability under explicit Hamiltonian rank and interiority conditions. We also formulate a quotient variational discretization and test its stationary boundary value equations against continuous solutions. Qubit experiments compare the two regularizers and six population penalties, and illustrate nominal receding-horizon planning with constraints checked over entire executed intervals.</summary>
     <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -5046,11 +5050,11 @@ We introduce the concept of the ecological reproduction number, a threshold that
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.10022v2</id>
+    <id>http://arxiv.org/abs/2602.10022v3</id>
     <title>Acceleration for Polyak-Łojasiewicz Functions with a Gradient Aiming Condition</title>
-    <updated>2026-06-11T12:32:33Z</updated>
-    <link href="https://arxiv.org/abs/2602.10022v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.10022v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-30T09:33:46Z</updated>
+    <link href="https://arxiv.org/abs/2602.10022v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.10022v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>It is known that when minimizing smooth Polyak-Łojasiewicz (PL) functions, momentum algorithms cannot significantly improve the convergence bound of gradient descent, contrasting with the acceleration phenomenon occurring in the strongly convex case. To bridge this gap, the literature has proposed strongly quasar-convex functions as an intermediate non-convex class, for which accelerated bounds have been suggested to persist. We show that this is not true in general: the additional structure of strong quasar-convexity does not suffice to guaranty better worst-case bounds for momentum compared to gradient descent. As an alternative, we study PL functions under an aiming condition that measures how well the descent direction points toward a minimizer. This perspective clarifies the geometric ingredient enabling provable acceleration by momentum when minimizing PL functions.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-10T17:42:38Z</published>
@@ -5253,13 +5257,13 @@ We introduce the concept of the ecological reproduction number, a threshold that
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.10456v3</id>
+    <id>http://arxiv.org/abs/2602.10456v4</id>
     <title>Informal and Privatized Transit: Incentives, Efficiency and Coordination</title>
-    <updated>2026-06-10T15:05:56Z</updated>
-    <link href="https://arxiv.org/abs/2602.10456v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.10456v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Informal and privatized transit services, such as minibuses and shared auto-rickshaws, are integral to daily travel in large urban metropolises, providing affordable commutes where formal public transport is inadequate and other options are unaffordable. A defining feature of these systems is their decentralized organization, with drivers providing service in response to rider demand and earning opportunities. While this structure helps fill critical mobility gaps, it can also generate inefficient service patterns when profit-driven driver route choices do not align with system-wide mobility goals.
-  We develop an analytically tractable game-theoretic framework to study incentives underlying informal and privatized transit systems with a fixed menu of routes, quantify efficiency losses from decentralized driver route choice, and design incentive mechanisms to mitigate these inefficiencies. Here, profit-maximizing informal operators (drivers) decide where to provide service and cost-minimizing commuters (riders) decide whether to use these services. Within this framework, we establish tight price of anarchy bounds showing that decentralized, profit-maximizing driver behavior can lead to bounded yet substantial losses in cumulative driver profit and rider demand served and that these losses can be mitigated through targeted interventions: budget-balanced cross-subsidization, which uses route-specific tolls/subsidies to shape driver payoffs, and fare optimization, which changes rider demand and driver margins through centrally regulated route-level fares. Finally, numerical experiments based on a real-world informal transit system in Nalasopara, India, reinforce these findings.</summary>
+    <updated>2026-11-26T16:49:28Z</updated>
+    <link href="https://arxiv.org/abs/2602.10456v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.10456v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Informal and privatized transit services, such as minibuses and shared auto-rickshaws, are integral to daily travel in large urban metropolises, providing affordable commutes where formal public transport is inadequate and other options are unaffordable. A defining feature of these systems is their decentralized, market-based organization, with drivers providing service in response to rider demand and earning opportunities. While this structure helps fill critical mobility gaps, it also generates inefficient service patterns when profit-driven driver route choices do not align with system-wide mobility goals.
+  We develop an analytically tractable game-theoretic framework to study incentives underlying informal and privatized transit with a fixed menu of routes, quantify efficiency losses from decentralized driver route choice, and design incentive mechanisms to mitigate these inefficiencies. Here, profit-maximizing informal operators (drivers) decide where to provide service and cost-minimizing commuters (riders) decide whether to use these services. Within this framework, we establish a tight price of anarchy bound for cumulative driver profit and an instance-wise rider throughput bound whose dependence on per-rider profit heterogeneity is tight, showing that decentralized, profit-maximizing driver behavior can lead to substantial losses in cumulative driver profit and rider demand served. Moreover, we show that these losses can be mitigated through targeted interventions: budget-balanced cross-subsidization, which uses route-specific tolls/subsidies to shape driver payoffs, and fare optimization, which changes rider demand and driver margins through centrally regulated route-level fares. Finally, numerical experiments calibrated using data from an informal transit system in Nalasopara, India, reinforce these findings.</summary>
     <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
     <category term="econ.TH" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -5273,16 +5277,16 @@ We introduce the concept of the ecological reproduction number, a threshold that
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.10461v1</id>
+    <id>http://arxiv.org/abs/2602.10461v2</id>
     <title>Unlocked Backpropagation using Wave Scattering</title>
-    <updated>2026-02-11T03:00:06Z</updated>
-    <link href="https://arxiv.org/abs/2602.10461v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.10461v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Both the backpropagation algorithm in machine learning and the maximum principle in optimal control theory are posed as a two-point boundary problem, resulting in a "forward-backward" lock. We derive a reformulation of the maximum principle in optimal control theory as a hyperbolic initial value problem by introducing an additional "optimization time" dimension. We introduce counter-propagating wave variables with finite propagation speed and recast the optimization problem in terms of scattering relationships between them. This relaxation of the original problem can be interpreted as a physical system that equilibrates and changes its physical properties in order to minimize reflections. We discretize this continuum theory to derive a family of fully unlocked algorithms suitable for training neural networks. Different parameter dynamics, including gradient descent, can be derived by demanding dissipation and minimization of reflections at parameter ports. These results also imply that any physical substrate that supports the scattering and dissipation of waves can be interpreted as solving an optimization problem.</summary>
+    <updated>2026-12-03T18:42:43Z</updated>
+    <link href="https://arxiv.org/abs/2602.10461v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.10461v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Both the backpropagation algorithm in machine learning and the maximum principle in optimal control theory are posed as a two-point boundary problem, resulting in a ``forward-backward'' lock. We derive a reformulation of the maximum principle in optimal control as a hyperbolic initial value problem by introducing an additional ``optimization time'' dimension. We introduce counter-propagating wave variables with finite propagation speed and recast the optimization problem in terms of scattering relationships between them. This relaxation of the original problem can be interpreted as a physical system that equilibrates and changes its physical properties in order to minimize reflections. We discretize this continuum theory to derive a family of fully unlocked algorithms suitable for training neural networks. Different parameter dynamics, including gradient descent, can be derived by demanding dissipation and minimization of reflections at parameter ports. Explicit physical sub-dynamics (i.e., analytical world-model elements) or constraints can be naturally incorporated, as they themselves correspond to known optimization problems. Our formulation automatically supports parallel, feedback, and hierarchical combinations of specialized subsystems, as well as communication delays between subsystems. It also suggests that backpropagation and more general distributed optimization problems can plausibly be implemented by biology.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-11T03:00:06Z</published>
-    <arxiv:comment>8 pages</arxiv:comment>
+    <arxiv:comment>87 pages (21 main text), 28 figures (3 main text)</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Christian Pehle</name>
@@ -5426,11 +5430,11 @@ We introduce the concept of the ecological reproduction number, a threshold that
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.10697v1</id>
+    <id>http://arxiv.org/abs/2602.10697v2</id>
     <title>Fast and Large-Scale Unbalanced Optimal Transport via its Semi-Dual and Adaptive Gradient Methods</title>
-    <updated>2026-02-11T09:57:30Z</updated>
-    <link href="https://arxiv.org/abs/2602.10697v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.10697v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-14T17:15:35Z</updated>
+    <link href="https://arxiv.org/abs/2602.10697v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.10697v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Unbalanced Optimal Transport (UOT) has emerged as a robust relaxation of standard Optimal Transport, particularly effective for handling outliers and mass variations. However, scalable algorithms for UOT, specifically those based on Gradient Descent (SGD), remain largely underexplored. In this work, we address this gap by analyzing the semi-dual formulation of Entropic UOT and demonstrating its suitability for adaptive gradient methods. While the semi-dual is a standard tool for large-scale balanced OT, its geometry in the unbalanced setting appears ill-conditioned under standard analysis. Specifically, worst-case bounds on the marginal penalties using $χ^2$ divergence suggest a condition number scaling with $n/\varepsilon$, implying poor scalability. In contrast, we show that the local condition number actually scales as $\mathcal{O}(1/\varepsilon)$, effectively removing the ill-conditioned dependence on $n$. Exploiting this property, we prove that SGD methods adapt to this local curvature, achieving a convergence rate of $\mathcal{O}(n/\varepsilon T)$ in the stochastic and online regimes, making it suitable for large-scale and semi-discrete applications. Finally, for the full batch discrete setting, we derive a nearly tight upper bound on local smoothness depending solely on the gradient. Using it to adapt step sizes, we propose a modified Adaptive Nesterov Accelerated Gradient (ANAG) method on the semi-dual functional and prove that it achieves a local complexity of $\mathcal{O}(n^2\sqrt{1/\varepsilon}\ln(1/δ))$.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
@@ -5707,17 +5711,17 @@ We introduce the concept of the ecological reproduction number, a threshold that
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.11116v1</id>
+    <id>http://arxiv.org/abs/2602.11116v2</id>
     <title>Multi-UAV Trajectory Optimization for Bearing-Only Localization in GPS Denied Environments</title>
-    <updated>2026-02-11T18:29:05Z</updated>
-    <link href="https://arxiv.org/abs/2602.11116v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.11116v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Accurate localization of maritime targets by unmanned aerial vehicles (UAVs) remains challenging in GPS-denied environments. UAVs equipped with gimballed electro-optical sensors are typically used to localize targets, however, reliance on these sensors increases mechanical complexity, cost, and susceptibility to single-point failures, limiting scalability and robustness in multi-UAV operations. This work presents a new trajectory optimization framework that enables cooperative target localization using UAVs with fixed, non-gimballed cameras operating in coordination with a surface vessel. This estimation-aware optimization generates dynamically feasible trajectories that explicitly account for mission constraints, platform dynamics, and out-of-frame events. Estimation-aware trajectories outperform heuristic paths by reducing localization error by more than a factor of two, motivating their use in cooperative operations. Results further demonstrate that coordinated UAVs with fixed, non-gimballed cameras achieve localization accuracy that meets or exceeds that of single gimballed systems, while substantially lowering system complexity and cost, enabling scalability, and enhancing mission resilience.</summary>
+    <updated>2026-11-25T06:51:07Z</updated>
+    <link href="https://arxiv.org/abs/2602.11116v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.11116v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Accurate localization of maritime targets by unmanned aerial vehicles (UAVs) remains challenging in GPS-denied environments. UAVs equipped with gimballed electro-optical sensors are typically used to localize targets; however, reliance on these sensors increases mechanical complexity, cost, and susceptibility to single-point failures, limiting scalability and robustness in multi-UAV operations. This work presents a new trajectory optimization framework that enables cooperative target localization using UAVs with fixed, non-gimballed cameras operating in coordination with a surface vessel. This estimation-aware optimization generates dynamically feasible trajectories that explicitly account for mission constraints, platform dynamics, and out-of-frame events. Estimation-aware trajectories outperform heuristic paths by reducing localization error by more than a factor of two, motivating their use in cooperative operations. Results further demonstrate that coordinated UAVs with fixed, non-gimballed cameras achieve localization accuracy that meets or exceeds that of single gimballed systems, while substantially lowering system complexity and cost, enabling scalability, and enhancing mission resilience.</summary>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-11T18:29:05Z</published>
-    <arxiv:comment>38 pages, 7 figure, and 6 tables</arxiv:comment>
+    <arxiv:comment>Published open access in the Journal of Guidance, Control, and Dynamics. 41 pages, 8 figure, and 6 tables</arxiv:comment>
     <arxiv:primary_category term="eess.SY"/>
     <author>
       <name>Alfonso Sciacchitano</name>
@@ -5731,6 +5735,8 @@ We introduce the concept of the ecological reproduction number, a threshold that
     <author>
       <name>Isaac Kaminer</name>
     </author>
+    <arxiv:doi>10.2514/1.G009750</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.2514/1.G009750" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2602.11290v2</id>
@@ -6498,11 +6504,11 @@ We introduce the concept of the ecological reproduction number, a threshold that
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.12698v1</id>
+    <id>http://arxiv.org/abs/2602.12698v2</id>
     <title>Optimal bounds for the cost of fast controls of a KdV system</title>
-    <updated>2026-02-13T08:08:31Z</updated>
-    <link href="https://arxiv.org/abs/2602.12698v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.12698v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-02T10:01:24Z</updated>
+    <link href="https://arxiv.org/abs/2602.12698v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.12698v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study the cost of fast controls for a linearized KdV system and a nonlinear KdV system locally, using right Neumann boundary control for non-critical lengths. Since the operator associated with the linearized system is neither self-adjoint nor skew-adjoint, its (known) spectral properties are not directly amenable to the moment method, leaving optimal cost bounds an open problem. We address this difficulty by shifting attention to a related KdV system and deriving the optimal bounds from the new one.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
@@ -7147,13 +7153,13 @@ We introduce the concept of the ecological reproduction number, a threshold that
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.13861v4</id>
+    <id>http://arxiv.org/abs/2602.13861v5</id>
     <title>Min-Max Connected Multiway Cut</title>
-    <updated>2026-11-17T20:14:43Z</updated>
-    <link href="https://arxiv.org/abs/2602.13861v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.13861v4" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We introduce a variant of the multiway cut that we call the min-max connected multiway cut. Given a graph $G=(V,E)$ and a set $Γ\subseteq V$ of $t$ terminals, partition $V$ into $t$ parts such that each part is connected and contains exactly one terminal; the objective is to minimize the maximum weight of the edges leaving any part of the partition. This problem is a natural modification of the standard multiway cut problem and it differs from it in two ways: first, the cost of a partition is defined to be the maximum size of the boundary of any part, as opposed to the sum of all boundaries, and second, the subgraph induced by each part is required to be connected. Although the modified objective function has been considered before in the literature under the name min-max multiway cut, the requirement on each component to be connected has not been studied as far as we know. Our main motivation for studying this problems is its close connection with the spanning tree congestion problem that has been extensively studied but on which little progress has been made.
-  We show various hardness results for this problem, including a proof of weak NP-hardness of the weighted version of the problem on graphs with treewidth two, and $W[1]$-hardness for the problem when parameterized by the treewidth of the graph. Complementing our lower bounds tightly, we also provide a pseudopolynomial time algorithm as well as an FPTAS for the weighted problem on graphs of bounded treewidth. As a consequence of our investigation we also show that the (unconstrained) min-max multiway cut problem is NP-hard even for three terminals, strengthening the known results.</summary>
+    <updated>2026-12-04T16:05:05Z</updated>
+    <link href="https://arxiv.org/abs/2602.13861v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.13861v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce a variant of the multiway cut that we call the min-max connected multiway cut. Given a graph $G=(V,E)$ and a set $Γ\subseteq V$ of $t$ terminals, partition $V$ into $t$ parts such that each part is connected and contains exactly one terminal; the objective is to minimize the maximum weight of the edges leaving any part of the partition. This problem is a natural modification of the standard multiway cut problem and it differs from it in two ways: first, the cost of a partition is defined to be the maximum size of the boundary of any part, as opposed to the sum of all boundaries, and second, the subgraph induced by each part is required to be connected. Although the modified objective function has been considered before in the literature under the name min-max multiway cut, the requirement on each component to be connected has not been studied as far as we know. Our main motivation for studying this problem is its close connection with the spanning tree congestion problem that has been extensively studied but on which little progress has been made.
+  We show various hardness results for this problem, including a proof of NP-hardness of the weighted version of the problem on graphs with treewidth two, and $W[1]$-hardness for the problem when parameterized by the treewidth of the graph. Complementing our lower bounds tightly, we also provide a pseudopolynomial time algorithm as well as an FPTAS for the weighted problem on graphs of bounded treewidth. As a consequence of our investigation we also show that the (unconstrained) weighted min-max multiway cut problem is NP-hard even for three terminals, strengthening the known results.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -7555,12 +7561,12 @@ We introduce the concept of the ecological reproduction number, a threshold that
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.14537v1</id>
+    <id>http://arxiv.org/abs/2602.14537v2</id>
     <title>On the Existence of Koopman Linear Embeddings for Controlled Nonlinear Systems</title>
-    <updated>2026-02-16T07:54:19Z</updated>
-    <link href="https://arxiv.org/abs/2602.14537v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.14537v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Koopman linear representations have become a popular tool for control design of nonlinear systems, yet it remains unclear when such representations are exact. In this paper, we establish sufficient and necessary conditions under which a controlled nonlinear system admits an exact finite-dimensional Koopman linear representation, which we term Koopman linear embedding. We show that such a system must be transformable into a special control-affine preserved (CAP) structure, which enforces affine dependence of the state on the control input and isolates all nonlinearities into an autonomous subsystem. We further prove that this autonomous subsystem must itself admit a finite-dimensional Koopman linear model with a sufficiently-rich Koopman invariant subspace. Finally, we introduce a symbolic procedure to determine whether a given controlled nonlinear system admits the CAP structure, thereby elucidating whether Koopman approximation errors arise from intrinsic system dynamics or from the choice of lifting functions.</summary>
+    <updated>2026-11-20T08:50:58Z</updated>
+    <link href="https://arxiv.org/abs/2602.14537v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.14537v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Koopman linear representations have become a popular tool for control design of nonlinear systems, yet it remains unclear when such representations are exact. In this paper, we establish sufficient and necessary conditions under which a controlled nonlinear system admits an exact Koopman linear representation in both infinite-dimensional and finite-dimensional settings. We show that such a system must be transformable into a special control-affine preserved (CAP) structure, which enforces affine dependence of the state on the control input and isolates all nonlinearities into an autonomous subsystem. We further prove that a finite-dimensional representation additionally requires this autonomous subsystem must itself admit a finite-dimensional Koopman linear model with a sufficiently-rich Koopman invariant subspace. Finally, we introduce a symbolic procedure to determine whether a given controlled nonlinear system admits the CAP structure, thereby elucidating whether Koopman approximation errors arise from intrinsic system dynamics or from the choice of lifting functions.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-16T07:54:19Z</published>
@@ -7875,12 +7881,12 @@ We introduce the concept of the ecological reproduction number, a threshold that
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.14830v2</id>
+    <id>http://arxiv.org/abs/2602.14830v3</id>
     <title>On Convergence Analysis of Network-GIANT: An approximate Hessian-based fully distributed optimization algorithm</title>
-    <updated>2026-07-03T03:45:21Z</updated>
-    <link href="https://arxiv.org/abs/2602.14830v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.14830v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper presents a detailed convergence and performance analysis of a recently developed approximate Newton-type fully distributed optimization method for \(L\)-smooth, \(μ\)-strongly convex local loss functions, called Network-GIANT (inspired by the Federated learning algorithm GIANT possessing mixed linear-quadratic convergence properties). Network-GIANT has been empirically seen to achieve faster linear convergence properties compared to its gradient-based counterparts, and several other existing second order distributed algorithms, while having the same communication complexity (per iteration) as its first order distributed counterparts. We first explicitly characterize a \emph{global linear convergence rate} for Network-GIANT, which can be computed as the spectral radius of a $3 \times 3$ matrix dependent on $L$, $μ$, and the spectral norm ($σ$) of the consensus matrix of the underlying undirected graph. We provide an explicit bound on the step size parameter $η$, below which this spectral radius is guaranteed to be less than $1$. Furthermore, we derive a mixed linear-quadratic inequality based upper bound for the optimality gap norm, and provide a rigorous proof of a local asymptotic convergence rate of \(1 - η\big(1 - \fracγμ\big)\) given the Hessian approximation error $γ&lt; μ$, which formally explains the faster convergence rate of Network-GIANT. Numerical experiments are carried out with a reduced CovType dataset for binary logistic regression over a variety of graphs, including heterogeneous data distributions, to illustrate the above theoretical results.</summary>
+    <updated>2026-12-09T03:49:45Z</updated>
+    <link href="https://arxiv.org/abs/2602.14830v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.14830v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents a detailed convergence and performance analysis of a recently developed approximate Newton-type fully distributed optimization method for $L$-smooth, $μ$-strongly convex local loss functions, called Network-GIANT (inspired by the Federated learning algorithm GIANT possessing mixed linear-quadratic convergence properties). Network-GIANT has been empirically seen to achieve faster linear convergence properties compared to its gradient-based counterparts, and several other existing second order distributed algorithms, while having the same communication complexity (per iteration) as its first order distributed counterparts. We first explicitly characterize a global linear convergence rate for Network-GIANT, which can be computed as the spectral radius of a $3 \times 3$ matrix dependent on $L$, $μ$, and the spectral norm ($σ$) of the consensus matrix of the underlying undirected graph. We provide an explicit bound on the step size parameter $η$, below which this spectral radius is guaranteed to be less than $1$. Furthermore, we derive a mixed linear-quadratic inequality based upper bound for the optimality gap norm, and provide a rigorous proof of a local asymptotic convergence rate of $1 - η\big(1 - \fracγμ\big)$ given the Hessian approximation error $γ&lt; μ$, which formally explains the faster convergence rate of Network-GIANT. Numerical experiments are carried out with a reduced CovType dataset for binary logistic regression over a variety of graphs, including heterogeneous data distributions, to illustrate the above theoretical results.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
@@ -9339,12 +9345,12 @@ We introduce the concept of the ecological reproduction number, a threshold that
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.17562v2</id>
+    <id>http://arxiv.org/abs/2602.17562v3</id>
     <title>On the Linearization of Flat Multi-Input Systems via Prolongations</title>
-    <updated>2026-04-02T21:02:31Z</updated>
-    <link href="https://arxiv.org/abs/2602.17562v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.17562v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We examine when differentially flat nonlinear control systems with more than two inputs can be rendered static feedback linearizable by a minimal number of prolongations of suitably chosen inputs after applying a static input transformation. We derive sufficient conditions that guarantee such prolongations yield a static feedback linearizable system. For $(x,u)$-flat two-input systems, prior work established precise links between the relative degrees, the highest derivative orders occurring in the flat parameterization, and the minimal dimension of a linearizing dynamic extension, leading to necessary and sufficient criteria for flatness of systems that become static feedback linearizable after at most two prolongations of such suitably chosen inputs. Building on the structure of the time derivatives of a flat output, this work extends this analysis to systems with three inputs.</summary>
+    <updated>2026-12-05T10:07:34Z</updated>
+    <link href="https://arxiv.org/abs/2602.17562v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.17562v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We examine when differentially flat nonlinear control systems with more than two inputs can be rendered static feedback linearizable via a minimal number of prolongations of suitably transformed inputs. For an arbitrary number of inputs, we derive sufficient conditions under which such prolongations yield a static feedback linearizable system. For $(x,u)$-flat three-input systems, we extend known results for two-input systems by establishing relations between the relative degrees, the highest derivative orders occurring in the flat parameterization, and the minimal dimension of a linearizing dynamic extension. Building on these relations, we characterize when a given $(x,u)$-flat output serves as a linearizing output after minimal prolongations, and present a procedure for verifying flat-output candidates.</summary>
     <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-19T17:17:59Z</published>
@@ -9535,15 +9541,15 @@ We introduce the concept of the ecological reproduction number, a threshold that
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.17878v1</id>
+    <id>http://arxiv.org/abs/2602.17878v2</id>
     <title>Improved Analysis of Restarted Accelerated Gradient and Augmented Lagrangian Methods via Inexact Proximal Point Frameworks</title>
-    <updated>2026-02-19T22:29:13Z</updated>
-    <link href="https://arxiv.org/abs/2602.17878v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.17878v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper studies a class of double-loop (inner-outer) algorithms for convex composite optimization. For unconstrained problems, we develop a restarted accelerated composite gradient method that attains the optimal first-order complexity in both the convex and strongly convex settings. For linearly constrained problems, we introduce inexact augmented Lagrangian methods, including a basic method and an outer-accelerated variant, and establish near-optimal first-order complexity for both methods. The established complexity bounds follow from a unified analysis based on new inexact proximal point frameworks that accommodate relative and absolute inexactness, acceleration, and strongly convex objectives. Numerical experiments on LASSO and linearly constrained quadratic programs demonstrate the practical efficiency of the proposed methods.</summary>
+    <updated>2026-12-04T13:30:28Z</updated>
+    <link href="https://arxiv.org/abs/2602.17878v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.17878v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper studies two classes of multi-loop algorithms for convex composite optimization. For unconstrained problems, we develop a restarted accelerated composite gradient method that attains the optimal first-order complexity in both the convex and strongly convex settings. For linearly constrained problems, we introduce inexact augmented Lagrangian methods, including a basic method and an outer-accelerated variant, and establish near-optimal first-order complexity for both methods. Our analysis follows a unified strategy through the (accelerated) hybrid proximal extragradient framework by connecting inner solver inexactness, expressed as lower model guarantees, to outer loop convergence.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-19T22:29:13Z</published>
-    <arxiv:comment>53 pages, 4 figures</arxiv:comment>
+    <arxiv:comment>39 pages, 8 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Matthew X. Burns</name>
@@ -9609,12 +9615,12 @@ We introduce the concept of the ecological reproduction number, a threshold that
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.18003v1</id>
+    <id>http://arxiv.org/abs/2602.18003v2</id>
     <title>Policy Gradient Algorithms in Average-Reward Multichain MDPs</title>
-    <updated>2026-02-20T05:32:29Z</updated>
-    <link href="https://arxiv.org/abs/2602.18003v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.18003v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>While there is an extensive body of research analyzing policy gradient methods for discounted cumulative-reward MDPs, prior work on policy gradient methods for average-reward MDPs has been limited, with most existing results restricted to ergodic or unichain settings. In this work, we first establish a policy gradient theorem for average-reward multichain MDPs based on the invariance of the classification of recurrent and transient states. Building on this foundation, we develop refined analyses and obtain a collection of convergence and sample-complexity results that advance the understanding of this setting. In particular, we show that the proposed $α$-clipped policy mirror ascent algorithm attains an $ε$-optimal policy with respect to positive policies.</summary>
+    <updated>2026-11-30T21:57:45Z</updated>
+    <link href="https://arxiv.org/abs/2602.18003v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.18003v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While there is an extensive body of research analyzing policy gradient methods for discounted cumulative-reward MDPs, prior work on policy gradient methods for average-reward MDPs has been limited, with most existing results restricted to ergodic or unichain settings. In this work, we establish a policy gradient theorem formulated in terms of recurrent and transient visitation measures for average-reward multichain MDPs based on the invariance of the classification of recurrent and transient states. Building on this foundation, we develop refined analyses and obtain a collection of convergence and sample-complexity results that advance the understanding of this setting. In particular, the proposed $α$-clipped policy mirror ascent algorithm, the first model-free method for multichain MDPs, attains an $ε$-optimal policy with respect to positive policies.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-20T05:32:29Z</published>
@@ -9655,17 +9661,17 @@ We introduce the concept of the ecological reproduction number, a threshold that
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.18114v1</id>
+    <id>http://arxiv.org/abs/2602.18114v2</id>
     <title>Non-Stationary Online Resource Allocation: Learning from a Single Sample</title>
-    <updated>2026-02-20T10:07:35Z</updated>
-    <link href="https://arxiv.org/abs/2602.18114v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.18114v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study online resource allocation under non-stationary demand with a minimum offline data requirement. In this problem, a decision-maker must allocate multiple types of resources to sequentially arriving queries over a finite horizon. Each query belongs to a finite set of types with fixed resource consumption and a stochastic reward drawn from an unknown, type-specific distribution. Critically, the environment exhibits arbitrary non-stationarity -- arrival distributions may shift unpredictably-while the algorithm requires only one historical sample per period to operate effectively. We distinguish two settings based on sample informativeness: (i) reward-observed samples containing both query type and reward realization, and (ii) the more challenging type-only samples revealing only query type information.
-  We propose a novel type-dependent quantile-based meta-policy that decouples the problem into modular components: reward distribution estimation, optimization of target service probabilities via fluid relaxation, and real-time decisions through dynamic acceptance thresholds. For reward-observed samples, our static threshold policy achieves $\tilde{O}(\sqrt{T})$ regret. For type-only samples, we first establish that sublinear regret is impossible without additional structure; under a mild minimum-arrival-probability assumption, we design both a partially adaptive policy attaining the same $\tilde{O}({T})$ bound and, more significantly, a fully adaptive resolving policy with careful rounding that achieves the first poly-logarithmic regret guarantee of $O((\log T)^3)$ for non-stationary multi-resource allocation. Our framework advances prior work by operating with minimal offline data (one sample per period), handling arbitrary non-stationarity without variation-budget assumptions, and supporting multiple resource constraints.</summary>
+    <updated>2026-12-04T10:56:02Z</updated>
+    <link href="https://arxiv.org/abs/2602.18114v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.18114v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study online multi-resource allocation with non-stationary arrivals and only one historical request-type observation per period without historical rewards. Each type has fixed resource requirements and an unknown continuous reward distribution that remains constant over time, while type-arrival probabilities may vary arbitrarily over time. We develop a quantile-based framework that converts fluid service probabilities into type-specific acceptance thresholds. With type-only samples, we establish that uniformly sublinear regret is impossible in general. Our main result shows that, under reward-density regularity conditions and a uniform positive lower bound on type-arrival probabilities, polylogarithmic regret is achievable even without historical reward observations. Specifically, our fully adaptive threshold policy combines online reward learning with remaining-horizon re-solving and boundary rounding, achieving $O((\log T)^2)$ regret relative to the hindsight optimum for fixed problem dimensions, resource geometry, and regularity parameters. Under the same assumptions, a partially adaptive threshold policy achieves $\widetilde{O}(\sqrt{T})$ regret. When historical samples include rewards, a static threshold policy achieves $\widetilde{O}(\sqrt{T})$ regret under weaker arrival conditions. Numerical experiments based on a data-calibrated hotel reservation problem further illustrate the effectiveness of our approach.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-20T10:07:35Z</published>
+    <arxiv:comment>50 pages, 1 figure. Substantially revised version with an improved regret bound from $O((\log T)^3)$ to $O((\log T)^2)$, refined model assumptions and theoretical analysis, new numerical experiments based on a data-calibrated hotel reservation problem, and an expanded discussion of related work</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Yiding Feng</name>
@@ -10300,6 +10306,8 @@ We introduce the concept of the ecological reproduction number, a threshold that
     <author>
       <name>Shravan Veerapaneni</name>
     </author>
+    <arxiv:doi>10.1017/jfm.2026.12285</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1017/jfm.2026.12285" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2602.19366v3</id>
@@ -10322,12 +10330,12 @@ We introduce the concept of the ecological reproduction number, a threshold that
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.19406v1</id>
+    <id>http://arxiv.org/abs/2602.19406v2</id>
     <title>LEVDA: Latent Ensemble Variational Data Assimilation via Differentiable Dynamics</title>
-    <updated>2026-02-23T00:54:59Z</updated>
-    <link href="https://arxiv.org/abs/2602.19406v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.19406v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Long-range geophysical forecasts are fundamentally limited by chaotic dynamics and numerical errors. While data assimilation can mitigate these issues, classical variational smoothers require computationally expensive tangent-linear and adjoint models. Conversely, recent efficient latent filtering methods often enforce weak trajectory-level constraints and assume fixed observation grids. To bridge this gap, we propose Latent Ensemble Variational Data Assimilation (LEVDA), an ensemble-space variational smoother that operates in the low-dimensional latent space of a pretrained differentiable neural dynamics surrogate. By performing four-dimensional ensemble-variational (4DEnVar) optimization within an ensemble subspace, LEVDA jointly assimilates states and unknown parameters without the need for adjoint code or auxiliary observation-to-latent encoders. Leveraging the fully differentiable, continuous-in-time-and-space nature of the surrogate, LEVDA naturally accommodates highly irregular sampling at arbitrary spatiotemporal locations. Across three challenging geophysical benchmarks, LEVDA matches or outperforms state-of-the-art latent filtering baselines under severe observational sparsity while providing more reliable uncertainty quantification. Simultaneously, it achieves substantially improved assimilation accuracy and computational efficiency compared to full-state 4DEnVar.</summary>
+    <updated>2026-12-08T18:11:38Z</updated>
+    <link href="https://arxiv.org/abs/2602.19406v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.19406v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Long-range geophysical forecasts are fundamentally limited by chaotic dynamics and numerical errors. While data assimilation can mitigate these issues, classical variational smoothers require computationally expensive tangent-linear and adjoint models. Conversely, recent efficient latent filtering methods often enforce weak trajectory-level constraints and assume fixed observation grids. To bridge this gap, we propose Latent Ensemble Variational Data Assimilation (LEVDA), a nonlinear ensemble-space variational smoother that operates in the low-dimensional latent space of a pretrained differentiable neural dynamics surrogate. By performing four-dimensional ensemble-variational optimization within an ensemble subspace, LEVDA jointly assimilates states and unknown parameters without adjoint code or auxiliary observation-to-latent encoders. Leveraging the fully differentiable, continuous-in-time-and-space nature of the surrogate, LEVDA accommodates highly irregular sampling at arbitrary spatiotemporal locations. Across three challenging geophysical benchmarks, LEVDA matches or outperforms state-of-the-art baselines under severe observational sparsity while providing improved uncertainty quantification. Simultaneously, it achieves substantially improved assimilation accuracy and efficiency compared to alternative smoothing methods. Code is available at https://github.com/ps789/levda.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-23T00:54:59Z</published>

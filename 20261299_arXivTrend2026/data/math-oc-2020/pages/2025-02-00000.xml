@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/w1gvsX2924StlJ4G60Mq/0nj9kM</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202502010000 TO 202502282359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:47:17Z</updated>
+  <updated>2026-12-18T14:57:54Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202502010000+TO+202502282359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>515</opensearch:totalResults>
@@ -1010,11 +1010,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2502.01315v1</id>
+    <id>http://arxiv.org/abs/2502.01315v2</id>
     <title>Optimization-based Coordination of Traffic Lights and Automated Vehicles at Intersections</title>
-    <updated>2025-02-03T12:43:32Z</updated>
-    <link href="https://arxiv.org/abs/2502.01315v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2502.01315v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-01T15:56:30Z</updated>
+    <link href="https://arxiv.org/abs/2502.01315v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.01315v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>This paper tackles the challenge of coordinating traffic lights and automated vehicles at signalized intersections, formulated as a constrained finite-horizon optimal control problem. The problem falls into the category of mixed-integer nonlinear programming, posing challenges for solving large instances. To address this, we introduce a decomposition approach consisting of an upper-level problem for traffic light timing allocation and a set of lower-level problems that generate appropriate commands for automated vehicles in each intersection movement. By leveraging solutions from the lower-level problems and employing parametric optimization techniques, we solve the upper-level problem using a standard sequential quadratic programming approach. The paper concludes by presenting an illustrative numerical example that highlights the effectiveness of our algorithm compared to scenarios where no coordination between traffic lights and vehicles exists.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
@@ -1648,17 +1648,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2502.02352v4</id>
+    <id>http://arxiv.org/abs/2502.02352v5</id>
     <title>Stochastic Optimal Control with Measurable Coefficients and Applications</title>
-    <updated>2026-11-04T15:00:32Z</updated>
-    <link href="https://arxiv.org/abs/2502.02352v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2502.02352v4" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-10T10:13:15Z</updated>
+    <link href="https://arxiv.org/abs/2502.02352v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.02352v5" rel="related" type="application/pdf" title="pdf"/>
     <summary>We consider fully non-linear stochastic optimal control problems with measurable coefficients and (local) uniformly elliptic diffusion. Using the theory of $L^p$-viscosity solutions, we show existence of an $L^p$-viscosity solution $v\in W_{\rm loc}^{2,p}$ of the Hamilton-Jacobi-Bellman (HJB) equation, which, in turn, is also a strong solution (i.e. it satisfies the HJB equation pointwise a.e.). We are then led to prove verification theorems, providing necessary and sufficient conditions for optimality. These results allow us to construct optimal feedback controls and to characterize the value function as the unique $L^p$-viscosity solution of the HJB equation. To the best of our knowledge, these are the first results for fully non-linear stochastic optimal control problems with measurable coefficients. We use the theory developed to solve a stochastic optimal control problem arising in economics within the context of optimal advertising.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-02-04T14:36:48Z</published>
-    <arxiv:comment>Accepted for publication on SIAM Journal on Control and Optimization</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Filippo de Feo</name>
@@ -3377,6 +3376,7 @@
     <category term="q-fin.CP" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-02-08T01:22:31Z</published>
     <arxiv:primary_category term="q-fin.CP"/>
     <author>
@@ -3690,20 +3690,20 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2502.05683v3</id>
+    <id>http://arxiv.org/abs/2502.05683v4</id>
     <title>Localisation for the second-order Beckmann problem: bimartingale couplings and leaf decompositions</title>
-    <updated>2026-07-18T04:46:31Z</updated>
-    <link href="https://arxiv.org/abs/2502.05683v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2502.05683v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We develop a second-order localisation theory for optimal transport based on leaf decompositions and bimartingale couplings. It provides a second-order analogue of the classical decomposition of optimal transport into transport rays and monotone couplings: transport rays are replaced by the leaves of the $1$-Lipschitz derivative map $Du$ of an optimal dual potential $u\in C^{1,1}(\mathbb R^n)$, while monotone couplings are replaced by bimartingale couplings.
+    <updated>2026-11-21T08:01:04Z</updated>
+    <link href="https://arxiv.org/abs/2502.05683v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.05683v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop a second-order localisation theory for optimal transport based on leaf decompositions and bimartingale couplings, which impose martingale constraints in opposite directions on complementary orthogonal subspaces. It provides a second-order analogue of the classical decomposition of optimal transport into transport rays and monotone couplings: transport rays are replaced by the leaves of the $1$-Lipschitz derivative map $Du$ of an optimal dual potential $u\in C^{1,1}(\mathbb R^n)$, while monotone couplings are replaced by bimartingale couplings.
   We apply this framework to the three-marginal optimal transport problem introduced by Bolbotowski and Bouchitté, whose relaxation is the second-order Beckmann problem.
-  We introduce bimartingale couplings and characterise their existence through a convex-concave order condition. This yields a generalisation of Strassen's theorem from convex order to the convex-concave setting. Equivalently, the dual problem associated with the second-order Beckmann problem admits an optimiser whose derivative is an isometry.
+  We characterise the existence of bimartingale couplings through a convex-concave order condition. This yields a generalisation of Strassen's theorem from convex order to the convex-concave setting. Equivalently, the dual problem associated with the second-order Beckmann problem admits an optimiser whose derivative is an isometry.
   For absolutely continuous measures with common barycentre, assuming the existence of an optimal plan with absolutely continuous third marginal, we prove that every optimal plan decomposes into a family of problems on the leaves of $Du$. On each leaf, all optimal plans are completely described by bimartingale couplings between the corresponding conditional measures.
-  Without this absolute continuity assumption, we show that the leaf decomposition persists in a more general form: optimal plans are mixtures of plans concentrated on triples $(x,y,z)$ satisfying $x\in \mathcal{S}_1$, $y\in \mathcal{S}_2$, and $z\in \mathcal{S}_1\cap \mathcal{S}_2$, where $\mathcal{S}_1$ and $\mathcal{S}_2$ are neighbouring leaves of $Du$.</summary>
+  Without this absolute continuity assumption on the third marginal, we show that the leaf decomposition persists in a more general form: optimal plans are mixtures of plans concentrated on triples $(x,y,z)$ satisfying $x\in \mathcal{S}_1$, $y\in \mathcal{S}_2$, and $z\in \mathcal{S}_1\cap \mathcal{S}_2$, where $\mathcal{S}_1$ and $\mathcal{S}_2$ are neighbouring leaves of $Du$.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-02-08T20:30:14Z</published>
-    <arxiv:comment>50 pages; the paper has been substantially rewritten -- new theorems on the leaves of 1-Lipschitz derivative added, new theorem on the structure of solutions in the general case; comments are welcome</arxiv:comment>
+    <arxiv:comment>53 pages, 3 figures; version accepted in the Calculus of Variations and Partial Differential Equations; comments are welcome</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Krzysztof J. Ciosmak</name>
@@ -4303,11 +4303,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2502.06719v3</id>
+    <id>http://arxiv.org/abs/2502.06719v4</id>
     <title>Gaussian Approximation and Multiplier Bootstrap for Stochastic Gradient Descent</title>
-    <updated>2026-05-04T10:50:33Z</updated>
-    <link href="https://arxiv.org/abs/2502.06719v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2502.06719v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-30T11:28:15Z</updated>
+    <link href="https://arxiv.org/abs/2502.06719v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.06719v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this paper, we establish the non-asymptotic validity of the multiplier bootstrap procedure for constructing the confidence sets using the Stochastic Gradient Descent (SGD) algorithm. Under appropriate regularity conditions, our approach avoids the need to approximate the limiting covariance of Polyak-Ruppert SGD iterates, which allows us to derive approximation rates in convex distance of order up to $1/\sqrt{n}$. Notably, this rate can be faster than the one that can be proven in the Polyak-Juditsky central limit theorem. To our knowledge, this provides the first fully non-asymptotic bound on the accuracy of bootstrap approximations in SGD algorithms. Our analysis builds on the Gaussian approximation results for nonlinear statistics of independent random variables.</summary>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
@@ -4315,8 +4315,9 @@
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-02-10T17:49:05Z</published>
+    <arxiv:comment>Corrected minor errors in the proofs and updated several constants. The main results and convergence rates remain unchanged</arxiv:comment>
     <arxiv:primary_category term="stat.ML"/>
-    <arxiv:journal_ref>camera ready aistats 2026</arxiv:journal_ref>
+    <arxiv:journal_ref>aistats 2026</arxiv:journal_ref>
     <author>
       <name>Marina Sheshukova</name>
     </author>
@@ -5192,12 +5193,15 @@
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-02-12T17:21:07Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>In: Machine Learning, Optimization, and Data Science (LOD 2024), Lecture Notes in Computer Science, vol. 15508, pp. 148-162. Springer, Cham (2025)</arxiv:journal_ref>
     <author>
       <name>Cristina Molero-Río</name>
     </author>
     <author>
       <name>Claudia D'Ambrosio</name>
     </author>
+    <arxiv:doi>10.1007/978-3-031-82481-4_11</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-031-82481-4_11" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2502.08607v1</id>
@@ -5345,32 +5349,33 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2502.08846v1</id>
+    <id>http://arxiv.org/abs/2502.08846v2</id>
     <title>Recovery guarantees for compressed sensing photoacoustic tomography</title>
-    <updated>2025-02-12T23:43:15Z</updated>
-    <link href="https://arxiv.org/abs/2502.08846v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2502.08846v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Photoacoustic tomography is an emerging medical imaging technology whose primary aim is to map the high-contrast optical properties of biological tissues by leveraging high-resolution ultrasound measurements. Mathematically, this can be framed as an inverse source problem for the wave equation over a specific domain. In this work, for the first time, it is shown how, by assuming signal sparsity, it is possible to establish rigorous stable recovery guarantees when the data collection is given by spatial averages restricted to a limited portion of the boundary. Our framework encompasses many approaches that have been considered in the literature. The result is a consequence of a general framework for subsampled inverse problems developed in previous works and refined stability estimates for an inverse problem for the wave equation with surface measurements.</summary>
+    <updated>2026-11-20T10:09:28Z</updated>
+    <link href="https://arxiv.org/abs/2502.08846v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.08846v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Photoacoustic tomography is an emerging medical imaging technology whose primary aim is to map the high-contrast optical properties of biological tissues by leveraging high-resolution ultrasound measurements. Mathematically, this can be framed as an inverse source problem for the wave equation over a specific domain. In this work, for the first time, it is shown how, by assuming signal sparsity, it is possible to establish rigorous stable recovery guarantees when the data collection is given by spatial averages restricted to a sparse, randomly sampled portion of the boundary. Our framework encompasses many approaches that have been considered in the literature. The result is a consequence of a general framework for subsampled inverse problems developed in previous works and refined stability estimates for an inverse problem for the wave equation with surface measurements.</summary>
     <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-02-12T23:43:15Z</published>
-    <arxiv:comment>32 pages, 2 figures</arxiv:comment>
+    <arxiv:comment>34 pages, 2 figures</arxiv:comment>
     <arxiv:primary_category term="math.AP"/>
     <author>
       <name>Alessandro Felisi</name>
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2502.08852v3</id>
-    <title>Controlling Klein-Gordon Chains and Lattices</title>
-    <updated>2025-11-24T19:08:48Z</updated>
-    <link href="https://arxiv.org/abs/2502.08852v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2502.08852v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In this work, we initiate the study of controlling nonlinear Klein-Gordon chains and lattices through their emergent collective flocking behavior. By constructing appropriate feedback control mechanisms, we demonstrate that any physically admissible flock state can be achieved in finite time, meaning the chain can be driven from arbitrary initial vibrations toward a coherent traveling-wave motion. Finally, we reveal a deep connection between the flocking problem and a minimal-time control principle formulated within the framework of nonlinear Hamilton-Jacobi equations and optimal control theory, providing a unifying view-point for wave control in discrete nonlinear media.</summary>
+    <id>http://arxiv.org/abs/2502.08852v4</id>
+    <title>Controlling discrete semilinear wave equations toward flocks</title>
+    <updated>2026-11-24T17:51:09Z</updated>
+    <link href="https://arxiv.org/abs/2502.08852v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.08852v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We construct pointwise bounded controls that steer a finite, periodic, fully actuated active harmonic lattice with Rayleigh-Helmholtz velocity forcing to flock states in finite time. In our setting, an initial Lyapunov-feedback phase brings the velocities and elastic forces into a prescribed small neighborhood of zero. Then, subsequent trajectory planning and cancellation of the known drift achieve exact arrival at a moving flock. For prescribed stationary or moving profiles satisfying a strict control-admissibility condition, a two-stage interpolation reaches the target. We provide explicit sufficient time intervals for the stages following the initial feedback phase. Finally, we formulate the associated minimum-time problem and its formal Hamilton-Jacobi equation, leaving the continuity of the value function open.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-02-12T23:54:10Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>Sarah Strikwerda, Hung Vinh Tran, Minh-Binh Tran, Controlling discrete semilinear wave equations toward flocks, Physica D: Nonlinear Phenomena, Volume 499, 2027</arxiv:journal_ref>
     <author>
       <name>Sarah Strikwerda</name>
     </author>
@@ -5380,6 +5385,8 @@
     <author>
       <name>Minh-Binh Tran</name>
     </author>
+    <arxiv:doi>10.1016/j.physd.2026.135480</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.physd.2026.135480" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2502.08855v1</id>
@@ -6708,12 +6715,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2502.11239v2</id>
+    <id>http://arxiv.org/abs/2502.11239v3</id>
     <title>Towards identifying possible fault-tolerant advantage of quantum linear system algorithms in terms of space, time and energy</title>
-    <updated>2025-02-18T03:35:48Z</updated>
-    <link href="https://arxiv.org/abs/2502.11239v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2502.11239v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Quantum computing, a prominent non-Von Neumann paradigm beyond Moore's law, can offer superpolynomial speedups for certain problems. Yet its advantages in efficiency for tasks like machine learning remain under investigation, and quantum noise complicates resource estimations and classical comparisons. We provide a detailed estimation of space, time, and energy resources for fault-tolerant superconducting devices running the Harrow-Hassidim-Lloyd (HHL) algorithm, a quantum linear system solver relevant to linear algebra and machine learning. Excluding memory and data transfer, possible quantum advantages over the classical conjugate gradient method could emerge at $N \approx 2^{33} \sim 2^{48}$ or even lower, requiring ${O}(10^5)$ physical qubits, ${O}(10^{12}\sim10^{13})$ Joules, and ${O}(10^6)$ seconds under surface code fault-tolerance with three types of magic state distillation (15-1, 116-12, 225-1). Key parameters include condition number, sparsity, and precision $κ, s\approx{O}(10\sim100)$, $ε\sim0.01$, and physical error $10^{-5}$. Our resource estimator adjusts $N, κ, s, ε$, providing a map of quantum-classical boundaries and revealing where a practical quantum advantage may arise. Our work quantitatively determine how advanced a fault-tolerant quantum computer should be to achieve possible, significant benefits on problems related to real-world.</summary>
+    <updated>2026-12-15T04:01:56Z</updated>
+    <link href="https://arxiv.org/abs/2502.11239v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.11239v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum computing, a prominent non-Von Neumann paradigm beyond Moore's law, can offer superpolynomial speedups for certain problems. Yet its advantages in efficiency for tasks like machine learning remain under investigation, and quantum noise complicates resource estimations and classical comparisons. We develop a framework that connects algorithmic resource estimation, fault-tolerant compilation, hardware assumptions, and energy modeling to classical performance comparisons. As a case study, we provide a detailed estimation of space, time, and energy resources for fault-tolerant superconducting devices running the Harrow-Hassidim-Lloyd (HHL) algorithm, a quantum linear system solver relevant to linear algebra and machine learning. Excluding memory and data transfer, possible quantum advantages over the classical conjugate gradient method could emerge at $N\approx2^{33.8}$ for runtime and $N\approx2^{49.1}$ for energy or even lower, requiring approximately $10^5$ physical qubits, $10^{11}$ Joules, and $10^4$ seconds in the fixed-parameter benchmark under surface code fault-tolerance with three types of magic state distillation (15-1, 116-12, 225-1). Key parameters include condition number, sparsity, and precision $κ, s\approx{O}(10\sim100)$, $ε\sim0.01$, and physical error $10^{-5}$. Our resource estimator adjusts $N, κ, s, ε$, providing a map of quantum-classical boundaries and revealing where a practical quantum advantage may arise. Our work quantitatively determines how advanced a fault-tolerant quantum computer should be to achieve possible, significant benefits on problems related to real-world.</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
@@ -6726,6 +6733,9 @@
     </author>
     <author>
       <name>Mark Dubynskyi</name>
+    </author>
+    <author>
+      <name>Min Chen</name>
     </author>
     <author>
       <name>Mohammadhossein Mohammadisiahroudi</name>
@@ -7933,16 +7943,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2502.14060v2</id>
+    <id>http://arxiv.org/abs/2502.14060v3</id>
     <title>New Lower Bounds for Stochastic Non-Convex Optimization through Divergence Decomposition</title>
-    <updated>2025-06-01T12:08:58Z</updated>
-    <link href="https://arxiv.org/abs/2502.14060v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2502.14060v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-22T15:54:26Z</updated>
+    <link href="https://arxiv.org/abs/2502.14060v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.14060v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study fundamental limits of first-order stochastic optimization in a range of nonconvex settings, including L-smooth functions satisfying Quasar-Convexity (QC), Quadratic Growth (QG), and Restricted Secant Inequalities (RSI). While the convergence properties of standard algorithms are well-understood in deterministic regimes, significantly fewer results address the stochastic case, where only unbiased and noisy gradients are available. We establish new lower bounds on the number of noisy gradient queries to minimize these classes of functions, also showing that they are tight (up to a logarithmic factor) in all the relevant quantities characterizing each class. Our approach reformulates the optimization task as a function identification problem, leveraging divergence decomposition arguments to construct a challenging subclass that leads to sharp lower bounds. Furthermore, we present a specialized algorithm in the one-dimensional setting that achieves faster rates, suggesting that certain dimensional thresholds are intrinsic to the complexity of non-convex stochastic optimization.</summary>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-02-19T19:21:00Z</published>
+    <arxiv:comment>Revised the examples arguments in the proof of Lemma 2.1. Corrected numerical constants, budget conditions, and terms involving the initial distance in the displayed SGD bounds. Clarified the role of auxiliary reference distributions in the lower-bound proofs. Refined concentration bounds and stopping arguments in the one-dimensional analysis. The main rates and algorithmic approach are unchanged</arxiv:comment>
     <arxiv:primary_category term="stat.ML"/>
     <author>
       <name>El Mehdi Saad</name>
@@ -10060,17 +10071,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2502.18330v2</id>
+    <id>http://arxiv.org/abs/2502.18330v3</id>
     <title>A hybrid heuristic algorithm for the resource-constrained project scheduling problem</title>
-    <updated>2025-09-12T10:09:12Z</updated>
-    <link href="https://arxiv.org/abs/2502.18330v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2502.18330v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This study presents a hybrid metaheuristic for the resource-constrained project scheduling problem (RCPSP), which integrates a genetic algorithm (GA) and a neighborhood search strategy (NS). The RCPSP consists of a set of activities that follow precedence relationship and consume resources. The resources are renewable, and the amount of the resources is limited. The objective of RCPSP is to find a schedule of the activities to minimize the project makespan. The algorithm uses two crossovers in the GA and two neighborhoods in the NS, as well as a resource ranking heuristic. The computational results with instances from the PCPLIB library validate the effectiveness of the proposed algorithm. We have obtained some of the best average deviations of the solutions from the critical path lower bound. The best heuristic solutions have been updated for some instances from PCPLIB.</summary>
+    <updated>2026-12-16T12:25:30Z</updated>
+    <link href="https://arxiv.org/abs/2502.18330v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.18330v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study presents a hybrid metaheuristic for the resource-constrained project schedul- ing problem (RCPSP), which integrates a genetic algorithm (GA) and a neighborhood search (NS) strategy. The RCPSP consists of a set of activities that follow precedence relations and consume resources. The resources are renewable, and the amount of each resource is limited. The objective of the RCPSP is to find a schedule of the activities that minimizes the project makespan. The RCPSP is NP-hard in the strong sense. Resolving resource conflicts lies at the heart of the RCPSP. During the construction of GA and NS operators, we apply a ranking rule that orders resources by their scarcity level. A relaxed problem with cumulative resources is used to perform this resource ranking. The algorithm applies self-tuning during the solution process. Computational experiments were carried out using test instances from the electronic libraries of Kolisch (PSPLIB) and of Coelho and Vanhoucke (RCPLIB). Computational results on instances from the PSPLIB library validate the effectiveness of the proposed algorithm. We obtained the best average deviations of the solutions from the critical-path lower bound. The best- known heuristic solutions have been updated for some instances from the j90 dataset and for several dozen instances from the j120 dataset of PSPLIB. The results for instances from the sD dataset of the RCPLIB library also demonstrate the benefit of the proposed algorithm.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-02-25T16:25:01Z</published>
     <arxiv:primary_category term="math.OC"/>
     <author>
-      <name>Evgenii Goncharov</name>
+      <name>Evgenii N. Goncharov</name>
     </author>
   </entry>
   <entry>

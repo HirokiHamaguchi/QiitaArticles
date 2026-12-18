@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/9sGxC2AoQDYzzL84uIcd+CYGP3Q</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202508010000 TO 202508312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:19:31Z</updated>
+  <updated>2026-12-18T15:09:09Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202508010000+TO+202508312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>174</opensearch:totalResults>
@@ -1384,12 +1384,13 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2508.08381v2</id>
+    <id>http://arxiv.org/abs/2508.08381v3</id>
     <title>Competitive Online Transportation Simplified</title>
-    <updated>2025-10-18T18:29:58Z</updated>
-    <link href="https://arxiv.org/abs/2508.08381v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2508.08381v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The setting for the online transportation problem is a metric space $M$, populated by $m$ parking garages of varying capacities. Over time cars arrive in $M$, and must be irrevocably assigned to a parking garage upon arrival in a way that respects the garage capacities. The objective is to minimize the aggregate distance traveled by the cars. In 1998, Kalyanasundaram and Pruhs conjectured that there is a $(2m-1)$-competitive deterministic algorithm for the online transportation problem, matching the optimal competitive ratio for the simpler online metric matching problem. Recently, Harada and Itoh presented the first $O(m)$-competitive deterministic algorithm for the online transportation problem. Our contribution is an alternative algorithm design and analysis that we believe is simpler.</summary>
+    <updated>2026-12-05T16:38:43Z</updated>
+    <link href="https://arxiv.org/abs/2508.08381v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.08381v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The setting for the online transportation problem is a metric space populated by parking garages of varying capacities. Over time cars arrive in the metric space, and must be irrevocably assigned to a parking garage upon arrival in a way that respects the garage capacities. The objective is to minimize the aggregate distance traveled by the cars. In 1998, Kalyanasundaram and Pruhs conjectured that there is a deterministic algorithm whose competitive ratio is at most twice the number of garages minus one for the online transportation problem, matching the optimal competitive ratio for the simpler online metric matching problem. Recently, Harada and Itoh presented the first deterministic algorithm for online transportation whose competitive ratio grows at most linearly with the number of garages. Our main contribution is an alternative algorithm design and analysis that we believe is simpler.
+  We also show that the requirement of "irrevocable decisions" in the online transportation problem (and thus online metric matching problems) can be relaxed to "revocable with moving cost", where cars can always be moved later with cost equal to the movement distance. Thus recourse can always be allowed in online metric matching at the stated "price of recourse" with no loss in competitive ratio. This result also generalizes the virtual reassignment technique from the online metric matching literature.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-08-11T18:08:07Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -2504,12 +2505,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2508.14384v4</id>
-    <title>Almost succinct representation of maximal palindromes</title>
-    <updated>2026-07-06T08:42:42Z</updated>
-    <link href="https://arxiv.org/abs/2508.14384v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2508.14384v4" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Palindromes are strings that read the same forward and backward. The computation of palindromic structures within strings is a fundamental problem in string algorithms, being motivated by potential applications in formal language theory and bioinformatics. Although the number of palindromic factors in a string of length $n$ can be quadratic, they can be implicitly represented in $O(n \log n)$ bits of space by storing the lengths of all maximal palindromes in an integer array, which can be computed in $O(n)$ time~[Manacher, 1975]. In this paper, for any positive constant $ε&lt; 1$, we propose a novel $(3(1+ε)n + o(n))$-bit representation of all maximal palindromes in a string, which enables $O(1)$-time retrieval of the length of the maximal palindrome centered at any given position. The data structure can be constructed in $O(n)$ time and $O(n)$-bit working space from the input string of length $n$. Since Manacher's algorithm and the notion of maximal palindromes are widely utilized for solving numerous problems involving palindromic structures, our compact representation will accelerate the development of more space-efficient solutions to such problems. Indeed, as the first application of our compact representation of maximal palindromes, we present a data structure of size $O(n)$ bits that can compute the longest palindrome appearing in any given factor of a string of length $n$ in $O(\log n)$ time.</summary>
+    <id>http://arxiv.org/abs/2508.14384v5</id>
+    <title>Succinct representation of maximal palindromes</title>
+    <updated>2026-12-16T11:18:53Z</updated>
+    <link href="https://arxiv.org/abs/2508.14384v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.14384v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Palindromes are strings that read the same forward and backward. The computation of palindromic structures within strings is a fundamental problem in string algorithms, being motivated by potential applications in formal language theory and bioinformatics. Although the number of palindromic factors in a string of length $n$ can be quadratic, they can be implicitly represented in $O(n \log n)$ bits of space by storing the lengths of all maximal palindromes in an integer array, which can be computed in $O(n)$ time [Manacher, 1975]. In this paper, we propose a succinct representation of all maximal palindromes in a string, which enables $O(1)$-time retrieval of the length of the maximal palindrome centered at any given position. The data structure can be constructed in $O(n)$ time and $O(n)$-bit working space from the input string of length $n$. Since Manacher's algorithm and the notion of maximal palindromes are widely utilized for solving numerous problems involving palindromic structures, our succinct representation will accelerate the development of more space-efficient solutions to such problems. Indeed, as the first application of our succinct representation of maximal palindromes, we present a data structure of size $O(n)$ bits that can compute the longest palindrome appearing in any given factor of a string of length $n$ in $O(\log n)$ time.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-08-20T03:24:54Z</published>
     <arxiv:comment>Full version of a paper to appear in CPM 2026</arxiv:comment>
@@ -2700,16 +2701,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2508.15323v4</id>
+    <id>http://arxiv.org/abs/2508.15323v5</id>
     <title>Fermion-to-Fermion Low-Density Parity-Check Codes</title>
-    <updated>2026-02-18T10:01:19Z</updated>
-    <link href="https://arxiv.org/abs/2508.15323v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2508.15323v4" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Simulating fermionic systems on qubit-based quantum computers often demands significant computational resources due to the requirement to map fermions to qubits. Thus, designing a fault-tolerant quantum computer that operates directly with fermions offers an effective solution to this challenge. Here, we introduce a protocol for fault-tolerant fermionic quantum computation utilizing fermion-to-fermion low-density parity-check (LDPC) codes. Our method employs a fermionic LDPC memory, which transfers its state to fermionic color code processors, where logical operations are subsequently performed. We propose using odd-weight logical Majorana operators to form the code space, serving as memory for the fermionic LDPC code, and provide an algorithm to identify these logical operators. We present examples showing that the encoding rate of fermionic codes often matches that of qubit codes, while the logical failure rate can be significantly lower than the physical error rate. Furthermore, we propose two methods for performing fermionic lattice surgery to facilitate state transfer. Finally, we simulate the dynamics of a fermionic system using our protocol, illustrating effective error suppression.</summary>
+    <updated>2026-11-23T16:33:23Z</updated>
+    <link href="https://arxiv.org/abs/2508.15323v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.15323v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Simulating fermionic systems on qubit-based quantum computers often demands significant computational resources due to the requirement to map fermions to qubits. Thus, designing a fault-tolerant quantum computer that operates directly with fermions offers an effective solution to this challenge. Here, we introduce a protocol for fault-tolerant fermionic quantum computation utilizing fermion-to-fermion low-density parity-check (LDPC) codes. Our architecture employs a fermionic LDPC memory, which transfers its state to fermionic color code processors, where logical operations are subsequently performed. We use odd-weight logical Majorana operators to encode fermionic information in the LDPC memory and provide an algorithm for identifying these operators. Explicit code examples exhibit logical failure rates substantially below the physical error rate. We further develop two fermionic lattice surgery protocols to enable state transfer between the memory and processors. Finally, we demonstrate effective error suppression in a simulation of fermionic dynamics using the proposed protocol.</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-08-21T07:37:03Z</published>
-    <arxiv:comment>25 pages (including end matter and supplemental material), 18 figures. This version adds end matter</arxiv:comment>
+    <arxiv:comment>27 pages (including end matter and supplemental material), 19 figures</arxiv:comment>
     <arxiv:primary_category term="quant-ph"/>
     <author>
       <name>Chong-Yuan Xu</name>

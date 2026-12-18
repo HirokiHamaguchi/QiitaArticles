@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/OpKYnKXlQAzGd/BZG6w77Gk+IjQ</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202604010000 TO 202604302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T23:11:02Z</updated>
+  <updated>2026-12-18T15:00:09Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202604010000+TO+202604302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>752</opensearch:totalResults>
@@ -137,12 +137,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.00553v1</id>
+    <id>http://arxiv.org/abs/2604.00553v2</id>
     <title>Scenario theory for multi-criteria data-driven decision making</title>
-    <updated>2026-04-01T06:53:31Z</updated>
-    <link href="https://arxiv.org/abs/2604.00553v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.00553v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The scenario approach provides a powerful data-driven framework for designing solutions under uncertainty with rigorous probabilistic robustness guarantees. Existing theory, however, primarily addresses assessing robustness with respect to a single appropriateness criterion for the solution based on a dataset, whereas many practical applications - including multi-agent decision problems - require the simultaneous consideration of multiple criteria and the assessment of their robustness based on multiple datasets, one per criterion. This paper develops a general scenario theory for multi-criteria data-driven decision making. A central innovation lies in the collective treatment of the risks associated with violations of individual criteria, which yields substantially more accurate robustness certificates than those derived from a naive application of standard results. In turn, this approach enables a sharper quantification of the robustness level with which all criteria are simultaneously satisfied. The proposed framework applies broadly to multi-criteria data-driven decision problems, providing a principled, scalable, and theoretically grounded methodology for design under uncertainty.</summary>
+    <updated>2026-12-02T08:06:49Z</updated>
+    <link href="https://arxiv.org/abs/2604.00553v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.00553v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The scenario approach provides a powerful data-driven framework for designing solutions under uncertainty with rigorous probabilistic robustness guarantees. Existing theory, however, primarily addresses assessing robustness with respect to a single appropriateness criterion for the solution based on a dataset, whereas many practical applications - including multi-agent decision problems - require the simultaneous consideration of multiple criteria and the assessment of their robustness based on multiple datasets, one per criterion. This paper develops a general scenario theory for multi-criteria data-driven decision making. A central innovation lies in the collective treatment of the risks associated with violations of individual criteria, which yields substantially more accurate robustness certificates than those derived from a naive application of standard results. In turn, this approach enables a sharper quantification of the robustness level with which all criteria are simultaneously satisfied, and it is shown that informative guarantees can be delivered also when the number of criteria tends to infinity. The proposed framework applies broadly to multi-criteria data-driven decision problems, providing a principled, scalable, and theoretically grounded methodology for design under uncertainty.</summary>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
@@ -153,10 +153,10 @@
       <name>Simone Garatti</name>
     </author>
     <author>
-      <name>Lucrezia Manieri</name>
+      <name>Alessandro Falsone</name>
     </author>
     <author>
-      <name>Alessandro Falsone</name>
+      <name>Lucrezia Manieri</name>
     </author>
     <author>
       <name>Algo Carè</name>
@@ -360,11 +360,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.00900v1</id>
+    <id>http://arxiv.org/abs/2604.00900v2</id>
     <title>Soft projections for robust data-driven control</title>
-    <updated>2026-04-01T13:45:10Z</updated>
-    <link href="https://arxiv.org/abs/2604.00900v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.00900v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-24T10:32:20Z</updated>
+    <link href="https://arxiv.org/abs/2604.00900v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.00900v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We consider data-based predictive control based on behavioral systems theory. In the linear setting this means that a system is described as a subspace of trajectories, and predictive control can be formulated using a projection onto the intersection of this behavior and a constraint set. Instead of learning the model, or subspace, we focus on determining this projection from data. Motivated by the use of regularization in data-enabled predictive control (DeePC), we introduce the use of soft projections, which approximate the true projector onto the behavior from noisy data. In the simplest case, these are equivalent to known regularized DeePC schemes, but they exhibit a number of benefits. First, we provide a bound on the approximation error consisting of a bias and a variance term that can be traded-off by the regularization weight. The derived bound is independent of the true system order, highlighting the benefit of soft projections compared to low-dimensional subspace estimates. Moreover, soft projections allow for intuitive generalizations, one of which we show has superior performance on a case study. Finally, we provide update formulas for soft projectors enabling the efficient adaptation of the proposed data-driven control methods in the case of streaming data.</summary>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -1002,16 +1002,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.01555v2</id>
+    <id>http://arxiv.org/abs/2604.01555v3</id>
     <title>Scalable Ground-State Certification of Quantum Spin Systems via Structured Noncommutative Polynomial Optimization</title>
-    <updated>2026-08-12T07:00:06Z</updated>
-    <link href="https://arxiv.org/abs/2604.01555v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.01555v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-10T07:46:06Z</updated>
+    <link href="https://arxiv.org/abs/2604.01555v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.01555v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>A fundamental challenge in quantum physics is determining the ground-state properties of many-body systems. Whereas standard variational approaches posit a wave-function ansatz and minimize over the possible states expressible by that ansatz, the problem can alternatively be formulated as a noncommutative polynomial optimization problem and treated through a hierarchy of semidefinite programming relaxations. In contrast to variational calculations, these relaxations provide lower bounds on ground-state energies and both lower and upper bounds on observable expectation values. However, this approach typically suffers from severe scalability issues, limiting its applicability to small-to-medium-scale systems. In this article, we demonstrate that systematically leveraging the inherent structures of the system can substantially mitigate these scalability challenges and thus permits computing meaningful bounds for quantum spin systems on square lattices of size up to $16\times16$.</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-02T03:00:01Z</published>
-    <arxiv:comment>42 pages, 11 figures</arxiv:comment>
+    <arxiv:comment>40 pages, 11 figures; fixed the issues in https://github.com/google-deepmind/formal-papers-2026/blob/main/arxiv/2604.01555/README.md#formalization-notes</arxiv:comment>
     <arxiv:primary_category term="quant-ph"/>
     <arxiv:journal_ref>SciPost Phys. 21, 074 (2026)</arxiv:journal_ref>
     <author>
@@ -1348,11 +1348,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.02058v3</id>
-    <title>Faster Symmetric Rendezvous on Four or More Locations</title>
-    <updated>2026-11-12T19:31:20Z</updated>
-    <link href="https://arxiv.org/abs/2604.02058v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.02058v3" rel="related" type="application/pdf" title="pdf"/>
+    <id>http://arxiv.org/abs/2604.02058v4</id>
+    <title>Faster Symmetric Rendezvous I: Finitely Many Locations</title>
+    <updated>2026-12-10T09:28:46Z</updated>
+    <link href="https://arxiv.org/abs/2604.02058v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.02058v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>In the symmetric rendezvous problem, two players follow the same (randomized) strategy to visit one of $n$ locations in each time step $t=0,1,2,\dots$. Their goal is to minimize the expected time until they visit the same location and thus meet. A canonical strategy due to Anderson and Weber (J. Appl. Probab., 1990) is known to be optimal for $n=2$ and $n=3$ (Weber, Math. Oper. Res. 2012), but whether it remains optimal for larger values of $n$ has been an open question since 1990. We show that it does not remain optimal: for any finite $n\geq 4$, we construct an explicit symmetric strategy that achieves a strictly smaller expected meeting time than the Anderson-Weber strategy.
   In the Anderson-Weber strategy players stay at a dedicated home location for $n-1$ steps with a certain probability $θ$ and with the remaining probability tour all non-home locations in a random order. Our improving strategy introduces carefully chosen correlations between consecutive tours of the non-home locations. The construction is uniform in $n$ and is guided by a graph-theoretic view in which tours correspond to permutations and meetings to edges in the complement of the derangement graph. By exploiting the clique structure of this graph we obtain a correlated strategy that improves on the Anderson-Weber strategy. For $n=4$, we give an exact expression for the improvement; for any $n\geq 5$, we obtain a lower bound on the expected improvement of $\frac{483(1-θ)^6}{(n-1)^8}$, where $θ\in [0,1)$ is the probability of staying at the home location. The graph-theoretic framework we introduce may be useful more widely in the design and analysis of correlated strategies for rendezvous.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -3870,11 +3870,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.05153v1</id>
+    <id>http://arxiv.org/abs/2604.05153v2</id>
     <title>A column-generation approach for an electricity technician routing and scheduling problem with a lexicographic objective</title>
-    <updated>2026-04-06T20:29:14Z</updated>
-    <link href="https://arxiv.org/abs/2604.05153v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.05153v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-02T09:03:17Z</updated>
+    <link href="https://arxiv.org/abs/2604.05153v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.05153v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Electric utility companies perform numerous technical interventions every day. Since it is generally not possible to complete all planned interventions within a single day, companies face two objectives: maximizing the total duration of completed interventions (primary objective) and minimizing the associated operational cost (secondary objective). In this paper, we introduce a multi-objective variant of the technician routing and scheduling problem in which both objectives are optimized in lexicographic order. We propose a compact mixed-integer linear formulation and an extended set-packing-based formulation. To handle the objectives within a single-objective framework, we consider weighted-sum reformulations that preserve lexicographic priorities as well as sequential reformulations that individually optimize each objective while maintaining the optimal value of higher-priority ones. For the extended formulation, we develop an exact column-generation-based algorithm, in which the pricing subproblems are solved via a labeling algorithm based on dynamic programming. As technician schedules are typically generated on a daily basis, the algorithm is designed to deliver high-quality solutions within short computation times (e.g., 5 minutes). Computational experiments on real-life instances provided by the French electric utility company show that the CG-based algorithm proves optimality on a larger number of small instances than the compact formulation and consistently outperforms it on larger instances. In particular, the sequential CG-based variant finds the best-known solutions on more instances and achieves lower mean gaps relative to the best solution found in each instance category.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
@@ -4414,16 +4414,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.05678v1</id>
-    <title>Intrinsic perturbation scale for certified oracle objectives with epigraphic information</title>
-    <updated>2026-04-07T10:29:04Z</updated>
-    <link href="https://arxiv.org/abs/2604.05678v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.05678v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We introduce a natural displacement control for minimizer sets of oracle objectives equipped with certified epigraphic information. Formally, we replace the usual local uniform value control of objective perturbations - uncertifiable from finite pointwise information without additional structure - by the strictly weaker requirement of a cylinder-localized vertical epigraphic control, naturally provided by certified envelopes. Under set-based quadratic growth (allowing nonunique minimizers), this yields the classical square-root displacement estimate with optimal exponent 1/2, without any extrinsic assumption.</summary>
+    <id>http://arxiv.org/abs/2604.05678v2</id>
+    <title>One-sided certification of surrogate near-minimizers: exact worst-case envelopes under strong convexity and smoothness</title>
+    <updated>2026-11-23T01:17:37Z</updated>
+    <link href="https://arxiv.org/abs/2604.05678v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.05678v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study target suboptimality for points that approximately minimize a surrogate objective. Unlike standard uniform perturbation estimates, the available comparison is one-sided, thresholded at a certified lower target level, and restricted to the entire surrogate-selected sublevel set. We first show that selected comparison alone cannot yield a finite worst-case guarantee, even for strongly convex quadratics with identical Hessians. A single scalar upper bound on the surrogate minimum closes this information gap and leads to a sharp general estimate. For pairs of $μ$-strongly convex and $L$-smooth objectives, we then solve the associated worst-case information problem exactly. We obtain a sharp feasibility barrier and a dimension-free envelope; in its nontrivial regime, the value reduces to a scalar maximization over a compact interval. Explicit one-dimensional piecewise-quadratic objectives attain the bound while satisfying the one-sided constraint on the full selected set. We characterize when curvature strictly improves the general certificate and provide a threshold-preserving finite-net validation procedure. The results identify the best guarantee permitted by the prescribed partial information, independently of any particular optimization algorithm or additive perturbation model.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-07T10:29:04Z</published>
+    <arxiv:comment>13 pages, no figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Karim Bounja</name>
@@ -4624,14 +4625,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.06045v1</id>
+    <id>http://arxiv.org/abs/2604.06045v2</id>
     <title>The Separation Principle and the Dual-Certainty Equivalence Gap in Model Predictive Control</title>
-    <updated>2026-04-07T16:37:40Z</updated>
-    <link href="https://arxiv.org/abs/2604.06045v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.06045v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Dual control addresses the trade-off between exploitation and exploration, where control inputs both regulate the system and generate informative data for estimation and identification. For certain problem classes, control and estimation can be designed independently without loss of optimality, a property known as the separation principle. However, in stochastic control problems with model uncertainty and constraints, this principle generally breaks down, and introduces the need for dual control. In this paper, we propose an information-weighted dual model predictive control (MPC) formulation and introduce metrics that quantify the dependence of the MPC policy on the uncertainty. We focus on parametric uncertainty in linear systems with Gaussian noise, though the metrics can be applied more broadly. Numerical results show that the dependence of the MPC policy on the posterior covariance is largest under high uncertainty and vanishes as the posterior covariance contracts, providing empirical evidence of the dual effect in closed loop. Moreover, the dual controller improves regulation performance and model accuracy compared to certainty-equivalent MPC.</summary>
+    <updated>2026-12-09T00:55:49Z</updated>
+    <link href="https://arxiv.org/abs/2604.06045v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.06045v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dual control addresses the trade-off between exploitation and exploration, where control inputs both regulate the system and generate informative data for estimation and identification. For certain problem classes, control and estimation can be designed independently without loss of optimality, a property known as the separation principle. However, in stochastic control problems with model uncertainty and constraints this principle generally breaks, necessitating dual control. We propose an information-weighted dual model predictive control (MPC) formulation and introduce metrics that quantify the dependence of the MPC policy on the uncertainty. We focus on parametric uncertainty in linear systems with Gaussian noise, though the metrics can be applied more broadly. Numerical results demonstrate that the proposed metrics quantify the dependence of the MPC policy on posterior uncertainty and reveal how this dependence evolves during closed-loop learning. Moreover, the dual controller improves regulation performance and model accuracy compared to certainty-equivalent MPC.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-07T16:37:40Z</published>
+    <arxiv:comment>8 pages, 4 figures. Accepted to the 65th IEEE Conference on Decision and Control</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Tren Baltussen</name>
@@ -6247,11 +6249,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.09789v3</id>
+    <id>http://arxiv.org/abs/2604.09789v4</id>
     <title>ProxiCBO: A Provably Convergent Consensus-Based Method for Composite Optimization</title>
-    <updated>2026-09-26T23:36:24Z</updated>
-    <link href="https://arxiv.org/abs/2604.09789v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.09789v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-29T23:50:53Z</updated>
+    <link href="https://arxiv.org/abs/2604.09789v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.09789v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>This paper introduces an interacting-particle optimization method tailored to possibly non-convex composite optimization problems, which arise widely in signal processing. The proposed method, \emph{ProxiCBO}, integrates consensus-based optimization (CBO) with proximal gradient techniques to handle challenging optimization landscapes and exploit the composite structure of the objective function. We establish global convergence guarantees for the continuous-time finite-particle dynamics and develop an alternating update scheme for efficient practical implementation. Simulation results for signal processing tasks, including signal recovery from one-bit quantized measurements and parameter estimation from single-photon lidar data, demonstrate that ProxiCBO outperforms existing proximal gradient methods and CBO methods in terms of both accuracy and particle-efficiency.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
@@ -7181,21 +7183,21 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.11213v1</id>
+    <id>http://arxiv.org/abs/2604.11213v2</id>
     <title>Gradient extremals, talwegs, valleys, and directional alignment for generic gradient descent</title>
-    <updated>2026-04-13T09:07:26Z</updated>
-    <link href="https://arxiv.org/abs/2604.11213v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.11213v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-08T09:01:50Z</updated>
+    <link href="https://arxiv.org/abs/2604.11213v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.11213v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Gradient extremals are loci along which the gradient is an eigenvector of the Hessian. These objects provide a natural geometric framework connecting several notions, notably valleys and talwegs, which we analyze from a variational viewpoint in the generic case. We then show that trajectories of the gradient flow and of its discrete counterpart exhibit directional alignment with the tangent spaces to gradient extremals, and generically to the talweg. Under non-resonance assumptions, and in contrast with the quadratic case, alignment rates are governed either by the first spectral gap or by the smallest eigenvalue of the Hessian at the limit point. Nonlinearities and the step length may both distort these rates in a complex manner. We further prove a volume concentration phenomenon emphasizing the structuring role of gradient extremals: for large times, the images of sets of initial conditions concentrate inside valleys and asymptotically around talwegs.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-13T09:07:26Z</published>
     <arxiv:primary_category term="math.OC"/>
     <author>
-      <name>Pascal Bégout</name>
+      <name>Pascal B{é}gout</name>
       <arxiv:affiliation>IMT</arxiv:affiliation>
     </author>
     <author>
-      <name>Jérôme Bolte</name>
+      <name>J{é}r{ô}me Bolte</name>
       <arxiv:affiliation>TSE-R</arxiv:affiliation>
     </author>
     <author>
@@ -7302,16 +7304,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.11450v2</id>
+    <id>http://arxiv.org/abs/2604.11450v3</id>
     <title>Q-quadratic convergence of the centralized circumcentered-reflection method under a relative interior condition</title>
-    <updated>2026-06-07T03:29:50Z</updated>
-    <link href="https://arxiv.org/abs/2604.11450v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.11450v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The centralized circumcentered-reflection method (\cCRM) of Behling, Bello-Cruz, Iusem, and Santos~\cite{Behling:2024} is known to converge superlinearly for the feasibility problem $\operatorname{find}\;z\in X\cap Y$ under a $\mathcal{C}^1$ smoothness assumption on the boundaries of $X$ and $Y$. We sharpen this to a quantitative rate: when the boundaries are $\mathcal{C}^2$ near the limit point $\bar z$, \cCRM\ converges Q-quadratically, with an asymptotic constant \(
-  2\max(κ_X,κ_Y)/ω\) governed by the boundary curvatures $κ_X,κ_Y$ at $\bar z$ and the local error-bound modulus $ω$. The estimate matches Newton-type second-order behavior even though \cCRM\ uses only projections and circumcenters, and numerical experiments on equality-constrained and spectral feasibility problems exhibit the predicted quadratic rate, with \cCRM\ reaching machine precision in a handful of steps where alternating projections and Douglas--Rachford take many. The argument is local and does not require $X\cap Y$ to have nonempty interior in $\re^n$: it suffices that the sets share an affine hull $L=\aff(X)=\aff(Y)$ and meet with nonempty relative interior, which is the natural setting for equality-constrained and spectral feasibility problems, where the classical full-dimensional hypothesis necessarily fails. A $\mathcal{C}^1$ version of the argument recovers and extends the superlinear rate of~\cite{Behling:2024} to this lower-dimensional regime. The case $\aff(X)\neq\aff(Y)$ is identified as open.</summary>
+    <updated>2026-12-17T16:31:52Z</updated>
+    <link href="https://arxiv.org/abs/2604.11450v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.11450v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The centralized circumcentered-reflection method (cCRM) computes a point in the intersection of two closed convex sets $X$ and $Y$ of a Euclidean space. When $X\cap Y$ has nonempty interior and the boundaries of $X$ and $Y$ are differentiable manifolds near the limit point, cCRM is known to converge superlinearly. We prove that the distance from the iterates to $X\cap Y$ converges to zero Q-quadratically if the two boundaries are twice continuously differentiable near the limit and a local error bound holds there. The error bound holds, for instance, when $X\cap Y$ has nonempty interior. The asymptotic constant is at most $\max\{κ_X,κ_Y\}/(2ω)$, where $κ_X$ and $κ_Y$ are the largest principal curvatures of the boundaries at the limit and $ω$ is the modulus of the error bound. We also prove the quadratic rate when $Y$ is an affine subspace that meets the interior of $X$. The iterates then stay in $Y$, and the constant depends only on the curvature of $X$. In this case $X$ and $Y$ have different affine hulls. Examples are the cone of positive semidefinite matrices at limits of corank one and a second-order cone constraint, each with an affine subspace that contains a strictly feasible point. When $X$ and $Y$ share their affine hull, the first result holds inside that hull by a routine reduction. In an example with two discs, the bound is 1.8 times the observed constant. An epigraph example shows that the error bound cannot be removed. Numerical experiments, with the cost counted in projections, illustrate the rate and compare cCRM with alternating projections and the Douglas-Rachford method.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-13T13:30:41Z</published>
-    <arxiv:comment>15 pages</arxiv:comment>
+    <arxiv:comment>22 pages, 1 figure, 6 tables. Revised version. Julia code and data: https://github.com/Yunierbello/ccrm-quadratic</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Yunier Bello-Cruz</name>
@@ -8006,15 +8007,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.12840v1</id>
+    <id>http://arxiv.org/abs/2604.12840v2</id>
     <title>On stability and non-averaged performance of economic MPC with terminal conditions for optimal periodic operation</title>
-    <updated>2026-04-14T15:00:36Z</updated>
-    <link href="https://arxiv.org/abs/2604.12840v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.12840v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-27T08:26:29Z</updated>
+    <link href="https://arxiv.org/abs/2604.12840v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.12840v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Operation at steady state is often not optimal when optimizing over an economic cost objective. In many cases, periodic operation yields better performance. Therefore, we derive asymptotic stability guarantees of an economic model predictive control scheme with terminal conditions for systems with optimal periodic operation for a more general setup than existing methods can handle. Moreover, we establish a non-averaged closed-loop performance bound by defining the closed-loop cost via a Cesàro summation instead of ordinary summation. Such a non-averaged performance bound provides new insights for systems with periodic optimal operation.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-14T15:00:36Z</published>
+    <arxiv:comment>Accepted for presentation at the 65th IEEE Conference on Decision and Control (CDC)</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Jonas Mair</name>
@@ -8173,12 +8175,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.13213v3</id>
+    <id>http://arxiv.org/abs/2604.13213v4</id>
     <title>Rare Event Analysis via Stochastic Optimal Control</title>
-    <updated>2026-07-12T00:44:24Z</updated>
-    <link href="https://arxiv.org/abs/2604.13213v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.13213v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Rare events such as conformational changes in biomolecules, phase transitions, and chemical reactions are central to the behavior of many physical systems, yet they are extremely difficult to study computationally because unbiased simulations seldom produce them. Transition Path Theory (TPT) provides a rigorous statistical framework for analyzing such events: it characterizes the ensemble of reactive trajectories between two designated metastable states (reactant and product), and its central object--the committor function, which gives the probability that the system will next reach the product rather than the reactant--encodes all essential kinetic and thermodynamic information. We introduce a framework that casts committor estimation as a stochastic optimal control (SOC) problem. In this formulation the committor defines a feedback control--proportional to the gradient of its logarithm--that actively steers trajectories toward the reactive region, thereby enabling efficient sampling of reactive paths. To solve the resulting hitting-time control problem we develop two complementary objectives: a direct backpropagation loss and a principled off-policy Value Matching loss, for which we establish first-order optimality guarantees. We further address metastability, which can trap controlled trajectories in intermediate basins, by introducing an alternative sampling process that preserves the reactive current while lowering effective energy barriers. On benchmark systems, the framework yields markedly more accurate committor estimates, reaction rates, and equilibrium constants than existing methods.</summary>
+    <updated>2026-11-23T02:59:15Z</updated>
+    <link href="https://arxiv.org/abs/2604.13213v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.13213v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Rare events, from biomolecular conformational changes and phase transitions to chemical reactions, are central to many physical systems, yet extremely difficult to study computationally because unbiased simulations seldom produce them. Transition Path Theory provides a rigorous statistical framework for analyzing such events: it characterizes the ensemble of reactive trajectories between two metastable states (reactant and product), and its central object, the committor function (the probability that the system next reaches the product rather than the reactant), encodes essential kinetic and thermodynamic information. We introduce a framework for committor estimation that builds on stochastic optimal control, with a principled formulation that grounds committor learning on capped hitting-time trajectories. In this framework the committor defines a feedback control, proportional to the gradient of its logarithm, that steers trajectories toward the reactive region, enabling sampling of reactive paths. As practical algorithms, we develop two training losses: a heuristic on-policy direct backpropagation loss and a principled off-policy Value Matching loss, for which we establish first-order optimality guarantees. Being off-policy, Value Matching can leverage simulated trajectories from alternative sampling processes and reuse them from a replay buffer, which enables efficient learning. In particular, we derive a reactive current-preserving sampling process that can accelerate exploration. On reversible and non-reversible dynamics, the framework yields more accurate committor estimates, reaction rates, and transition path samples than existing methods.</summary>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -9229,16 +9231,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.15252v1</id>
-    <title>Tube-Based Robust Data-Driven Predictive Control</title>
-    <updated>2026-04-16T17:29:26Z</updated>
-    <link href="https://arxiv.org/abs/2604.15252v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.15252v1" rel="related" type="application/pdf" title="pdf"/>
+    <id>http://arxiv.org/abs/2604.15252v2</id>
+    <title>Tube-Based Robust Data-Driven Predictive Control for Linear Time-Invariant Systems</title>
+    <updated>2026-11-23T21:31:18Z</updated>
+    <link href="https://arxiv.org/abs/2604.15252v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.15252v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>This paper presents a tractable tube-based robust data-driven predictive control scheme that uses only a single finite noisy input-state trajectory of an unknown discrete-time linear time-invariant (LTI) system. A simplex constraint is imposed on the Hankel coefficient vector, yielding explicit polyhedral bounds on the prediction mismatch induced by bounded measurement noise. Using certified initial and terminal robust positively invariant (RPI) sets, we derive a tube-tightened formulation whose online optimization problem is a strictly convex quadratic program (QP). The resulting controller guarantees recursive feasibility, robust satisfaction of input and state constraints, and practical input-to-state stability of the closed loop with respect to measurement noise. Numerical examples illustrate the effectiveness, robustness, and closed-loop performance of the proposed method.</summary>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-16T17:29:26Z</published>
-    <arxiv:comment>16 pages, 5 figures</arxiv:comment>
     <arxiv:primary_category term="eess.SY"/>
     <author>
       <name>Chi Wang</name>
@@ -9618,15 +9619,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2604.15683v1</id>
+    <id>http://arxiv.org/abs/2604.15683v2</id>
     <title>Weakly-Coupled Multi-Action Restless Bandits -- Exponential Convergence in Probability</title>
-    <updated>2026-04-17T04:16:00Z</updated>
-    <link href="https://arxiv.org/abs/2604.15683v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.15683v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study a finite time horizon Markov decision process (MDP) consisting of several groups of multi-action finite-state restless bandit processes, which are identical within each group. The bandit processes into different groups can be rather different. The bandit processes are subject to multiple weakly coupled constraints on their state and action variables. In contrast to prior studies that considered only a few specific policies/algorithms, here, we study the behaviours of the general stochastic process and, most importantly, the design of policies that guarantee its convergence to an ideal trajectory as the problem size increases. We prove that, for any policy in a rather general class, the resulting stochastic process converges in probability to a deterministic process as the system size (measured by the number of bandits) tends to infinity, at an exponential rate. Unlike the previous proofs, our exponential convergence does not rely on any non-degenerate assumptions. It follows that the chosen policy asymptotically approaches optimality (with exponentially diminishing suboptimality) in the size dimension if and only if the deterministic process coincides with optimality. We further propose a policy and prove that, in general, it converges in probability to optimality exponentially fast in the system size.</summary>
+    <updated>2026-12-04T07:29:36Z</updated>
+    <link href="https://arxiv.org/abs/2604.15683v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.15683v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study a finite time horizon Markov decision process (MDP) consisting of several groups of multi-action finite-state restless bandit processes, which are identical within each group. The bandit processes into different groups can be rather different.The bandit processes are subject to multiple weakly coupled constraints on their state and action variables. In contrast to prior studies that considered only a few specific policies/algorithms, here, we study the behaviours of the general stochastic process and, most importantly, the design of policies that guarantee its convergence to an ideal trajectory as the problem size increases. We prove that, for any policy in a rather general class, the resulting stochastic process converges in probability to a deterministic process as the system size (measured by the number of bandits) tends to infinity, at an exponential rate. Unlike the previous proofs, our exponential convergence does not rely on any non-degeneracy assumptions. It follows that the chosen policy asymptotically approaches optimality (with exponential tail decay of performance deviation probability) in the size dimension if and only if the deterministic process coincides with optimality. We further propose a policy and prove that, in general, it converges in probability to optimality exponentially fast in the system size.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-04-17T04:16:00Z</published>
-    <arxiv:comment>86 pages, 1 figure</arxiv:comment>
+    <arxiv:comment>51 pages, 1 figure</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Jing Fu</name>
@@ -9635,7 +9636,7 @@
       <name>Bill Moran</name>
     </author>
     <author>
-      <name>Jose Nino-Mora</name>
+      <name>José Niño-Mora</name>
     </author>
   </entry>
   <entry>

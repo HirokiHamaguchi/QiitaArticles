@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/JZap4/bPs+HSxljGJfXx2XYFiGY</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202511010000 TO 202511302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T23:09:55Z</updated>
+  <updated>2026-12-18T14:59:15Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202511010000+TO+202511302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>600</opensearch:totalResults>
@@ -471,9 +471,12 @@
     <published>2025-11-02T18:36:04Z</published>
     <arxiv:comment>16 pages, 3 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Convex Anal. 34 (2027) 250-261</arxiv:journal_ref>
     <author>
       <name>Giuseppe Buttazzo</name>
     </author>
+    <arxiv:doi>10.68381/jca34018</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca34018" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2511.01089v1</id>
@@ -1949,12 +1952,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2511.03340v1</id>
+    <id>http://arxiv.org/abs/2511.03340v2</id>
     <title>Branch-and-Cut for Computing Approximate Equilibria of Mixed-Integer Generalized Nash Games</title>
-    <updated>2025-11-05T10:15:49Z</updated>
-    <link href="https://arxiv.org/abs/2511.03340v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2511.03340v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Generalized Nash equilibrium problems with mixed-integer variables constitute an important class of games in which each player solves a mixed-integer optimization problem, where both the objective and the feasible set is parameterized by the rivals' strategies. However, such games are known for failing to admit exact equilibria and also the assumption of all players being able to solve nonconvex problems to global optimality is questionable. This motivates the study of approximate equilibria. In this work, we consider an approximation concept that incorporates both multiplicative and additive relaxations of optimality. We propose a branch-and-cut (B&amp;C) method that computes such approximate equilibria or proves its non-existence. For this, we adopt the idea of intersection cuts and show the existence of such cuts under the condition that the constraints are linear and each player's cost function is either convex in the entire strategy profile, or, concave in the entire strategy profile and linear in the rivals' strategies. For the special case of standard Nash equilibrium problems, we introduce an alternative type of cut and show that the method terminates finitely, provided that each player has only finitely many distinct best-response sets. Finally, on the basis of the B&amp;C method, we introduce a single-tree binary-search method to compute best-approximate equilibria under some simplifying assumptions. We implemented these methods and present numerical results for a class of mixed-integer flow games.</summary>
+    <updated>2026-11-30T15:00:39Z</updated>
+    <link href="https://arxiv.org/abs/2511.03340v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.03340v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generalized Nash equilibrium problems with mixed-integer variables constitute an important class of games in which each player solves a mixed-integer optimization problem, where both the objective and the feasible set are parameterized by the rivals' strategies. However, such games are known for failing to admit exact equilibria and the assumption of all players being able to solve nonconvex problems to global optimality is questionable. This motivates the study of approximate equilibria. We consider an approximation concept that incorporates both multiplicative and additive relaxations of optimality. We propose a branch-and-cut (B&amp;C) method that, upon termination, computes such approximate equilibria or proves their non-existence. For this, we adopt intersection cuts and show their existence under the assumption of affine integer-valued constraints and that each player's cost function satisfies one of three conditions: (i) convexity and differentiability in the entire strategy profile, (ii) concavity in the entire strategy profile and an affine dependence on the rivals' strategies, or, (iii) convexity in the rivals' strategies and Lipschitz continuity in the entire strategy profile. For the special case of standard Nash equilibrium problems, we introduce an alternative type of cut and show that the method terminates finitely, provided that each player has only finitely many distinct best-response sets. Based on these cuts, we further discuss a fallback strategy that guarantees finite termination for generalized Nash equilibrium problems under similar assumptions. Finally, based on the B&amp;C method, we introduce a single-tree binary-search method to compute best-approximate equilibria. We implemented these methods and present numerical results for a class of mixed-integer flow games and for generalized Nash equilibrium problems with concave quadratic cost functions.</summary>
     <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-11-05T10:15:49Z</published>
@@ -2596,11 +2599,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2511.04549v2</id>
+    <id>http://arxiv.org/abs/2511.04549v3</id>
     <title>On the feasibility of generalized inverse linear programs</title>
-    <updated>2026-02-16T11:00:49Z</updated>
-    <link href="https://arxiv.org/abs/2511.04549v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2511.04549v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-27T11:26:40Z</updated>
+    <link href="https://arxiv.org/abs/2511.04549v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.04549v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We investigate the feasibility problem for generalized inverse linear programs. Given an LP with affinely parametrized objective function and right-hand side as well as a target set Y, the goal is to decide whether the parameters can be chosen such that there exists an optimal solution that belongs to Y (optimistic scenario) or such that all optimal solutions belong to Y (pessimistic scenario). We study the complexity of this decision problem and show how it depends on the structure of the set Y, the form of the LP, the adjustable parameters, and the underlying scenario. For a target singleton Y={y}, we show that the problem is tractable if the given LP is in standard form, but NP-hard if the LP is given in natural form. If instead we are given a target basis B, the problem in standard form becomes NP-complete in the optimistic case, while remaining tractable in the pessimistic case. For partially fixed target solutions, the problem gets almost immediately NP-hard, but for particular cases we prove tractability if the number of free target variables is fixed. Moreover, we give a rigorous proof of membership in NP for any polyhedral target set, and discuss how this property can be extended to more general target sets using an oracle-based approach.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-11-06T17:02:41Z</published>
@@ -2825,17 +2828,20 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2511.05104v1</id>
-    <title>A Zeroth-order Resilient Algorithm for Distributed Online Optimization against Byzantine Edge Attacks</title>
-    <updated>2025-11-07T09:43:05Z</updated>
-    <link href="https://arxiv.org/abs/2511.05104v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2511.05104v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In this paper, we propose a zeroth-order resilient distributed online algorithm for networks under Byzantine edge attacks. We assume that both the edges attacked by Byzantine adversaries and the objective function are time-varying. Moreover, we focus on the scenario where the complete time-varying objective function cannot be observed, and only its value at a certain point is available. Using deterministic difference, we design a zeroth-order distributed online optimization algorithm against Byzantine edge attacks and provide an upper bound on the dynamic regret of the algorithm. Finally, a simulation example is given justifying the theoretical results.</summary>
+    <id>http://arxiv.org/abs/2511.05104v2</id>
+    <title>Zeroth-order Algorithms for Distributed Online Optimization against Byzantine Edge Attacks</title>
+    <updated>2026-11-25T08:10:50Z</updated>
+    <link href="https://arxiv.org/abs/2511.05104v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.05104v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Byzantine attacks pose a fundamental challenge to distributed optimization, especially when they occur on communication edges, where truthful and corrupted messages coexist and attacked links are difficult to identify. While most existing studies focus on time-invariant objectives, many practical systems operate in dynamic environments and require distributed online optimization under such attacks. A central question is whether sublinear dynamic regret, a benchmark performance in online optimization, can still be achieved under Byzantine edge attacks. This paper answers this question affirmatively. We directly study distributed online optimization with time-varying directed networks, where the identities of adversarial edges are unknown to the agents and may change over time, and only zeroth-order feedback is available. Two resilient algorithms are proposed based on randomized and deterministic zeroth-order schemes. The former is more query-efficient and requires weaker smoothness conditions, while the latter provides deterministic guarantees and better performance in simulations. Both algorithms achieve consensus and, under suitable minimizer-path variation and algorithmic parameter conditions, achieve sublinear dynamic regret with respect to the original unweighted sum of local losses, without imposing stochastic assumptions for losses. Numerical results validate the theoretical findings. Overall, the results show that reliable distributed online optimization remains possible even under complex Byzantine edge attacks and limited feedback.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-11-07T09:43:05Z</published>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Yuhang Liu</name>
+    </author>
+    <author>
+      <name>Yujie Tang</name>
     </author>
     <author>
       <name>Wenjun Mei</name>
@@ -3077,12 +3083,15 @@
     <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-11-07T15:41:33Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Convex Anal. 34 (2027) 106-119</arxiv:journal_ref>
     <author>
       <name>Darinka Dentcheva</name>
     </author>
     <author>
       <name>Andrzej Ruszczynski</name>
     </author>
+    <arxiv:doi>10.68381/jca34008</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca34008" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2511.05382v1</id>
@@ -3429,15 +3438,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2511.06062v1</id>
+    <id>http://arxiv.org/abs/2511.06062v2</id>
     <title>Solving exact and noisy rank-one tensor completion with semidefinite programming</title>
-    <updated>2025-11-08T16:14:52Z</updated>
-    <link href="https://arxiv.org/abs/2511.06062v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2511.06062v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Consider recovering a rank-one tensor of size $n_1 \times \cdots \times n_d$ from exact or noisy observations of a few of its entries. We tackle this problem via semidefinite programming (SDP). We derive deterministic combinatorial conditions on the observation mask $Ω$ (the set of observed indices) under which our SDPs solve the exact completion and achieve robust recovery in the noisy regime. These conditions can be met with as few as $\bigl(\sum_{i=1}^d n_i\bigr) - d + 1$ observations for special $Ω$. When $Ω$ is uniformly random, our conditions hold with $O\!\bigl((\prod_{i=1}^d n_i)^{1/2}\,\mathrm{polylog}(\prod_{i=1}^d n_i)\bigr)$ observations. Prior works mostly focus on the uniformly random case, ignoring the practical relevance of structured masks. For $d=2$ (matrix completion), our propagation condition holds if and only if the completion problem admits a unique solution. Our results apply to tensors of arbitrary order and cover both exact and noisy settings. In contrast to much of the literature, our guarantees rely solely on the combinatorial structure of the observation mask, without incoherence assumptions on the ground-truth tensor or uniform randomness of the samples. Preliminary computational experiments show that our SDP methods solve tensor completion problems using significantly fewer observations than alternative methods.</summary>
+    <updated>2026-12-09T18:38:12Z</updated>
+    <link href="https://arxiv.org/abs/2511.06062v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.06062v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Consider recovering a rank-one tensor of size $n_1 \times \cdots \times n_d$ from exact or noisy observations of a few of its entries. Injectivity of the observation map requires at least $n-d+1$ observations, where $n=\sum_{i=1}^d n_i$. Existing polynomial-time recovery guarantees under random sampling typically operate at the $O(\sqrt{N~\mathrm{polylog}~n})$ sampling scale and impose incoherence or related assumptions, where $N=\prod_{i=1}^d n_i$. This leaves a substantial gap between injectivity and existing recovery guarantees. We investigate whether convex relaxations can achieve exact and stable recovery under deterministic observation patterns with as few observations as required for injectivity. We propose new semidefinite programming (SDP) formulations for this problem. Assuming that the noiseless observed entries are nonzero, we derive deterministic combinatorial conditions on the observation mask $Ω$ under which our SDPs solve the exact completion and achieve robust recovery in the noisy regime. These conditions can be met with as few as $n-d+1$ observations for special masks. For matrices, the propagation conditions are equivalent to unique recovery. We further construct weighted SDPs under weaker propagation assumptions and establish deterministic stability guarantees for the penalized formulation. Our results apply to tensors of arbitrary order, without incoherence assumptions or randomness of the mask. Moreover, under a mild dimensional condition, uniform random sampling satisfies our deterministic conditions with high probability with $O(\sqrt{N\log n})$ expected observations. Preliminary computational experiments illustrate the performance of the formulations when observations are limited.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-11-08T16:14:52Z</published>
-    <arxiv:comment>42 pages, 6 figures</arxiv:comment>
+    <arxiv:comment>41 pages, 8 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Diego Cifuentes</name>
@@ -4280,11 +4289,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2511.07143v1</id>
+    <id>http://arxiv.org/abs/2511.07143v2</id>
     <title>Branch and price for nonlinear production-maintenance scheduling in complex machinery</title>
-    <updated>2025-11-10T14:25:16Z</updated>
-    <link href="https://arxiv.org/abs/2511.07143v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2511.07143v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-07T14:35:17Z</updated>
+    <link href="https://arxiv.org/abs/2511.07143v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.07143v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>This paper proposes a mixed-integer nonlinear programming approach for joint scheduling of long-term maintenance decisions and short-term production for groups of complex machines with multiple interacting components. We introduce an abstract model where the production and the condition of machines are described by convex functions, allowing the model to be employed for various application areas fitting the scheme. We develop a branch-and-price algorithm to solve this problem, enhanced with acceleration techniques to find primal solutions and reduce the number of pricing rounds. An experimental comparison of this approach to solving the compact formulation directly demonstrates the benefit of the decomposition approach, in particular in larger instances.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-11-10T14:25:16Z</published>
@@ -4578,12 +4587,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2511.07711v3</id>
+    <id>http://arxiv.org/abs/2511.07711v4</id>
     <title>Geometric Conditions for Lossless Convexification in Linear Optimal Control with Discrete-Valued Inputs: Real-Time Implementation for Spacecraft Rendezvous</title>
-    <updated>2026-05-21T17:12:47Z</updated>
-    <link href="https://arxiv.org/abs/2511.07711v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2511.07711v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Optimal control problems with discrete-valued inputs are inherently challenging due to their mixed-integer nature, rendering them generally intractable for real-time, safety-critical aerospace applications. Lossless convexification offers a powerful alternative by reformulating these mixed-integer programs into computationally efficient convex programs. This paper develops a lossless convexification framework for the optimal control of linear time-varying systems with discrete-valued inputs. We extend existing theoretical results by demonstrating that system normality is preserved when reformulating Lagrange-form problems into Mayer-form via an epigraph transformation. Furthermore, we establish that under simple geometric conditions on the input set, the solution to the relaxed convex problem strictly satisfies the original non-convex input constraints. This framework enables the real-time computation of optimal discrete-valued controls without resorting to mixed-integer optimization. The proposed algorithm is validated on a spacecraft rendezvous maneuver utilizing discrete-valued reaction thrusters in an elliptical orbit. Numerical results from Monte Carlo simulations confirm that the algorithm consistently yields exact discrete-valued control inputs with computational timelines compatible with safety-critical, on-board applications.</summary>
+    <updated>2026-12-01T00:52:36Z</updated>
+    <link href="https://arxiv.org/abs/2511.07711v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.07711v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Optimal control problems with discrete-valued inputs are inherently challenging due to their mixed-integer nature, rendering them generally intractable for real-time, safety-critical aerospace applications. Lossless convexification offers a powerful alternative by reformulating these mixed-integer programs into computationally efficient convex programs. This paper develops a lossless convexification framework for the optimal control of linear time-varying systems with discrete-valued inputs. We extend existing theoretical results by demonstrating that system normality is preserved when reformulating Lagrange-form problems into Mayer-form via an epigraph transformation. Furthermore, we establish that under simple geometric conditions on the input set, the solution to the relaxed convex problem strictly satisfies the original non-convex input constraints. This framework enables the real-time computation of optimal discrete-valued controls without resorting to mixed-integer optimization. The proposed algorithm is validated on a spacecraft rendezvous maneuver utilizing discrete-valued reaction thrusters in an elliptical orbit. Numerical results from Monte Carlo simulations show that the finite-grid algorithm consistently yields near-discrete control inputs, with computational times compatible with safety-critical, on-board applications.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-11-11T00:28:43Z</published>
@@ -4693,12 +4702,12 @@
     <link rel="related" href="https://doi.org/10.1109/IECON55916.2024.10906050" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2511.07949v1</id>
+    <id>http://arxiv.org/abs/2511.07949v2</id>
     <title>Stabilization of Time-Varying Perturbed Quantum Systems via Reduced Filters</title>
-    <updated>2025-11-11T08:01:31Z</updated>
-    <link href="https://arxiv.org/abs/2511.07949v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2511.07949v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In practical applications, quantum systems are inevitably subject to significant uncertainties, including unknown initial states, imprecise physical parameters, and unmodeled environmental noise, all of which pose major challenges to robust quantum feedback control. This paper proposes a feedback stabilization strategy based on a reduced quantum filter that achieves robustness against time-varying Hamiltonian perturbations and additional dissipative effects, without requiring prior knowledge of the initial state or exact system parameters. The proposed filter estimates only O(N) real variables corresponding to the diagonal elements of the system density matrix in a quantum non-demolition basis in contrast to the O(N^2) variables required by a full stochastic master equation, where N is the Hilbert space dimension. This dimensionality reduction substantially simplifies real-time computation and feedback implementation while preserving both convergence and robustness guarantees. Rigorous analysis further establishes global exponential stability of the target subspace. The results provide a scalable framework for robust and efficient measurement-based feedback control applicable to high-dimensional perturbed open quantum systems.</summary>
+    <updated>2026-12-02T10:16:08Z</updated>
+    <link href="https://arxiv.org/abs/2511.07949v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.07949v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In practical applications, quantum systems are inevitably subject to significant uncertainties, including unknown initial states, imprecise physical parameters, and unmodeled environmental noise, all of which pose major challenges to robust quantum feedback control. Under a quantum non-demolition measurement structure, we propose a feedback stabilization strategy based on a reduced quantum filter that achieves robustness against time-varying Hamiltonian perturbations and additional dissipative effects, without requiring prior knowledge of the initial state or exact system parameters. The controller propagates at most N - 1 independent real coordinates, compared with the N^2 - 1 real coordinates of a full density matrix, where N is the dimension of the Hilbert space. This dimensional reduction is achieved without sacrificing the stabilization and robustness guarantees. Under the stated conditions, the analysis establishes almost-sure exponential convergence to the target subspace with an explicit sample exponent bound. </summary>
     <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
@@ -5004,6 +5013,7 @@
     <published>2025-11-11T18:20:57Z</published>
     <arxiv:comment>6 pages, 2 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>European Journal of Control 2026</arxiv:journal_ref>
     <author>
       <name>Tren Baltussen</name>
     </author>
@@ -5013,6 +5023,8 @@
     <author>
       <name>Alexander Katriniok</name>
     </author>
+    <arxiv:doi>10.1016/j.ejcon.2026.101577</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.ejcon.2026.101577" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2511.08560v3</id>
@@ -5326,9 +5338,12 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-11-12T10:19:15Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Convex Anal. 34 (2027) 610-617</arxiv:journal_ref>
     <author>
       <name>Gerd Wachsmuth</name>
     </author>
+    <arxiv:doi>10.68381/jca34041</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca34041" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2511.09186v1</id>
@@ -6144,16 +6159,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2511.10498v2</id>
-    <title>Time-periodic branched transport</title>
-    <updated>2025-12-24T03:14:42Z</updated>
-    <link href="https://arxiv.org/abs/2511.10498v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2511.10498v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We develop a new framework for branched transport between probability measures which are allowed to vary in time. This framework can be used to model problems where the underlying transportation network displays a branched structure, but the source and target mass distributions can change cyclically over time, such as road networks or circulatory systems. We introduce the notion of time-dependent transport paths along with associated energies and distances, and prove existence of transport paths whose energy achieves the distance. We also show the time-dependent transport yields a metric structure on subsets of appropriately defined measure-valued Sobolev spaces.</summary>
+    <id>http://arxiv.org/abs/2511.10498v3</id>
+    <title>Time-dependent branched transport</title>
+    <updated>2026-11-30T04:58:59Z</updated>
+    <link href="https://arxiv.org/abs/2511.10498v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.10498v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop a new framework for branched transport between probability measures which are allowed to vary in time. This framework can be used to model problems where the underlying transportation network displays a branched structure, but the source and target mass distributions can change over time, such as road networks or circulatory systems. We introduce the notion of time-dependent transport paths along with associated energies and distances, and prove existence of transport paths whose energy achieves the distance. We also show the time-dependent transport yields a metric structure on subsets of appropriately defined measure-valued Sobolev spaces, which should be a result of interest to the wider mathematical community.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-11-13T17:02:28Z</published>
-    <arxiv:comment>36 pages, corrected a number of errors and typos. Comments welcome!</arxiv:comment>
+    <arxiv:comment>35 pages, corrected a number of errors and typos, title change. Comments welcome!</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Jun Kitagawa</name>
@@ -6440,15 +6455,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2511.11191v2</id>
-    <title>Integrating Aggregated Electric Vehicle Flexibilities in Unit Commitment Models using Submodular Optimization</title>
-    <updated>2026-08-04T12:36:01Z</updated>
-    <link href="https://arxiv.org/abs/2511.11191v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2511.11191v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The Unit Commitment (UC) problem consists in controlling a large fleet of heterogeneous electricity production units in order to minimize the total production cost while satisfying consumer demand. Electric Vehicles (EVs) are used as a source of flexibility and are often aggregated for problem tractability. We develop a new approach to integrate EV flexibilities in the UC problem and exploit the generalized polymatroid structure of aggregated flexibilities of a large population of users to develop an exact optimization algorithm, combining a cutting-plane approach and submodular optimization. We show in particular that the UC can be solved exactly in a time which scales linearly, up to a logarithmic factor, in the number of EV users when each production unit is subject to convex constraints. We illustrate our approach by solving a real instance of a long-term UC problem, combining open-source data of the European grid (European Resource Adequacy Assessment project) and data originating from a survey of user behavior of the French EV fleet.</summary>
+    <id>http://arxiv.org/abs/2511.11191v3</id>
+    <title>Efficient Integration of an Electric Vehicle Population in Unit Commitment Models using Submodular Optimization</title>
+    <updated>2026-12-17T14:57:56Z</updated>
+    <link href="https://arxiv.org/abs/2511.11191v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.11191v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Unit Commitment (UC) problem consists in controlling a large fleet of heterogeneous electricity production units in order to minimize the total production cost while satisfying consumer demand. Electric Vehicles (EVs) are used as a source of flexibility via smart charging capacities and are often aggregated for problem tractability. We show that the flexibility induced by an infinite population of EVs can be represented by a generalized polymatroid, whose border function can be computed efficiently. Based on this structure, we show that the convex UC, i.e., the economic dispatch problem, with aggregated flexibilities of a large population of EVs can be theoretically solved in a time which scales linearly, up to a logarithmic factor, in the number of EV users, regardless of the complexity of other constraints. We develop a practical algorithm for the UC problem, combining a cutting-plane approach and submodular optimization with a control of the aggregation error. In addition, we show that these results stand when taking into account battery efficiency. We further combine exact aggregation with Mixed-Integer Linear Programming (MILP) to solve a real-world, non-convex instance of a long-term UC problem, using open-source data of the European grid (European Resource Adequacy Assessment project) together with data originating from a survey of user behavior of the French EV fleet, demonstrating that the approach is practically efficient even in the non-convex setting.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-11-14T11:41:34Z</published>
-    <arxiv:comment>7 pages, 3 figures</arxiv:comment>
+    <arxiv:comment>Extended version of the conference paper "Integrating Aggregated Electric Vehicle Flexibilities in Unit Commitment Models using Submodular Optimization", European Control Conference 2026</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Hélène Arvis</name>
@@ -6464,6 +6479,9 @@
     </author>
     <author>
       <name>Bruno Gaujal</name>
+    </author>
+    <author>
+      <name>Gleb Koshevoy</name>
     </author>
   </entry>
   <entry>
@@ -8547,11 +8565,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2511.15119v3</id>
+    <id>http://arxiv.org/abs/2511.15119v4</id>
     <title>Nonholonomic Robot Parking by Feedback -- Part I: Modular Strict CLF Designs</title>
-    <updated>2026-01-07T22:56:14Z</updated>
-    <link href="https://arxiv.org/abs/2511.15119v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2511.15119v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-04T23:29:53Z</updated>
+    <link href="https://arxiv.org/abs/2511.15119v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.15119v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>It has been known in the robotics literature since about 1995 that, in polar coordinates, the nonholonomic unicycle is asymptotically stabilizable by smooth feedback, even globally. We introduce a modular design framework that selects the forward velocity to decouple the radial coordinate, allowing the steering subsystem to be stabilized independently. Within this structure, we develop families of feedback laws using passivity, backstepping, and integrator forwarding. Each law is accompanied by a strict control Lyapunov function, including barrier variants that enforce angular constraints. These strict CLFs provide constructive class KL convergence estimates and enable eigenvalue assignment at the target equilibrium. The framework generalizes and extends prior modular and nonmodular approaches, while preparing the ground for inverse optimal and adaptive redesigns in the sequel paper.</summary>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
@@ -8618,16 +8636,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2511.15219v2</id>
-    <title>Nonholonomic Robot Parking by Feedback -- Part II: Nonmodular, Inverse Optimal, Adaptive, Prescribed/Fixed-Time and Safe Designs</title>
-    <updated>2025-12-24T07:16:51Z</updated>
-    <link href="https://arxiv.org/abs/2511.15219v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2511.15219v2" rel="related" type="application/pdf" title="pdf"/>
+    <id>http://arxiv.org/abs/2511.15219v3</id>
+    <title>Nonholonomic Robot Parking by Feedback -- Part II: Nonmodular, Inverse Optimal, Adaptive, Prescribed/Fixed-Time or Safe Designs</title>
+    <updated>2026-11-30T23:04:09Z</updated>
+    <link href="https://arxiv.org/abs/2511.15219v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.15219v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>For the unicycle system, we provide constructive methods for the design of feedback laws that have one or more of the following properties: being nonmodular and globally exponentially stabilizing, inverse optimal, robust to arbitrary decrease or increase of input coefficients, adaptive, prescribed/fixed-time stabilizing, and safe (ensuring the satisfaction of state constraints). Our nonmodular backstepping feedbacks are implementable with either unidirectional or bidirectional velocity actuation. Thanks to constructing families of strict CLFs for the unicycle, we introduce a general design framework and families of feedback laws for the unicycle, which are inverse optimal with respect to meaningful costs. These inverse optimal feedback laws are endowed with robustness to actuator uncertainty and arbitrarily low input saturation due to the unicycle's driftlessness. Besides ensuring robustness to unknown input coefficients, we also develop adaptive laws for these unknown coefficients, enabling the achievement of good transient performance with lower initial control effort. Additionally, we develop controllers that achieve stabilization within a user-specified time horizon using two systematic methods: time-dilated prescribed-time design with smooth-in-time convergence to zero of both the states and the inputs and homogeneity-based fixed-time control that provides an explicit bound on the settling time. Finally, with a nonovershooting design we guarantee strictly forward motion without curb violation. This article, along with its Part I, lays a broad constructive design foundation for stabilization of the nonholonomic unicycle.</summary>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-11-19T08:13:22Z</published>
-    <arxiv:comment>16 pages. arXiv admin note: text overlap with arXiv:2509.25563</arxiv:comment>
+    <arxiv:comment>16 pages, 12 figures, 3 tables. Accepted for publication in IEEE Transactions on Automatic Control. arXiv admin note: text overlap with arXiv:2509.25563</arxiv:comment>
     <arxiv:primary_category term="eess.SY"/>
     <author>
       <name>Kwang Hak Kim</name>

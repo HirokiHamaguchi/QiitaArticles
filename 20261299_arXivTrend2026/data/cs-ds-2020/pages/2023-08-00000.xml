@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/7O/OIfaxz/w4n+rqKkl3tDRNXB4</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202308010000 TO 202308312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:17:37Z</updated>
+  <updated>2026-12-18T15:07:02Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202308010000+TO+202308312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>189</opensearch:totalResults>
@@ -639,16 +639,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2308.02946v15</id>
+    <id>http://arxiv.org/abs/2308.02946v16</id>
     <title>Solving a Random Asymmetric TSP Exactly in Quasi-Polynomial Time w.h.p</title>
-    <updated>2026-07-28T13:17:16Z</updated>
-    <link href="https://arxiv.org/abs/2308.02946v15" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2308.02946v15" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-14T14:06:09Z</updated>
+    <link href="https://arxiv.org/abs/2308.02946v16" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2308.02946v16" rel="related" type="application/pdf" title="pdf"/>
     <summary>Let the costs $C(i,j)$ for an instance of the Asymmetric Traveling Salesperson Problem (ATSP) be independent copies of a non-negative random variable $C$ from a class of distributions that include the uniform $[0,1]$ distribution and the exponential mean 1 distribution with mean 1. We describe an algorithm that solves ATSP exactly in time $e^{\log^{2+o(1)}n}$, w.h.p.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-08-05T20:02:20Z</published>
-    <arxiv:comment>20 pages</arxiv:comment>
+    <arxiv:comment>Equation (15) is not true. We have not been able to find a replacement argument</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Tolson Bell</name>

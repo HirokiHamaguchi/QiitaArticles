@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/xC7i6bZVamErxR/vXtmC3aXPfC8</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202601010000 TO 202601312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:28:43Z</updated>
+  <updated>2026-12-18T14:59:34Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202601010000+TO+202601312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>534</opensearch:totalResults>
@@ -649,17 +649,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2601.11588v1</id>
+    <id>http://arxiv.org/abs/2601.11588v2</id>
     <title>The global well-posedness for master equations of mean field games of controls</title>
-    <updated>2026-01-04T17:04:56Z</updated>
-    <link href="https://arxiv.org/abs/2601.11588v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2601.11588v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-04T11:45:37Z</updated>
+    <link href="https://arxiv.org/abs/2601.11588v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.11588v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this manuscript, we establish the global well-posedness for master equations of mean field games of controls, where the interaction is through the joint law of the state and control. Our results are proved under two different conditions: the Lasry-Lions monotonicity and the displacement $λ$-monotonicity, both considered in their integral forms. We provide a detailed analysis of both the differential and integral versions of these monotonicity conditions for the corresponding nonseparable Hamiltonian and examine their relation. The proof of global well-posedness relies on the propagation of these monotonicity conditions in their integral forms and a priori uniform Lipschitz continuity of the solution with respect to the measure variable.</summary>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-01-04T17:04:56Z</published>
-    <arxiv:comment>27 pages</arxiv:comment>
+    <arxiv:comment>30 pages</arxiv:comment>
     <arxiv:primary_category term="math.PR"/>
     <author>
       <name>Shuhui Liu</name>
@@ -853,11 +853,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2601.02134v1</id>
+    <id>http://arxiv.org/abs/2601.02134v2</id>
     <title>Complexity of quadratic penalty methods with adaptive accuracy under a PL condition for the constraints</title>
-    <updated>2026-01-05T14:06:53Z</updated>
-    <link href="https://arxiv.org/abs/2601.02134v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2601.02134v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-16T15:18:25Z</updated>
+    <link href="https://arxiv.org/abs/2601.02134v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.02134v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study the quadratic penalty method (QPM) for smooth nonconvex optimization problems with equality constraints. Assuming the constraint violation satisfies the PL condition near the feasible set, we derive sharper worst-case complexity bounds for obtaining approximate first-order KKT points. When the objective and constraints are twice continuously differentiable, we show that QPM equipped with a suitable first-order inner solver requires at most $O(\varepsilon_{0}^{-1}\varepsilon_{1}^{-2})$ first-order oracle calls to find an $(\varepsilon_{0},\varepsilon_{1})$-approximate KKT point -- that is, a point that is $\varepsilon_{0}$-approximately feasible and $\varepsilon_{1}$-approximately stationary. Furthermore, when the objective and constraints are three times continuously differentiable, we show that QPM with a suitable second-order inner solver requires at most $O\left(\varepsilon_{0}^{-1/2}\varepsilon_{1}^{-3/2}\right)$ second-order oracle calls to find an $(\varepsilon_{0},\varepsilon_{1})$-approximate KKT point. We also introduce an adaptive, feasibility-aware stopping criterion for the subproblems, which relaxes the stationarity tolerance when far from feasibility. This rule preserves all theoretical guarantees while substantially reducing computational effort in practice.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-01-05T14:06:53Z</published>
@@ -1770,13 +1770,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2601.05383v4</id>
-    <title>Imitation Learning for Combinatorial Optimisation under Uncertainty</title>
-    <updated>2026-04-10T04:16:14Z</updated>
-    <link href="https://arxiv.org/abs/2601.05383v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2601.05383v4" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Imitation learning (IL) provides a data-driven framework for approximating policies for large-scale combinatorial optimisation problems formulated as sequential decision problems (SDPs), where exact solution methods are computationally intractable. A central but underexplored aspect of IL in this context is the role of the \emph{expert} that generates training demonstrations. Existing studies employ a wide range of expert constructions, yet lack a unifying framework to characterise their modelling assumptions, computational properties, and impact on learning performance. This paper introduces a systematic taxonomy of experts for imitation learning in combinatorial optimisation under uncertainty. The literature is classified along three principal dimensions: (i) treatment of uncertainty; (ii) level of optimality, distinguishing task-optimal and approximate experts; and (iii) interaction mode with the learner, ranging from one-shot supervision to iterative, interactive schemes. We further identify additional categories capturing other relevant expert characteristics. Building on this taxonomy, we propose a generalised Dataset Aggregation (DAgger) framework that accommodates multiple expert queries, expert aggregation, and flexible interaction strategies.
-  The proposed framework is evaluated on a dynamic physician-to-patient assignment problem with stochastic arrivals and capacity constraints. Computational experiments compare learning outcomes across expert types and interaction regimes. The results show that policies learned from stochastic experts consistently outperform those learned from deterministic or full-information experts, while interactive learning improves solution quality using fewer expert demonstrations. Aggregated deterministic experts provide an effective alternative when stochastic optimisation becomes computationally challenging.</summary>
+    <id>http://arxiv.org/abs/2601.05383v5</id>
+    <title>Imitation Learning for Combinatorial Optimisation: A Review of Expert Construction and Use</title>
+    <updated>2026-12-06T20:42:23Z</updated>
+    <link href="https://arxiv.org/abs/2601.05383v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.05383v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Imitation learning for combinatorial optimisation relies on demonstrations generated by solvers, heuristics, or approximations of sequential decision problems. The information and objectives incorporated into these experts determine the super- vision available to the learner. This review examines expert construction and use in learned solver guidance and operational decision-making, with particular attention to uncertainty. The literature is organised into myopic, deterministic, hindsight, and two-stage stochastic constructions, which are compared according to their training targets, state-collection procedures, treatment of feasibility, and loss functions. These comparisons form a taxonomy of expert design built around expert type, optimality, interaction mode, and expert aggregation, giving researchers and practitioners a set of building blocks for designing imitation learning algorithms for new combinatorial optimisation problems. Together, this taxonomy surfaces methodological commonal- ities across applications and open questions concerning expert effort, state coverage, and the information available at deployment.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-01-08T21:16:25Z</published>
@@ -2023,11 +2022,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2601.05862v1</id>
+    <id>http://arxiv.org/abs/2601.05862v2</id>
     <title>Viscous Approximation of Optimal Control Problems Governed by Rate-Independent Systems with Non-Convex Energies</title>
-    <updated>2026-01-09T15:37:35Z</updated>
-    <link href="https://arxiv.org/abs/2601.05862v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2601.05862v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-16T17:19:02Z</updated>
+    <link href="https://arxiv.org/abs/2601.05862v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.05862v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We consider an optimal control problem governed by a rate-inde\-pendent system with non-convex energy. The state equation is approximated by means of viscous regularization w.r.t.\ to hierarchy of two different Hilbert spaces. The regularized problem corresponds to an optimal control problem subject to a non-smooth ODE in Hilbert space, which is substantially easier to solve than the original optimal control problem. The convergence properties of the viscous regularization are investigated. It is shown that every sequence of globally optimal solutions of the viscous problems admits a (weakly) converging subsequence whose limit is a globally optimal solution of the original problem, provided that the latter admits at least one optimal solution with an optimal state that is continuous in time.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
@@ -2267,12 +2266,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2601.06514v3</id>
-    <title>Inference-Time Alignment for Diffusion Models via Variationally Stable Doob's Matching</title>
-    <updated>2026-11-02T16:58:32Z</updated>
-    <link href="https://arxiv.org/abs/2601.06514v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2601.06514v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Inference-time alignment for diffusion models aims to adapt a pre-trained reference diffusion model toward a target distribution without retraining the reference score network, thereby preserving the generative capacity of the reference model while enforcing desired properties at inference time. A central mechanism for achieving such alignment is guidance, which modifies the sampling dynamics through an additional drift term. In this work, we introduce variationally stable Doob's matching, a novel framework for provable guidance estimation grounded in Doob's $h$-transform. Our approach formulates guidance as the gradient of the logarithm of an underlying Doob's $h$-function and employs gradient-regularized regression to simultaneously estimate both the $h$-function and its gradient, resulting in a consistent estimator of the guidance. Theoretically, we establish non-asymptotic convergence rates for the estimated guidance. Moreover, we analyze the resulting controllable diffusion processes and prove non-asymptotic convergence guarantees for the generated distributions in the Wasserstein-2 distance. Finally, we show that variationally stable guidance estimators are adaptive to unknown low dimensionality, effectively mitigating the curse of dimensionality under low-dimensional linear subspace assumptions. Numerical experiments demonstrate the effectiveness of our proposed method and show the advantages compared to the baselines.</summary>
+    <id>http://arxiv.org/abs/2601.06514v4</id>
+    <title>Inference-time alignment for diffusion models via variationally stable Doob's matching</title>
+    <updated>2026-12-07T11:03:11Z</updated>
+    <link href="https://arxiv.org/abs/2601.06514v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.06514v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Inference-time alignment for diffusion models aims to adapt a pre-trained reference diffusion model toward a target distribution without retraining the reference score network, thereby preserving the generative capacity of the reference model while enforcing desired properties at inference time. A central mechanism for achieving such alignment is guidance, which modifies the sampling dynamics through an additional drift term. In this work, we introduce Variationally Stable Doob's Matching, a novel framework for provable guidance estimation grounded in Doob's $h$-transform. Our approach formulates guidance as the gradient of the logarithm of an underlying Doob's $h$-function and employs gradient-regularized regression to simultaneously estimate both the $h$-function and its gradient, resulting in a consistent estimator of the guidance. Theoretically, we establish non-asymptotic convergence rates for the estimated guidance. Moreover, we analyze the resulting controllable diffusion processes and prove non-asymptotic convergence guarantees for the generated distributions in the Wasserstein-2 distance. Furthermore, under a low-dimensional linear subspace assumption, we show that variationally stable guidance estimators adapt to the unknown subspace and achieve convergence rates governed by the intrinsic dimension, effectively mitigating the curse of dimensionality. Numerical experiments demonstrate the effectiveness of our proposed method and show the advantages compared to the baselines.</summary>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
@@ -3278,11 +3277,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2601.08396v1</id>
+    <id>http://arxiv.org/abs/2601.08396v2</id>
     <title>Kantorovich Distance via Spanning Trees: Properties and Algorithms</title>
-    <updated>2026-01-13T10:02:59Z</updated>
-    <link href="https://arxiv.org/abs/2601.08396v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2601.08396v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-23T15:57:37Z</updated>
+    <link href="https://arxiv.org/abs/2601.08396v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.08396v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study optimal transport between probability measures supported on the same finite metric space, where the ground cost is a distance induced by a weighted connected graph. Building on recent work showing that the resulting Kantorovich distance can be expressed as a minimization problem over the set of spanning trees of this underlying graph, we investigate the implications of this reformulation on the construction of an optimal transport plan and a dual potential based on the solution of such an optimization problem. In this setting, we derive an explicit formula for the Kantorovich potential in terms of the imbalanced cumulative mass (a generalization of the cumulative distribution in R) along an optimal spanning tree solving such a minimization problem, under a weak non-degeneracy condition on the pair of measures that guarantees the uniqueness of a dual potential. Our second contribution establishes the existence of an optimal transport plan that can be computed efficiently by a dynamic programming procedure once an optimal spanning tree is known. Finally, we propose a stochastic algorithm based on simulated annealing on the space of spanning trees to compute such an optimal spanning tree. Numerical experiments illustrate the theoretical results and demonstrate the practical relevance of the proposed approach for optimal transport on finite metric spaces.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
@@ -3352,6 +3351,8 @@
     <author>
       <name>Pedro Munari</name>
     </author>
+    <arxiv:doi>10.1016/j.ejor.2026.11.016</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.ejor.2026.11.016" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2601.08494v1</id>
@@ -3989,15 +3990,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2601.09831v2</id>
+    <id>http://arxiv.org/abs/2601.09831v4</id>
     <title>A New Convergence Analysis of Plug-and-Play Proximal Gradient Descent Under Prior Mismatch</title>
-    <updated>2026-01-28T13:09:24Z</updated>
-    <link href="https://arxiv.org/abs/2601.09831v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2601.09831v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-16T15:44:27Z</updated>
+    <link href="https://arxiv.org/abs/2601.09831v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.09831v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this work, we provide a new convergence theory for plug-and-play proximal gradient descent (PnP-PGD) under prior mismatch where the denoiser is trained on a different data distribution to the inference task at hand. To the best of our knowledge, this is the first convergence proof of PnP-PGD under prior mismatch. Compared with the existing theoretical results for PnP algorithms, our new results removed the need for several restrictive and unverifiable assumptions. Moreover, we derive the convergence theory for equivariant PnP (EPnP) under the prior mismatch setting, proving that EPnP reduces error variance and explicitly tightens the convergence bound.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-01-14T19:47:31Z</published>
+    <arxiv:comment>This paper is an unpublished preliminary version of arXiv:2607.14894 "Domain Adaptation of Mismatched Proximal Denoiser for Plug-and-Play Image Reconstruction"</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Guixian Xu</name>
@@ -4192,12 +4194,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2601.10768v1</id>
-    <title>Optimisation of complex product innovation processes based on trend models with three-valued logic</title>
-    <updated>2026-01-15T11:13:51Z</updated>
-    <link href="https://arxiv.org/abs/2601.10768v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2601.10768v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper investigates complex product-innovation processes using models grounded in a set of heuristics. Each heuristic is expressed through simple trends -- increasing, decreasing, or constant -- which serve as minimally information-intensive quantifiers, avoiding reliance on numerical values or rough sets. A solution to a trend model is defined as a set of scenarios with possible transitions between them, represented by a transition graph. Any possible future or past behaviour of the system under study can thus be depicted by a path within this graph.</summary>
+    <id>http://arxiv.org/abs/2601.10768v2</id>
+    <title>Models of Complex Product Innovation Processes Based on Trend Quantifiers Derived from Three-Valued Logic</title>
+    <updated>2026-12-07T14:43:18Z</updated>
+    <link href="https://arxiv.org/abs/2601.10768v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.10768v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Complex New Product Development (CNPD) integrates different points of view, e.g. macroeconomic, ecological, engineering, and political. CNPD-related problems are unique, partially subjective, mutually inconsistent, uncertain, and multidimensional. The development of complex new products very often suffers from Information Shortage (IS). IS prevents the straightforward application of traditional statistical methods. Artificial intelligence has developed different tools to minimise IS-related problems. Qualitative reasoning is one of them. The proposed approach uses minimally information-intensive trend quantifiers derived from three-valued logic. Three basic trends are considered -- positive/increasing, zero/constant, and negative/decreasing -- together with the additional possibility of any value/any trend. The paper studies CNPD models based on Equationless Heuristics (EH), which express qualitative relationships between variables. A solution to a qualitative model consists of scenarios and their possible transitions, represented by a directed graph. Any possible future or past system behaviour is described by a path within this graph. The case study is based on seven variables, including subsidiary decision-making autonomy, and yields seven scenarios in the initial model and nine after one model restriction is removed.</summary>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-01-15T11:13:51Z</published>
@@ -4535,12 +4537,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2601.11016v3</id>
+    <id>http://arxiv.org/abs/2601.11016v4</id>
     <title>Contextual Distributionally Robust Optimization with Causal and Continuous Structure</title>
-    <updated>2026-09-27T08:29:34Z</updated>
-    <link href="https://arxiv.org/abs/2601.11016v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2601.11016v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We propose a framework for contextual distributionally robust optimization (DRO) that considers the causal and continuous structure of the underlying distribution, and we develop an interpretable and tractable decision rule. We first introduce the causal Sinkhorn discrepancy (CSD), an entropy-regularized causal Wasserstein distance that encourages continuous transport plans while preserving causal consistency. We then formulate a contextual DRO model with a CSD-based ambiguity set, termed Causal Sinkhorn DRO (Causal-SDRO), and derive its strong dual reformulation, where the worst-case distribution is characterized as a mixture of Gibbs distributions. To obtain an (infinite-dimensional) optimal policy, we propose a soft regression forest (SRF) decision rule: it preserves the interpretability of classical decision trees while being fully parametric, differentiable, and Lipschitz-smooth, enabling intrinsic interpretation from both global and local perspectives. To solve the Causal-SDRO with parametric decision rules, we develop an efficient stochastic compositional gradient algorithm that converges to an $\varepsilon$-stationary point at a rate of $\mathcal{O}(\varepsilon^{-4})$, matching that of standard stochastic gradient descent. Finally, we validate our method through numerical experiments on synthetic and real-world datasets, demonstrating its superior performance and interpretability.</summary>
+    <updated>2026-11-23T13:49:02Z</updated>
+    <link href="https://arxiv.org/abs/2601.11016v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.11016v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>WWe propose a framework for contextual distributionally robust optimization (DRO) that considers the causal and continuous structure of the underlying distribution, and we develop interpretable and tractable decision rules. We first introduce the causal Sinkhorn discrepancy (CSD), an entropy-regularized causal Wasserstein distance that encourages continuous transport plans while preserving causal consistency. We then formulate a contextual DRO model with a CSD-based ambiguity set, termed Causal Sinkhorn DRO (Causal-SDRO), and derive its strong dual reformulation, where the worst-case distribution is characterized as a mixture of Gibbs distributions. To obtain an (infinite-dimensional) optimal policy, we propose a soft regression forest (SRF) decision rule: it preserves the interpretability of classical decision trees while being fully parametric, differentiable, and Lipschitz-smooth, enabling intrinsic interpretation from both global and local perspectives. To solve Causal-SDRO with parametric decision rules, we develop an efficient stochastic compositional gradient algorithm that converges to an $\varepsilon$-stationary point with $\mathcal{O}(\varepsilon^{-4})$ iteration complexity and $\mathcal{O}(\varepsilon^{-5})$ sample complexity. Finally, numerical results on synthetic and real-world datasets demonstrate the superior performance and interpretability of our method.</summary>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
@@ -4761,12 +4763,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2601.11420v2</id>
-    <title>Quantification of Tail-trimming Effects for Interval CVaR Based Nonlinear Regression</title>
-    <updated>2026-11-03T17:57:52Z</updated>
-    <link href="https://arxiv.org/abs/2601.11420v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2601.11420v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The tail trimming strategy is widely adopted for robustness against outlier contamination in statistical learning and operations research. However, it generally lacks the thorough understanding that to what extent the tail-trimming technique is effective for nonlinear regression. In this paper, we address the robust nonlinear regression based on the so-called interval conditional value-at-risk (In-CVaR), which is introduced to guard against outliers by trimming extreme losses. We first analyze the trimming effect of the In-CVaR based estimator under distributional perturbation. Our first finding is that the In-CVaR based estimator is qualitatively robust under distributional perturbation in terms of the Prokhorov metric if and only if the largest portion of losses is trimmed. Furthermore, under sample contamination, we derive a probably approximately correct (PAC) bound for the In-CVaR based estimator, showing that the preliminary covariate filtering that is customary in the literature is not needed for In-CVaR based regression. The nonconvexity of the In-CVaR objective, together with unboundedness of covariates, responses and parameter space create the technical challenges for our developed theory, and thus necessitate the new treatment of the qualitative robustness and PAC analysis. Overall, this study rigorously analyzes robustness properties of In-CVaR based nonlinear regression models, which illustrates to what extent the right tail-trimming of the loss by In-CVaR risk measure is essential and effective for robust nonlinear regression. These theoretical findings are further supported by numerical experiments.</summary>
+    <id>http://arxiv.org/abs/2601.11420v3</id>
+    <title>Robustness Quantification of Tail-trimming Effects for Interval CVaR Based Nonlinear Regression</title>
+    <updated>2026-11-29T07:25:38Z</updated>
+    <link href="https://arxiv.org/abs/2601.11420v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.11420v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Tail trimming is a widely adopted strategy for achieving robustness against outlier contamination in statistical learning. However, a thorough understanding of the extent to which tail trimming is effective for robust nonlinear regression remains largely lacking. In this paper, we investigate robust nonlinear regression through the lens of the interval conditional value-at-risk (In-CVaR), which guards against outliers by trimming extreme losses. We first characterize the trimming effect of the In-CVaR based estimator under distributional perturbation. Specifically, we establish that the In-CVaR based estimator is qualitatively robust with respect to the Prokhorov metric if and only if the largest portion of losses is trimmed. Furthermore, under sample contamination, we derive a probably approximately correct (PAC) bound for the In-CVaR based estimator, revealing that the preliminary covariate filtering commonly performed in the literature is in fact unnecessary for In-CVaR based regression. The nonconvexity of the In-CVaR objective, coupled with the unboundedness of the covariate, response, and parameter spaces, poses substantial technical challenges that necessitate new treatments of both qualitative robustness and PAC analysis. Overall, this study elucidates to what extent right-tail trimming of the loss via the In-CVaR risk measure is essential and effective for robust nonlinear regression. These theoretical findings are further supported by numerical experiments.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
@@ -5037,19 +5039,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2601.11901v1</id>
+    <id>http://arxiv.org/abs/2601.11901v2</id>
     <title>Least-Squares Multi-Step Koopman Operator Learning for Model Predictive Control</title>
-    <updated>2026-01-17T04:07:17Z</updated>
-    <link href="https://arxiv.org/abs/2601.11901v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2601.11901v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>MPC is widely used in real-time applications, but practical implementations are typically restricted to convex QP formulations to ensure fast and certified execution. Koopman-based MPC enables QP-based control of nonlinear systems by lifting the dynamics to a higher-dimensional linear representation. However, existing approaches rely on single-step EDMD. Consequently, prediction errors may accumulate over long horizons when the EDMD operator is applied recursively. Moreover, the multi-step prediction loss is nonconvex with respect to the single-step EDMD operator, making long-horizon model identification particularly challenging. This paper proposes a multi-step EDMD framework that directly learns the condensed multi-step state-control mapping required for Koopman-MPC, thereby bypassing explicit identification of the lifted system matrices and subsequent model condensation. The resulting identification problem admits a convex least-squares formulation. We further show that the problem decomposes across prediction horizons and state coordinates, enabling parallel computation and row-wise $\ell_1$-regularization for automatic dictionary pruning. A non-asymptotic finite-sample analysis demonstrates that, unlike one-step EDMD, the proposed method avoids error compounding and yields error bounds that depend only on the target multi-step mapping. Numerical examples validate improved long-horizon prediction accuracy and closed-loop performance.</summary>
+    <updated>2026-12-02T23:03:31Z</updated>
+    <link href="https://arxiv.org/abs/2601.11901v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.11901v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>MPC is widely used in real-time applications, but practical implementations are typically restricted to convex QP formulations to ensure fast and time-certified execution. Koopman-based MPC enables QP-based control of nonlinear systems by lifting the dynamics to a higher-dimensional linear representation. However, existing approaches rely on single-step EDMD. Consequently, prediction errors may accumulate over long horizons when the EDMD operator is applied recursively. Moreover, the multi-step prediction loss is nonconvex with respect to the single-step EDMD operator, making long-horizon model identification particularly challenging. This paper proposes a multi-step EDMD framework that directly learns the condensed multi-step state control mapping required for Koopman-MPC, thereby bypassing explicit identification of the lifted system matrices and subsequent model condensation. The resulting identification problem admits a convex least-squares formulation. We further show that the problem decomposes across prediction horizons and state coordinates, enabling parallel computation that satisfies causality constraints and row-wise $\ell_1$-regularization for automatic dictionary pruning. A non-asymptotic finite-sample analysis demonstrates that, unlike single-step EDMD, the proposed method avoids error compounding and yields error bounds that depend only on the target multi-step mapping. Numerical examples validate improved long-horizon prediction accuracy and closed-loop performance.</summary>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-01-17T04:07:17Z</published>
+    <arxiv:comment>accepted by Automatica</arxiv:comment>
     <arxiv:primary_category term="eess.SY"/>
-    <author>
-      <name>Liang Wu</name>
-    </author>
     <author>
       <name>Wallace Gian Yion Tan</name>
     </author>
@@ -5061,6 +5061,9 @@
     </author>
     <author>
       <name>Jan Drgona</name>
+    </author>
+    <author>
+      <name>Liang Wu</name>
     </author>
   </entry>
   <entry>
@@ -5379,12 +5382,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2601.12383v1</id>
-    <title>An efficient penalty decomposition algorithm for minimization over sparse symmetric sets</title>
-    <updated>2026-01-18T12:40:18Z</updated>
-    <link href="https://arxiv.org/abs/2601.12383v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2601.12383v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper proposes an improved quasi-Newton penalty decomposition algorithm for the minimization of continuously differentiable functions, possibly nonconvex, over sparse symmetric sets. The method solves a sequence of penalty subproblems approximately via a two-block decomposition scheme: the first subproblem admits a closed-form solution without sparsity constraints, while the second subproblem is handled through an efficient sparse projection over the symmetric feasible set. Under a new assumption on the gradient of the objective function, weaker than global Lipschitz continuity from the origin, we establish that accumulation points of the outer iterates are basic feasible and cardinality-constrained Mordukhovich stationarity points. To ensure robustness and efficiency in finite-precision arithmetic, the algorithm incorporates several practical enhancements, including an enhanced line search strategy based on either backtracking or extrapolation, and four inexpensive diagonal Hessian approximations derived from differences of previous iterates and gradients or from eigenvalue-distribution information. Numerical experiments on a diverse benchmark of $30$ synthetic and data-driven test problems, including machine-learning datasets from the UCI repository and sparse symmetric instances with dimensions ranging from $10$ to $500$, demonstrate that the proposed algorithm is competitive with several state-of-the-art methods in terms of efficiency, robustness, and strong stationarity.</summary>
+    <id>http://arxiv.org/abs/2601.12383v2</id>
+    <title>A safeguarded quasi-Newton penalty decomposition method for minimization over sparse symmetric sets</title>
+    <updated>2026-11-30T16:55:41Z</updated>
+    <link href="https://arxiv.org/abs/2601.12383v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.12383v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study smooth, possibly nonconvex minimization over the intersection of a closed convex permutation-symmetric set and a cardinality constraint, where exact block minimization in a penalty-decomposition model need not satisfy outer consensus or true-objective descent. We safeguard finite-budget diagonal quasi-Newton trials with an exact feasible projected-gradient reference and two objective tests; when a trial fails, we take the reference step. If the gradient is Lipschitz on bounded balls and the initial feasible level set is compact, the method is well-defined regardless of trial failures; its reference and accepted displacements are square summable, and every accumulation point satisfies a common-stepsize projection condition, basic feasibility on every super-support, intrinsic Fréchet stationarity, and geometric asymptotic Mordukhovich stationarity. Joint regularity of the convex and sparse normal cones yields geometric Mordukhovich stationarity, including for polyhedral sets and convex sets containing an interior origin. A normal witness at the returned reference point gives a universal approximate basic-feasibility inequality and, under the same pointwise regularity, an upper bound on the geometric Mordukhovich residual; a positive target requires $O(ε^{-2})$ reference computations. An exploratory, author-reported study compares nine quasi-Newton configurations with three adapted methods on 192 synthetic instances using a weighted evaluation budget. The postprocessed quasi-Newton outputs reach the reference-witness target more often, although objective and geometric-stationarity rankings differ. The computational artifacts needed to verify these results were not supplied with this manuscript, and a reference-only control is absent.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-01-18T12:40:18Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -7227,9 +7230,12 @@
     <published>2026-01-22T15:18:36Z</published>
     <arxiv:comment>44 pages, 7 figures</arxiv:comment>
     <arxiv:primary_category term="math.ST"/>
+    <arxiv:journal_ref>Ann. Statist. 54(6): 3054-3072 (December 2026)</arxiv:journal_ref>
     <author>
       <name>Omar Al-Ghattas</name>
     </author>
+    <arxiv:doi>10.1214/26-AOS2682</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1214/26-AOS2682" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2601.16043v1</id>
@@ -9087,13 +9093,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2601.19759v3</id>
-    <title>Unique Preference Aggregation in Design and Decision Making</title>
-    <updated>2026-07-20T15:25:38Z</updated>
-    <link href="https://arxiv.org/abs/2601.19759v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2601.19759v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Preference aggregation is a core operation in multi-objective design optimisation and group decision-making, as it determines the best-fit-for-common-purpose alternative within complex socio-technical contexts. Therefore, their aggregation requires a rigorous measurement-theoretic foundation to ensure mathematical validity, interpretability, and uniqueness. PFM establishes the principal axioms of unique preference aggregation, providing a rigorous basis on which aggregation can be demonstrated.
-  In this paper, it is shown that commonly used aggregation approaches in MCDM - such as weighted arithmetic and geometric means, as well as weighted distance-based optimisation methods - often fail to produce consistent rankings and are therefore unsuitable for pure MCDM. In contrast, the unique preference aggregation presented here clarifies the mathematical limits of valid aggregation and provides a principled, implementable foundation for robust multi-criteria decision analysis (MCDA) and multi-objective design optimisation (MODO) in multi-faceted problems.</summary>
+    <id>http://arxiv.org/abs/2601.19759v4</id>
+    <title>Unique Preference Aggregation for Multi-Criteria Design and Decision-Making</title>
+    <updated>2026-12-16T08:47:38Z</updated>
+    <link href="https://arxiv.org/abs/2601.19759v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.19759v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Preference aggregation in multi-criteria decision-making (MCDM) requires a rigorous measurement-theoretic foundation to ensure meaningful and consistent rankings. Building on Barzilai's Preference Function Modelling (PFM), this paper develops the A-FINE Aggregator within a Linear Preference Space (LPS), establishing commensurate preference differences, a common meaningful zero-reference and affine invariance. Under these conditions, the weighted centroid of z-normalised preference scores provides a unique, preference-consistent linear aggregation procedure. Analytical derivations and numerical examples demonstrate its properties and expose potential inconsistencies in conventional weighted arithmetic, geometric and distance-based methods. A-FINE forms the aggregation core of TOMAP for multi-actor, multi-criteria design-decision analysis (MCDA) and IMAP for multi-objective design-decision optimisation (MODO), translating PFM theory into practical design-decision support.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-01-27T16:24:37Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -9362,12 +9367,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2601.20345v1</id>
+    <id>http://arxiv.org/abs/2601.20345v2</id>
     <title>Decentralized Stochastic Constrained Optimization via Prox-Linearization</title>
-    <updated>2026-01-28T08:02:28Z</updated>
-    <link href="https://arxiv.org/abs/2601.20345v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2601.20345v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper studies consensus-based decentralized stochastic optimization for minimizing possibly non-convex expected objectives with convex non-smooth regularizers and nonlinear functional inequality constraints. We reformulate the constrained problem using the exact-penalty model and develop two algorithms that require only local stochastic gradients and first-order constraint information. The first method, Decentralized Stochastic Momentum-based Prox-Linear Algorithm (D-SMPL), combines constraint linearization with a prox-linear step, resulting in a linearly constrained quadratic subproblem per iteration. Building on this approach, we propose a successive convex approximation (SCA) variant, Decentralized SCA Momentum-based Prox-Linear (D-SCAMPL), which handles additional objective structure through strongly convex surrogate subproblems while still allowing infeasible initialization. Both methods incorporate recursive momentum-based gradient estimators and a consensus mechanism requiring only two communication rounds per iteration. Under standard smoothness and regularity assumptions, both algorithms achieve an oracle complexity of $\mathcal{O}(ε^{-3/2})$, matching the optimal rate known for unconstrained centralized stochastic non-convex optimization. Numerical experiments on energy-optimal ocean trajectory planning corroborate the theory and demonstrate improved performance over existing decentralized baselines.</summary>
+    <updated>2026-12-07T12:46:58Z</updated>
+    <link href="https://arxiv.org/abs/2601.20345v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.20345v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper studies consensus-based decentralized stochastic optimization for minimizing possibly non-convex expected objectives with convex non-smooth regularizers and nonlinear functional inequality constraints. We reformulate the constrained problem using the exact-penalty model and develop two algorithms that require only local stochastic gradients and first-order constraint information. The first method, \textbf{D}ecentralized-\textbf{S}tochastic \textbf{M}omentum-based \textbf{P}rox-\textbf{L}inear Algorithm (D-SMPL) combines constraint linearization with a prox-linear step, resulting in a linearly constrained subproblem per iteration. Building on this approach, we propose a successive convex approximation (SCA) variant, \textbf{D}ecentralized \textbf{SCA} \textbf{M}omentum-based \textbf{P}rox-\textbf{L}inear (D-SCAMPL), which handles additional objective structure through strongly convex surrogate subproblems while still allowing infeasible initialization. Both methods incorporate recursive momentum-based gradient estimators and a consensus mechanism requiring only two communication rounds per iteration. Under standard smoothness and regularity assumptions, both algorithms achieve an oracle complexity of $Ø(ε^{-3/2})$, matching the optimal rate known for unconstrained centralized stochastic non-convex optimization. Numerical experiments on synthetic and energy-optimal ocean trajectory planning corroborate the theory and demonstrate improved performance over existing decentralized baselines.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-01-28T08:02:28Z</published>
@@ -9451,15 +9456,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2601.20443v2</id>
+    <id>http://arxiv.org/abs/2601.20443v3</id>
     <title>Adaptive Conditional Gradient Sliding: Projection-Free and Line-Search-Free Acceleration</title>
-    <updated>2026-07-22T02:15:44Z</updated>
-    <link href="https://arxiv.org/abs/2601.20443v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2601.20443v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study convex optimization problems over a compact convex set where projections are expensive but a linear minimization oracle (LMO) is available. We propose the adaptive conditional gradient sliding method (AdCGS), a projection-free and line-search-free method that retains Nesterov's acceleration with adaptive stepsizes based on local Lipschitz estimates. AdCGS combines an accelerated outer scheme with an LMO-based inner routine. It reuses gradients across multiple LMO calls to reduce gradient evaluations, while controlling the subproblem inexactness via a prescribed accuracy level coupled with adaptive stepsizes. We prove accelerated rates for convex objective functions, matching projection-based methods, without relying on a projection oracle. For locally strongly convex objective functions, we further establish linear convergence without additional geometric assumptions on the constraint set, such as polytopes or strongly convex sets. Experiments on constrained $\ell_p$ regression, logistic regression, and least-squares problems demonstrate that AdCGS improves over projection-free baselines and provides competitive performance when projections are inexpensive.</summary>
+    <updated>2026-12-02T07:58:59Z</updated>
+    <link href="https://arxiv.org/abs/2601.20443v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.20443v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study convex optimization problems over a compact convex set where projections are expensive but a linear minimization oracle (LMO) is available. We propose the adaptive conditional gradient sliding method (AdCGS), a projection-free and line-search-free method that retains Nesterov's acceleration with adaptive stepsizes based on local Lipschitz estimates. An optional initialization uses a line search only at the first iteration. AdCGS combines an accelerated outer scheme with an LMO-based inner routine. It reuses gradients across multiple LMO calls to reduce gradient evaluations, while controlling the subproblem inexactness via a prescribed accuracy level coupled with adaptive stepsizes. For convex objective functions, we prove an $\mathcal{O}(\hat L_k/k^2)$ bound, yielding accelerated $\mathcal{O}(1/k^2)$ rates when the running local curvature bound $\hat L_k$ is bounded, in particular under local smoothness. These rates match projection-based methods without relying on a projection oracle. For locally smooth and locally strongly convex objective functions, we further establish linear convergence without additional geometric assumptions on the constraint set, such as polytopes or strongly convex sets. Experiments on constrained $\ell_p$ regression, logistic regression, and least-squares problems demonstrate that AdCGS improves over projection-free baselines and provides competitive performance when projections are inexpensive.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-01-28T09:57:29Z</published>
-    <arxiv:comment>24 pages, 10 figures</arxiv:comment>
+    <arxiv:comment>NeurIPS 2026 camera-ready version; 26 pages, 11 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Shota Takahashi</name>
@@ -9710,11 +9715,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2601.21093v3</id>
+    <id>http://arxiv.org/abs/2601.21093v4</id>
     <title>High-dimensional learning dynamics of multi-pass Stochastic Gradient Descent in multi-index models</title>
-    <updated>2026-10-21T18:46:00Z</updated>
-    <link href="https://arxiv.org/abs/2601.21093v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2601.21093v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-07T20:32:20Z</updated>
+    <link href="https://arxiv.org/abs/2601.21093v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.21093v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>The learning dynamics of Stochastic Gradient Descent (SGD) are believed to play an important role in influencing the generalization properties of trained models. While the precise dynamics of how online (one-pass) SGD optimizes the population risk are now understood in a broad range of high-dimensional problems, a comparable understanding of multi-pass SGD for empirical risk minimization is still largely lacking.
   In this work, we develop an asymptotically exact characterization of the dynamics of multi-pass SGD for a non-convex multi-index model, in the high-dimensional regime where sample size $n$ and data dimension $d$ increase proportionally. We consider any sub-linear batch size $κ\asymp n^α$ with $α\in [0,1)$ and a commensurate ``critical'' scaling of the learning rate, and show that the coordinate-wise dynamics of SGD admit a novel continuous-time scaling limit, given by a system of dynamical mean-field equations that are driven by a scalar Poisson jump process representing the asymptotic limit of SGD sampling noise. This scaling limit connects several previously disparate theories around SGD, namely (i) the classical interpretation of SGD as an approximation to gradient flow on the empirical risk, (ii) the characterization of online SGD via an autonomous ODE in its overlap statistics, and (iii) the coincidence between multi-pass SGD dynamics and diffusion approximations in least-squares problems. We illustrate how these perspectives are recovered by specializing our result to small learning rates, large sample sizes, and linear models, respectively. Outside of these specializations, the scaling limit of SGD is distinct both from diffusion approximations and gradient flow, and may enable SGD to converge to local optima of the non-convex empirical risk with different statistical properties.</summary>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
@@ -10266,12 +10271,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2601.21917v1</id>
+    <id>http://arxiv.org/abs/2601.21917v2</id>
     <title>On Approximate Computation of Critical Points</title>
-    <updated>2026-01-29T16:08:22Z</updated>
-    <link href="https://arxiv.org/abs/2601.21917v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2601.21917v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We show that computing even very coarse approximations of critical points is intractable for simple classes of nonconvex functions. More concretely, we prove that if there exists a polynomial-time algorithm that takes as input a polynomial in $n$ variables of constant degree (as low as three) and outputs a point whose gradient has Euclidean norm at most $2^n$ whenever the polynomial has a critical point, then P=NP. The algorithm is permitted to return an arbitrary point when no critical point exists. We also prove hardness results for approximate computation of critical points under additional structural assumptions, including settings in which existence and uniqueness of a critical point are guaranteed, the function is lower bounded, and approximation is measured in terms of distance to a critical point. Overall, our results stand in contrast to the commonly-held belief that, in nonconvex optimization, approximate computation of critical points is a tractable task.</summary>
+    <updated>2026-11-24T09:29:31Z</updated>
+    <link href="https://arxiv.org/abs/2601.21917v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.21917v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that computing even coarse approximations of critical points is intractable for simple classes of nonconvex functions. We first present a family of $n$-variate cubic polynomials with coefficients in $\{-1,0,1\}$ that have exact critical points but for which no polynomial-time algorithm can write down a $\sqrt{n}/4$-approximate critical point in its standard representation. We then show that computational hardness persists when an exact critical point has a short representation. More specifically, we prove that for every fixed $η&gt;0$, unless P $=$ NP, no polynomial-time (or even pseudo-polynomial-time) algorithm can take an $n$-variate cubic polynomial with rational coefficients ${c_α}$ and return a point with gradient norm at most $(\max_α|c_α|)n^{1/2-η}$ whenever the polynomial has a critical point in $\{-1,0,1\}^n$. The algorithm may return an arbitrary point on all other inputs. Both results are essentially tight in their dependence on the dimension $n$. We also prove hardness results for lower-bounded functions and for an alternative notion of approximation, in which approximation is measured by distance to an exact critical point. Overall, our results stand in contrast to the commonly held belief that, in nonconvex optimization, approximate computation of critical points is a tractable task.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>

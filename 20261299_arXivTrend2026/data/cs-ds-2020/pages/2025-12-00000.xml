@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/HttjYhmVdxCG6fKv/xWSvj1n3rQ</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202512010000 TO 202512312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:19:50Z</updated>
+  <updated>2026-12-18T15:09:28Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202512010000+TO+202512312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>158</opensearch:totalResults>
@@ -2538,16 +2538,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2512.18060v1</id>
+    <id>http://arxiv.org/abs/2512.18060v2</id>
     <title>Graph-based Nearest Neighbors with Dynamic Updates via Random Walks</title>
-    <updated>2025-12-19T21:00:07Z</updated>
-    <link href="https://arxiv.org/abs/2512.18060v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2512.18060v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Approximate nearest neighbor search (ANN) is a common way to retrieve relevant search results, especially now in the context of large language models and retrieval augmented generation. One of the most widely used algorithms for ANN is based on constructing a multi-layer graph over the dataset, called the Hierarchical Navigable Small World (HNSW). While this algorithm supports insertion of new data, it does not support deletion of existing data. Moreover, deletion algorithms described by prior work come at the cost of increased query latency, decreased recall, or prolonged deletion time. In this paper, we propose a new theoretical framework for graph-based ANN based on random walks. We then utilize this framework to analyze a randomized deletion approach that preserves hitting time statistics compared to the graph before deleting the point. We then turn this theoretical framework into a deterministic deletion algorithm, and show that it provides better tradeoff between query latency, recall, deletion time, and memory usage through an extensive collection of experiments.</summary>
+    <updated>2026-11-23T04:09:11Z</updated>
+    <link href="https://arxiv.org/abs/2512.18060v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.18060v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Approximate nearest neighbor search (ANN) is a common way to retrieve relevant search results, especially now in the context of large language models and retrieval augmented generation. One of the most widely used algorithms for ANN is based on constructing a multi-layer graph over the dataset, called the Hierarchical Navigable Small World (HNSW). While this algorithm supports insertion of new data, it does not support deletion of existing data. Moreover, deletion algorithms described by prior work come at the cost of increased query latency, decreased recall, or prolonged deletion time. In this paper, we propose a new theoretical framework for graph-based ANN based on random walks. We then utilize this framework to analyze a randomized deletion approach that approximately preserves hitting time statistics compared to the graph before deleting the point. However, this guarantee needs at least as many edge samples as there are edges in the clique over the neighbors of the deleted point. We then turn this theoretical framework into a deterministic deletion algorithm, and show that it provides a better tradeoff between query latency, recall, deletion time, and memory usage through an extensive collection of experiments.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-12-19T21:00:07Z</published>
-    <arxiv:comment>37 pages, 23 figures</arxiv:comment>
+    <arxiv:comment>ICLR 2026. This version withdraws the claim that linearly many patch edges suffice: the hitting-time guarantee for randomized deletion needs at least as many edge samples as there are edges in the clique over the neighbors of the deleted point. It also adds a missing hypothesis to the hitting-time theorem and corrects the star-mesh step and the edge sparsification lemma</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Nina Mishra</name>
@@ -2773,15 +2773,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2512.20180v1</id>
+    <id>http://arxiv.org/abs/2512.20180v2</id>
     <title>Approximation and parameterized algorithms for covering disjointness-compliable set families</title>
-    <updated>2025-12-23T09:19:15Z</updated>
-    <link href="https://arxiv.org/abs/2512.20180v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2512.20180v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>A set-family ${\cal F}$ is disjointness-compliable if $A' \subseteq A \in {\cal F}$ implies $A' \in {\cal F}$ or $A \setminus A' \in {\cal F}$; if ${\cal F}$ is also symmetric then ${\cal F}$ is proper. A classic result of Goemans and Williamson [SODA 92:307-316] states that the problem of covering a proper set-family by a min-cost edge set admits approximation ratio $2$, by a classic primal-dual algorithm. However, there are several famous algorithmic problems whose set-family ${\cal F}$ is disjointness-compliable but not symmetric -- among them $k$-Minimum Spanning Tree ($k$-MST), Generalized Point-to-Point Connection (G-P2P), Group Steiner, Covering Steiner, multiroot versions of these problems, and others. We will show that any such problem admits approximation ratio $O(α\log τ)$, where $τ$ is the number of inclusion-minimal sets in the family ${\cal F}$ that models the problem and $α$ is the best known approximation ratio for the case when $τ=1$. This immediately implies several results, among them the following two. (i) The first deterministic polynomial time $O(\log n)$-approximation algorithm for the G-P2P problem. Here the $τ=1$ case is the $k$-MST problem. (ii) Approximation ratio $O(\log^4 n)$ for the multiroot version of the Covering Steiner problem, where each root has its own set of groups. Here the $τ=1$ case is the Covering Steiner problem.
-  We also discuss the parameterized complexity of covering a disjointness-compliable family ${\cal F}$, when parametrized by $τ$. We will show that if ${\cal F}$ is proper then the problem is fixed parameter tractable and can be solved in time $O^*(3^τ)$. For the non-symmetric case we will show that the problem admits approximation ratio between $α$ and $α+1$ in time $O^*(3^τ)$, which is essentially the best possible.</summary>
+    <updated>2026-12-03T16:30:10Z</updated>
+    <link href="https://arxiv.org/abs/2512.20180v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.20180v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Balancing charges in Generalized Point-to-Point Connection (GP2P) and meeting group quotas at several roots are instances of the same problem: covering a disjointness-compliable set family. An $α$-approximation for the restricted one-terminal problem in each residual instance gives a greedy $\max\{2,α\}H_τ$-approximation for $τ$ terminals. For edge costs, Zhao and Xiao subsequently reduced the logarithmic loss to a constant multiplier. For node costs we prove the harmonic bound with a deterministic oracle. Logarithmic loss is then unavoidable even when the one-terminal problem is a shortest path.
+  In $O^*(3^τ)$ time we solve proper families exactly and obtain ratio $α+1$ when overlapping feasible components with disjoint terminal sets have feasible union. This condition holds for the multiroot applications. For Multiroot Quota Tree we obtain the one-root ratio in the same time. For GP2P, rooted Quota Tree is already the case of one negative node. Conversely, on general graphs we can approach any fixed deterministic one-root approximation ratio arbitrarily closely in fixed-parameter time in the number of components containing a negative node in an optimum. This gives a $(2+ε)$-approximation for every fixed $ε&gt;0$.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-12-23T09:19:15Z</published>
+    <arxiv:comment>Corrected parameterized claims, preserved the multiroot applications, and added GP2P approximation results and a tight node-cost bound</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Zeev Nutov</name>
@@ -3142,19 +3143,19 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2512.22975v1</id>
+    <id>http://arxiv.org/abs/2512.22975v2</id>
     <title>Computing parameters that generalize interval graphs using restricted modular partitions</title>
-    <updated>2025-12-28T15:39:45Z</updated>
-    <link href="https://arxiv.org/abs/2512.22975v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2512.22975v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-15T18:19:30Z</updated>
+    <link href="https://arxiv.org/abs/2512.22975v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.22975v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Recently, Lafond and Luo [MFCS 2023] defined the $\mathcal{G}$-modular cardinality of a graph $G$ as the minimum size of a partition of $V(G)$ into modules that belong to a graph class $\mathcal{G}$. We analyze the complexity of calculating parameters that generalize interval graphs when parameterized by the $\mathcal{G}$-modular cardinality, where $\mathcal{G}$ corresponds either to the class of interval graphs or to the union of complete graphs. Namely, we analyze the complexity of computing the thinness and the simultaneous interval number of a graph.
-  We present a linear kernel for the Thinness problem parameterized by the interval-modular cardinality and an FPT algorithm for Simultaneous Interval Number when parameterized by the cluster-modular cardinality plus the solution size. The interval-modular cardinality of a graph is not greater than the cluster-modular cardinality, which in turn generalizes the neighborhood diversity and the twin-cover number. Thus, our results imply a linear kernel for Thinness when parameterized by the neighborhood diversity of the input graph, FPT algorithms for Thinness when parameterized by the twin-cover number and vertex cover number, and FPT algorithms for Simultaneous Interval Number when parameterized by the neighborhood diversity plus the solution size, twin-cover number, and vertex cover number. To the best of our knowledge, prior to our work no parameterized algorithms (FPT or XP) for computing the thinness or the simultaneous interval number were known.
-  On the negative side, we observe that Thinness and Simultaneous Interval Number parameterized by treewidth, pathwidth, bandwidth, (linear) mim-width, clique-width, modular-width, or even the thinness or simultaneous interval number themselves, admit no polynomial kernels assuming NP $\not\subseteq$ coNP/poly.</summary>
+  We present a kernel with at most $2k$ vertices for the Thinness problem parameterized by the interval-modular cardinality $k$ and an FPT algorithm for Simultaneous Interval Number when parameterized by the cluster-modular cardinality plus the solution size. The interval-modular cardinality of a graph is not greater than the cluster-modular cardinality, which in turn generalizes the neighborhood diversity and the twin-cover number. Thus, our results imply a kernel with at most $2k$ vertices for Thinness when parameterized by the neighborhood diversity $k$ of the input graph, FPT algorithms for Thinness when parameterized by the twin-cover number and vertex cover number, and FPT algorithms for Simultaneous Interval Number when parameterized by the neighborhood diversity plus the solution size, twin-cover number, and vertex cover number. To the best of our knowledge, prior to our work no parameterized algorithms (FPT or XP) for computing the thinness or the simultaneous interval number were known.
+  On the negative side, we observe that Thinness and Simultaneous Interval Number parameterized by treewidth, pathwidth, bandwidth, (linear) mim-width, clique-width, modular-width, or even the simultaneous interval number itself, admit no polynomial kernels assuming NP $\not\subseteq$ coNP/poly.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-12-28T15:39:45Z</published>
-    <arxiv:comment>28 pages, 7 figures, 3 appendices</arxiv:comment>
+    <arxiv:comment>28 pages, 7 figures, 3 appendices. v2: Added flags to the thinness algorithm, added a proof that the bound of Lemma 12 is tight, and miscellaneous fixes and rewrites following reviewer's comments; 32 pages, 9 figures, 4 appendices</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Flavia Bonomo-Braberman</name>

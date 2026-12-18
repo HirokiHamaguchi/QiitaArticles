@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/vJ5hDHz50eHx+vpvU4FWxetjhn4</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202407010000 TO 202407312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:46:17Z</updated>
+  <updated>2026-12-18T14:56:56Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202407010000+TO+202407312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>480</opensearch:totalResults>
@@ -1982,21 +1982,24 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2407.04914v1</id>
-    <title>Analytic analysis of the worst-case complexity of the gradient method with exact line search and the Polyak stepsize</title>
-    <updated>2024-07-06T01:48:54Z</updated>
-    <link href="https://arxiv.org/abs/2407.04914v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2407.04914v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We give a novel analytic analysis of the worst-case complexity of the gradient method with exact line search and the Polyak stepsize, respectively, which previously could only be established by computer-assisted proof. Our analysis is based on studying the linear convergence of a family of gradient methods, whose stepsizes include the one determined by exact line search and the Polyak stepsize as special instances. The asymptotic behavior of the considered family is also investigated which shows that the gradient method with the Polyak stepsize will zigzag in a two-dimensional subspace spanned by the two eigenvectors corresponding to the largest and smallest eigenvalues of the Hessian.</summary>
+    <id>http://arxiv.org/abs/2407.04914v2</id>
+    <title>A Sharp Worst-Case Analysis of the Gradient Method with Generalized Polyak Stepsizes</title>
+    <updated>2026-12-07T03:23:01Z</updated>
+    <link href="https://arxiv.org/abs/2407.04914v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.04914v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a simple and explicit worst-case analysis of the gradient method with the generalized Polyak stepsize parameterized by $γ\in(0,1]$, with $γ=1/2$ corresponding to the standard Polyak rule. For smooth strongly convex functions, we derive the sharp one-step contraction factor for the squared distance to the minimizer. The factor consists of two attainable branches, realized respectively by a two-dimensional quadratic and a one-dimensional piecewise quadratic function. We characterize which branch is active in terms of $γ$ and the condition number and show that the sharp worst-case factor is minimized at $γ=1$. For strongly convex quadratics, we also study a broader family of gradient methods with stepsizes defined by symmetric positive definite weights commuting with the Hessian, and derive a sharp contraction bound in a weighted norm. Numerical examples show that finite-time performance can depend on both the condition number and the initial point, illustrating that sharp one-step worst-case optimality need not determine the best finite-time scaling on a fixed problem.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-07-06T01:48:54Z</published>
-    <arxiv:comment>15 pages</arxiv:comment>
+    <arxiv:comment>19 pages</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Ya-Kui Huang</name>
     </author>
     <author>
       <name>Hou-Duo Qi</name>
+    </author>
+    <author>
+      <name>Tengteng Yu</name>
     </author>
   </entry>
   <entry>
@@ -2784,13 +2787,13 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2407.17514v1</id>
-    <title>Pattern control via Diffussion interaction</title>
-    <updated>2024-07-08T17:20:54Z</updated>
-    <link href="https://arxiv.org/abs/2407.17514v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2407.17514v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We analyse a dynamic control problem for scalar reaction-diffusion equations, focusing on the emulation of pattern formation through the selection of appropriate active controls. While boundary controls alone prove inadequate for replicating the complex patterns seen in biological systems, particularly under natural point-wise constraints of the system state, their combination with the regulation of the diffusion coefficient enables the successful generation of such patterns.
-  Our study demonstrates that the set of steady-states is path-connected, facilitating the use of the staircase method. This approach allows any admissible initial configuration to evolve into any stationary pattern over a sufficiently long time while maintaining the system's natural bilateral constraints. We provide also examples of complex patterns that steady-state configurations can adopt.</summary>
+    <id>http://arxiv.org/abs/2407.17514v2</id>
+    <title>Boundary and diffusivity control of scalar reaction-diffusion equations in population dynamics</title>
+    <updated>2026-12-08T09:19:51Z</updated>
+    <link href="https://arxiv.org/abs/2407.17514v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.17514v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We analyse a dynamic control problem for scalar reaction-diffusion equations in one space dimension under natural bilateral pointwise constraints on the state. We focus on the emulation of pattern formation in biological systems through the selection of appropriate active controls, both on the boundary and on the diffusivity coefficient. Although boundary controls alone turn out to be insufficient, their combination with the regulation of the diffusion coefficient enables the successful generation of such patterns.
+  Steady states admitting a uniformly elliptic diffusivity of bounded variation are connected by admissible paths. The staircase method then steers every admissible initial configuration exactly to any such state in sufficiently large time. Equilibria for bounded measurable, uniformly elliptic diffusivities can be approximated by reachable stationary states. We also provide examples of complex patterns that steady-state configurations can adopt by suitably designing the diffusivity coefficient.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-07-08T17:20:54Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -3883,17 +3886,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2407.08100v1</id>
+    <id>http://arxiv.org/abs/2407.08100v2</id>
     <title>Non-convergence of Adam and other adaptive stochastic gradient descent optimization methods for non-vanishing learning rates</title>
-    <updated>2024-07-11T00:10:35Z</updated>
-    <link href="https://arxiv.org/abs/2407.08100v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2407.08100v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Deep learning algorithms - typically consisting of a class of deep neural networks trained by a stochastic gradient descent (SGD) optimization method - are nowadays the key ingredients in many artificial intelligence (AI) systems and have revolutionized our ways of working and living in modern societies. For example, SGD methods are used to train powerful large language models (LLMs) such as versions of ChatGPT and Gemini, SGD methods are employed to create successful generative AI based text-to-image creation models such as Midjourney, DALL-E, and Stable Diffusion, but SGD methods are also used to train DNNs to approximately solve scientific models such as partial differential equation (PDE) models from physics and biology and optimal control and stopping problems from engineering. It is known that the plain vanilla standard SGD method fails to converge even in the situation of several convex optimization problems if the learning rates are bounded away from zero. However, in many practical relevant training scenarios, often not the plain vanilla standard SGD method but instead adaptive SGD methods such as the RMSprop and the Adam optimizers, in which the learning rates are modified adaptively during the training process, are employed. This naturally rises the question whether such adaptive optimizers, in which the learning rates are modified adaptively during the training process, do converge in the situation of non-vanishing learning rates. In this work we answer this question negatively by proving that adaptive SGD methods such as the popular Adam optimizer fail to converge to any possible random limit point if the learning rates are asymptotically bounded away from zero. In our proof of this non-convergence result we establish suitable pathwise a priori bounds for a class of accelerated and adaptive SGD methods, which are also of independent interest.</summary>
+    <updated>2026-11-29T00:04:16Z</updated>
+    <link href="https://arxiv.org/abs/2407.08100v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.08100v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep learning (DL) approximation algorithms -- typically consisting of a class of deep neural networks (DNNs) trained by a stochastic gradient descent (SGD) optimization method -- are nowadays the key ingredients in many artificial intelligence (AI) systems and have revolutionized our ways of working and living in modern societies. It is known that the standard SGD method fails to converge even in the situation of several convex optimization problems if the learning rates do not converge to zero, for example, in the case where the learning rates are kept constant. However, in many practical relevant training scenarios, often not the standard SGD method but instead \emph{adaptive SGD optimization methods} such as the Adamax method, the AMSGrad method, the RMSprop method, and the famous Adam method are considered. This naturally raises the question of whether such adaptive optimizers, in which the learning rates are modified adaptively during the training process, do converge in the situation where the learning rates do not converge to zero. In this work we answer this question negatively by showing that, when the mini-batch sizes are bounded and the learning rates do not converge to zero, the iterates of each of these optimizers can fail to converge to any random vector with respect to the mean squared error. For Adam we also give conditions under which every subsequence of a given component does not converge to any real-valued random variable with respect to the mean absolute error.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-07-11T00:10:35Z</published>
-    <arxiv:comment>54 pages</arxiv:comment>
+    <arxiv:comment>74 pages</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Steffen Dereich</name>
@@ -5853,11 +5856,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2407.17519v2</id>
+    <id>http://arxiv.org/abs/2407.17519v3</id>
     <title>Universal methods for variational inequalities: deterministic and stochastic cases</title>
-    <updated>2024-10-03T20:17:52Z</updated>
-    <link href="https://arxiv.org/abs/2407.17519v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2407.17519v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-06T12:39:20Z</updated>
+    <link href="https://arxiv.org/abs/2407.17519v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.17519v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this paper, we propose universal proximal mirror methods to solve the variational inequality problem with Holder continuous operators in both deterministic and stochastic settings. The proposed methods automatically adapt not only to the oracle's noise (in the stochastic setting of the problem) but also to the Holder continuity of the operator without having prior knowledge of either the problem class or the nature of the operator information. We analyzed the proposed algorithms in both deterministic and stochastic settings and obtained estimates for the required number of iterations to achieve a given quality of a solution to the variational inequality. We showed that, without knowing the Holder exponent and Holder constant of the operators, the proposed algorithms have the least possible in the worst case sense complexity for the considered class of variational inequalities. We also compared the resulting stochastic algorithm with other popular optimizers for the task of image classification.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-07-17T14:18:21Z</published>
@@ -7262,6 +7265,7 @@
     <published>2024-07-22T11:08:54Z</published>
     <arxiv:comment>51 pages</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Convex Anal. 33 (2026) 637-690</arxiv:journal_ref>
     <author>
       <name>Radu Ioan Bot</name>
     </author>
@@ -7271,6 +7275,8 @@
     <author>
       <name>Dang-Khoa Nguyen</name>
     </author>
+    <arxiv:doi>10.68381/jca33040</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca33040" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2407.15559v1</id>
@@ -7663,12 +7669,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2407.16525v2</id>
+    <id>http://arxiv.org/abs/2407.16525v3</id>
     <title>Equilibrium control theory for Kihlstrom-Mirman preferences in continuous time</title>
-    <updated>2024-10-04T15:08:22Z</updated>
-    <link href="https://arxiv.org/abs/2407.16525v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2407.16525v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In intertemporal settings, the multiattribute utility theory of Kihlstrom and Mirman suggests the application of a concave transform of the lifetime utility index. This construction, while allowing time and risk attitudes to be separated, leads to dynamically inconsistent preferences. We address this issue in a game-theoretic sense by formalizing an equilibrium control theory for continuous-time Markov processes. In these terms, we describe the equilibrium strategy and value function as the solution of an extended Hamilton-Jacobi-Bellman system of partial differential equations. We verify that (the solution of) this system is a sufficient condition for an equilibrium and examine some of its novel features. A consumption-investment problem for an agent with CRRA-CES utility showcases our approach.</summary>
+    <updated>2026-12-09T09:40:42Z</updated>
+    <link href="https://arxiv.org/abs/2407.16525v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.16525v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In intertemporal settings, the multiattribute utility theory of Kihlstrom and Mirman suggests applying a concave transform of the lifetime utility index. This construction, while allowing time and risk attitudes to be separated, leads to dynamically inconsistent preferences. We address this issue in a game-theoretic sense by formalizing an equilibrium control theory for continuous-time Markov processes. In these terms, we describe the equilibrium strategy and value function as the solution of an extended Hamilton-Jacobi-Bellman system of partial differential equations. We verify that (the solution of) this system is a sufficient condition for an equilibrium and examine some of its novel features. A consumption-investment problem for an agent with CRRA-CES utility illustrates our approach and reveals a connection to the Epstein-Zin recursive utility.</summary>
     <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-07-23T14:39:07Z</published>

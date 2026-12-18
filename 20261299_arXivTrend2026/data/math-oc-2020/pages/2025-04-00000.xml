@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/m/DRx7MysODwLqxtCPowBH6dyVE</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202504010000 TO 202504302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T23:00:15Z</updated>
+  <updated>2026-12-18T14:58:15Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202504010000+TO+202504302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>563</opensearch:totalResults>
@@ -819,18 +819,19 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2504.01474v1</id>
+    <id>http://arxiv.org/abs/2504.01474v2</id>
     <title>Dual first-order methods for efficient computation of convex hull prices</title>
-    <updated>2025-04-02T08:28:35Z</updated>
-    <link href="https://arxiv.org/abs/2504.01474v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2504.01474v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Convex Hull (CH) pricing, used in US electricity markets and raising interest in Europe, is a pricing rule designed to handle markets with non-convexities such as startup costs and minimum up and down times. In such markets, the market operator makes side payments to generators to cover lost opportunity costs, and CH prices minimize the total "lost opportunity costs", which include both actual losses and missed profit opportunities. These prices can also be obtained by solving a (partial) Lagrangian dual of the original mixed-integer program, where power balance constraints are dualized. Computing CH prices then amounts to minimizing a sum of nonsmooth convex objective functions, where each term depends only on a single generator. The subgradient of each of those terms can be obtained independently by solving smaller mixed-integer programs. In this work, we benchmark a large panel of first-order methods to solve the above dual CH pricing problem. We test several dual methods, most of which not previously considered for CH pricing, namely a proximal variant of the bundle level method, subgradient methods with three different stepsize strategies, two recent parameter-free methods and an accelerated gradient method combined with smoothing. We compare those methods on two representative sets of real-world large-scale instances and complement the comparison with a (Dantzig-Wolfe) primal column generation method shown to be efficient at computing CH prices, for reference. Our numerical experiments show that the bundle proximal level method and two variants of the subgradient method perform the best among all dual methods and compare favorably with the Dantzig-Wolfe primal method.</summary>
+    <updated>2026-11-26T11:09:53Z</updated>
+    <link href="https://arxiv.org/abs/2504.01474v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.01474v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Convex hull pricing, used in US electricity markets and raising interest in Europe, is a pricing rule designed to handle markets with non-convexities such as startup costs and minimum up and down times. This pricing rule aims at minimizing total lost opportunity costs, which include both actual losses and missed profit opportunities. The optimal prices are obtained by solving a partial Lagrangian dual of the original unit-commitment mixed-integer program, where power balance constraints are dualized. The dual objective to minimize corresponds to a sum of non-smooth convex objective functions, where each term depends only on a single generator. The subgradient of each term can be obtained independently by solving one mixed-integer program per generator. In this work, we benchmark a large panel of first-order methods to solve this dual convex hull pricing problem. We test several dual methods, most of which have not previously been considered for convex hull pricing, namely subgradient methods with three different stepsize strategies, two recent parameter-free methods, an accelerated gradient method on a smoothed dual, and new variable-metric bundle level methods, including proximal, preconditioned multi-cut, and dynamic level parameter variants. We compare these methods on two representative sets of real-world large-scale instances and complement the comparison with a (Dantzig-Wolfe) primal column generation method shown to be efficient at computing convex hull prices, for reference. Our numerical experiments show that the preconditioned multi-cut bundle methods clearly dominate across both datasets, with an accelerated gradient method on a smoothed dual as the most competitive alternative for short time budgets.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="econ.GN" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-04-02T08:28:35Z</published>
-    <arxiv:comment>10 pages</arxiv:comment>
+    <arxiv:comment>27 pages, 3 figures. Accepted manuscript of the article published in EURO Journal on Computational Optimization</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>EURO Journal on Computational Optimization 15 (2027) 100149</arxiv:journal_ref>
     <author>
       <name>Sofiane Tanji</name>
     </author>
@@ -843,6 +844,8 @@
     <author>
       <name>Mehdi Madani</name>
     </author>
+    <arxiv:doi>10.1016/j.ejco.2026.100149</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.ejco.2026.100149" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2504.01475v1</id>
@@ -1414,22 +1417,22 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2504.02379v2</id>
+    <id>http://arxiv.org/abs/2504.02379v3</id>
     <title>The Spear and the Ring: Emergent Structures in Magnetic Colloidal Suspensions</title>
-    <updated>2026-11-04T09:51:54Z</updated>
-    <link href="https://arxiv.org/abs/2504.02379v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2504.02379v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-11T10:49:31Z</updated>
+    <link href="https://arxiv.org/abs/2504.02379v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.02379v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study from a mathematical point of view the nanoparticle model of a magnetic colloid, presented by G. Klughertz. Our objective is to obtain properties of stable stationary structures that arise in the long-time limit for the magnetic nanoparticles dynamics following this model. In this article, we present a detailed study of two specific structures using techniques from the calculus of variations. The first, called the spear, consists of a chain of aligned particles interacting via a Lennard-Jones potential. We establish existence and uniqueness results, derive bounds on the distances between neighboring particles, and provide a sharp asymptotic description as the number of particles tends to infinity. The second structure, the ring, features particles uniformly distributed along a circle. We prove its existence and uniqueness and derive an explicit formula for its radius.</summary>
     <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-04-03T08:16:38Z</published>
     <arxiv:primary_category term="math-ph"/>
     <author>
-      <name>Raphaël Côte</name>
+      <name>Rapha{ë}l C{ô}te</name>
       <arxiv:affiliation>IRMA, USIAS</arxiv:affiliation>
     </author>
     <author>
-      <name>Clémentine Courtès</name>
+      <name>Cl{é}mentine Court{è}s</name>
       <arxiv:affiliation>IRMA, MACARON</arxiv:affiliation>
     </author>
     <author>
@@ -2514,18 +2517,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2504.04274v1</id>
+    <id>http://arxiv.org/abs/2504.04274v2</id>
     <title>Randomised Splitting Methods and Stochastic Gradient Descent</title>
-    <updated>2025-04-05T20:07:34Z</updated>
-    <link href="https://arxiv.org/abs/2504.04274v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2504.04274v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We explore an explicit link between stochastic gradient descent using common batching strategies and splitting methods for ordinary differential equations. From this perspective, we introduce a new minibatching strategy (called Symmetric Minibatching Strategy) for stochastic gradient optimisation which shows greatly reduced stochastic gradient bias (from $\mathcal{O}(h^2)$ to $\mathcal{O}(h^4)$ in the optimiser stepsize $h$), when combined with momentum-based optimisers. We justify why momentum is needed to obtain the improved performance using the theory of backward analysis for splitting integrators and provide a detailed analytic computation of the stochastic gradient bias on a simple example.
+    <updated>2026-12-15T13:34:26Z</updated>
+    <link href="https://arxiv.org/abs/2504.04274v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.04274v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We explore an explicit link between stochastic gradient descent using common batching strategies and splitting methods for ordinary differential equations. From this perspective, we introduce a new minibatching strategy (called Symmetric Minibatch Splitting) for stochastic gradient optimisation which shows greatly reduced stochastic gradient bias (from $\mathcal{O}(h^2)$ to $\mathcal{O}(h^4)$ in the optimiser stepsize $h$), when combined with momentum-based optimisers. We justify why momentum is needed to obtain the improved performance using the theory of backward analysis for splitting integrators and provide a detailed analytic computation of the stochastic gradient bias on a simple example.
   Further, we provide improved convergence guarantees for this new minibatching strategy using Lyapunov techniques that show reduced stochastic gradient bias for a fixed stepsize (or learning rate) over the class of strongly-convex and smooth objective functions. Via the same techniques we also improve the known results for the Random Reshuffling strategy for stochastic gradient descent methods with momentum. We argue that this also leads to a faster convergence rate when considering a decreasing stepsize schedule. Both the reduced bias and efficacy of decreasing stepsizes are demonstrated numerically on several motivating examples.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-04-05T20:07:34Z</published>
-    <arxiv:comment>34 pages, 3 figures</arxiv:comment>
+    <arxiv:comment>38 pages, 3 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Luke Shaw</name>
@@ -2609,12 +2612,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2504.04469v1</id>
-    <title>AI2STOW: End-to-End Deep Reinforcement Learning to Construct Master Stowage Plans under Demand Uncertainty</title>
-    <updated>2025-04-06T12:45:25Z</updated>
-    <link href="https://arxiv.org/abs/2504.04469v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2504.04469v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The worldwide economy and environmental sustainability depend on eff icient and reliable supply chains, in which container shipping plays a crucial role as an environmentally friendly mode of transport. Liner shipping companies seek to improve operational efficiency by solving the stowage planning problem. Due to many complex combinatorial aspects, stowage planning is challenging and often decomposed into two NP-hard subproblems: master and slot planning. This article proposes AI2STOW, an end-to-end deep reinforcement learning model with feasibility projection and an action mask to create master plans under demand uncertainty with global objectives and constraints, including paired block stowage patterms. Our experimental results demonstrate that AI2STOW outperforms baseline methods from reinforcement learning and stochastic programming in objective performance and computational efficiency, based on simulated instances reflecting the scale of realistic vessels and operational planning horizons.</summary>
+    <id>http://arxiv.org/abs/2504.04469v2</id>
+    <title>AI2STOW: End-to-End Deep Reinforcement Learning for Master Stowage Planning with Revenue Management under Demand Uncertainty</title>
+    <updated>2026-12-17T08:00:06Z</updated>
+    <link href="https://arxiv.org/abs/2504.04469v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.04469v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The worldwide economy and environmental sustainability depend on efficient supply chains, in which container shipping is an environmentally friendly mode of transport. Liner shipping companies improve operational efficiency through stowage planning, a challenging combinatorial problem often decomposed into two NP-hard subproblems: master and slot planning. Master planning, the capacity planning of vessels, is closely related to revenue management. This article proposes AI2STOW, an end-to-end deep reinforcement learning policy for master planning under demand uncertainty. At each port, it reserves capacity through a linear program with learned leg prices, which we show to be a bid-price control, and places the accepted cargo with a masked Dirichlet policy and an exact projection that make every plan feasible by construction. A port-wise search adds sampling at inference, using only the information available at each decision. On six-port voyages of a 20,000 TEU vessel, AI2STOW exceeds a rolling-horizon stochastic program by 2.8% with port-by-port plans in seconds instead of 40 minutes. With search, AI2STOW lies within 1% of it with a three-port window in less than a tenth of its time. Trained on six ports, it plans eight- and ten-port voyages without retraining. With search, it lies within 1% of the stochastic program at eight ports and 6% above the expected-value plan at ten.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
@@ -2623,6 +2626,12 @@
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Jaike Van Twiller</name>
+    </author>
+    <author>
+      <name>Yossiri Adulyasak</name>
+    </author>
+    <author>
+      <name>Erick Delage</name>
     </author>
     <author>
       <name>Djordje Grbic</name>
@@ -2703,12 +2712,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2504.04577v1</id>
+    <id>http://arxiv.org/abs/2504.04577v2</id>
     <title>Minimum Cut Representability of Stable Matching Problems</title>
-    <updated>2025-04-06T18:35:25Z</updated>
-    <link href="https://arxiv.org/abs/2504.04577v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2504.04577v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We introduce and study Minimum Cut Representability, a framework to solve optimization and feasibility problems over stable matchings by representing them as minimum s-t cut problems on digraphs over rotations. We provide necessary and sufficient conditions on objective functions and feasibility sets for problems to be minimum cut representable. In particular, we define the concepts of first and second order differentials of a function over stable matchings and show that a problem is minimum cut representable if and only if, roughly speaking, the objective function can be expressed solely using these differentials, and the feasibility set is a sublattice of the stable matching lattice. To demonstrate the practical relevance of our framework, we study a range of real-world applications, including problems involving school choice with siblings and a two-stage stochastic stable matching problem. We show how our framework can be used to help solving these problems.</summary>
+    <updated>2026-12-13T16:49:52Z</updated>
+    <link href="https://arxiv.org/abs/2504.04577v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.04577v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce and study Minimum Cut Representability, a framework to solve optimization and feasibility problems over stable matchings by representing them as minimum $s$-$t$ cut problems on digraphs over rotations. We provide necessary and sufficient conditions on objective functions and feasibility sets for problems to be minimum cut representable. In particular, we define the concepts of first and second order differentials of a function over stable matchings and show that a problem is minimum cut representable if and only if, roughly speaking, the second-order differentials are nonnegative, the objective function can be expressed solely using its first- and second-order differentials, and the feasibility set is a sublattice of the stable matching lattice. We apply our framework to obtain polynomial-time algorithms for a school choice problem involving siblings, a two-stage stochastic stable matching problem, and problems from the literature whose polynomial-time solvability was previously unknown.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-04-06T18:35:25Z</published>
@@ -2858,11 +2867,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2504.04889v4</id>
+    <id>http://arxiv.org/abs/2504.04889v5</id>
     <title>The Cesàro Value Iteration</title>
-    <updated>2026-04-14T14:45:24Z</updated>
-    <link href="https://arxiv.org/abs/2504.04889v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2504.04889v4" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-19T13:02:18Z</updated>
+    <link href="https://arxiv.org/abs/2504.04889v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.04889v5" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this paper, we consider undiscouted infinite-horizon optimal control for deterministic systems with an uncountable state and input space. We specifically address the case when the classic value iteration does not converge. For such systems, we use the Ces`aro mean to define the infinite-horizon optimal control problem and the corresponding infinite-horizon value function. Moreover, for this value function, we introduce the Cesàro value iteration and prove its convergence for the special case of systems with periodic optimal operating behavior. For this instance, we also show that the Cesàro value function recovers the undiscounted infinite-horizon optimal cost, if the latter is well-defined.</summary>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -5117,6 +5126,8 @@
     <author>
       <name>Ruaridh Macdonald</name>
     </author>
+    <arxiv:doi>10.1016/j.enconman.2026.121356</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.enconman.2026.121356" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2504.08506v1</id>
@@ -6004,12 +6015,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2504.10132v4</id>
-    <title>Asymptotic Optimality of Projected Inventory Level Policies for Lost Sales Inventory Systems with Large Leadtime and Penalty Cost</title>
-    <updated>2025-08-04T07:44:01Z</updated>
-    <link href="https://arxiv.org/abs/2504.10132v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2504.10132v4" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study the canonical periodic review lost sales inventory system with positive leadtime and independent and identically distributed (i.i.d.) demand under the average cost criterion. We demonstrate that the relative value function under the constant order policy satisfies the Wiener-Hopf equation. We employ ladder processes associated with a random walk featuring i.i.d. increments, to obtain an explicit solution for the relative value function. This solution can be expressed as a quadratic form and a term that grows sublinearly. Then we perform an approximate policy iteration step on the constant order policy and uniformly bound the gap relative to the otimal cost rate for large lead times. This leads to our main result that projected inventory level policies are asymptotically optimal as the leadtime grows when the cost of losing a sale is sufficiently large and demand has a finite second moment.</summary>
+    <id>http://arxiv.org/abs/2504.10132v5</id>
+    <title>A Uniform Bound for Projection and Constant Order Policies in the Lost-Sales Inventory System</title>
+    <updated>2026-12-14T14:06:06Z</updated>
+    <link href="https://arxiv.org/abs/2504.10132v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.10132v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the canonical periodic review lost sales inventory system. We give bounds for the relative value function of the constant order policy (COP) that we leverage to show that the gap of a projected inventory level (PIL) policy is uniformly bounded relative to COP. As a corollary, PIL policies are asymptotically optimal when the leadtime first tends to infinity and the cost of losing a sale subsequently tends to infinity.</summary>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-04-14T11:38:35Z</published>
@@ -6025,17 +6036,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2504.10302v2</id>
-    <title>Nonnegativity of signomials with Newton simplex over $\mathcal{A}$-convex sets</title>
-    <updated>2026-02-10T15:00:05Z</updated>
-    <link href="https://arxiv.org/abs/2504.10302v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2504.10302v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study a class of signomials whose positive support is the set of vertices of a simplex and which may have several negative support points in the simplex. Various groups of authors have provided an exact characterization for the global nonnegativity of a signomial in this class in terms of circuit signomials and that characterization provides a tractable nonnegativity test. We generalize this characterization to the constrained nonnegativity over a set $X$ under an additional convexity precondition in the exponential moment space. This provides a tractable nonnegativity test over $X$ for the class in terms of a power cone program. Our proof methods rely on a variant of the convex cone of constrained SAGE signomials (sums of arithmetic-geometric exponentials) and the duality theory.</summary>
+    <id>http://arxiv.org/abs/2504.10302v3</id>
+    <title>Nonnegativity of polynomials with Newton simplex over $\mathcal{A}$-convex sets</title>
+    <updated>2026-11-27T11:14:00Z</updated>
+    <link href="https://arxiv.org/abs/2504.10302v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.10302v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study a class of polynomials whose positive support is the set of vertices of a simplex and which may have several negative support points in the simplex. Various groups of authors have provided an exact characterization for the nonnegativity of a polynomial on $\mathbb{R}_+^n$ in this class in terms of nonnegative circuit polynomials and that characterization provides a tractable nonnegativity test. We generalize this characterization to the constrained nonnegativity over a set $X$ under an additional convexity precondition in the moment space. This provides a tractable nonnegativity test over $X$ for the class in terms of a power cone program. Our proof employs a convex reparameterization of the problem and a separation argument from convex geometry. We also connect our result to the convex cone of constrained SAGE polynomials (sums of arithmetic-geometric exponentials).</summary>
     <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-04-14T15:11:12Z</published>
-    <arxiv:comment>16 pages, corrected version with substantial modifications, Theorem 1.2 in the former version was not correct and has changed, new coauthor</arxiv:comment>
+    <arxiv:comment>13 pages, focus shifted to polynomials, title adjusted</arxiv:comment>
     <arxiv:primary_category term="math.CO"/>
     <author>
       <name>Gennadiy Averkov</name>
@@ -7882,12 +7893,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2504.13006v5</id>
+    <id>http://arxiv.org/abs/2504.13006v6</id>
     <title>Mathematical programs with complementarity constraints and application to hyperparameter tuning</title>
-    <updated>2026-10-24T08:06:50Z</updated>
-    <link href="https://arxiv.org/abs/2504.13006v5" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2504.13006v5" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We consider the Mathematical Program with Complementarity Constraints (MPCC). One of the main challenges in solving this problem is the systematic failure of standard constraint qualifications. Carefully accounting for the combinatorial nature of the complementarity constraints, tractable versions of the Mangasarian-Fromovitz Constraint Qualification (MFCQ) have been designed and widely studied in the literature. This paper looks closely at two such MPCC-MFCQs and their influence on MPCC algorithms. As a key contribution, we introduce a third MPCC-MFCQ, lying between these two, under which we prove the convergence of the inexact sequential penalisation and Scholtes relaxation algorithms. This significantly weakens the assumptions currently used in the literature. We then form the problem of tuning hyperparameters of a nonlinear Support Vector Machine (SVM), a fundamental machine learning problem for classification, as an MPCC. For this application, we establish that the aforementioned new qualification holds under very mild restrictions. Moreover, we program robust implementations and carry out comprehensive numerical experiments on real-world data sets, where we show that the sequential penalisation method applied to the MPCC formulation for tuning SVM hyperparameters can outperform both the Scholtes relaxation technique and the derivative-free methods from the machine learning literature.</summary>
+    <updated>2026-12-16T18:08:38Z</updated>
+    <link href="https://arxiv.org/abs/2504.13006v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.13006v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the Mathematical Program with Complementarity Constraints (MPCC). One of the main challenges in solving this problem is the systematic failure of standard constraint qualifications. Carefully accounting for the combinatorial nature of the complementarity constraints, tractable versions of the Mangasarian-Fromovitz Constraint Qualification (MFCQ) have been designed and widely studied in the literature. This paper looks closely at two such MPCC-MFCQs and their influence on MPCC algorithms. As a key contribution, we introduce a third MPCC-MFCQ, lying between these two, under which we prove that feasible limits of the iterates of the inexact sequential penalisation and Scholtes relaxation algorithms are stationary points of the MPCC. This significantly weakens the assumptions currently used in the literature. We then form the problem of tuning hyperparameters of a nonlinear Support Vector Machine (SVM), a fundamental machine learning problem for classification, as an MPCC. For this application, we establish that the aforementioned new qualification holds under very mild restrictions. Moreover, we program robust implementations and carry out comprehensive numerical experiments on real-world data sets, where we show that the sequential penalisation method applied to the MPCC formulation for tuning SVM hyperparameters can outperform both the Scholtes relaxation technique and the derivative-free methods from the machine learning literature.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-04-17T15:15:34Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -7895,7 +7906,7 @@
       <name>Samuel J. Ward</name>
     </author>
     <author>
-      <name>Alain Zemkoho</name>
+      <name>Alain B. Zemkoho</name>
     </author>
     <author>
       <name>Selin Damla Ahipasaoglu</name>
@@ -9942,11 +9953,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2504.16899v3</id>
+    <id>http://arxiv.org/abs/2504.16899v4</id>
     <title>Linear convergence of a one-cut conditional gradient method for total variation regularization</title>
-    <updated>2026-08-12T09:09:04Z</updated>
-    <link href="https://arxiv.org/abs/2504.16899v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2504.16899v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-26T16:16:01Z</updated>
+    <link href="https://arxiv.org/abs/2504.16899v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.16899v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>We introduce a fully-corrective generalized conditional gradient method for convex minimization problems involving total variation regularization on multidimensional domains. It relies on alternatively updating an active set of subsets of the spatial domain and an iterate given by a conic combination of the associated characteristic functions. Different to previous approaches in the same spirit, the computation of a new candidate set only requires the solution of one prescribed mean curvature problem, instead of the resolution of a fractional minimization task analogous to finding a generalized Cheeger set. After discretization, the former can be realized by a single run of a graph cut algorithm, leading to a significant speedup in practice. We prove the global sublinear convergence of the resulting method, under mild assumptions, and its asymptotic linear convergence in a more restrictive two-dimensional setting which uses results of stability of surfaces of prescribed mean curvature under perturbations of the curvature. Finally, we numerically demonstrate this convergence behavior in some model PDE-constrained minimization problems.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
@@ -10139,15 +10150,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2504.17324v2</id>
+    <id>http://arxiv.org/abs/2504.17324v3</id>
     <title>Conjugate continuous-discrete projection filter via sparse-Grid quadrature</title>
-    <updated>2026-02-10T13:27:16Z</updated>
-    <link href="https://arxiv.org/abs/2504.17324v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2504.17324v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-21T16:56:56Z</updated>
+    <link href="https://arxiv.org/abs/2504.17324v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.17324v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this article, we study the continuous-discrete projection filter for exponential-family manifolds with conjugate likelihoods. We first derive the local projection error of the prediction step of the continuous-discrete projection filter. We then derive the exact Bayesian update algorithm for a class of discrete measurement processes with additive Gaussian noise. To control the stiffness of the natural parameters' ordinary differential equations, we introduce a regularization method via projection to the Fisher information metric's eigenspace. Lastly, we apply the proposed method to approximate the filtering density of a modified Van der Pol oscillator problem and a coupled stochastic FitzHugh--Nagumo system. The proposed projection filter shows superior performance compared to several state-of-the-art parametric continuous-discrete filtering methods.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-04-24T07:30:05Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>Systems Science &amp; Control Engineering Volume 14, 2026 - Issue 1</arxiv:journal_ref>
     <author>
       <name>Muhammad F. Emzir</name>
     </author>
@@ -10157,6 +10169,8 @@
     <author>
       <name>Sami El Ferik</name>
     </author>
+    <arxiv:doi>10.1080/21642583.2026.2709973</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/21642583.2026.2709973" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2504.17341v1</id>
@@ -10780,12 +10794,15 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-04-25T14:33:58Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Convex Anal. 34 (2027) 471-503</arxiv:journal_ref>
     <author>
       <name>Alexey Piunovskiy</name>
     </author>
     <author>
       <name>Yi Zhang</name>
     </author>
+    <arxiv:doi>10.68381/jca34032</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca34032" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2504.18436v1</id>

@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/jyiAUL198Y2LZi3gU+lUA3c9cvw</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202302010000 TO 202302282359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:43:35Z</updated>
+  <updated>2026-12-18T14:54:36Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202302010000+TO+202302282359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>497</opensearch:totalResults>
@@ -372,17 +372,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2302.00662v3</id>
-    <title>Robust Fitted-Q-Evaluation and Iteration under Sequentially Exogenous Unobserved Confounders</title>
-    <updated>2025-10-28T21:18:02Z</updated>
-    <link href="https://arxiv.org/abs/2302.00662v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2302.00662v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Offline reinforcement learning is important in domains such as medicine, economics, and e-commerce where online experimentation is costly, dangerous or unethical, and where the true model is unknown. However, most methods assume all covariates used in the behavior policy's action decisions are observed. Though this assumption, sequential ignorability/unconfoundedness, likely does not hold in observational data, most of the data that accounts for selection into treatment may be observed, motivating sensitivity analysis. We study robust policy evaluation and policy optimization in the presence of sequentially-exogenous unobserved confounders under a sensitivity model. We propose and analyze orthogonalized robust fitted-Q-iteration that uses closed-form solutions of the robust Bellman operator to derive a loss minimization problem for the robust Q function, and adds a bias-correction to quantile estimation. Our algorithm enjoys the computational ease of fitted-Q-iteration and statistical improvements (reduced dependence on quantile estimation error) from orthogonalization. We provide sample complexity bounds, insights, and show effectiveness both in simulations and on real-world longitudinal healthcare data of treating sepsis. In particular, our model of sequential unobserved confounders yields an online Markov decision process, rather than partially observed Markov decision process: we illustrate how this can enable warm-starting optimistic reinforcement learning algorithms with valid robust bounds from observational data.</summary>
+    <id>http://arxiv.org/abs/2302.00662v4</id>
+    <title>Confounding-Robust Fitted-Q-Iteration under Observed Markovian Marginals</title>
+    <updated>2026-11-25T23:18:25Z</updated>
+    <link href="https://arxiv.org/abs/2302.00662v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.00662v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Offline reinforcement learning is important in domains such as medicine, economics, and e-commerce where online experimentation is costly, dangerous or unethical, and where the true model is unknown. However, most methods assume sequential ignorability, that all covariates used in the behavior policy's action decisions are observed. Though observational data likely has unobserved confounders (UC), in the big-data regime, these UCs are likely less informative than observed confounders, motivating sensitivity analysis. We study robust policy evaluation and policy optimization under a sensitivity model assuming that the observed marginal transition probabilities are Markovian. We characterize how this restriction relates to memoryless UCs and introduce observable diagnostics for lagged state representations that balance bias-variance tradeoffs in adding additional lags to the state to handle higher-order UCs. We propose and analyze orthogonal robust fitted-Q-iteration, based on our derived loss function whose solution is the robust $Q$ function. Orthogonality reduces dependence on quantile estimation error. We provide sample-complexity bounds and simulation evidence, and illustrate implementation on a longitudinal MIMIC-III sepsis case study. Under the specified sensitivity and observed-Markov assumptions, the resulting robust bounds can also be used to warm-start optimistic online RL algorithms.</summary>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-02-01T18:40:53Z</published>
-    <arxiv:comment>updated with new warmstarting, complex healthcare data case study</arxiv:comment>
+    <arxiv:comment>79 pages. Revised manuscript with updated theoretical results and experiments</arxiv:comment>
     <arxiv:primary_category term="stat.ML"/>
     <author>
       <name>David Bruns-Smith</name>
@@ -6748,6 +6748,7 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-02-17T16:43:43Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Convex Anal. 32 (2025) 605-630</arxiv:journal_ref>
     <author>
       <name>Nguyen Mau Nam</name>
     </author>
@@ -6757,6 +6758,8 @@
     <author>
       <name>Nguyen Dong Yen</name>
     </author>
+    <arxiv:doi>10.68381/jca32030</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca32030" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2302.09029v1</id>
@@ -6975,12 +6978,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2302.09343v1</id>
+    <id>http://arxiv.org/abs/2302.09343v2</id>
     <title>An adaptive exact penalty method for nonsmooth optimal control problems with nonsmooth nonconvex state and control constraints</title>
-    <updated>2023-02-18T14:20:03Z</updated>
-    <link href="https://arxiv.org/abs/2302.09343v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2302.09343v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>A class of exact penalty-type local search methods for optimal control problems with nonsmooth cost functional, nonsmooth (but continuous) dynamics, and nonsmooth state and control constraints is presented, in which the the penalty parameter and several line search parameters are adaptively adjusted during the optimisation process. This class of methods is applicable to problems having a known DC (Difference-of-Convex functions) structure and in its core is based on the classical DCA method, combined with the steering exact penalty rules for updating the penalty parameter and an adaptive nonmonotone line search procedure. Under the assumption that all auxiliary subproblems are solved only approximately (that is, with finite precision), we prove the correctness of the proposed family of methods and present its detailed convergence analysis. The performance of several different versions of the method is illustrated by means of a numerical example, in which the methods are applied to a semi-academic optimal control problem with a nonsmooth nonconvex state constraint.</summary>
+    <updated>2026-12-14T16:02:23Z</updated>
+    <link href="https://arxiv.org/abs/2302.09343v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.09343v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A class of exact penalty-type local search methods for optimal control problems with nonsmooth cost functional, nonsmooth (but continuous) dynamics, and nonsmooth state and control constraints is presented, in which the penalty parameter and several line search parameters are adaptively adjusted during the optimisation process. This class of methods is applicable to problems having a known DC (Difference-of-Convex functions) structure and in its core is based on the classical DCA method, combined with the steering exact penalty rules for updating the penalty parameter, and an adaptive nonmonotone line search procedure. Under the assumption that all auxiliary subproblems are solved only approximately (that is, with finite precision), we prove the correctness of the proposed family of methods and present its detailed convergence analysis. The performance of several different versions of the method is illustrated by means of a numerical example, in which the methods are applied to a semi-academic optimal control problem with a nonsmooth nonconvex state constraint.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-02-18T14:20:03Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -8161,6 +8164,7 @@
     <published>2023-02-21T15:31:04Z</published>
     <arxiv:comment>26 pages, 5 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Convex Anal. 32 (2025) 119-144</arxiv:journal_ref>
     <author>
       <name>Heinz H. Bauschke</name>
     </author>
@@ -8170,6 +8174,8 @@
     <author>
       <name>Xianfu Wang</name>
     </author>
+    <arxiv:doi>10.68381/jca32009</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca32009" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2302.10826v2</id>

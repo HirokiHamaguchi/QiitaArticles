@@ -2,10 +2,10 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/WTQurRxzsni6RWBzS/Z6ndrUx/c</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202607010000 TO 202607312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T23:11:33Z</updated>
+  <updated>2026-12-18T15:00:57Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202607010000+TO+202607312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
-  <opensearch:totalResults>729</opensearch:totalResults>
+  <opensearch:totalResults>731</opensearch:totalResults>
   <opensearch:startIndex>0</opensearch:startIndex>
   <entry>
     <id>http://arxiv.org/abs/2607.00328v1</id>
@@ -285,6 +285,21 @@
     </author>
     <author>
       <name>Kai Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11723v1</id>
+    <title>Formal Analysis of Child Fall Accidents on Electric Bikes</title>
+    <updated>2026-07-01T11:56:47Z</updated>
+    <link href="https://arxiv.org/abs/2612.11723v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.11723v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Child falls from electric bike rear seats during speed bump crossing are quantitatively analyzed using zonotope-based reachability analysis. A multi-mode hybrid automaton captures the coupled heave-pitch vehicle dynamics, nonlinear suspension forces, seat cushion filtering, and Gaussian bump geometry. A dense parameter sweep reveals a clear triangular safety frontier: slow speeds over medium-to-tall bumps trigger lateral slip while moderate-to-high speeds are unconditionally safe. Contrary to intuition, vertical ejection does not occur -- seat contact force remains strictly positive throughout all tested conditions -- and lateral slip under transient near-weightlessness is identified as the true fall mechanism. Cross-architecture validation between monolithic and decomposed implementations yields near-identical results, confirming robustness. A constrained zonotope encoding is introduced to preserve ReLU nonnegativity in the flow equations, eliminating an unphysical lower-bound artifact at negligible computational cost.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-01T11:56:47Z</published>
+    <arxiv:primary_category term="eess.SY"/>
+    <author>
+      <name>Huixing Fang</name>
     </author>
   </entry>
   <entry>
@@ -1023,12 +1038,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.02697v1</id>
+    <id>http://arxiv.org/abs/2607.02697v2</id>
     <title>Elastically safeguarded augmented Lagrangian methods</title>
-    <updated>2026-07-02T18:38:43Z</updated>
-    <link href="https://arxiv.org/abs/2607.02697v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.02697v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We investigate, theoretically and numerically, a class of elastically safeguarded augmented Lagrangian methods for nonlinear optimization problems with inequality and equality constraints. Safeguarded augmented Lagrangian methods are known to exhibit substantially stronger global convergence guarantees than their non-safeguarded counterparts, making them attractive in practice. A persistent limitation, however, is that existing methods rely on a fixed safeguard, whose a priori selection can be difficult and inherently limits adaptivity, e.g., with respect to problem scaling. We propose an adaptive safeguarding mechanism that allows the safeguard to grow dynamically, overcoming these drawbacks while preserving the desirable global convergence properties of variants with a fixed safeguard. We further establish complexity bounds in terms of worst-case iteration counts. Numerical experiments comparing ALGENCAN, a state-of-the-art solver with rigid safeguard, against an elastically safeguarded variant thereof confirm that elastic safeguarding yields consistent practical benefits.</summary>
+    <updated>2026-12-07T08:14:37Z</updated>
+    <link href="https://arxiv.org/abs/2607.02697v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.02697v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate, theoretically and numerically, a class of elastically safeguarded augmented Lagrangian methods for nonlinear optimization problems with inequality and equality constraints. Safeguarded augmented Lagrangian methods are known to exhibit substantially stronger global convergence guarantees than their non-safeguarded counterparts, making them attractive in practice. A persistent limitation, however, is that existing methods rely on a fixed safeguard, whose a priori selection can be difficult and inherently limits adaptivity, e.g., with respect to problem scaling. We propose an adaptive safeguarding mechanism that allows the safeguard to grow dynamically, overcoming these drawbacks while preserving the desirable global convergence properties of variants with a fixed safeguard. We further establish complexity bounds in terms of worst-case iteration counts. Numerical experiments pitting ALGENCAN, a state-of-the-art solver with a rigid safeguard, against its elastically safeguarded counterpart show that elastic safeguarding delivers clear practical gains: it equals its carefully tuned performance without requiring any safeguard tuning.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-02T18:38:43Z</published>
     <arxiv:comment>21 pages, 4 figures, 2 algorithms, 1 table</arxiv:comment>
@@ -1232,23 +1247,25 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.03195v2</id>
-    <title>The Clarke tangent and normal cones to decomposable sets in Lebesgue spaces</title>
-    <updated>2026-08-16T16:10:45Z</updated>
-    <link href="https://arxiv.org/abs/2607.03195v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.03195v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Let $(T,Σ,μ)$ be a complete, $σ$-finite measure space, let $Y,Z$ be a separable Banach spaces, and let $S : T \rightrightarrows Z$ be a measurable multifunction with nonempty closed values. We study the relation between the Clarke tangent cone to the decomposable set $\mathsf{Sel}_p(S):=\{x \in L^p(T,Z) : x(t) \in S(t) \hspace{0.1cm} \text{a.e.}\}$ and the $L^p$-selections of the pointwise Clarke tangent cones. We prove that
+    <id>http://arxiv.org/abs/2607.03195v3</id>
+    <title>The Clarke tangent cone to decomposable sets in Lebesgue spaces</title>
+    <updated>2026-12-07T14:56:14Z</updated>
+    <link href="https://arxiv.org/abs/2607.03195v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.03195v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $(T,Σ,μ)$ be a complete $σ$-finite measure space, let $Y,Z$ be separable Banach spaces and $S : T \rightrightarrows Y \times Z$ be a measurable multifunction with nonempty closed values. We study the Clarke tangent cone to pointwise defined sets $\mathsf{Sel}_{p,r}(S):=\{(x,y) \in L^p(T,Y) \times L^r(T,Z) : (x(t),y(t)) \in S(t) \, \text{a.e.}\}$ at some fixed point $(x,y).$ We prove that for $p, r \in [1,\infty)$ it holds
   $$
-  \widehat{T}_{\mathsf{Sel}_p(S)}(x) = \{v \in L^p(T,Z) : v(t) \in \widehat{T}_{S(t)}(x(t)) \hspace{0.1cm} \text{a.e.} \} \hspace{0.2cm} \text{for any $p \in [1, \infty)$},
+  \widehat{T}_{\mathsf{Sel}_{p,r}(S)}(x,y) =\{(u,v) \in L^p \times L^r : (u(t),v(t)) \in \widehat{T}_{S(t)}(x(t),y(t)) \, \text{a.e.}\}.
   $$
-  More generally, we consider this problem in $L^p(T,Y) \times L^r(T,Z), p,r \in [1,\infty),$ and denote $S : T \rightrightarrows Y \times Z$ and $\mathsf{Sel}_{p,r}(S):=\{(x,y) \in L^p(T,Y) \times L^r(T,Z) : (x(t),y(t)) \in S(t) \hspace{0.1cm} \text{a.e.}\},$
-  The global-to-pointwise inclusion is shown to hold for all exponents unconditionally, whereas the reverse inclusion is obtained from an equi-integrable correction condition. Consequently, if $p,r$ are finite it holds $$\widehat{T}_{\mathsf{Sel}_{p,r}(S)}(x,y)=\mathsf{Sel}_{p,r}\left\{t \mapsto \widehat{T}_{S(t)}(x(t),y(t))\right\} \hspace{0.2cm} \text{for any $(x,y) \in \mathsf{Sel}_{p,r}(S).$}$$ Whereas, if $(p,r)=(1,\infty)$ the equality holds if $\mathsf{Sel}_{\infty,1}(S)$ satisfies a variational correction condition (\textbf{V}). Condition shown to hold whenever $S(t):=Gr F(t,\cdot),$ where $F : T \times Y \rightrightarrows Z$ is measurable in $t$ and $F(t,y) \subset F(t,x)+ \ell(t) ||y-x|| \overline{\textbf{B}}_{Z}.$
-  Applications are given to nonsmooth optimization with pointwise constraints, graphs of Nemytskii operators, and a multiplier rule for nonconvex integral programs is derived.</summary>
+  For $p=\infty, r=1,$ the same is true if the associated Nemytskii operator $\mathcal{N}^{\infty,1}(u):=\{v \in L^1(T,Z) : (u,v) \in \mathsf{Sel}_{\infty,1}(S)\}$ satisfies the following: there exist neighbourhoods $U_x$ of $x,$ $V_y$ of $y$ and an equi-integrable $K$ in $L^1(T,Z)$ such that
+  $\mathcal{N}^{\infty,1}(x') \cap V_{y} \subset \mathcal{N}^{\infty,1}(x'') + ||x' - x''||K$ for all $x',x'' \in U_x.$</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-03T11:02:27Z</published>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Petar Evgeniev</name>
+    </author>
+    <author>
+      <name>Mihail Minkov</name>
     </author>
   </entry>
   <entry>
@@ -2271,11 +2288,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.04828v2</id>
+    <id>http://arxiv.org/abs/2607.04828v3</id>
     <title>Mixed precision Newton's method for optimization</title>
-    <updated>2026-10-02T14:14:36Z</updated>
-    <link href="https://arxiv.org/abs/2607.04828v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.04828v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-16T11:08:48Z</updated>
+    <link href="https://arxiv.org/abs/2607.04828v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.04828v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>Second-order optimization methods, such as Newton's algorithm, achieve fast local convergence and high accuracy, but their practical use is often limited by high computational costs. To mitigate this issue, variants such as inexact and quasi-Newton methods are widely used. A complementary and promising approach to improve the efficiency of the method is to employ mixed precision arithmetic, using different floating-point precisions for different operations, based on their impact on the convergence and accuracy of the method. In this work, we perform an error analysis of Newton's method accounting for different sources of inexactness, including approximations and rounding errors. We present a convergence analysis for the generated sequence, establishing bounds on the convergence rate and attainable accuracy. This theoretical framework covers quasi-Newton and inexact Newton methods, and is leveraged to propose mixed precision algorithms. We present a wide set of numerical experiments to illustrate our theoretical results and the behavior of Newton's method and its approximate variants in mixed precision floating-point arithmetic.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-06T09:02:09Z</published>
@@ -3434,17 +3451,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.07306v2</id>
-    <title>Wrench-Based Bayesian Pose Estimation via Matrix--Fisher Gaussian Inference</title>
-    <updated>2026-07-09T19:31:24Z</updated>
-    <link href="https://arxiv.org/abs/2607.07306v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.07306v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In this paper, a residual-safeguarded local Matrix Fisher--Gaussian (MFG) inference method is developed for wrench-based pose estimation on $\mathrm{SO}(3)\times\mathbb{R}^3$. The force/torque measurements are modeled by a quasi-static contact system in which the predicted wrench depends on the unknown object pose through an implicit equilibrium state. Since the resulting nonlinear likelihood is not globally conjugate to the coupled MFG family, a local Bayesian update is constructed by linearizing the reduced wrench residual and matching the induced Gauss--Newton posterior model to a coupled MFG distribution. It is shown that the reduced residual Jacobian has a Schur-complement form, and that the local quadratic posterior admits a closed-form MFG approximation matching the prescribed local first- and second-order posterior coefficients. The same sensitivity model yields a compensated rotational information score, which characterizes the weakest locally informative attitude direction after translational compensation. A residual-safeguarded recentering algorithm is further introduced to update the linearization point only through candidates that decrease the recomputed whitened wrench residual. In the tested sparse prior-mismatch regimes, the resulting estimator reduces residual merit and pose error relative to single-pass and local baseline variants, and controlled robot experiments provide a proof of concept under calibrated quasi-static conditions.</summary>
+    <id>http://arxiv.org/abs/2607.07306v3</id>
+    <title>Wrench-Based Bayesian Pose Estimation via Matrix Fisher-Gaussian Inference</title>
+    <updated>2026-12-01T15:37:22Z</updated>
+    <link href="https://arxiv.org/abs/2607.07306v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.07306v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Estimating object position and orientation from contact forces and torques is important in robotics when vision is unavailable or unreliable. The inverse problem involves an implicit mechanical equilibrium and a nonlinear pose space. We develop a Bayesian framework for quasi-static contact measurements on ${\SO(3)}\times\mathbb{R}^3$, using a coupled Matrix Fisher--Gaussian (MFG) distribution to represent position and orientation uncertainty. The observation likelihood is generally not conjugate to this family. Implicit differentiation of the equilibrium equations yields a reduced wrench sensitivity for constructing a local quadratic model of the negative log posterior. The Coupled MFG update computes parameters of a local MFG posterior approximation in closed form by matching a conditional-mean-linearized surrogate to this model. To improve robustness to the linearization point, we introduce a residual-safeguarded refinement procedure that reuses the original prior and measurements. We establish conditional bounds on posterior approximation error and analyse the computational trade-off with particle-based inference. Numerical comparisons demonstrate computational advantages under the tested conditions. Ellipsoid and smoothed Stanford bunny simulations illustrate concentration of the fitted MFG distributions as measurements accumulate, while robotic experiments demonstrate pose estimation from contact measurements on objects with known geometry.</summary>
     <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-08T11:50:05Z</published>
-    <arxiv:comment>The main text contains 13 pages; supplementary materials can be found in Ancillary files: SM.pdf</arxiv:comment>
+    <arxiv:comment>This version clarifies the closed-form MFG update and adds conditional bounds on posterior approximation error. New numerical results compare the method with particle-based approaches and illustrate pose uncertainty for an ellipsoid and the Stanford bunny. The main text is 26 pages. The 20-page supplement is available as an ancillary file (SM.pdf)</arxiv:comment>
     <arxiv:primary_category term="cs.RO"/>
     <author>
       <name>Jianyu Chen</name>
@@ -3884,15 +3901,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.08174v2</id>
-    <title>Two Adaptive Accelerated Golden Ratio Primal--Dual Algorithms With an Application to Poisson Imaging Problem</title>
-    <updated>2026-08-02T11:58:16Z</updated>
-    <link href="https://arxiv.org/abs/2607.08174v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.08174v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper revisits the adaptive extended golden-ratio primal--dual algorithm (aEGRPDA) proposed by Soe et al. (2026) for structured convex optimisation problems involving a differentiable term that is only locally smooth. We prove that the artificial upper bound imposed on the primal step-size in aEGRPDA is redundant, since the adaptive rule itself keeps the step-sizes bounded above. As a consequence, the ergodic $\mathcal O(1/N)$ estimates for the objective residual and feasibility violation, where $N\ge1$ denotes the number of iterations, are independent of this hyperparameter. Consequently, the resulting adaptive golden-ratio primal--dual method, therefore, requires neither a step-size cap, nor a linesearch procedure, nor a known global Lipschitz constant. We establish linear convergence of the algorithm when both the primal and dual functions are strongly convex. Furthermore, we develop two accelerated variants, in addition to the local smoothness assumption: one for the case where the nonsmooth primal component is strongly convex, and another for the case where the differentiable term is globally strongly convex. For these accelerated methods, we prove an ergodic $\mathcal O(1/N^2)$ convergence rate. Preliminary numerical experiments on a Poisson imaging problem illustrate the efficiency and robustness of the proposed approaches.</summary>
+    <id>http://arxiv.org/abs/2607.08174v3</id>
+    <title>Two Adaptive Accelerated Golden Ratio Primal--Dual Algorithms for Structured Convex Optimization</title>
+    <updated>2026-12-07T01:41:27Z</updated>
+    <link href="https://arxiv.org/abs/2607.08174v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.08174v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study structured convex optimisation problems where the objective consists of the sum of a differentiable convex function and two nonsmooth functions, one of which is composed with a linear operator. We develop two accelerated variants of the adaptive extended golden ratio primal--dual algorithm (aEGRPDA), under the assumption that the gradient of the differentiable term is locally Lipschitz. The first variant exploits strong convexity of the nonsmooth primal term, and the second exploits strong convexity of the differentiable term in the original splitting. For both methods, we establish the convergence of the iterates and demonstrate an ergodic rate of $\mathcal{O}(1/N^2)$ for the objective and the feasibility residual. Additionally, we propose a fully adaptive variant of aEGRPDA that requires neither a Lipschitz constant for the gradient nor the operator norm as inputs to the algorithm. We prove the convergence of its iterates and an ergodic $\mathcal O(1/N)$ rate without imposing a prescribed upper bound on the step sizes. Preliminary numerical experiments on Poisson image reconstruction and cubic regularisation problems illustrate the effectiveness of the proposed approaches.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-09T07:19:36Z</published>
-    <arxiv:comment>33 pages</arxiv:comment>
+    <arxiv:comment>29 pages</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Santanu Soe</name>
@@ -3924,11 +3941,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.08225v2</id>
+    <id>http://arxiv.org/abs/2607.08225v3</id>
     <title>Sub-Infinite Horizon Stochastic Linear-Quadratic Optimal Control Problems and Delayed Backward Riccati Equations</title>
-    <updated>2026-09-29T15:04:48Z</updated>
-    <link href="https://arxiv.org/abs/2607.08225v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.08225v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-11T02:37:02Z</updated>
+    <link href="https://arxiv.org/abs/2607.08225v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.08225v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this paper, we investigate a class of so-called sub-infinite horizon stochastic linear-quadratic optimal control problems, in which the initial time $t$ is arbitrarily taken from $[0,\infty)$ and the running cost is defined over $[t,t+T]$ for a given $T&gt;0$. The optimal control of this type of problem can be obtained by standard methods; however, it is shown that the resulting optimal control is generally time-inconsistent. Thus, instead of seeking an optimal control, which is time-inconsistent, we aim to find a time-consistent, locally optimal, and time-invariant equilibrium strategy, by introducing a new and very interesting type of Riccati equation. Its main feature is that the generator depends on a delay term of the unknown. In other words, this Riccati equation is a backward ordinary differential equation (ODE) with delay, which is equivalent to a forward ODE with advanced terms. Such an equation is essentially a Fredholm integral equation, whose solvability is challenging. We overcome the difficulty by deriving a sharp a priori estimate and applying the Leray--Schauder fixed point theorem. To this end, we establish a comparison theorem between two matrix-valued nonlinear algebraic equations. The convergence behavior of the solution to the Riccati equation as $T\to\infty$ is also provided.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-09T08:18:09Z</published>
@@ -4178,16 +4195,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.08753v1</id>
+    <id>http://arxiv.org/abs/2607.08753v2</id>
     <title>Finding Simple Proofs for First-Order Optimization</title>
-    <updated>2026-07-09T17:51:07Z</updated>
-    <link href="https://arxiv.org/abs/2607.08753v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.08753v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Progress in mathematics often requires more than a certificate of truth: it requires proof structures that are transparent, checkable, and reusable. Automated systems can increasingly certify that a result is true; what they typically return, however, is a dense certificate rather than an interpretable, reusable proof structure.
-  Recent work on performance estimation problems has shown that performance bounds and complexity analyses of first-order optimization methods can be discovered by searching over a structured space of Lagrangian dual certificates. We cast the search for simpler proof structures as a second-stage optimization problem over these certificates. Starting from dual certificates, we develop post-processing procedures using tools from sparse optimization and statistical learning. We measure complexity through features such as active hypotheses and residual structure, and introduce methods based on exhaustive sparsification, weighted $\ell_1$-type heuristics, and semidefinite programming (SDP) formulations for discovering simple proofs and intermediate lemmas.
-  Examples on gradient descent, proximal methods, and fast-gradient methods show that these procedures can autonomously prune redundant inequalities, reveal structured proof patterns, and, in the proximal setting, recover Lyapunov functions as intermediate lemmas that lead to simple, streamlined proofs. By distilling dense machine-generated certificates into compact proof structures, this workflow acts as a pre-processing step for the final proof, reducing the complexity that must be managed during human interpretation, reuse, and formalization.</summary>
+    <updated>2026-12-09T18:34:01Z</updated>
+    <link href="https://arxiv.org/abs/2607.08753v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.08753v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Mathematical progress relies on understanding proofs and adapting their ideas to new problems. Computer-generated arguments, whether from language models or numerical tools, can be unnecessarily complicated, obscuring which hypotheses are actually needed and how they combine to establish the result. Recent work on performance estimation problems has shown that performance bounds and complexity analyses of first-order optimization methods can be discovered by searching over a structured space of Lagrangian dual certificates. We cast the search for simpler proof structures as a second-stage optimization problem over these certificates. The objective is to minimize either the number of active hypotheses or the number of active residual terms, subject to certifying the desired bound. Our post-processing procedures use exhaustive sparsification, concave surrogates for set cardinality, and structured semidefinite programming (SDP) formulations to discover simple proofs and intermediate lemmas. These procedures yield a simpler proof of the classical worst-case function value guarantee for one-step gradient descent and autonomously prune hypotheses unnecessary for certifying the target bound to expose structured proof patterns for the fast gradient method. For the proximal point method and its accelerated variant, simpler proofs follow from potential functions recovered as intermediate lemmas. By distilling dense machine-generated certificates into compact proof structures, this workflow acts as a pre-processing step for the final proof, reducing the complexity that must be managed during human interpretation, reuse, and formalization.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-09T17:51:07Z</published>
+    <arxiv:comment>Accepted at NeurIPS 2026. Code available at https://github.com/DanielBergThomsen/simple-proofs</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Daniel Berg Thomsen</name>
@@ -4469,13 +4485,14 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.09222v1</id>
+    <id>http://arxiv.org/abs/2607.09222v2</id>
     <title>Polyhedral extended formulations that approximate the Gomory closure for packing problems</title>
-    <updated>2026-07-10T09:13:00Z</updated>
-    <link href="https://arxiv.org/abs/2607.09222v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.09222v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We consider $0/1$ packing problems $\max\{c^T x \colon Ax \leq 1, \, x \in \{0,1\}^n\}$, with $A \in \mathbb{R}_{\geq 0}^{m \times n}$. A way to solve such problems is via tightening the linear programming relaxation $P$ with Gomory \emph{cutting-planes}. The Gomory-closure $P'$ of $P$ is the intersection of $P$ with all its cutting planes. The optimization problem over $P'$ is NP-hard. Mastrolilli (2020) has shown that for fixed $ε&gt;0$, the Lasserre hierarchy yields a polynomial-size convex but non-polyhedral extended formulation that approximates $P'$ up to a factor of $1+ε$. Our main result is the construction of a polyhedral and polynomial extended formulation that approximates $P'$ with the same approximation guarantee. Our construction is based on first principles. Like Mastrolilli's approach, ours also applies to higher iterates $P^{(t)}$ for fixed $t$ and $ε&gt;0$.
-  In contrast to an explicit construction, communication complexity provides an alternative way to describe extended formulations. Using this approach we obtain a quasi-polynomial polyhedral extended formulation for the above problem that is superior in some parameter regimes. To achieve this, we describe a communication protocol extending Yannakakis' protocol to decide whether the clique of Alice and the stable set of Bob intersect.</summary>
+    <updated>2026-11-26T14:22:40Z</updated>
+    <link href="https://arxiv.org/abs/2607.09222v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.09222v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider $0/1$ packing problems of the form $\max\{w^\intercal x: Ax\leq \mathbf{1}, \, x \in \{0,1\}^n\}$, with $A \in \mathbb{R}^{m\times n}$ nonnegative, together with their continuous relaxation $P = \{x \in \mathbb{R}^n : Ax\leq \mathbf{1}, \, x \in [0,1]^n\}$. The Gomory closure $P^\prime$ of $P$ is the intersection of $P$ with all its Gomory cutting planes. In many cases of interest, the Gomory closure yields a significantly tighter relaxation than $P$. At the same time, optimizing over $P^\prime$ is NP-hard.
+  Our main result is a polyhedral relaxation of polynomial extension complexity that approximates $P^\prime$ up to a $1+\varepsilon$ factor for any fixed $\varepsilon &gt; 0$. This extends to the $t$-th iterate $P^{(t)}$ of the Gomory closure for any fixed $t$. Prior to our work, Mastrolilli (2020) obtained a corresponding non-polyhedral relaxation from the Lasserre hierarchy.
+  We introduce the notion of a locally-near-exact relaxation, which, as we show, characterizes any fixed-rank Gomory closure up to a $1+{\varepsilon}$ factor: we prove that, for an appropriate choice of parameters, every locally-near-exact relaxation approximates $P^{(t)}$ up to a $1+{\varepsilon}$ factor. We also prove a converse to this: when $t$ is large enough, $P^{(t)}$ provides a locally-near-exact relaxation.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-10T09:13:00Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -4516,12 +4533,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.22675v1</id>
+    <id>http://arxiv.org/abs/2607.22675v2</id>
     <title>A QUBO-Based Optimization Framework for ATM Cash Replenishment Scheduling</title>
-    <updated>2026-07-10T10:03:07Z</updated>
-    <link href="https://arxiv.org/abs/2607.22675v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.22675v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The management of cash replenishment in Automated Teller Machine (ATM) networks requires scheduling recharges in order to minimize operational costs while maintaining high service levels and avoiding cash-outs, under uncertain and time-varying withdrawal demand. This work formulates the ATM cash replenishment problem through a Quadratic Unconstrained Binary Optimization (QUBO) model, which naturally captures nonlinear cost interactions, while incorporating operational constraints through penalty terms. The objective function combines fixed and variable replenishment costs with co-location discounts, as well as penalties for a late replenishment that could cause a service interruption. The resulting QUBO instances are solved using MegaQUBO, a GPU-accelerated QUBO solver. An empirical evaluation on a real dataset of 276 ATMs located in Italy, covering four representative months of 2022 (April, May, October, and November), benchmarks the proposed approach against a threshold-based operational policy. Results show consistent cost reductions of approximately 15%-18% while maintaining an excellent average service level (around 99.8%-99.9). Overall, the study demonstrates that QUBO-based optimization, coupled with GPU-based solving, can provide a practically deployable decision-support tool for large-scale ATM cash logistics.</summary>
+    <updated>2026-12-10T14:02:52Z</updated>
+    <link href="https://arxiv.org/abs/2607.22675v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.22675v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The management of cash replenishment in Automated Teller Machine (ATM) networks requires scheduling recharges in order to minimize operational costs while maintaining high service levels and avoiding cash-outs, under uncertain and time-varying withdrawal demand. This work formulates the ATM cash replenishment problem through a Quadratic Unconstrained Binary Optimization (QUBO) model, which naturally captures nonlinear cost interactions, while incorporating operational constraints through penalty terms. The objective function combines fixed and variable replenishment costs with co-location discounts, as well as penalties for a late replenishment that could cause a service interruption. The resulting QUBO instances are solved using MegaQUBO, a GPU-accelerated QUBO solver. An empirical evaluation on a real dataset of 276 ATMs located in Italy, covering four representative months of 2022 (April, May, October, and November), benchmarks the proposed approach against a threshold-based operational policy. Results show consistent cost reductions of approximately 15%-18% while maintaining an excellent average service level (around 99.8%-99.9%). Overall, the study demonstrates that QUBO-based optimization, coupled with GPU-based solving, can provide a practically deployable decision-support tool for large-scale ATM cash logistics.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-10T10:03:07Z</published>
@@ -4971,6 +4988,8 @@
     <author>
       <name>Evgeny Nikulchev</name>
     </author>
+    <arxiv:doi>10.1134/S1064230726700553</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1134/S1064230726700553" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2607.09939v1</id>
@@ -5405,15 +5424,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.10791v3</id>
+    <id>http://arxiv.org/abs/2607.10791v4</id>
     <title>Resilient Decentralized Preconditioned Stochastic Proximal Optimization with Gradient Sketching over Time-Varying Networks</title>
-    <updated>2026-10-13T02:36:47Z</updated>
-    <link href="https://arxiv.org/abs/2607.10791v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.10791v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Variance reduction is indispensable in Byzantine-resilient decentralized stochastic optimization over multi-agent systems (MASs), as it effectively mitigates gradient noise to facilitate the resilient aggregation process. However, most existing Byzantine-resilient decentralized variance-reduced (VR) stochastic gradient algorithms rely on random data sampling, which proves inefficient in data-scarce yet high-dimensional tasks, for instance, image deblurring. This paper aims to pursue an alternative approach that achieves variance reduction via gradient sketching. We first formulate a class of structural risk minimization (SRM) problems over time-varying networks, where the local objectives are not necessarily decomposable and their gradients may be inaccessible. To solve the SRM problems in a decentralized manner, we incorporate a localized gradient-sketching technique into a preconditioned stochastic proximal gradient framework, proposing a novel gossip-based decentralized algorithm with variance reduction, dubbed Gossip-SEGA. To further enhance its resilience, we substitute the weighted-average aggregation in Gossip-SEGA with a norm-penalized approximation, thereby developing a Byzantine-resilient decentralized algorithm, namely RED-SEGA. Theoretically, we derive sufficient conditions for both consensus among reliable agents and (sub)linear convergence rate of RED-SEGA over time-varying networks in the presence of Byzantine agents with unknown identities. This is challenging, as the convergence and consensus errors must be bounded within a transformed variable-metric geometry, where the inherent complexities are further compounded by adversarial Byzantine agents and time-varying networks. The effectiveness and resilience of RED-SEGA are validated by solving a constrained least-squares problem and an image deblurring task under various Byzantine attacks.</summary>
+    <updated>2026-12-13T13:53:43Z</updated>
+    <link href="https://arxiv.org/abs/2607.10791v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.10791v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper aims to pursue an alternative approach that achieves variance reduction via gradient sketching. We first formulate a class of structural risk minimization (SRM) problems over time-varying Internet of Things (IoT) networks, where the local objectives are not necessarily decomposable and their gradients may be inaccessible. To solve the SRM problems in a decentralized manner, we incorporate a localized gradient-sketching technique into a preconditioned stochastic proximal gradient framework, developing a novel gossip-based decentralized algorithm with variance reduction, dubbed Gossip-SEGA. To further enhance its resilience, we substitute the weighted-average aggregation in Gossip-SEGA with a norm-penalized approximation, thereby developing a Byzantine-resilient decentralized algorithm, namely RED-SEGA.Theoretically, we derive sufficient conditions for both consensus among reliable agents and (sub)linear convergence rate of RED-SEGA under strong convexity, general smoothness, and ergodic connectivity. Unlike filtering or screening-based defenses constrained by a strict breakdown threshold (e.g., a 50\% breakdown point for geometric median and trimmed mean), our theoretical guarantees hold provided that the expected reliable subgraph remains connected, without imposing a hard breakdown point or requiring prior knowledge of the number of Byzantine agents. This is challenging, as the convergence and consensus errors must be bounded within a transformed variable-metric geometry, where the inherent complexities are further compounded by adversarial Byzantine agents and dynamic topologies. The effectiveness and resilience of RED-SEGA are validated through multiple case studies in decentralized IoT networks under various Byzantine attacks.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-12T14:45:56Z</published>
-    <arxiv:comment>21 pages, 39 figures</arxiv:comment>
+    <arxiv:comment>21 pages, 56 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Jinhui Hu</name>
@@ -5707,12 +5726,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.11239v1</id>
-    <title>An augmented Lagrangian algorithm for constrained nonlinear least-squares</title>
-    <updated>2026-07-13T08:24:16Z</updated>
-    <link href="https://arxiv.org/abs/2607.11239v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.11239v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We present an algorithm for solving nonlinear least-squares problems subject to a mix of nonlinear and linear constraints. The nonlinear constraints are handled by reformulating the objective as the augmented Lagrangian function while linear constraints are handled directly. Each iteration consists of approximately solving a linearly constrained problem by means of a gradient projection technique. Our approach also involves a structured approximation of the augmented Lagrangian Hessian. We show global convergence of the method and assess the performance through numerical experiments.</summary>
+    <id>http://arxiv.org/abs/2607.11239v2</id>
+    <title>A structured quasi-Newton augmented Lagrangian algorithm for nonlinear least squares with linear and nonlinear constraints</title>
+    <updated>2026-11-23T13:19:59Z</updated>
+    <link href="https://arxiv.org/abs/2607.11239v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.11239v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present an algorithm for solving nonlinear least-squares problems subject to a mix of nonlinear constraints, linear equalities, and bounds. The nonlinear constraints are handled through an augmented Lagrangian reformulation of the objective, while the linear constraints are kept explicit. Each outer iteration therefore requires the approximate minimization of the augmented Lagrangian over a polyhedron, which we carry out with a gradient projection technique combined with a trust-region step computation. To capture the second-order information specific to the least-squares structure, we approximate the Hessian of the augmented Lagrangian by a Gauss--Newton term corrected by a structured quasi-Newton update, activated by a hybrid switching rule. The correction is built from a secant equation that we derive for the augmented Lagrangian itself. The outer iteration follows the augmented Lagrangian framework of Conn, Gould, Sartenaer and Toint for linearly constrained subproblems, for which we provide an explicit inner solver: a trust-region method whose Cauchy point is computed along nested faces of the polyhedron, without any projection onto it, and safeguarded by classical active-set devices, namely the release of bounds based on least-squares multiplier estimates and $\varepsilon$-active bounds. We prove that this inner solver satisfies the stopping rule required by the outer analysis, which yields global convergence of the overall method to a first-order critical point, and report numerical experiments. Our method outperforms an augmented Lagrangian solver built on the same outer update rules but without least-squares structure, and is competitive in computation time with a state-of-the-art solver for nonlinear programming.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-13T08:24:16Z</published>
@@ -5760,12 +5779,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.11335v1</id>
-    <title>Minimizing Benchmark-Relative Drawdown Duration via Occupation Time Penalization</title>
-    <updated>2026-07-13T09:53:18Z</updated>
-    <link href="https://arxiv.org/abs/2607.11335v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.11335v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study a continuous-time portfolio optimization problem in which an investor is evaluated relative to a non-replicable benchmark and seeks to control the persistence of benchmark-relative underperformance. We introduce a benchmark-relative drawdown-duration criterion that penalizes the expected discounted time spent in unfavorable benchmark-relative performance states. Despite the path dependence induced by benchmark-relative drawdowns, we show that the problem admits a one-dimensional Markovian representation and derive the associated Hamilton-Jacobi-Bellman equation. We obtain an explicit projection-based characterization of the optimal feedback control, establish a verification theorem, and identify geometric settings under which the associated closed-loop reflected diffusion admits a unique strong solution. Our results provide a tractable downside-risk-oriented alternative to classical benchmark-tracking formulations and reveal a novel projection-based control structure for benchmark-relative risk management.</summary>
+    <id>http://arxiv.org/abs/2607.11335v2</id>
+    <title>Minimizing the Time Spent in Critical Benchmark-Relative Drawdown</title>
+    <updated>2026-12-10T14:21:20Z</updated>
+    <link href="https://arxiv.org/abs/2607.11335v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.11335v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We minimize the probability that benchmark-relative drawdown exceeds a prescribed tolerance at an independent exponential evaluation date. Equivalently, we minimize expected discounted time above the tolerance. A scalar ODE determines the value function. The optimal exposure is a state-dependent projection below the tolerance and is constant above it. The resulting reflected diffusion has a unique strong solution even if the feedback jumps at the threshold. We also solve the long-run average problem over all admissible controls. Its value is strictly below one if and only if the maximal attainable relative log-growth rate is positive. Both the optimized fixed-window fractions and the normalized discounted values converge to this long-run value.</summary>
     <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-13T09:53:18Z</published>
@@ -5836,11 +5855,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.11449v3</id>
+    <id>http://arxiv.org/abs/2607.11449v4</id>
     <title>Robust sensor coverage in the presence of spatial obstacles and exclusion zones</title>
-    <updated>2026-08-28T10:26:37Z</updated>
-    <link href="https://arxiv.org/abs/2607.11449v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.11449v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-14T09:07:31Z</updated>
+    <link href="https://arxiv.org/abs/2607.11449v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.11449v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this article, we develop a robust optimization framework for obstacle-aware aerial directional sensor networks operating under positional uncertainty using a sector-based sensing model. The monitoring area is discretized into grid points and a unified geometric formulation is developed to model directional sensing while explicitly accounting for obstacle-induced visibility loss and exclusion regions. To enhance sensing performance under uncertainty, three progressive optimization strategies, namely robust aerial grid coverage (RAGC), robust aerial target coverage (RATC) and robust aerial target scheduling (RATS), are proposed. The framework employs robust orientation optimization based on the radius of robust feasibility to maximize effective grid and target coverage under sensor perturbations, followed by a target-aware sleep scheduling mechanism that minimizes the number of active sensors without compromising target monitoring. Extensive simulations under varying target distributions, obstacle configurations, uncertainty levels and sensor failure scenarios demonstrate that the proposed framework achieves robust and energy-efficient sensing while consistently outperforming representative approaches from the literature in terms of coverage quality, target monitoring and sensor utilization.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-13T11:59:54Z</published>
@@ -5853,12 +5872,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.11460v2</id>
-    <title>First-Order Methods for Wasserstein Distributionally Robust Constrained Optimization</title>
-    <updated>2026-09-17T09:01:28Z</updated>
-    <link href="https://arxiv.org/abs/2607.11460v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.11460v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We consider constrained problems in which input data are affected by errors. In such settings, Wasserstein distributionally robust optimization provides a principled framework to mitigate model risk by optimizing against worst-case data distributions within Wasserstein ambiguity sets. However, the numerical resolution of the resulting problems remains challenging, especially in constrained settings. In this paper, we provide a general, practical way to solve Wasserstein distributionally robust formulations in the presence of constraints. Our approach only requires a linear minimization oracle for the feasible set, and combines two key ingredients: (i) an entropic regularization of the distributionally robust value function, which makes it possible to compute stochastic gradient estimators, and (ii) a stochastic Frank-Wolfe algorithm, which minimizes the regularized robust objective while naturally handling constraints. We illustrate the method, its tractability, and its interests against empirical risk minimization, on two problems: the traffic assignment and the minimum quadratic spanning tree.</summary>
+    <id>http://arxiv.org/abs/2607.11460v4</id>
+    <title>First-Order Methods for Wasserstein Distributionally Robust Mixed-Integer Optimization</title>
+    <updated>2026-12-09T11:27:26Z</updated>
+    <link href="https://arxiv.org/abs/2607.11460v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.11460v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider mixed-integer optimization problems in which the input data is subject to uncertainty. We address this with Wasserstein distributionally robust optimization (WDRO), which minimizes the expected cost under the worst-case distribution within a Wasserstein ball around the empirical distribution of the data. The resulting problems are generally computationally challenging, since the robust objective is nonsmooth and the worst-case distribution has no closed form. We propose a general WDRO method that only requires a gradient oracle for the loss and a linear minimization oracle for the relaxed feasible set. This method combines three aspects: (i) entropic regularization of the robust objective, (ii) a stochastic Frank-Wolfe algorithm to solve convex problems, (iii) a branch-and-bound algorithm based on these convex relaxations that searches for integer solutions and certifies them with high probability. We illustrate the method on two operations research problems: the traffic assignment and quadratic spanning tree problems (it is tractable on both, and the computed solutions are consistently robust to shifts of the data distributions).</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-13T12:09:01Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -6460,16 +6479,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.12473v1</id>
+    <id>http://arxiv.org/abs/2607.12473v2</id>
     <title>Variable-Lattice-Density Optimization of Pin-Fin Heat Sinks under High-Reynolds-Number Flow Conditions</title>
-    <updated>2026-07-14T08:00:42Z</updated>
-    <link href="https://arxiv.org/abs/2607.12473v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.12473v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This study extends variable-lattice-density optimization to high-Reynolds-number flows for the design of periodically arranged pin-fin heat sinks. Effective permeability and drag coefficient are identified from unit-cell Reynolds-averaged Navier--Stokes analyses of cylindrical pin-fin arrays and incorporated into a reduced model based on the Darcy--Forchheimer law for macroscopic design exploration. To enable stable optimization under high-Reynolds-number conditions, a dual-mesh framework is introduced, in which the flow field and sensitivities are evaluated on a fine mesh, whereas the design variables are updated on a coarse mesh corresponding to the unit-cell arrangement. For the base condition, the $L_2$ norm of the temperature deviation from the area-averaged temperature is decreased from 4.38 K to 1.00 K in the reduced model, and geometry-resolved analysis of the reconstructed design confirms a reduction from 5.98 K to 1.17 K. Additional calculations with higher inlet velocities and modified outlet locations show that the proposed method captures the dominant flow-redistribution trends under different operating and geometric conditions, although the thermal objective became less accurate when local solid-temperature variations became pronounced. These results indicate that the proposed approach is useful as practical design-exploration for identifying candidate pin-fin heat sink configurations under high-Reynolds-number conditions.</summary>
+    <updated>2026-12-01T06:43:42Z</updated>
+    <link href="https://arxiv.org/abs/2607.12473v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.12473v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study extends variable-lattice-density optimization to high-Reynolds-number flows for the design of periodically arranged pin-fin heat sinks. The effective permeability and Forchheimer coefficient are identified from unit-cell flow analyses of cylindrical pin-fin arrays and incorporated into a reduced model based on the Darcy--Forchheimer law for macroscopic design exploration. To enable stable optimization under high-Reynolds-number conditions, a dual-mesh framework is introduced, in which the flow field and sensitivities are evaluated on a fine mesh, whereas the design variables are updated on a coarse mesh corresponding to the unit-cell arrangement. For the baseline condition, geometry-resolved Reynolds-averaged Navier--Stokes (RANS) analysis of the reconstructed design gives a reduction in the root-mean-square deviation of temperature from its area-weighted mean from 4.27 K to 0.942 K, while the reduced model predicts a reduction from 4.00 K to 0.901 K. Additional calculations with higher inlet velocities and modified outlet locations show that the proposed method captures the dominant flow-redistribution trends under different operating and geometric conditions, although agreement in the thermal objective deteriorates when the geometry-resolved RANS results exhibit pronounced intra-solid temperature variations. These results indicate that the proposed approach is useful as a practical design-exploration method for identifying candidate pin-fin heat sink configurations under high-Reynolds-number conditions.</summary>
     <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-14T08:00:42Z</published>
     <arxiv:primary_category term="physics.flu-dyn"/>
+    <arxiv:journal_ref>Applied Thermal Engineering 312 (2027) 134173</arxiv:journal_ref>
     <author>
       <name>Yoshikatsu Furusawa</name>
     </author>
@@ -6482,6 +6502,8 @@
     <author>
       <name>Kentaro Yaji</name>
     </author>
+    <arxiv:doi>10.1016/j.applthermaleng.2026.134173</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.applthermaleng.2026.134173" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2607.12476v1</id>
@@ -6649,12 +6671,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.12867v1</id>
+    <id>http://arxiv.org/abs/2607.12867v2</id>
     <title>Quiz Show Games: Searching with Bimodal Hiding</title>
-    <updated>2026-07-14T15:19:33Z</updated>
-    <link href="https://arxiv.org/abs/2607.12867v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.12867v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We consider a quiz show game in which a contestant is presented with a sequence of questions. Each time the contestant answers a question correctly, she receives a prize and proceeds to the next question; the probability of answering each question correctly is given. If the contestant answers a question incorrectly, she receives a consolation prize and the game ends. The contestant's problem of determining the optimal order in which to answer questions, for known fixed parameters, is a classic one studied in Kadane (1969), and admits a simple index-based solution. We consider game-theoretic versions of this problem in which a game show host can choose how to allocate a fixed prize budget. Our models are motivated by operational search problems in national security involving reconnaissance missions and inspecting for evidence of nuclear enrichment, as well as certain scheduling problems. We study three variants of the game, corresponding to different ways in which the host can distribute the prize money. For the first variant, we provide complete closed-form solutions, including equilibrium strategies and the value of the game. We reduce the second variant to a game solved in the literature. For the third variant, we obtain partial results by analyzing a more general game with a geometric structure.</summary>
+    <updated>2026-12-04T22:10:06Z</updated>
+    <link href="https://arxiv.org/abs/2607.12867v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.12867v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider a quiz show game in which a contestant is presented with a sequence of questions. Each time the contestant answers a question correctly, she receives a prize and proceeds to the next question; the probability of answering each question correctly is given. If the contestant answers a question incorrectly, she receives a consolation prize and the game ends. The contestant's problem of determining the optimal order in which to answer questions, for known fixed parameters, is a classic one studied in Kadane (1969), and admits a simple index-based solution. We consider simultaneous move, zero-sum game-theoretic versions of this problem in which a game show host can choose how to allocate a fixed prize budget. In contrast to classical search games where hidden value is captured only upon a single successful outcome, our models capture bimodal hiding, in which value or information is hidden across two distinct outcome modes. Our models are motivated by operational search problems in national security involving reconnaissance missions and overt inspections for evidence of nuclear enrichment, as well as certain unreliable-machine scheduling problems. We study three variants of the game, corresponding to differing degrees of flexibility in how the host can distribute the prize money. For the first variant (fixed consolation prizes), we provide complete closed-form solutions, including equilibrium strategies and the value of the game. We reduce the second variant (fixed total prize budget) to a polymatroid game solved in the literature. For the third variant (separately fixed main and consolation budgets), we analyze a more general game with a geometric structure defined by the Minkowski sum of two simplices. We derive a complete characterization of the game value and optimal strategies via a one-dimensional convex optimization problem.</summary>
     <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-14T15:19:33Z</published>
@@ -7690,11 +7712,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.14965v2</id>
+    <id>http://arxiv.org/abs/2607.14965v3</id>
     <title>Statistical Inference for Scenario-Based Dynamic Optimization under Uncertainty</title>
-    <updated>2026-09-16T23:31:22Z</updated>
-    <link href="https://arxiv.org/abs/2607.14965v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.14965v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-25T23:38:31Z</updated>
+    <link href="https://arxiv.org/abs/2607.14965v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.14965v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>Motivated by batch and semi-batch process operation, we study finite-horizon open-loop dynamic optimization problems with uncertain parameters. A common computational approach replaces the expected performance criterion by an average over finitely many sampled parameter realizations. We develop a statistical theory for the resulting sample-based optimal value as an estimator of the population optimal value. The analysis is based on a stability estimate showing that terminal losses depend Lipschitz continuously on the time-integrated control, which records the cumulative input delivered up to each time. This estimate yields a functional central limit theorem for the sample-based objective and a statistical limit theorem for the corresponding optimal value error. As a consequence, we obtain confidence intervals for the population optimal value. When the population optimizer is unique, the limit is Gaussian and leads to a plug-in confidence interval. When multiple optimal policies may exist, we use a subsampling confidence interval that does not require uniqueness. The methodology is illustrated on two fed-batch case studies in which feed-rate profiles are optimized under parametric uncertainty.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
@@ -8262,16 +8284,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.16003v1</id>
+    <id>http://arxiv.org/abs/2607.16003v2</id>
     <title>Accelerated Exact Recovery from Noisy Data via Averaging and Noise-Aware Adaptive Bregman-Kaczmarz</title>
-    <updated>2026-07-17T14:39:17Z</updated>
-    <link href="https://arxiv.org/abs/2607.16003v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.16003v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-26T14:31:46Z</updated>
+    <link href="https://arxiv.org/abs/2607.16003v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.16003v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>The adaptive Bregman-Kaczmarz method recovers the exact, noise-free solution of a linear inverse problem even when every measurement it queries is corrupted, provided the corruption is fresh, independent and zero-mean. A block version was proposed for parallel hardware, but whether larger blocks actually converge faster was left open. We show the answer hinges on how the block is used: replacing the block sum with a block average collapses the analysis onto a single positive-semidefinite matrix, through which we prove that the guaranteed convergence improves monotonically with the batch size, with a total gain governed by the stable rank of the system matrix. We then address heterogeneous noise by introducing a noise-aware weighting that down-weights unreliable measurements, and prove it is strictly better than uniform weighting whenever the noise is not proportional to the row norms - a condition that essentially never holds in practice. The two improvements are compatible and their benefits combine. Finally, we show the adaptive step size interpolates automatically between a fast initial phase and a slowly vanishing tail that carries the error exactly to zero, and we explain how its hyperparameters can be estimated without knowing the true solution. Numerical experiments under sparse, heterogeneous noise illustrate these findings and confirm that the heuristic estimates produce effective step sizes.</summary>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-17T14:39:17Z</published>
-    <arxiv:comment>33 pages, 6 figures</arxiv:comment>
+    <arxiv:comment>36 pages, 8 figures. Accepted to Inverse Problems Journal</arxiv:comment>
     <arxiv:primary_category term="math.NA"/>
     <author>
       <name>Lionel Tondji</name>
@@ -8282,6 +8304,8 @@
     <author>
       <name>Idriss Tondji</name>
     </author>
+    <arxiv:doi>10.1088/1361-6420/aec623</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1361-6420/aec623" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2609.18992v2</id>
@@ -8387,11 +8411,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.16188v1</id>
+    <id>http://arxiv.org/abs/2607.16188v2</id>
     <title>Optimal control of symmetry-breaking dynamics near criticality</title>
-    <updated>2026-07-17T17:59:13Z</updated>
-    <link href="https://arxiv.org/abs/2607.16188v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.16188v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-25T07:07:23Z</updated>
+    <link href="https://arxiv.org/abs/2607.16188v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.16188v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study the problem of optimal control for dynamical systems near a pitchfork bifurcation, motivated by the role of external cues in guiding symmetry-breaking transitions in cell-fate selection and other natural processes. Using an asymptotic expansion of the optimality conditions obtained from the Pontryagin maximum principle, the leading-order optimal control law for a general n-dimensional system is examined across three dynamical regimes distinguished by scaling of control strength with respect to the distance from criticality. While in the strong control limit the results reduce to known approximations from linear-quadratic control, we derive generalized amplitude equations for the co-evolution of state and costate variables describing the optimized trajectory in the weak and intermediate control regimes. These control normal forms are validated against numerical solutions of the full optimal control problem for a canonical model of a bistable biochemical switch. The bifurcation structure of the optimal control problem is analyzed in the weak control regime. Finally, we demonstrate the construction of asymptotic solutions in the long time limit in this regime using boundary-layer methods.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-17T17:59:13Z</published>
@@ -8670,11 +8694,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.16798v1</id>
+    <id>http://arxiv.org/abs/2607.16798v2</id>
     <title>Benchmarking Optimization Algorithms with Quality Profiles and Test Set Profiles</title>
-    <updated>2026-07-18T12:40:11Z</updated>
-    <link href="https://arxiv.org/abs/2607.16798v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.16798v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-07T18:01:55Z</updated>
+    <link href="https://arxiv.org/abs/2607.16798v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.16798v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We propose a couple of novel tools for benchmarking optimization algorithms which possibly converge to different solutions on a test set: the quality profiles and the test set profiles. Their aim is to assess and compare algorithms in terms of quality (i.e. value of the objective function) of the obtained solutions, as well as to assess the consistency of the test set. A key distinguishing feature of the quality profiles we propose is its comparative deterministic procedure that emphasizes the accuracy of the solution, rather than the computational burden of solvers. In this regard, several test set--dependent approaches for both comparing and ranking algorithms have already been proposed in the literature, representing widely used benchmarking procedures. We believe that the joint use of such procedures, along with the novel quality profiles detailed here, should enhance the benchmarking process, in all those cases where the comparison encompasses exact methods as well as heuristics. Moreover, the literature on numerical optimization seems to have paid less attention, in the last decade, to determining how appropriate a test set used for benchmarking the selected solvers may be. This motivates the introduction of test set profiles, which assess the appropriateness of a test set and represent the flip side of evaluating the robustness of the solvers on that test set. This paper also includes extensive numerical experiments, showing the usefulness of quality profiles in both smooth and nonsmooth (derivative--free) optimization, along with the reference to a MATLAB code for plotting quality profiles and test set profiles.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-18T12:40:11Z</published>
@@ -8881,6 +8905,8 @@
     <author>
       <name>Agathoklis Giaralis</name>
     </author>
+    <arxiv:doi>10.1016/j.oceaneng.2026.129403</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.oceaneng.2026.129403" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2607.16977v1</id>
@@ -9258,12 +9284,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.17491v3</id>
-    <title>Supply Chain Networks</title>
-    <updated>2026-07-26T03:39:12Z</updated>
-    <link href="https://arxiv.org/abs/2607.17491v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.17491v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This study provides a quantitative framework for analysis of systemic demand uncertainty and risk propagation cascades across general supply chain networks. By leveraging properties derived from stochastic networks embedded within a Newsvendor paradigm, we model multi-echelon networks under equilibrium and transient operational regimes. We mathematically validate that the systemic volatility behavior commonly referred to as the Bullwhip effect persists entirely as an unavoidable, inherent topological property of coordinated logistics networks, independent of traditional operational noise or information visibility constraints. Extending this paradigm to transient environments, we model inventory drawdown horizons as a multi-dimensional Skorokhod reflection problem. Crucially, we endogenize market-clearing feedback loops by incorporating non-linear price elasticity mechanisms and dynamic trade relation rebalancing, demonstrating how decentralized rational actions co-evolve with physical capacity bottlenecks and can accelerate systemic network degradation. Finally, we operationalize the framework through a data-driven numerical experiment mapping global oil trade dynamics, showing how localized chokepoint disruptions, such as a capacity shock in the Strait of Hormuz, trigger non-linear cascading stockouts and systemic reallocation across sovereign buffers over time.</summary>
+    <id>http://arxiv.org/abs/2607.17491v4</id>
+    <title>Supply Chain Networks: Equilibrium, Sensitivity, Dynamics and Shortage Games</title>
+    <updated>2026-11-22T21:27:47Z</updated>
+    <link href="https://arxiv.org/abs/2607.17491v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.17491v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We model production in a supply chain network in which every node sets a Newsvendor order target, upstream demand is the sum of downstream orders routed through a substochastic matrix, and every node has a capacity. The clearing vector of production quantities is the unique Nash equilibrium of the ordering game and the unique optimal solution of a linear program, and it has the form of the Eisenberg--Noe interbank clearing model. Nodes that produce their order target are hedged; the others are unhedged. We give comparative statics and a closed form for the stationary covariance of node demands. Inventory drawdown after a capacity shock is a Skorokhod reflection problem with a closed-form solution: the network and the unhedged nodes determine who is eventually rationed and by how much, and inventories determine when. When rationed nodes can inflate their orders, the equilibria never lower aggregate deliveries and can make suppliers with no physical shortage unhedged. With endogenous prices, a per-epoch price equilibrium exists and, under mild conditions, is unique when supply is price-elastic. We illustrate the model on global crude-oil trade.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
@@ -9514,12 +9540,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.17904v4</id>
-    <title>Reflected Schrodinger Bridge Problem over Sub-Riemannian Manifold</title>
-    <updated>2026-07-24T13:00:51Z</updated>
-    <link href="https://arxiv.org/abs/2607.17904v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.17904v4" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We formulate and solve the reflected sub-Riemannian Schrödinger bridge (SB) problem: minimum-energy transport of probability distributions on a bounded domain for underactuated dynamics with degenerate diffusion and hard state constraints. The main difficulties are geometric and degeneracy: Euclidean normal reflection is generally incompatible with the horizontal subbundle, since it may push the process in directions not generated by the admissible control and noise fields. Also, the reference measure may not have full support. We address these by introducing an intrinsic oblique reflection mechanism that is compatible to the sub-Riemannian structure. Under Hörmander and non-characteristic boundary assumptions, we prove that the reflected degenerate reference process admits a smooth, strictly positive transition density. The resulting optimal control is characterized by a forward--backward PDE system with asymmetric boundary conditions: an oblique Neumann condition for the backward factor and a normal no-flux condition for the forward factor. Since explicit transition densities are generally not available in this setting, we develop a PDE-based Sinkhorn iteration that enforces these boundary conditions directly. Our examples reveal that SB depends on the topology of the domain and the geometry of the diffusion.</summary>
+    <id>http://arxiv.org/abs/2607.17904v5</id>
+    <title>Reflected Schrödinger Bridge Problem over Noncharacteristic Sub-Riemannian Manifolds</title>
+    <updated>2026-11-25T09:46:43Z</updated>
+    <link href="https://arxiv.org/abs/2607.17904v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.17904v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We formulate and solve the reflected sub-Riemannian Schrödinger problem: minimum-energy transport of probability distributions for underactuated dynamics with degenerate diffusion on a bounded domain. Since Euclidean normal reflection is generally incompatible with the horizontal subbundle, we construct an intrinsic reflection field from the geometry of the diffusion; it is well-defined when the boundary is non-characteristic, structurally delimiting the theory. Under appropriate assumptions, we establish the existence of a smooth, positive transition density for the reference law, and the optimal control is characterized by a mild Schrödinger system with asymmetric boundary conditions, determined by the reflection field, Popp measure, sub-Riemannian fields and Itô drift. This characterization yields a PDE-based Sinkhorn iteration that enforces these conditions directly, without evaluating the unavailable transition kernel.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-20T12:49:17Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -9732,14 +9758,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.18453v1</id>
-    <title>A National-Scale EV Charging Scheduling Framework: Optimal Detour Routing Under Infrastructure Capacity Constraints</title>
-    <updated>2026-07-20T19:03:46Z</updated>
-    <link href="https://arxiv.org/abs/2607.18453v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.18453v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>As electric vehicle (EV) adoption grows, quantifying the scheduling burden and economic cost of long-distance travel under the existing charging infrastructure becomes increasingly important for infrastructure planning and policy. This paper presents a scalable, optimization-based framework for scheduling EV charging stops along real-world charging stations and simulated long-distance personal vehicle trajectories across the United States using POLARIS. Taking the existing charging network as fixed input, the framework minimizes total detour and queuing costs for each vehicle while respecting plug capacity constraints at each station. The methodology proceeds in three phases: (i) infeasibility pruning via a forward-pass reachability heuristic, (ii) per-vehicle optimal charging schedule computation via dynamic programming on a directed acyclic graph, and (iii) capacity-aware iterative congestion resolution through a penalty-based heuristic that augments detour costs at congested stations, with a first-in, first-out queue fallback. Applied to approximately 2.7M origin--destination vehicle trajectories derived from a 1\% sample of national personal travel demand within the POLARIS agent-based transportation simulation framework and covering 14,260 DC fast charging stations with 68,641 plugs from the Alternative Fuels Station Locator, the framework produces capacity-feasible schedules in under 1.3 hours on a 128-core high-performance computing cluster without requiring any commercial optimization solver. A three-tier economic analysis spanning operational costs, total cost of ownership, and amortized infrastructure investment is conducted to evaluate EV cost competitiveness relative to internal combustion engine vehicles across scenarios.</summary>
+    <id>http://arxiv.org/abs/2607.18453v2</id>
+    <title>National-scale scheduling of long-distance electric vehicle charging under plug capacity</title>
+    <updated>2026-11-22T17:01:30Z</updated>
+    <link href="https://arxiv.org/abs/2607.18453v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.18453v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Can today's U.S. public charging network serve long-distance trips by electric vehicles (EVs), and at what cost to travelers? We plan the charging stops of 2.2 million long-distance trips that need en-route charging, from a 1% sample of a one-month simulation, through the contiguous U.S. fast-charging network. Plans value detour, charging, and waiting time. Charging to a fixed battery level makes each trip's problem a shortest path, solved exactly; common modeling shortcuts can reverse the cost comparison. For trips competing for plugs, we compare four coordination methods, from none to reservations by departure time; the best two come within 2.2% and 6.1% of the best known solutions on small cases. First, if every plug serves every EV, existing fast chargers can reach 98.5% of the trips that need to charge, excluding those with an overly long link, with under four stops and about seven minutes of detour. Second, charging speed and electricity price decide the cost comparison: at \$0.15 per kWh, the EV is cheaper only for travelers valuing their charging time below \$11 per hour with 50 kW, or \$111 per hour with 350 kW chargers; at \$0.45 per kWh, it costs more at either speed. Third, without coordination, long queues form at several hundred small stations at 50 kW while nearby larger ones are less busy. If every trip books a plug, almost all waiting disappears on all trips at 350 kW for under a minute of extra detour, and at \$0.15 per kWh the EV trip stays about 21% cheaper.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-20T19:03:46Z</published>
+    <arxiv:comment>35 pages, 3 figures, 12 tables; includes supplementary material</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Taner Cokyasar</name>
@@ -9796,6 +9823,21 @@
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Zhipeng Deng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.08015v1</id>
+    <title>A Near-Linear-Time Solver for Bilevel Congestion Network Design via Directed Nonlinear Laplacian Flow</title>
+    <updated>2026-07-20T23:44:25Z</updated>
+    <link href="https://arxiv.org/abs/2612.08015v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.08015v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Bilevel traffic network design-optimizing tolls or capacities over a lower-level user equilibrium-is nonconvex and NP-hard. Every practical method needs, at each outer step, an equilibrium solve plus an equilibrium sensitivity; the sensitivity has been near-linear in the number of design variables since Tobin and Friesz (1988), but computing it requires factorizing the equilibrium Jacobian, which grows superlinearly, capping exact design near a hundred links versus metropolitan-scale forward assignment. We remove that bottleneck. The directed user equilibrium with separable costs is a source-form nonlinear Laplacian flow (NLF) $Bρ(B^\topφ-τ)=d$ whose Newton Jacobian, despite the one-sided rectified edge law, remains a symmetric weighted graph Laplacian on the active subgraph. Both the forward equilibrium and the adjoint design gradient reduce to near-linear-time Laplacian solves via a smoothing homotopy. On Sioux Falls, NLF matches Frank-Wolfe and finite-difference sensitivities, and toll design matches the best marginal-cost toll. Confirmed on $96$ real irregular graphs up to $6\times10^6$ arcs, NLF's wall-clock scales near-linearly while direct factorization scales superlinearly and exhausts memory at scale; NLF wins beyond about $10{,}000$ arcs. The advantage is specific to poorly-separable networks; on near-planar road networks, nested dissection is already near-optimal. We extend the framework to multicommodity logit stochastic user equilibrium, solved by a block-diagonal preconditioner in single- to low-double-digit iterations, with the adjoint returning all toll gradients in one solve; on Sioux Falls and Anaheim, destination-bundled design cuts total system travel time by $7.7$-$13.1\%$.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-20T23:44:25Z</published>
+    <arxiv:comment>21 pages, 2 figures. Code and reproduction scripts: https://github.com/orenlivne/dnlf</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Oren E. Livne</name>
     </author>
   </entry>
   <entry>
@@ -10429,11 +10471,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.19835v1</id>
+    <id>http://arxiv.org/abs/2607.19835v2</id>
     <title>Beyond recency and magnitude: Learning-aware uncertainty estimation for safety stock under evolving forecast-error distributions</title>
-    <updated>2026-07-22T07:16:15Z</updated>
-    <link href="https://arxiv.org/abs/2607.19835v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.19835v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-14T22:31:16Z</updated>
+    <link href="https://arxiv.org/abs/2607.19835v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.19835v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We develop a non-parametric approach to refine forecast-error histories for safety stock estimation without relying on error magnitude or recency alone. Using forecast-error data from a fast-moving consumer goods environment, we show that one year of errors is insufficient to characterize service-level risk, while pooling several years is problematic because error distributions change over time. Non-parametric annual comparisons indicate a progressive reduction in bias and dispersion, consistent with learning in the forecasting process. We propose LOWDII (Leave-One-Out Wasserstein Distributional Influence Index), a diagnostic that evaluates the distributional influence of each historical forecast error on the empirical uncertainty distribution used for safety stock calibration. LOWDII identifies observations whose influence is disproportionate to their representativeness, separating transient distortions from persistent tail behaviour without imposing parametric assumptions. We evaluate the method in a discrete-event simulation using subsequent-year demand realizations as validation. The results show that LOWDII achieves the target service level while reducing average stock by 5.1% to 22.6% relative to benchmark methods. From a managerial perspective, LOWDII helps firms translate improvements in the forecasting process into safety stock decisions, avoiding the projection of obsolete historical errors into the future and capturing the economic benefit of lower uncertainty requirements earlier.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-22T07:16:15Z</published>
@@ -10479,54 +10521,6 @@
     <author>
       <name>Charles Bertucci</name>
       <arxiv:affiliation>CEREMADE</arxiv:affiliation>
-    </author>
-  </entry>
-  <entry>
-    <id>http://arxiv.org/abs/2607.19944v1</id>
-    <title>Optimal Placement of Docking Stations and Resident AUVs for Subsea Pipeline Inspection</title>
-    <updated>2026-07-22T09:17:46Z</updated>
-    <link href="https://arxiv.org/abs/2607.19944v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.19944v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>A two-stage mixed-integer linear programming framework is introduced for subsea pipeline incident response planning, jointly optimizing Subsea Docking Plate (SDP) placement and resident autonomous underwater vehicle allocation to minimize both maximum and average response times under spatial uncertainty. Phase 1 minimizes the maximum response time across all potential leak locations. Phase 2 reduces the average response time subject to the maximum bound. A case study based on the Johan Sverdrup oil and gas field in Norway, with 9 SDP options and 33 pipelines, shows that just a few well-placed SDPs are enough to achieve top performance. A cost versus time Pareto analysis reveals the trade-off between deployment expenditure and response efficiency, providing actionable guidance for designing resilient and cost-effective subsea inspection networks.</summary>
-    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
-    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
-    <published>2026-07-22T09:17:46Z</published>
-    <arxiv:comment>Author Accepted Manuscript. Published version available in IEEE Journal of Oceanic Engineering. 12 pages, 9 figures</arxiv:comment>
-    <arxiv:primary_category term="math.OC"/>
-    <arxiv:journal_ref>G. Kasparavičiūtė, P. Grippa, K. Skaugset, A. J. Sørensen, and M. Ludvigsen, "Optimal Placement of Docking Stations and Resident AUVs for Subsea Pipeline Inspection," IEEE Journal of Oceanic Engineering, vol. 51, no. 1, 2026</arxiv:journal_ref>
-    <author>
-      <name>Gabrielė Kasparavičiūtė</name>
-    </author>
-    <author>
-      <name>Pasquale Grippa</name>
-    </author>
-    <author>
-      <name>Kjetil Skaugset</name>
-    </author>
-    <author>
-      <name>Asgeir J. Sørensen</name>
-    </author>
-    <author>
-      <name>Martin Ludvigsen</name>
-    </author>
-    <arxiv:doi>10.1109/JOE.2026.3694005</arxiv:doi>
-    <link rel="related" href="https://doi.org/10.1109/JOE.2026.3694005" title="doi"/>
-  </entry>
-  <entry>
-    <id>http://arxiv.org/abs/2607.19965v1</id>
-    <title>Accelerated Stochastic Zeroth-Order Quasar-Convex Optimization</title>
-    <updated>2026-07-22T09:48:50Z</updated>
-    <link href="https://arxiv.org/abs/2607.19965v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.19965v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We consider unconstrained minimization of smooth quasar-convex functions when only noisy function evaluations are accessible through a stochastic zeroth-order oracle. For these non-convex functions, the standard acceleration method relies on subspace-search mechanisms that require first-order information, being therefore unavailable in zeroth-order regimes. In contrast, the alternative and less conventional continuized method enable to avoid such mechanisms. In this work, we design a zeroth-order continuized algorithm, leading to accelerated convergence guarantees that parallel those of smooth convex optimization up to a quasar-convexity parameter. Our method incorporates a mirror step, improving the dimension dependence when there exists sparse solution.</summary>
-    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
-    <published>2026-07-22T09:48:50Z</published>
-    <arxiv:primary_category term="math.OC"/>
-    <author>
-      <name>Eméric Gbaguidi</name>
-    </author>
-    <author>
-      <name>Julien Hermant</name>
     </author>
   </entry>
 </feed>

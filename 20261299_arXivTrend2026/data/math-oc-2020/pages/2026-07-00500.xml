@@ -2,11 +2,59 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/8+Vu9XG/1uQqllHQjISPNTvZlUA</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202607010000 TO 202607312359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T23:11:42Z</updated>
+  <updated>2026-12-18T15:01:09Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202607010000+TO+202607312359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
-  <opensearch:totalResults>729</opensearch:totalResults>
+  <opensearch:totalResults>731</opensearch:totalResults>
   <opensearch:startIndex>500</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2607.19944v1</id>
+    <title>Optimal Placement of Docking Stations and Resident AUVs for Subsea Pipeline Inspection</title>
+    <updated>2026-07-22T09:17:46Z</updated>
+    <link href="https://arxiv.org/abs/2607.19944v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.19944v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A two-stage mixed-integer linear programming framework is introduced for subsea pipeline incident response planning, jointly optimizing Subsea Docking Plate (SDP) placement and resident autonomous underwater vehicle allocation to minimize both maximum and average response times under spatial uncertainty. Phase 1 minimizes the maximum response time across all potential leak locations. Phase 2 reduces the average response time subject to the maximum bound. A case study based on the Johan Sverdrup oil and gas field in Norway, with 9 SDP options and 33 pipelines, shows that just a few well-placed SDPs are enough to achieve top performance. A cost versus time Pareto analysis reveals the trade-off between deployment expenditure and response efficiency, providing actionable guidance for designing resilient and cost-effective subsea inspection networks.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-22T09:17:46Z</published>
+    <arxiv:comment>Author Accepted Manuscript. Published version available in IEEE Journal of Oceanic Engineering. 12 pages, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>G. Kasparavičiūtė, P. Grippa, K. Skaugset, A. J. Sørensen, and M. Ludvigsen, "Optimal Placement of Docking Stations and Resident AUVs for Subsea Pipeline Inspection," IEEE Journal of Oceanic Engineering, vol. 51, no. 1, 2026</arxiv:journal_ref>
+    <author>
+      <name>Gabrielė Kasparavičiūtė</name>
+    </author>
+    <author>
+      <name>Pasquale Grippa</name>
+    </author>
+    <author>
+      <name>Kjetil Skaugset</name>
+    </author>
+    <author>
+      <name>Asgeir J. Sørensen</name>
+    </author>
+    <author>
+      <name>Martin Ludvigsen</name>
+    </author>
+    <arxiv:doi>10.1109/JOE.2026.3694005</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/JOE.2026.3694005" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.19965v1</id>
+    <title>Accelerated Stochastic Zeroth-Order Quasar-Convex Optimization</title>
+    <updated>2026-07-22T09:48:50Z</updated>
+    <link href="https://arxiv.org/abs/2607.19965v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.19965v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider unconstrained minimization of smooth quasar-convex functions when only noisy function evaluations are accessible through a stochastic zeroth-order oracle. For these non-convex functions, the standard acceleration method relies on subspace-search mechanisms that require first-order information, being therefore unavailable in zeroth-order regimes. In contrast, the alternative and less conventional continuized method enable to avoid such mechanisms. In this work, we design a zeroth-order continuized algorithm, leading to accelerated convergence guarantees that parallel those of smooth convex optimization up to a quasar-convexity parameter. Our method incorporates a mirror step, improving the dimension dependence when there exists sparse solution.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-22T09:48:50Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Eméric Gbaguidi</name>
+    </author>
+    <author>
+      <name>Julien Hermant</name>
+    </author>
+  </entry>
   <entry>
     <id>http://arxiv.org/abs/2607.20013v1</id>
     <title>Order-2 Tightness of Block-Sparse SOS Relaxations for One-Layer ReLU Network Verification with a Matching Input-Sharing Graph</title>
@@ -289,11 +337,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.20674v1</id>
+    <id>http://arxiv.org/abs/2607.20674v2</id>
     <title>End-to-End Learning of Safe Optimal Feedback Control in High Dimensions with Control Barrier Function Layers</title>
-    <updated>2026-07-22T19:17:11Z</updated>
-    <link href="https://arxiv.org/abs/2607.20674v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.20674v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-08T23:34:58Z</updated>
+    <link href="https://arxiv.org/abs/2607.20674v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.20674v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We consider the problem of learning high-dimensional semi-global feedback controllers under hard safety constraints enforced by control barrier functions (CBFs). Incorporating CBFs into end-to-end policy training requires embedding a quadratic-program-based safety filter as an optimization layer, but computational and differentiation bottlenecks have largely restricted prior approaches to low-dimensional systems, typically with at most 16 state dimensions. We address this limitation by combining operator splitting with the recently developed Jacobian-Free Backpropagation (JFB) method to enable scalable end-to-end training while preserving hard safety guarantees through the CBF safety filter. We justify this training methodology theoretically using nonsmooth analysis techniques and demonstrate its effectiveness on high-dimensional multi-agent nonlinear control problems with state and control dimensions up to 1200 and 400, respectively.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
@@ -401,11 +449,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.20854v1</id>
+    <id>http://arxiv.org/abs/2607.20854v2</id>
     <title>Structure-Preserving Spectral Dynamic Programming on Compact Lie Groups</title>
-    <updated>2026-07-23T02:23:57Z</updated>
-    <link href="https://arxiv.org/abs/2607.20854v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.20854v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-16T09:46:17Z</updated>
+    <link href="https://arxiv.org/abs/2607.20854v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.20854v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study spectral approximations of the dynamic programming semigroup for finite-horizon optimal control on a connected compact Lie group $G$, and of the associated first-order Hamilton-Jacobi-Bellman equation. The Bellman operator is monotone and non-expansive in the supremum norm, while the Peter-Weyl decomposition of $L^{2}(G)$, on which every Fourier method on $G$ rests, is orthogonal, and the mismatch is quantitative. The natural sup-norm error recursion of the Galerkin iteration is amplified at every step by the Lebesgue constant of the spectral projection, which grows logarithmically on $S^{1}$ and polynomially on compact Lie groups of rank one, including $\mathrm{SO}(3)$, and in computation the iteration violates elementary bounds within a few steps. We restore the dynamic programming structure at the discrete level by replacing the orthogonal projection with spectral filters of Markov type. An auxiliary heat-kernel/vanishing-viscosity scheme yields qualitative sup-norm convergence for Lipschitz data. The main result is a Fejér-type filter on $G$, finite-rank, positivity preserving and non-expansive, together with a convergence theorem at the rate $O(\sqrtδ+\sqrt{ε+1/(δN^2)})$ for Lipschitz data, where $δ$ is the time step, $N$ the spectral resolution and $ε$ the viscosity. The viscosity may be zero, and the coupling $δ=N^{-1}$ then gives the rate $N^{-1/2}$. The proof interprets the filter as a small random perturbation of the controlled dynamics, requires neither a priori regularity of the value function nor a consistency argument in the viscosity sense for the filtering step, and extends to a fully discrete realization based on positive cubature, with exact Wigner transport on $\mathrm{SO}(3)$. Numerical experiments confirm the predicted rates and filter bias and quantify the frame dependence of two chart-based baselines.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
@@ -806,15 +854,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.21773v1</id>
+    <id>http://arxiv.org/abs/2607.21773v2</id>
     <title>Smart predict-then-robustly-optimize</title>
-    <updated>2026-07-23T19:37:17Z</updated>
-    <link href="https://arxiv.org/abs/2607.21773v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.21773v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-23T13:36:30Z</updated>
+    <link href="https://arxiv.org/abs/2607.21773v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.21773v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this paper, we propose and study a robust variant of the smart predict-then-optimize approach that accounts for prediction shifts due to disturbance in the covariate feature space. While traditional integrated-learning-and-optimization models assume that side information is perfectly revealed, empirical data-driven features are frequently corrupted or noisy at the time of decision-making, leading to fragile operational policies. To bridge this gap, we integrate principles of robust optimization directly into the predictive-prescriptive pipeline via a smart predict-then-robustly optimize loss and establish a computationally tractable convex surrogate, designed to hedge against worst-case feature perturbations. On the theoretical front, we formalize the structural validity of this surrogate by proving its approximation error probability decays exponentially according to a sub-Gaussian concentration profile. Furthermore, we establish that under mild assumptions, the surrogate is Fisher consistent with high probability. We also prove necessary conditions under which our framework outperforms standard smart predict-then-optimize and maintain its superiority even when the standard method is equipped with regularized upstream predictions. Numerical experiments validate that our robust framework consistently yields significant performance improvements over standard methods, both in out-of-sample terms and in training stability.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-23T19:37:17Z</published>
+    <arxiv:comment>There is a mathematical flaw in the current version. We are working to correct it and produce a mathematically sound version of the paper</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Aakil Caunhye</name>
@@ -886,12 +935,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.21890v1</id>
+    <id>http://arxiv.org/abs/2607.21890v3</id>
     <title>Stackelberg Games with a Robust Leader</title>
-    <updated>2026-07-24T01:35:26Z</updated>
-    <link href="https://arxiv.org/abs/2607.21890v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.21890v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In this paper we study a Stackelberg game with one leader and multiple followers. Given the leader's control, the followers solve a Nash game with possibly multiple equilibria. We consider a robust leader who considers the worst scenario, namely the followers would select the equilibrium worst for the leader. By using the weak formulation, the problem induces a zero sum game problem with open loop controls, which is time inconsistent. We shall characterize the last problem through an HJB equation on the Wasserstein space of probability measures. The principal-agent problem with one principal and multiple agents can be viewed as a special case of our problem, but with certain constraints.</summary>
+    <updated>2026-12-01T09:09:50Z</updated>
+    <link href="https://arxiv.org/abs/2607.21890v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.21890v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we study a Stackelberg game with one leader and multiple followers. Given the leader's control, the followers solve a Nash game with possibly multiple equilibria. We consider a robust leader who considers the worst scenario, which roughly means that the followers would select an equilibrium worst in certain asymptotic sense for the leader. By using the weak formulation, the problem induces a zero sum game problem with open loop controls, which is time inconsistent. We shall explore heuristically the last problem by using an HJB equation on the Wasserstein space of probability measures, while its rigorous treatment is more involved and is left for future research. The principal-agent problem with one principal and multiple agents can be viewed as a special case of our problem, but with certain constraints.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-24T01:35:26Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -944,11 +993,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.22027v6</id>
+    <id>http://arxiv.org/abs/2607.22027v7</id>
     <title>Learning from Historical Transactions: Robust Supplier Pricing and Stocking with Sparse Data</title>
-    <updated>2026-10-19T13:37:32Z</updated>
-    <link href="https://arxiv.org/abs/2607.22027v6" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.22027v6" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-01T09:00:38Z</updated>
+    <link href="https://arxiv.org/abs/2607.22027v7" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.22027v7" rel="related" type="application/pdf" title="pdf"/>
     <summary>Upstream suppliers often set wholesale prices and stocking levels without direct access to detailed end-market demand information, which is instead held by downstream retailers. We study how a supplier can learn from a small number of historical transactions consisting of wholesale prices, retailer-chosen retail prices, and the resulting demand responses. We develop a robust, nonparametric framework that combines inverse optimization with distributionally robust optimization. Historical retailer decisions are used to restrict the set of demand distributions consistent with the observed transactions, after which the supplier optimizes against the least favorable demand response within this ambiguity set. We further accommodate imperfect retailer decisions through two error models (condition error and price error) and derive tractable worst-case response computations based on linear programs and one-dimensional price searches. Numerical experiments across six demand environments show that incorporating historical decision information can generate substantial profit improvements with only a few transactions and that these gains persist under moderate decision errors.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-24T06:53:00Z</published>
@@ -1232,12 +1281,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.22510v2</id>
+    <id>http://arxiv.org/abs/2607.22510v3</id>
     <title>Fully Convergent Projection-based Methods with Momentum under Nonconvex Geometric Constraints</title>
-    <updated>2026-10-05T09:37:08Z</updated>
-    <link href="https://arxiv.org/abs/2607.22510v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.22510v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Nonlinear optimization problems with complicated, nonconvex, yet geometrically structured constraints can be tackled by projected-gradient methods: under weak regularity assumptions, these approaches were recently proved to possess convergence properties to the strongest stationarity conditions. In this work, we show how momentum terms, commonly used in nonlinear optimization to speed up the convergence process, can be integrated within this algorithmic framework without harming convergence guarantees. Preliminarily, we highlight an intrinsic issue induced by the direct replacement of the negative gradient with a general descent direction within the projected approach. Then, we present suitable backtracking mechanisms for the pre-projection step, allowing us to integrate momentum terms in the direction. By this technique, we can specifically ensure, without any smoothness assumptions, convergence to Mordukhovich stationarity as long as the base directions asymptotically revert to the negative gradient for small stepsizes; moreover, if the base search direction reverts exactly to the negative gradient for the smallest steps, the algorithm is proved to converge to Bouligand and Proximally stationary points, with and without (local) smoothness assumptions respectively. Finally, the proposed procedure is numerically tested on some classes of problems, namely, sparsity and bounded-rank constrained problems; the results indicate that the proposed method is computationally effective, taking advantage of the additional information provided by the momentum term.</summary>
+    <updated>2026-12-14T14:39:20Z</updated>
+    <link href="https://arxiv.org/abs/2607.22510v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.22510v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Nonlinear optimization problems with nonconvex but geometrically structured constraints can be tackled by projected gradient methods: under weak regularity assumptions, these approaches were recently proved to possess convergence properties to the strongest stationarity conditions. In this work, we show how momentum terms, commonly used in nonlinear optimization to speed up the convergence process, can be integrated within this algorithmic framework without harming convergence guarantees. Preliminarily, we highlight an intrinsic issue induced by the direct replacement of the negative gradient with a general descent direction within the projected approach. Then, we present suitable backtracking mechanisms for the pre-projection step, allowing us to integrate momentum terms in the direction. By this technique, we can specifically ensure, without any smoothness assumptions, convergence to Bouligand stationary points as long as the base directions asymptotically revert to the negative gradient for small stepsizes, and to Proximally stationary points under (local) smoothness assumptions. Finally, the proposed procedure is numerically tested on some classes of problems, namely, sparsity-, bounded-rank-, and $\ell_1$-sphere-surface-constrained problems; the results indicate that the proposed method is computationally effective, taking advantage of the additional information provided by the momentum term.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-24T17:31:51Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -1249,12 +1298,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.22865v1</id>
+    <id>http://arxiv.org/abs/2607.22865v2</id>
     <title>Structured Coordination Games on Planar Graphs: a Dual Approach</title>
-    <updated>2026-07-24T19:09:34Z</updated>
-    <link href="https://arxiv.org/abs/2607.22865v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.22865v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Finding Nash equilibria in the pure coordination game is trivial when every player interacts with every other player evenly. However, when players have a relational structure, the question becomes harder to answer. Here, we show that Nash equilibria to the structured coordination game represent a local notion of the Min-cut partition by way of the potential function. Using the standard relationship between partitions and subgraphs in the planar dual, we define a quasimetric space for which Nash equilibria are local minimizers of a global objective. When the game is restricted to only two strategies, these results allow us to construct a dynamic subgraph process which recapitulates the Myopic Best Response dynamics of the coordination game.</summary>
+    <updated>2026-12-15T21:29:34Z</updated>
+    <link href="https://arxiv.org/abs/2607.22865v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.22865v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the pure coordination game, when every player interacts with every other player evenly, the only Nash equilibria are consensus equilibria, where every player uses the same strategy. However, when players have a relational structure, non-consensus Nash equilibria may arise, which are much harder to identify. Here, we show that Nash equilibria of the structured coordination game represent a local notion of the Min-cut partition by way of the potential function. Using the standard relationship between partitions and subgraphs in the planar dual, we define a quasimetric space for which Nash equilibria are local minimizers of a global objective. This connection is equivalent to familiar results in geometric interface evolution in the two-strategy case, and it generalizes those results in the many-strategy case. Thus this connection not only gives an intuitive geometric interpretation of Nash equilibria in the pure coordination game, but it gives a more general way of conceptualizing geometric interfaces.</summary>
     <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-24T19:09:34Z</published>
@@ -1532,15 +1581,13 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.23320v1</id>
+    <id>http://arxiv.org/abs/2607.23320v2</id>
     <title>Support profiles of full-capacity Pareto spectra of order three</title>
-    <updated>2026-07-25T18:24:34Z</updated>
-    <link href="https://arxiv.org/abs/2607.23320v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.23320v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>For a given real matrix $A\in\R^{n\times n}$ of order $n\geq 1$, a Pareto eigenvalue is a scalar $λ\in\R$ for which there exists a nonzero vector $x\in\R^n_+$ such that $Ax-λx\in\R^n_+$ and $\langle x,Ax-λx\rangle=0$. It is knwon that a real matrix of order $n=3$ can have at most $9$ distinct Pareto eigenvalues. We study the matrices for which this maximal number is attained and classify the way in which the $9$ Pareto eigenvalues are produced by their supports.
-  A Pareto eigenvalue may be produced by more than one support. We therefore choose one producing support for each distinct values. The main contribution of this paper is to prove that, for every such choice, the numbers of values assigned to supports of sizes $1$, $2$, and $3$ are necessarily $$
-  (1,5,3),\qquad (2,4,3),\qquad\text{or}\qquad (2,5,2). $$ The proof uses bounds from the order $n=2$ problem and several restrictions on singleton, pair, and full supports. In particular, the graph formed by the pair supports producing $2$ values contains no triangle. These arguments also gives anohter proof that the maximum Pareto capacity in order $3$ is equal to $9$.
-  For each of the $3$ profiles, we give an explicit full-capacity matrix with $9$ regular Pareto eigenvalues. We also prove that each profile occurs on a nonempty Euclidean-open set where every Pareto eigenvalue has a unique producing support.</summary>
+    <updated>2026-11-28T19:37:38Z</updated>
+    <link href="https://arxiv.org/abs/2607.23320v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.23320v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For a given real matrix $A\in\R^{n\times n}$ of order $n\geq 1$, a Pareto eigenvalue is a scalar $λ\in\R$ for which there exists a nonzero vector $x\in\R^n_+$ such that $Ax-λx\in\R^n_+$ and $\langle x,Ax-λx\rangle=0$. It is known that a real matrix of order $n=3$ has at most nine distinct Pareto eigenvalues. The main contribution of this paper is to classify all possible distributions of these nine values among their producing supports when this maximum is attained. In general, a Pareto eigenvalue may be produced by several supports. We show that, in order three, there are at most nine pairs $(J,λ)$ such that the support $J$ produces $λ$. Thus, at full capacity, each of the nine values has a unique producing support. The numbers of values produced on supports of sizes $1$, $2$, and $3$, respectively, form necessarily one of the following triples $$
+  (1,5,3),\qquad (2,4,3),\qquad \text{or}\qquad (2,5,2). $$ Each triple determines the counts on the individual supports up to a simultaneous permutation of the indices. In the proof, we show that the pairs producing two distinct values form a triangle-free graph. Together with the restrictions on singleton and full supports, this also gives an independent proof that the Pareto capacity in order $n=3$ is nine. For each of the three profiles, we give an explicit matrix with nine distinct regular Pareto eigenvalues. We prove that the profile is locally constant at every such matrix, so each profile occurs on a nonempty Euclidean-open set. We also exhibit a path of full-capacity matrices along which the profile changes.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-25T18:24:34Z</published>
     <arxiv:comment>22 pages</arxiv:comment>
@@ -1829,11 +1876,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.23947v1</id>
+    <id>http://arxiv.org/abs/2607.23947v2</id>
     <title>Reverse-Time Diffusion Processes for Discrete Time Linear and Nonlinear Systems with non-Gaussian Noise</title>
-    <updated>2026-07-27T02:46:41Z</updated>
-    <link href="https://arxiv.org/abs/2607.23947v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.23947v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-05T13:57:57Z</updated>
+    <link href="https://arxiv.org/abs/2607.23947v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.23947v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Generative AI relies on finding reverse time models for a discrete-time forward diffusion with non-Gaussian initial state, but uses indirect approaches as there is no theory for direct reversal in discrete time. This paper develops a theory for directly finding reverse diffusions for discrete time nonlinear processes with non-Gaussian states and process noise. We also give a necessary and sufficient condition for the reverse model to be input-affine when the forward process is linear and the process noise Gaussian, and show that for a wide variety of state densities an input-affine reverse diffusion does not exist. This is among several differences between the reversal of stochastic difference equations and their continuous time counterparts.</summary>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -1847,7 +1894,7 @@
       <name>Brian D. O. Anderson</name>
     </author>
     <author>
-      <name>Raghuraman Mudumbai</name>
+      <name>Raghu Mudumbai</name>
     </author>
   </entry>
   <entry>
@@ -2412,16 +2459,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.25049v2</id>
+    <id>http://arxiv.org/abs/2607.25049v3</id>
     <title>FIRMGrasp: A Friction-Informed Risk Margin for Robust Grasp Synthesis</title>
-    <updated>2026-08-06T18:39:18Z</updated>
-    <link href="https://arxiv.org/abs/2607.25049v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.25049v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Classical grasp quality metrics assume one deterministic friction coefficient and therefore cannot assess whether a grasp maintains force closure across plausible friction values. We present FIRMGrasp, a family of grasp quality metrics that incorporates friction uncertainty through Conditional Value-at-Risk (CVaR). At confidence level $β$, we evaluate the force-closure margin at the mean of the adverse friction tail. This evaluation defines the risk-adjusted margin $\varepsilon^{(β)}$, the inscribed-ball radius of the corresponding grasp wrench space. We prove that $\varepsilon^{(β)}$ varies monotonically with $β$, remains differentiable in the grasp parameters, and certifies that any grasp with $\varepsilon^{(β)} &gt; 0$ achieves force closure with probability at least $β$. Across 1,599 LEAP Hand and Allegro Hand grasps, $\varepsilon^{(β)}$ identifies friction-sensitive grasps that receive high nominal Ferrari-Canny scores, and 53% of the nominally force-closed grasps lose closure in the adverse friction tail. The nominal margin ranks a successful grasp above a failed grasp with probabilities of only 0.53 in the shake test and 0.67 in the pick test, whereas $\varepsilon^{(β)}$ achieves 0.63 and 0.78. At an adverse friction coefficient of 0.2, 70% of grasps with positive $\varepsilon^{(β)}$ withstand a simulated lift and lateral pull, compared with 25% of grasps with positive nominal margin and nonpositive $\varepsilon^{(β)}$. We also synthesize grasps with positive $\varepsilon^{(β)}$ for the RealHand L6 and LEAP Hand, both of which retain the object during adverse-friction lifts. In MuJoCo trials with the RealHand L6, 95% of grasps that establish contact and have positive $\varepsilon^{(β)}$ retain the object at the same adverse friction coefficient.</summary>
+    <updated>2026-12-03T22:47:41Z</updated>
+    <link href="https://arxiv.org/abs/2607.25049v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.25049v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Friction uncertainty changes the disturbance wrenches a robotic hand can resist, yet classical force-closure metrics evaluate grasp quality at a single deterministic friction coefficient and can thus miss grasps that fail under reduced contact friction. We present FIRMGrasp, a friction-aware grasp-quality margin evaluated at the lower-tail Conditional Value-at-Risk mean of a friction prior. A positive margin certifies force closure with at least the prescribed probability, carries an explicit reserve against downward friction perturbations, and links to a differentiable distributional margin under stated regularity conditions. Evaluations across grasp datasets and simulated shake and lift trials on primitive and household objects showed improved grasp ranking over nominal epsilon. In 51 simulated LEAP lifts, adverse-tail-certified grasps retained 70% at friction 0.2 versus 25% for grasps certified only at nominal friction. Across 40 physical lift-and-hold trials on the RealHand A7 arm and L6 hand, all acquired grasps retained the objects throughout the hold period. However, reducing surface friction with polytetrafluoroethylene (PTFE) wrapping produced in-hand slip on the grasp with the lowest risk-adjusted margin.</summary>
     <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-27T20:19:01Z</published>
-    <arxiv:comment>16 pages, 14 figures, 10 tables</arxiv:comment>
+    <arxiv:comment>8 pages, 8 figures, 5 tables. This version adds physical RealHand A7-L6 hardware validation and updated grasp robustness analysis</arxiv:comment>
     <arxiv:primary_category term="cs.RO"/>
     <author>
       <name>Clinton Enwerem</name>
@@ -2521,14 +2568,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.25143v1</id>
+    <id>http://arxiv.org/abs/2607.25143v2</id>
     <title>Intercity EV Charging Readiness in Türkiye: A Countrywide Scheduling and Economic Assessment</title>
-    <updated>2026-07-27T23:34:23Z</updated>
-    <link href="https://arxiv.org/abs/2607.25143v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.25143v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper assesses the readiness of Türkiye's electric vehicle (EV) charging infrastructure to support cost-competitive intercity travel compared to internal combustion engine (ICE) vehicles. Utilizing a directed acyclic graph-based scheduling framework, charging stops are optimized for over 2 million synthetic intercity EV trips across the national highway network, evaluating 9,641 licensed charging stations. An eight-scenario case study examines the interplay between charger power (5--350 kW) and station capacity (5 and 50 plugs), supplemented by a 200-run parametric sensitivity analysis on EV range, discharge rate, charger power, and state-of-charge (SoC) operating bounds. A three-tier economic analysis isolates operational costs, total cost of ownership (TCO), and infrastructure investments. Economically, EVs demonstrate a 23--26% operational cost advantage driven by Türkiye's favorable fuel-to-electricity price ratio, maintaining a 10--12% TCO advantage despite higher purchase prices. However, full-system infrastructure savings heavily depend on station sizing, yielding positive returns at 5 plugs per station but negative returns at 50. Ultimately, vehicle discharge rate emerges as the dominant economic lever. This study provides the first countrywide, vehicle-level assessment of intercity EV charging readiness for an emerging market, offering actionable insights for policymakers on infrastructure gaps, station sizing tradeoffs, and adoption incentives.</summary>
+    <updated>2026-11-20T03:22:03Z</updated>
+    <link href="https://arxiv.org/abs/2607.25143v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.25143v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper assesses whether Türkiye's 9,641 public charging stations licensed by the Energy Market Regulatory Authority (EPDK) can support intercity electric vehicle (EV) travel, and at what cost relative to internal combustion engine (ICE) vehicles. A charging scheduling framework based on a directed acyclic graph plans the charging stops of 3 million synthetic intercity trips on a 55,236-link highway network built from OpenStreetMap. Virtually all trips can be completed with the existing stations under both 10--100% and 20--80% state-of-charge windows; the 0.3% feasibility that a 20--80% window can produce arises only when trips must also start within the window, not from gaps in the network. Capacity, not coverage, is the binding constraint: with plug counts calibrated to EPDK socket statistics, uncoordinated charging builds long queues at the stations where trips converge, whereas coordinating charging times with reservations nearly eliminates waiting at today's adoption level of about 3%. In the 350 kW scenario at 3% adoption, the EV is 49.8% cheaper than the ICE vehicle in operating costs (energy, refueling, detour, and charging time) and 7.4% cheaper in total cost of ownership, an advantage that holds as long as the EV costs at most about 9% more than a comparable ICE vehicle. Adding the cost of charging infrastructure makes the EV more expensive at low adoption with high-power chargers and cheaper as adoption grows.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-27T23:34:23Z</published>
+    <arxiv:comment>15 pages, 5 figures, 6 tables</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Taner Cokyasar</name>
@@ -3139,17 +3187,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.26399v1</id>
+    <id>http://arxiv.org/abs/2607.26399v2</id>
     <title>A Lower Bound on the Sliced Wasserstein Comparison Constant for Translated Measures</title>
-    <updated>2026-07-29T02:17:37Z</updated>
-    <link href="https://arxiv.org/abs/2607.26399v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.26399v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-20T23:15:17Z</updated>
+    <link href="https://arxiv.org/abs/2607.26399v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.26399v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We provide closed-form expressions for standard 1-Wasserstein distance ($W_1$) and Sliced 1-Wasserstein distance ($SW_1$) for translated probability measures on $\mathbb{R}^d$. Furthermore, we construct an explicit lower bound for the constant $c_d$ established by Carlier, Figalli, Mérigot, and Wang between $W_1$ and $SW_1$ [1] for translated probability measures on $\mathbb{R}^d$. Sliced Wasserstein distances are computationally efficient and used in image generation and other applications, which raises natural questions in computational efficiency versus theoretical correctness. A lower bound on the constant $c_d$ gives information about the cost of that efficiency.</summary>
     <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-29T02:17:37Z</published>
-    <arxiv:comment>6 pages</arxiv:comment>
+    <arxiv:comment>2nd version: extended Propositions 1 &amp; 2 to finite-dimensional real Hilbert spaces, fixed typos and added acknowledgments</arxiv:comment>
     <arxiv:primary_category term="math.ST"/>
     <author>
       <name>Avery Noroozi</name>
@@ -3331,15 +3379,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.26585v1</id>
-    <title>Optimal control problems for quasi-linear parabolic equations and their linear approximations</title>
-    <updated>2026-07-29T08:04:52Z</updated>
-    <link href="https://arxiv.org/abs/2607.26585v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.26585v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Motivated by thermal diffusion models, a controlled quasi-linear parabolic equation can be formally replaced by its linear approximation, when the initial datum, target and control actions are sufficiently small. This paper makes this approximation precise at the level of optimal control problems. First, we provide verification criteria which distinguish whether an optimal control is an interior point or a boundary point of the admissible control set. We then prove that the differences between the optimal controls and the corresponding optimal trajectories for the quasi-linear and linear parabolic equations are higher-order infinitesimals with respect to the small initial datum and target appearing in the cost functional. Consequently, for small data, the optimal control problem governed by the quasi-linear equation can be approximated by the corresponding linear problem. In the interior-point case, the resulting approximation order is sharp.</summary>
+    <id>http://arxiv.org/abs/2607.26585v2</id>
+    <title>Quantitative Analysis of Linear-Quadratic Approximations to Optimal Control Problems for Quasi-linear Parabolic Equations</title>
+    <updated>2026-12-09T14:35:47Z</updated>
+    <link href="https://arxiv.org/abs/2607.26585v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.26585v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Motivated by thermal diffusion models, this paper develops a quantitative analysis of quasi-linear parabolic optimal control problems and their linear-quadratic counterparts for sufficiently small initial data and targets. First, we derive verification criteria for determining whether an optimal control lies in the interior or on the boundary of the admissible control set. We then prove that the discrepancies between the optimal controls---and between the corresponding optimal trajectories---of the quasi-linear and linear systems are higher-order infinitesimals with respect to the magnitude of the initial data and target. Consequently, within this small-data regime, the quasi-linear optimal control problem can be accurately approximated by its linear approximating system. Moreover, in the interior-point case, this approximation is shown to be sharp, in the sense that the derived error estimate attains the optimal order.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-29T08:04:52Z</published>
-    <arxiv:comment>24 pp</arxiv:comment>
+    <arxiv:comment>25 pp</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Xu Liu</name>
@@ -3593,12 +3641,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.27073v3</id>
+    <id>http://arxiv.org/abs/2607.27073v4</id>
     <title>Parameter-Free Dynamic Regret under Heavy-Tailed Noise</title>
-    <updated>2026-09-22T06:44:37Z</updated>
-    <link href="https://arxiv.org/abs/2607.27073v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.27073v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study online convex optimization with one unbiased stochastic subgradient per round and noise having a finite $p$-th central moment, where $p\in(1,2]$ is unknown. For a bounded convex domain of diameter $D$, subgradients bounded by $G$, noise scale $σ$, and comparator path length $P_T$, let $Λ_T=1+P_T/D$. A single algorithm, using none of $G,σ,p,P_T$, attains expected dynamic regret $O_p\left(\min\{GD\sqrt{TΛ_T}+σDT^{1/p}Λ_T^{(p-1)/p},\,GDT\}\right)$ against every fixed comparator sequence. Restarted AdaGrad experts produce the noise-path exponent $(p-1)/p$, and a prior favoring longer restart intervals removes horizon-dependent logarithmic overhead. We give an explicit bound uniform in $p$; its logarithm-free form has noise coefficient $O(1+\log(p/(p-1)))$, while the static-regret constant is universal. The analysis requires only marginal noise moments and permits dependent errors. Complete pathwise proofs retain both the expert-loss range and the gradient energies preceding comparator movement. Matching lower bounds hold on every bounded convex domain of positive diameter, under the same gradient-only information model. Together with a path-budget-tuned upper bound, they characterize the minimax rate with universal constants, including its linear-regret saturation.</summary>
+    <updated>2026-11-24T04:00:20Z</updated>
+    <link href="https://arxiv.org/abs/2607.27073v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.27073v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study online convex optimization on a compact convex domain of diameter $D$ in which the learner observes, at each round, one stochastic subgradient and no loss values. The observations are conditionally unbiased, and the noise has an unconditional $p$-th moment at most $σ^p$ for an unknown $p\in(1,2]$; for $p&lt;2$ its variance may be infinite. For a comparator sequence of path length $P_T$ we write $Λ_T=1+P_T/D$, and we show that the minimax expected dynamic regret is, up to numerical constants, \[ \min\Bigl\{GD\sqrt{TΛ_T}+σDT^{1/p}Λ_T^{(p-1)/p},\ GDT\Bigr\}, \] where $G$ bounds the subgradients. The lower bound holds on every compact convex domain of positive diameter. An algorithm that combines AdaGrad learners restarted at different frequencies through exponential weights with a data-dependent learning rate attains this rate for each fixed $p&gt;1$, without knowing $G$, $σ$, $p$, or $P_T$: the constant of the first term is numerical, the constant of the second is $O(1+\log(p/(p-1)))$, and no logarithmic factor of $T$ appears. The analysis bounds the gradient energy separately on each restart block, which gives the exponent $(p-1)/p$ of $Λ_T$ in the noise term; a bound over the whole horizon gives the exponent $1/2$. Running the algorithm on epochs of doubling length removes the need to know $T$ at the cost of a factor $2+\sqrt2$. The appendices give a high-probability version and a synthetic study.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>

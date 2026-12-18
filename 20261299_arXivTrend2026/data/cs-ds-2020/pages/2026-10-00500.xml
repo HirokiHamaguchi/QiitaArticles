@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/nrF2XpFCA4h6wIGDwVVlU5He99c</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202610010000 TO 202610312359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-21T09:20:43Z</updated>
+  <updated>2026-12-18T15:10:24Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202610010000+TO+202610312359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>561</opensearch:totalResults>
@@ -1016,15 +1016,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.00811v1</id>
+    <id>http://arxiv.org/abs/2611.00811v2</id>
     <title>$\ell_{\infty}$ norm SVP in $\widetilde{O}(3^n)$</title>
-    <updated>2026-10-31T10:47:58Z</updated>
-    <link href="https://arxiv.org/abs/2611.00811v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.00811v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We give a classical randomized algorithm for the Shortest Vector Problem in the infinity norm in $\widetilde O(3^n)$ time and space, improving the previous bound of $2^{2.443n+o(n)}$.
-  We adapt Gaussian difference dynamics to the infinity norm by repeatedly taking differences of vectors from two lists, producing lists in successively smaller cubes. The key is to restrict the midpoint of each pair to a fixed inner cube, so that every allowed difference has the same region of possible midpoints. Using random lattice translates, this rule preserves equal expected counts at each point of the smaller cube. We analyze the dependencies created by repeated differencing through the counting moments of Gaussian difference dynamics, together with a weighted packing bound for cubes. Finally, two searches based on coordinate comparisons generate the intermediate lists and recover a shortest lattice vector within the claimed time bound.</summary>
+    <updated>2026-11-28T13:49:19Z</updated>
+    <link href="https://arxiv.org/abs/2611.00811v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.00811v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give a classical randomized algorithm for the Shortest Vector Problem in the infinity norm in $\widetilde{O}(3^n)$ time and space, improving the previous bound of $2^{2.443n+o(n)}$. A variant of the algorithm lists all shortest nonzero vectors within the same bounds. Both results, including their time and space bounds, are formally verified in Lean 4.
+  We use the counting moment framework of Gaussian difference dynamics to construct lists with equal expected counts at each lattice point in successively smaller cubes. The key is to restrict the midpoint of each pair to a fixed inner cube, so that every allowed difference has the same region of possible midpoints. Averaging random lattice translates then preserves these expected counts through repeated differencing. We control the dependence between entries through bounds on the second counting moment, using a weighted packing estimate for cubes to bound the variation in midpoint counts. Finally, two searches based on coordinate comparisons generate the intermediate lists and recover a shortest lattice vector within the claimed time bound.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-10-31T10:47:58Z</published>
+    <arxiv:comment>The Lean 4 formalization of Theorems 1.1 and 1.2 with only Lean's three standard axioms is available at https://github.com/Gym0000/linfty-svp-lean</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Yiming Gao</name>

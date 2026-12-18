@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/vE4PhPrHVIPqWBIq7Wi5Bwz256o</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202312010000 TO 202312312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:44:57Z</updated>
+  <updated>2026-12-18T14:55:44Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202312010000+TO+202312312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>475</opensearch:totalResults>
@@ -5509,6 +5509,8 @@
     <author>
       <name>Christopher Wang</name>
     </author>
+    <arxiv:doi>10.1017/apr.2026.10083</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1017/apr.2026.10083" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2312.09414v1</id>
@@ -6206,12 +6208,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2312.10717v1</id>
+    <id>http://arxiv.org/abs/2312.10717v2</id>
     <title>Pseudo-random Instance Generators in C++ for Deterministic and Stochastic Multi-commodity Network Design Problems</title>
-    <updated>2023-12-17T13:37:18Z</updated>
-    <link href="https://arxiv.org/abs/2312.10717v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2312.10717v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Network design problems constitute an important family of combinatorial optimization problems for which numerous exact and heuristic algorithms have been developed over the last few decades. Two central problems in this family are the multi-commodity, capacitated, fixed charge network design problem (MCFNDP) and its stochastic counterpart, the two-stage MCFNDP with recourse. These are standard problems that often serve as work benches for devising and testing models and algorithms in stylized but close-to-realistic settings. The purpose of this paper is to introduce two flexible, high-speed generators capable of simulating a wide range of settings for both the deterministic and stochastic MCFNDPs. We hope that, by facilitating systematic experimentation with new and larger sets of instances, these generators will lead to a more thorough assessment of the performance achieved by exact and heuristic solution methods in both deterministic and stochastic settings. We also hope that making these generators available will promote the reproducibility and comparability of published research.</summary>
+    <updated>2026-11-20T15:35:38Z</updated>
+    <link href="https://arxiv.org/abs/2312.10717v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.10717v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Network design problems constitute an important family of combinatorial optimization problems for which many exact and heuristic algorithms have been developed over the last few decades. Two central problems in this family are the multi-commodity, capacitated, fixed charge network design problem (MCFNDP) and its stochastic counterpart, the two-stage stochastic MCFNDP with recourse. These are standard problems that often serve as workbenches for devising and testing models and algorithms in stylized but near-realistic settings. Progress on solution methods requires instances of varying size, structure and difficulty. We present two open-source C++ generators. The deterministic generator modernizes and extends the generator underlying the Canad instances, with new topologies and continuous control of capacity tightness and cost structure. The stochastic generator, which is to our knowledge the first publicly available one for the two-stage stochastic MCFNDP, builds scenarios that match user-specified moments and correlations. We also release libraries of configurations for 6,000 deterministic and 416 stochastic instances, as well as the base instances and configurations of 20 stochastic instances on hub-and-spoke benchmark networks. The generators aim to support systematic and reproducible experimentation, including the training and out-of-sample evaluation of learning-based and stochastic programming methods.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-12-17T13:37:18Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -7955,18 +7957,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2312.14141v3</id>
+    <id>http://arxiv.org/abs/2312.14141v4</id>
     <title>Quantum Algorithms for the Pathwise Lasso</title>
-    <updated>2025-03-20T17:05:31Z</updated>
-    <link href="https://arxiv.org/abs/2312.14141v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2312.14141v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We present a novel quantum high-dimensional linear regression algorithm with an $\ell_1$-penalty based on the classical LARS (Least Angle Regression) pathwise algorithm. Similarly to available classical algorithms for Lasso, our quantum algorithm provides the full regularisation path as the penalty term varies, but quadratically faster per iteration under specific conditions. A quadratic speedup on the number of features $d$ is possible by using the simple quantum minimum-finding subroutine from Dürr and Hoyer (arXiv'96) in order to obtain the joining time at each iteration. We then improve upon this simple quantum algorithm and obtain a quadratic speedup both in the number of features $d$ and the number of observations $n$ by using the approximate quantum minimum-finding subroutine from Chen and de Wolf (ICALP'23). In order to do so, we approximately compute the joining times to be searched over by the approximate quantum minimum-finding subroutine. As another main contribution, we prove, via an approximate version of the KKT conditions and a duality gap, that the LARS algorithm (and therefore our quantum algorithm) is robust to errors. This means that it still outputs a path that minimises the Lasso cost function up to a small error if the joining times are only approximately computed. Furthermore, we show that, when the observations are sampled from a Gaussian distribution, our quantum algorithm's complexity only depends polylogarithmically on $n$, exponentially better than the classical LARS algorithm, while keeping the quadratic improvement on $d$. Moreover, we propose a dequantised version of our quantum algorithm that also retains the polylogarithmic dependence on $n$, albeit presenting the linear scaling on $d$ from the standard LARS algorithm. Finally, we prove query lower bounds for classical and quantum Lasso algorithms.</summary>
+    <updated>2026-12-17T02:14:33Z</updated>
+    <link href="https://arxiv.org/abs/2312.14141v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.14141v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a novel quantum high-dimensional linear regression algorithm with an $\ell_1$-penalty based on the classical LARS (Least Angle Regression) pathwise algorithm. Similarly to available classical algorithms for Lasso, our quantum algorithm provides the full regularisation path as the penalty term varies, but quadratically faster per iteration under specific conditions. A quadratic speedup on the number of features $d$ is possible by using the simple quantum minimum-finding subroutine from Dürr and Hoyer (arXiv'96) in order to obtain the joining time at each iteration. We then improve upon this simple quantum algorithm and obtain a quadratic speedup both in the number of features $d$ and the number of observations $n$ by using the approximate quantum minimum-finding subroutine from Chen and de Wolf (ICALP'23). In order to do so, we approximately compute the joining times to be searched over by the approximate quantum minimum-finding subroutine. As another main contribution, we prove, via an approximate version of the KKT conditions and a duality gap, that the LARS algorithm (and therefore our quantum algorithm) is robust to errors. This means that it still outputs a path that minimises the Lasso cost function up to a small error if the joining times are only approximately computed. Furthermore, we show that, when the observations are sampled from a Gaussian distribution, our quantum algorithm's complexity only depends polylogarithmically on $n$ (up to polylog many iterations), exponentially better than the classical LARS algorithm, while keeping the quadratic improvement on $d$. Moreover, we propose a dequantised version of our quantum algorithm that also retains the polylog dependence on $n$, albeit presenting the linear scaling on $d$ from the standard LARS algorithm. Finally, we prove query lower bounds for classical and quantum Lasso algorithms.</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-12-21T18:57:54Z</published>
-    <arxiv:comment>54 pages. v2: several improvements, typos fixed, references added, fixed a bug in Theorem 28, exponentially improved the complexity dependence on the number of observations $n$ for a random Gaussian input matrix; v3: new lower bounds added, published version at Quantum Journal</arxiv:comment>
+    <arxiv:comment>v2: several improvements, typos fixed, references added, fixed a bug in Theorem 28, exponentially improved the complexity dependence on the number of observations $n$ for a random Gaussian input matrix; v3: new lower bounds added, published version at Quantum Journal; v4: two bugs in Theorems 27, 29, 30 were fixed (Theorems 26, 27, 28 in the previous version), weakening a bit some of the results</arxiv:comment>
     <arxiv:primary_category term="quant-ph"/>
     <arxiv:journal_ref>Quantum 9, 1674 (2025)</arxiv:journal_ref>
     <author>
@@ -9529,11 +9531,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2312.16730v2</id>
+    <id>http://arxiv.org/abs/2312.16730v3</id>
     <title>Foundations of Reinforcement Learning and Interactive Decision Making</title>
-    <updated>2026-09-24T23:09:08Z</updated>
-    <link href="https://arxiv.org/abs/2312.16730v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2312.16730v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-04T02:27:48Z</updated>
+    <link href="https://arxiv.org/abs/2312.16730v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.16730v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>Interactive decision making is the problem of learning to act well in an unknown environment, using the data that one's own actions generate to continuously improve, and arises in situations ranging from online platforms and robotics to medical treatments. This monograph gives a statistical perspective on algorithm design and complexity for interactive decision making, building from multi-armed bandits through contextual and structured bandits to reinforcement learning with function approximation within a single, unified framework. Special attention is paid to function approximation and flexible models such as neural networks, and to the connection between supervised learning and decision making: the reader will learn how to turn any supervised learning method into a decision making algorithm, how to analyze the result, and how to determine whether a given problem can be solved with few interactions.
   A unifying theme is that for interactive problems, unlike supervised learning, the question of how hard a problem is cannot be separated from the question of how to solve it. We develop this theme through two recent ideas, which complement classical approaches such as optimism and posterior sampling: the Estimation-to-Decisions principle, which reduces decision making to supervised estimation combined with an exploration rule, and the Decision-Estimation Coefficient, a complexity measure that both determines the exploration rule and lower bounds the regret of any algorithm. For contextual bandits, the resulting theory is essentially complete and its algorithms are widely deployed; for reinforcement learning, it represents the current frontier.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
@@ -10516,11 +10518,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2401.00542v1</id>
+    <id>http://arxiv.org/abs/2401.00542v2</id>
     <title>A relaxation viewpoint to Unbalanced Optimal Transport: duality, optimality and Monge formulation</title>
-    <updated>2023-12-31T17:08:20Z</updated>
-    <link href="https://arxiv.org/abs/2401.00542v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2401.00542v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-09T12:50:31Z</updated>
+    <link href="https://arxiv.org/abs/2401.00542v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.00542v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We present a general convex relaxation approach to study a wide class of Unbalanced Optimal Transport problems for finite non-negative measures with possibly different masses. These are obtained as the lower semicontinuous and convex envelope of a cost for non-negative Dirac masses. New general primal-dual formulations, optimality conditions, and metric-topological properties are carefully studied and discussed.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>

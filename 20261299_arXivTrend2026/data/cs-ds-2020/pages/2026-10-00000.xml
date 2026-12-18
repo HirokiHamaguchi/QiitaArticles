@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/VILGQ1KiQelc236XaOPblv4OvJw</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202610010000 TO 202610312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:20:38Z</updated>
+  <updated>2026-12-18T15:10:19Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202610010000+TO+202610312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>561</opensearch:totalResults>
@@ -1665,20 +1665,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.06727v1</id>
-    <title>Random Order in Quantum Streaming: Replenishment and Robust Lower Bounds</title>
-    <updated>2026-10-05T17:15:51Z</updated>
-    <link href="https://arxiv.org/abs/2610.06727v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.06727v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>How can random order change the role of quantum memory in streaming? Later classical input can restore the usefulness of a quantum state consumed by earlier queries. We call this replenishment.
-  We construct an artificial problem based on Hidden Matching, with repeated coordinate data and online matching requests. It admits a one-pass quantum algorithm using polylogarithmic space in uniformly random order, but unconditionally requires polynomial space both classically in random order and quantumly when all updates precede the requests.
-  To prove the quantum lower bound, we strengthen the consumability bounds of Gilboa, Jain, and McClean for Multiple Hidden Matching. Without prior entanglement, any quantum encoding supporting $r$ independent matching requests requires $Ω(r)$ qubits for $r\le N^{1/2-δ}$ and every fixed $δ\in(0,1/2)$, even with simultaneous revelation and arbitrary joint decoding. For sequential requests, the linear bound extends through $r=Θ(\sqrt N)$.
-  We also adapt Kallaugher's triangle-counting algorithm to uniformly random streams in which every edge is repeated equally often. Rebuilding the quantum sketch and resampling the classical estimator improve its expected-space bound in suitable parameter regimes.
-  Finally, we extend the robust Noisy Gap Cycle framework of Assadi and Sundaresan to quantum streaming. A quantum communication lower bound for Block Hidden XOR yields an $Ω(n)$ space lower bound in random edge order for large enough cycles, with consequences for several graph problems.
-  Thus random order can enable replenishment of small quantum representations, while substantial space requirements persist for other tasks.</summary>
+    <id>http://arxiv.org/abs/2610.06727v2</id>
+    <title>Four Ways to Stream: Exponential Separations from Random Order and Quantum Memory</title>
+    <updated>2026-11-21T01:58:03Z</updated>
+    <link href="https://arxiv.org/abs/2610.06727v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.06727v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A streaming algorithm can keep classical or quantum memory, and its input arrives in adversarial or random order. Each resource alone is known to beat the basic model exponentially, but it was not known whether random order can help a quantum algorithm. We compare the four models by exponential space separations: every pair is separated on some problem and tied on another, and the two models with one resource each beat each other on different problems, one direction for random inputs, by concurrent work of Bouland, Ding, and Jain.
+  The new phenomenon is that quantum memory and random order together can be exponentially stronger than each alone. We show this on a streaming version of Hidden Matching in which the bits of $x\in\{0,1\}^N$ arrive many times and $m\le\sqrt{N}$ matching requests must be answered on arrival. In random order a quantum algorithm uses $O(\log N\log m)$ space, while classical algorithms need $Ω(\sqrt{N})$, and quantum algorithms need $Ω(m)$ when all data comes before the requests. Two properties explain this. Consumability: answering a request destroys the quantum state. Replenishment: the state can be rebuilt from bits that keep arriving, which random order supplies and a data-first order does not. We prove that one quantum message answering $m$ Hidden Matching requests needs $Ω(m)$ qubits, a conjecture of Gilboa, Jain, and McClean, for $m\le N^{1/2-δ}$.
+  The rest comes from Noisy Gap Cycle, a problem of Assadi and Sundaresan: tell whether a graph is a union of cycles of length $k$ or $2k$. With long cycles it needs linear space in all four models: we extend their random-order lower bound to quantum algorithms and obtain the first quantum random-order lower bounds for natural graph problems. With short cycles, $\mathrm{polylog}(n)$ classical bits suffice in random order, but adversarial order requires polynomial quantum space.</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-10-05T17:15:51Z</published>
+    <arxiv:comment>v2: Significantly changed compared to v1</arxiv:comment>
     <arxiv:primary_category term="quant-ph"/>
     <author>
       <name>Nadezhda Voronova</name>
@@ -1872,11 +1870,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.07455v1</id>
+    <id>http://arxiv.org/abs/2610.07455v2</id>
     <title>Cores Characterize the One-Pass Streaming Complexity of CSPs</title>
-    <updated>2026-10-05T22:04:25Z</updated>
-    <link href="https://arxiv.org/abs/2610.07455v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.07455v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-08T15:03:02Z</updated>
+    <link href="https://arxiv.org/abs/2610.07455v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.07455v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study the one-pass streaming complexity of CSPs over a fixed finite relation $R$ under three natural objectives: $\textsf{SAT}(R)$, deciding whether all constraints can be satisfied; $\textsf{Min}$-$\textsf{CSP}(R)$, approximately minimizing the number of unsatisfied constraints; and $\textsf{Exact-CSP}(R)$, exactly computing the maximum number of satisfied constraints.
   Sharma and Velusamy (ESA 2026) characterized the streaming complexity of satisfiability for CSPs with literals using the non-redundancy parameter $\textsf{NRD}_n(R)$, which roughly measures the largest instance in which every constraint is independently necessary. For the most general setting without literals, they obtained the corresponding characterization for Boolean relations and showed obstacles to extending their techniques to larger domains. Kol, Paramonov, Saxena, and Yu (ITCS 2023) similarly characterized the streaming complexity of $\textsf{Exact-CSP}(R)$ for Boolean CSPs with literals in terms of the degree deg$(R)$ of the relation when written as a polynomial, while without literals, the corresponding result was known only for $\textsf{Max-Cut}$.
   For all three of the objectives we study, we give tight characterizations for unweighted CSP instances over arbitrary finite domains. The streaming algorithms we provide are deterministic, while the corresponding bounds are tight up to polylogarithmic factors, even against randomized algorithms. The central idea in all three results is a reduction of $R$ to its core, a canonical subrelation of $R$ which admits gadgets that allow for the hard-pinning (or fixing) of variables.</summary>
@@ -1884,6 +1882,7 @@
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-10-05T22:04:25Z</published>
+    <arxiv:comment>Full version of the paper accepted to ITCS 2027</arxiv:comment>
     <arxiv:primary_category term="cs.CC"/>
     <author>
       <name>Joshua Brakensiek</name>
@@ -2026,12 +2025,15 @@
     <published>2026-10-06T04:55:15Z</published>
     <arxiv:comment>To be appeared at ICDCN 2027 as a Short Paper</arxiv:comment>
     <arxiv:primary_category term="cs.DC"/>
+    <arxiv:journal_ref>Proceedings of the 28th International Conference on Distributed Computing and Networking (ICDCN '27), 2027, pp. 354-358</arxiv:journal_ref>
     <author>
       <name>Arnab Mallick</name>
     </author>
     <author>
       <name>Indraveni Chebolu</name>
     </author>
+    <arxiv:doi>10.1145/3861277.3861309</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3861277.3861309" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2610.08134v1</id>
@@ -2301,21 +2303,19 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.09084v1</id>
+    <id>http://arxiv.org/abs/2610.09084v2</id>
     <title>On the complexity of the single-move labeled token routing problem</title>
-    <updated>2026-10-06T20:29:35Z</updated>
-    <link href="https://arxiv.org/abs/2610.09084v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.09084v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In neutral-atom quantum computers, atoms are moved to target positions along paths of empty positions, and a target position may be reserved for one species of atom. Motivated by this task, we introduce Single-Move Labeled Token Routing: every source and every target vertex of a graph is assigned a set of labels, and tokens occupy the sources. A solution consists of a matching that assigns each source to a compatible target (one whose label set intersects its own), a route for each matched pair, and a movement order in which, when a token is moved, its route contains no other token.
-  The problem is known to be polynomial-time solvable when every source is compatible with every target, and $\mathsf{NP}$-complete on grid graphs when each source is compatible with exactly one target. We prove that the latter case remains $\mathsf{NP}$-complete on grids and on planar graphs of maximum degree four even when some solution has pairwise edge-disjoint routes.
-  On trees, the problem is known to be $\mathsf{NP}$-complete even for maximum degree three. We study trees through the solution edge multiplicity, the largest number of routes of a solution sharing an edge, and the candidate edge multiplicity, the largest number of compatible pairs whose paths share an edge. We prove that on trees of maximum degree three, the problem is $\mathsf{W}[1]$-hard parameterized by a bound on the solution edge multiplicity, even when a movement order is given, and that on trees of unbounded degree, it is $\mathsf{NP}$-complete even when the candidate edge multiplicity is at most eight. We show that on trees the problem is fixed-parameter tractable parameterized by the maximum degree together with the candidate edge multiplicity, and also by the candidate vertex multiplicity, the same count at vertices. Unless $\mathsf{P}=\mathsf{NP}$, neither the maximum degree nor the candidate edge multiplicity can be omitted.</summary>
+    <updated>2026-11-26T18:07:52Z</updated>
+    <link href="https://arxiv.org/abs/2610.09084v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.09084v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In neutral-atom quantum simulators and computers, loaded atoms must be moved to target positions along paths of positions that are empty at the time of each move, and a target position may be reserved for one kind of atom. We introduce the corresponding decision problem, Single-Move Labeled Token Routing: each source and each target vertex of a graph is assigned a set of labels, and tokens occupy the sources. A solution matches each source to a compatible target (one whose label set intersects its own), chooses a route for each matched pair, and orders the moves so that, when a token is moved, its route contains no other token. When every source is compatible with every target, the problem is solvable in polynomial time; with exactly one compatible target per source, we prove that it remains $\mathsf{NP}$-complete on grids and on planar graphs of maximum degree four even when the routes of a solution can be chosen pairwise edge-disjoint. Our main results concern trees. On trees of maximum degree three, the problem is $\mathsf{W}[1]$-hard when parameterized by a bound on the solution edge multiplicity (the largest number of routes of a solution that use a common edge), even when a movement order is given as part of the input; on trees of unbounded degree, it is $\mathsf{NP}$-complete even when the candidate edge multiplicity (the largest number of compatible source-target pairs whose paths use a common edge) is at most eight; and it is fixed-parameter tractable in the maximum degree plus the candidate edge multiplicity, neither parameter being omissible unless $\mathsf{P}=\mathsf{NP}$.</summary>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-10-06T20:29:35Z</published>
-    <arxiv:comment>53 pages, 8 figures</arxiv:comment>
+    <arxiv:comment>Appears in the Proceedings of the 52nd International Conference on Current Trends in Theory and Practice of Computer Science (Sofsem 2027)</arxiv:comment>
     <arxiv:primary_category term="cs.CC"/>
     <author>
       <name>Nicolas Bousquet</name>
@@ -2389,12 +2389,13 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.09233v1</id>
+    <id>http://arxiv.org/abs/2610.09233v2</id>
     <title>Fine-Grained Hardness of Approximating Dynamic Time Warping</title>
-    <updated>2026-10-06T23:51:01Z</updated>
-    <link href="https://arxiv.org/abs/2610.09233v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.09233v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We prove conditional lower bounds for approximating dynamic time warping (DTW) over the uniform metric on three symbols. Let $N, M$ be the two string lengths and $n, m$ their respective numbers of runs. Under the Gap Block Disjointness (GBD) hypothesis, for every fixed $κ\in (0,1/6)$ and $δ\in (0,1)$, no deterministic algorithm $N^{κδ}$-approximates DTW on two explicit strings of length $N$ in $O(N^{2-δ})$ time. This matches the known tradeoff between approximation and running-time exponents for deterministic algorithms within any fixed factor greater than six in the approximation exponent. For run-length encoded strings, the Orthogonal Vectors Hypothesis (OVH) rules out any constant-factor approximation in $\widetilde{O}((nm)^{1-δ})$ time for every constant $δ&gt;0$. More generally, for every fixed $η\in (0,1)$, it rules out $(N+M)^{1-η}$-approximation in the same running time. These bounds extend to every fixed metric with at least three points, including absolute distance on $\{0,1,2\}$. Both reductions use long runs to force equal-symbol matches in low-cost alignments. For explicit strings, we combine Boolean gadgets with deterministic gap amplification to obtain a polynomial approximation gap. For run-length encoded strings, an encoding of regular-expression membership gives accepting instances an alignment whose cost does not increase as selected runs grow. Rejecting instances have distance at least the chosen run length, while the number of runs stays fixed.</summary>
+    <updated>2026-11-20T05:08:50Z</updated>
+    <link href="https://arxiv.org/abs/2610.09233v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.09233v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove conditional lower bounds for approximating dynamic time warping (DTW) over the uniform metric. Let $N,M$ be the lengths of the two strings and $n,m$ their numbers of runs. Under the Gap Block Disjointness Hypothesis, no deterministic algorithm $O(N^{\varepsilon})$-approximates DTW on two strings of length $N$ over three symbols in $\widetilde O(N^{2-δ})$ time for any constants $δ\in(0,1]$ and $\varepsilon\in[0,δ/3)$. In particular, no deterministic constant-factor approximation runs in strongly subquadratic time. For run-length encoded strings with $n=m$, the Orthogonal Vectors Hypothesis rules out every constant-factor approximation in $\widetilde O((nm)^{1-δ})$ time for every constant $δ&gt;0$. It also rules out $(N+M)^{1-η}$-approximation in this time for every constant $η\in(0,1)$. The bounds extend to every fixed metric with at least three points, including absolute distance on $\{0,1,2\}$.
+  Both reductions use long runs to force equal-symbol matches on low-cost paths. For explicit strings, Boolean gadgets encode the source predicate. A deterministic disperser-based density amplification then yields the polynomial gap. For run-length encoded strings, we encode regular-expression membership so that the gap grows without adding runs.</summary>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-10-06T23:51:01Z</published>
@@ -3490,13 +3491,13 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.12991v1</id>
+    <id>http://arxiv.org/abs/2610.12991v2</id>
     <title>Dynamic Matching with Abandonment: Optimal Guarantees via Static Priority Policies</title>
-    <updated>2026-10-09T04:46:05Z</updated>
-    <link href="https://arxiv.org/abs/2610.12991v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.12991v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study stochastic dynamic matching with abandonment, a fundamental model in which agents of different types arrive over time, may abandon the market while waiting, and can be matched in pairs for rewards that depend on their types. No online policy can guarantee more than $0.5$ of the omniscient benchmark, which knows all arrival and departure times. Whether this guarantee is achievable has been a central open problem, even in special cases. We resolve this problem by showing that, on every instance, a simple static priority policy, which is computable in polynomial time, earns at least $0.5$ of the omniscient benchmark. This establishes that the optimal competitive ratio is exactly $0.5$, improving the previous best guarantee of 0.192 for the general model [Li et al. 2026; Collina et al. 2020]
-  Our analysis rests on a key stochastic result, which is a new lower bound on the probability that some agent from a given set of types is available. Building on this bound, we develop two approaches: a primal approach that reads the priorities from an optimal solution of a novel linear program, and a dual approach that assigns a ``value'' to each type, and prioritizes matches with high ``surplus'' (reward minus value of involved agents). These values are the unique solution of a fixed-point equation derived from linear programming duality. We also show that the two approaches are closely connected.</summary>
+    <updated>2026-12-08T05:33:56Z</updated>
+    <link href="https://arxiv.org/abs/2610.12991v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.12991v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study stochastic dynamic matching with abandonment, a fundamental model in which agents of different types arrive over time, may abandon the market while waiting, and can be matched in pairs, generating rewards that depend on their types. We develop algorithms that guarantee half of the reward of the omniscient benchmark, which knows all arrival and departure times in advance. Our guarantee of one half improves upon the previous best guarantee of 0.192 (Li et al. 2026, Collina et al. 2020), and is optimal: no online policy can guarantee more than half of the omniscient benchmark. We achieve this guarantee using a simple static priority policy, which always performs the highest priority acceptable match according to a pre-computed ranking of matches. This ranking can be found in polynomial time. Our result connects the theory and practice of dynamic matching by establishing that such simple and interpretable class of policies---often used in practical applications of dynamic matching such as in housing and organ allocations---achieves the optimal theoretical performance guarantee in terms of competitive ratio.
+  Our analysis relies on a new lower bound on the probability that an agent from a given set of types is available. We use this bound to develop two optimally competitive algorithms: a "primal'" algorithm that determines priorities from an optimal solution of a linear program, and a dual algorithm that solves a fixed-point equation to assign each type a value, and ranks matches by their "surplus" (reward minus agents' values). We show that both algorithms are special cases of a larger, unifying class of optimally competitive policies.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
@@ -3893,11 +3894,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.15222v1</id>
-    <title>A Fast Greedy Algorithm with a 0.45 Approximation Guarantee for the Airplane Refueling Problem</title>
-    <updated>2026-10-10T23:28:27Z</updated>
-    <link href="https://arxiv.org/abs/2610.15222v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.15222v1" rel="related" type="application/pdf" title="pdf"/>
+    <id>http://arxiv.org/abs/2610.15222v2</id>
+    <title>A Fast Greedy Algorithm with a 0.5 Approximation Guarantee for the Airplane Refueling Problem</title>
+    <updated>2026-11-30T22:16:39Z</updated>
+    <link href="https://arxiv.org/abs/2610.15222v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.15222v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study a natural greedy algorithm for the Airplane Refueling Problem (ARP), based on a well-known priority rule. We show that this algorithm achieves an approximation guarantee of $9/20$, noticeably improving the previously known $1/12$ guarantee for a fast algorithm. We also show that the same priority rule can be implemented in $O(n\log n)$ time and $O(n)$ space using a dynamic convex-hull data structure. These results provide a worst-case approximation guarantee for an existing greedy priority rule and establish an efficient implementation. In the real-RAM model, the running-time bound is independent of the magnitude of the processing times. The resulting method is also suitable as a fast primal routine inside more complex exact and approximation algorithms for large instances. These results narrow the gap between theoretically strong but complex approximation schemes and lightweight algorithms that can be used directly in computational pipelines. The algorithm combines a simple selection rule with a provable performance bound, making it a useful baseline for further algorithmic studies of ARP.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
@@ -4162,11 +4163,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.15828v1</id>
+    <id>http://arxiv.org/abs/2610.15828v2</id>
     <title>Adaptive Sorting, also in the BST Model</title>
-    <updated>2026-10-11T18:32:13Z</updated>
-    <link href="https://arxiv.org/abs/2610.15828v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.15828v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-11T16:52:54Z</updated>
+    <link href="https://arxiv.org/abs/2610.15828v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.15828v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Sorting is one of the most basic algorithmic problems. Adaptive sorting algorithms exploit features that make an input easier to sort, often captured by entropy measures. Many such measures have been studied, raising two natural questions: how do they relate to one another, and are there algorithms that are adaptive to them?
   We complete a hierarchy of relations between previously studied entropy measures and show that the classical measure Reg is a source of this hierarchy. We prove that an existing data structure yields a Reg-adaptive sorting algorithm, thereby achieving the adaptive bounds of every measure in the hierarchy. Following McIlroy's observation that Reg has a mathematically inconvenient definition, we study a slightly weaker but simpler measure, reg. For inputs without duplicates, we show that O(n + log reg) = O(n + log Reg), so this simplification preserves the adaptive bound.
   Finally, we do algorithms design and introduce SproutSort, a reg-adaptive algorithm in the offline binary search tree (BST) model. SproutSort achieves an access cost of O(n + log reg), making it the most adaptive algorithm in this model to date. We also introduce SkeletonSort, a simple randomised pointer-machine algorithm that sorts distinct keys in expected O(n + log reg) time, offering a considerably simpler implementation of a sorting algorithm this high in the adaptive hierarchy.</summary>
@@ -5855,14 +5856,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.19866v1</id>
+    <id>http://arxiv.org/abs/2610.19866v2</id>
     <title>Optimal Online Stochastic Matching</title>
-    <updated>2026-10-14T09:28:44Z</updated>
-    <link href="https://arxiv.org/abs/2610.19866v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.19866v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We resolve the problem of unweighted online stochastic matching with a known arrival law by establishing its optimal competitive ratio. For Poisson arrivals, we achieve $1-e/e^e\approx0.8206$, matching the upper bound of Chierichetti, Giacchini, Panconesi, and Vattani [ICALP 2025]. For exactly $n$ i.i.d.~arrivals, we obtain the same guarantee up to an additive $O(n^{-1/2})$ loss.
-  Our key technical contribution is an exact correspondence between Poisson matching and exponential scheduling, preserving both online performance and the expected offline optimum. To prove the latter, we show that the distribution of the maximum of a random supermodular set function is determined by its joint distributions along chains of nested sets, a result of independent interest. This reduces the analysis to chains, where classical Poisson--exponential duality applies. The offline equivalence extends to arbitrary nonnegative edge weights. We then design a posterior allocation policy for exponential scheduling and use the correspondence to transfer its optimal competitive guarantee to online matching.
-  Additionally, we show that the optimal competitive ratio under an unknown arrival law is strictly lower than $1-e/e^e$, establishing a strict separation between the known and unknown arrival models.</summary>
+    <updated>2026-12-17T16:33:16Z</updated>
+    <link href="https://arxiv.org/abs/2610.19866v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.19866v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We resolve the problem of unweighted online stochastic matching with a known arrival law by establishing a competitive ratio guarantee of $1-e/e^e\approx 0.8206$ for both Poisson and i.i.d. arrivals. This ratio is tight, as it matches the impossibility result of Chierichetti, Giacchini, Panconesi, and Vattani [ICALP 2025], and is achieved in polynomial time. Our key technical contribution is an exact correspondence between Poisson matching and exponential scheduling, preserving both online performance and the expected offline optimum. To prove the latter, we show that the distribution of the maximum of a random supermodular set function is determined by its joint distributions along chains of nested sets, a result of independent interest. This reduces the analysis to chains, where classical Poisson--exponential duality applies. We then design a posterior allocation policy for exponential scheduling and use the correspondence to transfer its optimal competitive guarantee to online matching. Additionally, we show that the optimal competitive ratio under an unknown arrival law is strictly lower than $1-e/e^e$, establishing a strict separation between known and unknown arrivals.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-10-14T09:28:44Z</published>
@@ -5904,21 +5903,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.20079v3</id>
+    <id>http://arxiv.org/abs/2610.20079v4</id>
     <title>Undirected Multiple-Unicast Network Coding and Faster External-Memory Integer Sorting</title>
-    <updated>2026-11-02T10:27:14Z</updated>
-    <link href="https://arxiv.org/abs/2610.20079v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.20079v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In undirected multiple-unicast networks, where independent messages are sent between specified source--destination pairs, network coding allows intermediate nodes to combine messages, whereas fractional routing splits and forwards individual messages along paths without mixing them. Proposed in 2004 by Li and Li and independently by Harvey, Kleinberg, and Lehman, the multiple-unicast conjecture---a central conjecture in network coding with deep connections to computational complexity---asserts that network coding and fractional routing have the same achievable rate region. We construct a counterexample refuting this conjecture and use it to reduce block transfers in external-memory data rearrangement, thereby accelerating external-memory integer sorting and answering in the affirmative the longstanding question of Aggarwal and Vitter (1988) on whether integer operations can beat the comparison-sorting input/output (I/O) bound.
-  Specifically, we give a deterministic sorting algorithm: for $N$ integers of $Θ(\log N)$ bits, a memory holding $M$ integers, and block transfers of $B$ integers, where $2B\le M\le N$, the number of block transfers is \[
-  O\!\left(\frac{N}{B}\left[1+
-  \frac{\log N}{(\log(M/B))^{1-\varepsilon}(\log M)^\varepsilon}
-  \right]\right), \] where $\varepsilon=1.5\times10^{-5}$ is an absolute constant. This bound asymptotically improves on the classical $Θ\!\left(\frac{N}{B}\left[1+ \frac{\log(N/M)}{\log(M/B)}\right]\right)$ comparison-sorting bound in certain parameter regimes. Under the external-memory model specified in this paper, we have formally verified the algorithm's correctness and I/O complexity bound in Lean~4.</summary>
+    <updated>2026-11-25T09:56:10Z</updated>
+    <link href="https://arxiv.org/abs/2610.20079v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.20079v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In undirected multiple-unicast networks, where independent messages are sent between specified source-destination pairs, network coding allows intermediate nodes to combine messages, whereas fractional routing splits and forwards individual messages along paths without mixing them. Proposed in 2004 by Li and Li and independently by Harvey, Kleinberg, and Lehman, the multiple-unicast conjecture---long a central open problem in network coding with deep connections to computational complexity---asserts that network coding and fractional routing have the same achievable rate region. We construct a counterexample refuting this conjecture and use it to reduce block transfers in external-memory data rearrangement, thereby accelerating external-memory integer sorting and answering in the affirmative the longstanding question of Aggarwal and Vitter (1988) on whether integer operations can beat the comparison-sorting input/output (I/O) bound. Specifically, we give a deterministic sorting algorithm: for $N$ integers of $Θ(\log N)$ bits, a memory holding $M$ integers, and block transfers of $B$ integers, where $2B\le M\le N$, the number of block transfers is $$O\!\left(\frac{N}{B}\left[1+\frac{\log N}{(\log(M/B))^{1-\varepsilon}(\log M)^\varepsilon}\right]\right),$$ where $\varepsilon=1.5\times10^{-5}$ is an absolute constant. This bound asymptotically improves on the classical $Θ\!\left(\frac{N}{B}\left[1+\frac{\log(N/M)}{\log(M/B)}\right]\right)$ comparison-sorting bound in certain parameter regimes. Under the external-memory model specified in this paper, we have formally verified the algorithm's correctness and I/O complexity bound in Lean 4. Our reduction is independent of the address-field interchange construction. Using the one from recent work on multitape integer multiplication gives the bound for every fixed $0&lt;\varepsilon&lt;1/2$, with an $\varepsilon$-dependent constant.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-10-14T12:18:06Z</published>
-    <arxiv:comment>43 pages, 4 figures, 1 table. Lean 4 formalization and verification code: https://github.com/rtyu-1/coded-sorting-lean</arxiv:comment>
+    <arxiv:comment>45 pages, 4 figures, 1 table. New in v4: Appendix E extends the sorting bound to every fixed $0&lt;\varepsilon&lt;1/2$. Lean 4 code: https://github.com/rtyu-1/coded-sorting-lean</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Baochun Li</name>
@@ -6019,16 +6014,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.20375v2</id>
+    <id>http://arxiv.org/abs/2610.20375v3</id>
     <title>Hypothesis Selection via Weighted Medians</title>
-    <updated>2026-10-15T18:18:01Z</updated>
-    <link href="https://arxiv.org/abs/2610.20375v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.20375v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-03T14:23:37Z</updated>
+    <link href="https://arxiv.org/abs/2610.20375v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.20375v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>Given $n$ distributions (hypotheses) $\mathcal H=\{H_1,\ldots,H_n\}$ and samples from an unknown target distribution $P$, proper hypothesis selection seeks a distribution whose total variation distance to $P$ is close to the best achievable within the known distributions. We give an algorithm that, using $O(\varepsilon^{-2}\log(n/δ))$ target samples, running in $O(n\varepsilon^{-2}\log(n/δ))$ time, with probability at least $1-δ$, returns $H_{\hat i}$ satisfying $d_\mathrm{TV}(P,H_{\hat i})\leq 3\min_{i\in[n]}d_\mathrm{TV}(P,H_i)+\varepsilon.$ The algorithm achieves the optimal approximation factor and sample complexity. The running time improves the dependence on the failure probability from polynomial to logarithmic in the state-of-the-art bound $\tilde{O}(n\varepsilon^{-2}δ^{-1})$ of Aamand, Aliakbarpour, Chen, and Silwal (COLT 2026), thereby answering their Question~2.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-10-14T15:45:01Z</published>
-    <arxiv:comment>fix some typos</arxiv:comment>
+    <arxiv:comment>merged into arxiv.org/abs/2612.03066; please refer to that paper</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Liang-Yu Zou</name>
@@ -6195,12 +6190,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.21072v2</id>
-    <title>0.4633-Approximation for Online and Offline on-Monotone DR-Submodular Maximization</title>
-    <updated>2026-10-25T18:16:03Z</updated>
-    <link href="https://arxiv.org/abs/2610.21072v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.21072v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We obtain the approximation coefficient $α_0=54440750000/117486474169&gt;0.463378$ for maximizing nonnegative, non-monotone DR-submodular functions over compact convex down-closed subsets of the unit cube, with queries allowed throughout the cube. This improves the previous best coefficient, $4/9$. A coordinatewise map, exponential on small coordinates and linear-fractional on large ones, turns the learner's state, a feasible point, into a feasible action whose value is at least $α_0$ times that of any feasible point, up to a linear term. The proof is analytical and reduces to one-dimensional inequalities. The linear term has an unbiased estimator from one noisy-gradient query, so online maximization reduces to linear learning. Under a uniform bound on the gradients, the expected approximate regret is $O(\sqrt T)$ with projected ascent and $O(T^{3/4})$ with one linear-maximization call per round; with one noisy value per round, it is $O(T^{3/4})$ and $O(T^{7/8})$. Online-to-batch conversion gives offline guarantees. With exact values and gradients, contracting the objective toward a feasible interior point yields an expected $(α_0-\varepsilon)$-approximation for every nonnegative $C^1$ DR-submodular objective, with oracle counts polynomial in $n$ and $\varepsilon^{-1}$ and no gradient or smoothness parameter. Sampling and standard rounding give $(α_0-\varepsilon)$-approximation for submodular set functions under one matroid or a fixed number of knapsack constraints.</summary>
+    <id>http://arxiv.org/abs/2610.21072v3</id>
+    <title>A (2 sqrt(3) - 3)-Approximation for Online and Offline Non-Monotone DR-Submodular Maximization</title>
+    <updated>2026-11-23T12:45:27Z</updated>
+    <link href="https://arxiv.org/abs/2610.21072v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.21072v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We obtain the approximation coefficient $α_0=2\sqrt3-3$ for maximizing nonnegative,non-monotone DR-submodular functions over compact convex down-closed subsets of the unit cube, with queries allowed throughout the cube. This improves the previous best coefficient, $4/9$. A coordinatewise map, exponential on small coordinates and linear-fractional on large ones, turns a feasible point, the learner's state, into a feasible action whose value is at least $α_0$ times that of any feasible point, up to a linear term. No map of the state that is feasible for every down-closed set admits a larger coefficient in such a comparison. The proof combines lemmas proved by hand with finitely many sign conditions on explicit piecewise polynomials, verified in exact arithmetic. The linear term has an unbiased estimator from one noisy-gradient query, which reduces online maximization to online linear optimization. With gradient responses of bounded conditional second moment, projected ascent has expected approximate regret $O(\sqrt T)$, and online Frank--Wolfe with one linear-maximization call per round has $O(T^{3/4})$ when the responses are almost surely bounded. One noisy value per round, with bounded gradients and second-moment or almost-sure bounds on the value responses, gives $O(T^{3/4})$ and $O(T^{7/8})$, respectively. Online-to-batch conversion turns these bounds into offline guarantees. With exact values and gradients, contracting the objective toward a feasible interior point yields an expected $(α_0-\varepsilon)$-approximation for every nonnegative $C^1$ DR-submodular objective, with oracle counts polynomial in $n$ and $\varepsilon^{-1}$ and no gradient or smoothness parameter. Sampling and standard rounding give $(α_0-\varepsilon)$-approximations for nonnegative submodular set functions under one matroid or a fixed number of knapsack constraints.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-10-15T01:20:11Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -6677,16 +6672,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.23032v2</id>
+    <id>http://arxiv.org/abs/2610.23032v3</id>
     <title>On the Metric Distortion of the Minimum Spanning Tree Problem</title>
-    <updated>2026-11-15T20:17:09Z</updated>
-    <link href="https://arxiv.org/abs/2610.23032v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.23032v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study the metric distortion of the minimum spanning tree (MST) problem when numerical edge weights are unavailable and each vertex reports only a ranking of the other vertices induced by these weights. We first show, through a simple example, that without assumptions on the weights, no ordinal algorithm guarantees a finite approximation ratio. We therefore focus on general metrics and present a Borůvka-inspired algorithm using only ordinal comparisons that achieves distortion $O(\log n)$. We complement this result by showing that, for every $\varepsilon&gt;0$, no deterministic ordinal algorithm guarantees distortion at most $3/2-\varepsilon$ on all finite metric instances.
-  We then investigate more informative settings in pursuit of constant distortion, first considering two well-studied metric classes. For tree metrics realized on the given vertex set, a more careful variant of our initial algorithm achieves distortion 1, recovering an optimal MST from ordinal information alone. For the broad class of doubling metrics, a different algorithm based on endpoint cut stability achieves distortion $2^{O(D)}$, where $D$ is the doubling dimension; this is constant for fixed $D$, independently of $n$. Finally, we study a query-based extension allowing comparisons between two edge lengths without revealing their numerical values. For general metrics with $n\geq2$, fewer than $n$ edge-comparison queries suffice to achieve distortion at most $2\log_2^* n-1$, which is near-constant even for very large inputs.</summary>
+    <updated>2026-11-27T06:32:24Z</updated>
+    <link href="https://arxiv.org/abs/2610.23032v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.23032v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the metric distortion of the minimum spanning tree (MST) problem when numerical edge weights are unavailable and each vertex reports only a ranking of the other vertices induced by these weights. We first show, through a simple example, that without assumptions on the weights, no ordinal algorithm guarantees a finite approximation ratio. We therefore focus on general metrics and present a Kruskal-inspired algorithm that uses only these rankings and achieves $O(\log\log n)$ distortion. We complement this result by showing that, for every $\varepsilon&gt;0$, no deterministic ordinal algorithm guarantees distortion at most $3/2-\varepsilon$ on all finite metric instances.
+  The same algorithm gives stronger guarantees on two well-studied metric classes. On tree metrics, it achieves distortion $1$: it returns an optimal MST on the input vertices even when the realizing tree contains hidden Steiner vertices. On metrics of doubling dimension $D$, we use a property of the output tree called endpoint cut stability to prove a distortion bound of $2^{O(D)}$, which is constant for fixed $D$, independently of $n$. Finally, we study a query-based extension in which an algorithm may compare two edge lengths without learning their numerical values. For general metrics with $n\geq 2$, a separate algorithm achieves distortion at most $2\log_2^* n-1$ using fewer than $n$ edge-comparison queries.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-10-16T07:09:13Z</published>
-    <arxiv:comment>24 pages, 9 figures, 1 table; added references and revised the related-work discussion</arxiv:comment>
+    <arxiv:comment>21 pages. Improved the distortion upper bound for general metrics from $O(\log n)$ to $O(\log\log n)$ and extended the exact tree-metric result to trees with hidden Steiner vertices</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Kian Ghassemi</name>
@@ -6980,21 +6975,19 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.24273v1</id>
-    <title>Batch range mode in O(n+Q)^1.395</title>
-    <updated>2026-10-16T22:04:41Z</updated>
-    <link href="https://arxiv.org/abs/2610.24273v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.24273v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We give a deterministic worst-case algorithm for exact Batched Range Mode on an arbitrary array of length n and a batch of Q intervals. The algorithm returns the mode frequency and the smallest mode identifier for each query in time (n+Q)^(tau+o(1)), where tau = 5 - sqrt(13) = 1.394448724536... . The algorithm combines virtual occurrence windows and block-boundary snapping with a query-restricted min-plus product whose first operand is column-monotone and whose second operand is row-monotone. A deterministic modular verifier uses geometric and query potentials to bound the same active regions; false modular matches are corrected by offline orthogonal range updates. The final analysis uses the sharper rectangular exponent curve of Uznanski (2026), together with exact rational parameter balancing and a transfer to prime fields. The analysis covers every frequency scale and arbitrary batch sizes. Exact frequencies and the smallest mode identifiers are recovered without increasing the exponent.</summary>
+    <id>http://arxiv.org/abs/2610.24273v2</id>
+    <title>Faster deterministic batched range mode</title>
+    <updated>2026-12-15T13:10:50Z</updated>
+    <link href="https://arxiv.org/abs/2610.24273v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.24273v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give a deterministic $\widehat{O}((n+Q)^{5-\sqrt{13}})$-time algorithm for answering $Q$ range mode queries on an array of length $n$. The algorithm reduces range mode to monotone min-plus multiplication restricted to a prescribed set of entries. A potential on nested integer intervals controls the cost of correcting modular collisions and can be evaluated through ordinary matrix multiplication.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-10-16T22:04:41Z</published>
-    <arxiv:comment>18 pages, 0 figures</arxiv:comment>
+    <arxiv:comment>8 pages, 4 figures. Substantially revised and shortened. Improved restricted monotone min-plus product bound and simplified proofs. The main running time exponent is unchanged</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Filippo di Gravina</name>
     </author>
-    <arxiv:doi>10.5281/zenodo.23300993</arxiv:doi>
-    <link rel="related" href="https://doi.org/10.5281/zenodo.23300993" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2610.24314v1</id>
@@ -7139,13 +7132,13 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.24644v1</id>
+    <id>http://arxiv.org/abs/2610.24644v2</id>
     <title>Improved Space Bounds for Promise Graph Coloring in Adversarial Streams</title>
-    <updated>2026-10-17T11:45:05Z</updated>
-    <link href="https://arxiv.org/abs/2610.24644v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.24644v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-11T12:10:42Z</updated>
+    <link href="https://arxiv.org/abs/2610.24644v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.24644v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study promise graph coloring in one pass insertion-only adversarial streams. We give a randomized algorithm that distinguishes 3-colorable graphs from graphs that are not 6-colorable using $O(n^{3/2}\log(n/\varepsilon)\log n)$ bits of space. This provides a truly subquadratic space algorithm for a constant coloring gap, answering an open problem posed by Assadi, Sundaresan, and Yazdanyar [SODA 2026] for $q=3$.
-  Combining this algorithm with the vertex-sampling lemma of Assadi et al.\ yields, for any $144\lceil\log_2 n\rceil\le Q\le n$, a one-pass decision algorithm distinguishing $3$-colorable graphs from graphs that are not $Q$-colorable using $O((n/Q)^{3/2}\log^5 n)$ bits of space. This improves upon the $\widetilde{O}((n/Q)^2)$ bound achievable via dynamic streaming techniques. Setting $Q=\lceil n^{1/3}\rceil$ yields a semi-streaming decision algorithm, answering the decision version of another open problem posed by Assadi et al.
+  Combining this algorithm with the vertex-sampling lemma of Assadi et al. yields, for any $144\lceil\log_2 n\rceil\le Q\le n$, a one-pass decision algorithm distinguishing $3$-colorable graphs from graphs that are not $Q$-colorable using $O((n/Q)^{3/2}\log^5 n)$ bits of space. This improves upon the $\widetilde{O}((n/Q)^2)$ bound achievable via dynamic streaming techniques. Setting $Q=\lceil n^{1/3}\rceil$ yields a semi-streaming decision algorithm, answering the decision version of another open problem posed by Assadi et al.
   On the negative side, we prove that distinguishing $χ(G)\le q$ from $χ(G)\ge(q-1)^2$ requires $Ω(n^2/q^5)$ bits of space, improving upon the previously established $q^2/4$ threshold using the same space complexity.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
@@ -7236,11 +7229,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.24874v1</id>
+    <id>http://arxiv.org/abs/2610.24874v2</id>
     <title>Navigable Graphs for Low-Dimensional Hyperbolic Spaces</title>
-    <updated>2026-10-17T21:22:44Z</updated>
-    <link href="https://arxiv.org/abs/2610.24874v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.24874v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-08T22:13:28Z</updated>
+    <link href="https://arxiv.org/abs/2610.24874v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.24874v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>A directed graph on a point set $P$ in a metric space $(X,d)$ is navigable if for every ordered pair of distinct points $s,t \in P$, $s$ has an out-neighbor $v$ with $d(v,t) &lt; d(s,t)$, so greedy routing always reaches the destination.
   Existing work on sparse navigable graphs mostly assumes bounded doubling dimensions. In this paper, we show that constant-dimensional hyperbolic spaces that do not have bounded doubling dimension also admit sparse navigable graphs.
   Specifically, for an $n$-point set in $\mathbb H^k$ with a constant $k$, we construct a navigable graph of size $O_k(n)$ with Steiner points, where each node has constant out-degree. We also show that Steiner points can be removed: every $n$-point set in $\mathbb H^k$ admits a navigable graph on the input points alone with $O_k(n)$ edges, though a single vertex may have out-degree $Ω(n)$.
@@ -7574,12 +7567,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.25998v1</id>
+    <id>http://arxiv.org/abs/2610.25998v2</id>
     <title>Internalizing Chain-of-thought into Looped Transformers</title>
-    <updated>2026-10-19T08:22:11Z</updated>
-    <link href="https://arxiv.org/abs/2610.25998v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.25998v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Chain-of-thought (CoT) enables constant-bit-size transformers to perform general-purpose computation through generated tokens (Li and Wang, 2025a), whereas looped transformers carry out the same computation by recurrence in hidden states (latent thought). We construct a family of constant-bit-size looped transformers that interpolates between CoT and latent thought. For a prescribed loop count $L=L(n)$ and a fixed integer $k\ge1$ satisfying $s(n)^{1/k}=Ω(L)$, our transformer simulates a time-$t(n)$, space-$s(n)$ Turing machine using a context window of $O(s(n)/L)$ and $O(t(n)s(n)^{1/k}/L)$ generated tokens, reducing both resources by a factor of $L$ relative to the corresponding unlooped queue-machine simulation. The construction also holds with softmax attention at constant bit-size, under the finite-precision kernel specified in this paper.</summary>
+    <updated>2026-12-08T05:08:45Z</updated>
+    <link href="https://arxiv.org/abs/2610.25998v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.25998v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Chain-of-thought (CoT) enables constant-bit-size transformers to perform general-purpose computation (Li and Wang, 2025a), but each step of the computation is emitted as a generated token. Looped transformers can instead perform several steps per token by repeatedly applying a shared block to the current token's hidden state. We construct a family of constant-bit-size looped transformers that internalizes CoT into latent iterations without dummy tokens, with the loop count $L$ interpolating between explicit CoT ($L=1$) and latent thought. For any time-$t$, space-$s$ Turing machine and any fixed integer $k\ge1$ with $s^{1/k}=Ω(L)$, the transformer simulates the machine with an $O(s/L)$ context window and $O(ts^{1/k}/L)$ generated tokens; $L=1$ recovers the known unlooped bounds. Because each loop iteration attends only to its own cache of $O(s/L)$ positions, looping reduces the Bit-FLOPs (FLOPs multiplied by precision in bits) of cached generation by a factor of $L$. At $L=Θ(s^{1/k})$, this gives $O(ts)$ Bit-FLOPs, matching the bound for a constant-bit-size dense-attention transformer that simulates a Turing machine with $O(t)$ CoT tokens and an $O(s)$ window. The construction also holds with softmax attention at constant bit-size under the finite-precision kernel specified in this paper.</summary>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
@@ -7947,18 +7940,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.27673v1</id>
+    <id>http://arxiv.org/abs/2610.27673v2</id>
     <title>Improved rapid phase ordering for Ising dynamics on random regular graphs</title>
-    <updated>2026-10-20T05:38:22Z</updated>
-    <link href="https://arxiv.org/abs/2610.27673v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.27673v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-07T09:25:49Z</updated>
+    <link href="https://arxiv.org/abs/2610.27673v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.27673v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study Glauber dynamics for the Ising model on random $d$-regular graphs with $n$ vertices at low temperature, in the regime $β\geq C/d$ where $C,d$ are sufficiently large constants. In this regime, the full mixing time is exponential in $n$, because of the bottleneck between the two dominant phases: configurations with a majority of plus spins and configurations with a majority of minus spins. We show that, for sufficiently large $d$, if the dynamics is initialized with an excess of at least $ε_{C,d} n$ plus spins over minus spins, then it quasi-equilibrates in time $O(\log n)$ to the Gibbs measure conditioned on positive magnetization. In addition, the required bias $ε_{C,d}$ can be chosen so that $ε_{C,d}\to 0$ as $d,C\to\infty$.
   Previous bound of \cite{GSS25+} in the Ising and large-$d$ setting required $β\gtrsim (\log d)/d$. A key difficulty is that, even from the all-plus initialization, one must control the propagation of negative information in spacetime in a low-temperature model with strong local correlations. We address this by developing a new bootstrap approach to proving subcriticality of disagreement clusters under the grand coupling.</summary>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-10-20T05:38:22Z</published>
-    <arxiv:comment>59 pages, 3 figures</arxiv:comment>
+    <arxiv:comment>60 pages, 3 figures; updated the introduction</arxiv:comment>
     <arxiv:primary_category term="math.PR"/>
     <author>
       <name>Zhangsong Li</name>
@@ -8387,14 +8380,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.29574v1</id>
+    <id>http://arxiv.org/abs/2610.29574v2</id>
     <title>Dynamically optimal weight-balanced binary search trees</title>
-    <updated>2026-10-21T11:16:58Z</updated>
-    <link href="https://arxiv.org/abs/2610.29574v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.29574v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-07T18:10:51Z</updated>
+    <link href="https://arxiv.org/abs/2610.29574v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.29574v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>In STOC 1972, J{ü}rg Nievergelt and Edward M.~Reingold introduced the $BB[α]$-tree, also known as a \emph{weight-balanced} tree, which for any $α\in (0,\frac{1}{2}]$ is a binary search tree where every node with induced subtree size $s$ has children with induced subtree sizes at least $α(s+1)-1$. A new rotation-based binary search tree, the \emph{PopTree}, is introduced. The PopTree stores $n$ elements and is a $BB[\tfrac1{20}]$-tree after the execution of each search and a $BB[\tfrac1{729}]$-tree at all times, notably while rebalancing. For any constant $α$, its performance on search sequences of length $Ω(n \log n)$ is proved to be within a constant factor (which can depend on $α$) of the optimal offline rotation-based binary search tree that maintains the $BB[α]$ balance invariant.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-10-21T11:16:58Z</published>
+    <arxiv:comment>To appear at Innovations in Theoretical Computer Science (ITCS) 2027</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>John Iacono</name>
@@ -8685,18 +8679,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.30907v2</id>
+    <id>http://arxiv.org/abs/2610.30907v3</id>
     <title>Near-Quadratic Time Multivariate Polynomial Interpolation</title>
-    <updated>2026-11-10T23:58:34Z</updated>
-    <link href="https://arxiv.org/abs/2610.30907v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.30907v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-16T13:45:12Z</updated>
+    <link href="https://arxiv.org/abs/2610.30907v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.30907v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>Let $\F$ be a finite field. Given $N$ distinct points $\bmα_1,\ldots,\bmα_N \in \F^m$ and associated values $β_1,\ldots,β_N \in \F$, we study the problem of computing an $m$-variate polynomial $f(\vy) \in \F[\vy]$ of individual degree less than $d$, with $d^m \ge N$, that satisfies $f(\bmα_i)=β_i$ for all $i\in[N]$, whenever such an $f$ exists. This is known as the\textit{ multivariate polynomial interpolation} problem. In this work, given $N=d^m$, we present a deterministic algorithm for multivariate polynomial interpolation over an arbitrary finite field $\F$ that runs in near-quadratic time $N^{2+o(1)}\poly(m,d,\log|\F|)$, assuming $d$ is $ω(1)$. This bound holds whenever the associated \emph{multivariate Vandermonde} matrix is nonsingular, has constant co-rank, or admits some special structure. In the general case, we give a randomized Las Vegas algorithm attaining the same near-quadratic running time, provided the finite field is sufficiently large and $d$ grows similar to the previous case. Unlike other multivariate interpolation strategies, we do not assume black-box access to the polynomial. In particular, we are not permitted to query arbitrary input points to obtain their evaluations.
   Our interpolation result follows by combining Wiedemann's classical approach~\cite{w86} for solving sparse linear systems with known bounds for fast \emph{multivariate multipoint evaluation} over finite fields~\cite{umans08, KU11, BGKM23, BGGKU24}. Specifically, our deterministic interpolation strategy relies on a deterministic variant of Wiedemann's approach, which is more commonly used in the randomized setting.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.SC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-10-22T08:30:46Z</published>
-    <arxiv:comment>Minor fixes</arxiv:comment>
+    <arxiv:comment>To appear in ITCS 2027</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Chandra Kanta Mohapatra</name>
@@ -9694,16 +9688,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.34892v1</id>
-    <title>Order-selection Prophet Inequality (Almost) Goes I.I.D</title>
-    <updated>2026-10-26T06:12:11Z</updated>
-    <link href="https://arxiv.org/abs/2610.34892v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.34892v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study the order-selection prophet inequality. A gambler knows the distributions of independent nonnegative random values, chooses the order in which to inspect them, and may irrevocably accept at most one value, at the time it is revealed. Since the order is irrelevant when the values are i.i.d., no algorithm can guarantee more than the optimal i.i.d.\ ratio $Γ_\star\approx0.74544$ of the expected maximum. We give an algorithm with competitive ratio $0.74500001$, less than $4.5\times10^{-4}$ below this bound. The algorithm samples independent arrival times and uses item-dependent thresholds. It is designed so that, conditional on its value, every item is selected with probability equal to a fixed fraction of its probability of being the maximum. We show that the constructions of this form that apply one local rule to every item are exactly those given by an allocation kernel, that is, by a coupling of two uniform random variables. Requiring every rarely winning item to follow the optimal i.i.d.\ threshold path singles out a baseline kernel, for which we prove analytically a ratio $Γ_0\approx0.7389$, defined through a one-dimensional control problem. Our final kernel perturbs this baseline, and its guarantee combines analytic estimates with a rigorous computer-assisted certificate.</summary>
+    <id>http://arxiv.org/abs/2610.34892v2</id>
+    <title>Order-selection Prophet Inequality Goes I.I.D</title>
+    <updated>2026-12-16T08:20:02Z</updated>
+    <link href="https://arxiv.org/abs/2610.34892v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.34892v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the order-selection prophet inequality. A gambler knows the distributions of independent nonnegative random values, chooses the order in which to inspect them, and may irrevocably accept at most one value, at the time it is revealed. Since the order is irrelevant when the values are i.i.d., no algorithm can guarantee more than the optimal i.i.d.\ ratio $Γ_\star\approx0.74544$ of the expected maximum. We prove that this upper bound is tight for arbitrary independent values. The algorithm samples independent arrival times and uses item-dependent thresholds. Conditional on its value, each item is selected with probability $Γ_\star$ times its probability of being the maximum, with ties broken uniformly at random. We show that the constructions of this form that apply one local rule to every item are exactly those given by an allocation kernel, that is, by a coupling of two uniform random variables. Every kernel gives the same allocation on i.i.d.\ inputs. To distinguish kernels, we study how the arrival probability required for a single item changes under perturbations of the i.i.d.\ benchmark. A first-order condition leads to a baseline kernel with an analytic guarantee of $Γ_0\approx0.7389$. We use the second variation to design a correction based on a Green function. We prove feasibility analytically for items with sufficiently small winning probabilities and give a computer-assisted proof for the full range. The corrected kernel belongs to a continuum of kernels attaining $Γ_\star$.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-10-26T06:12:11Z</published>
-    <arxiv:comment>75 pages</arxiv:comment>
+    <arxiv:comment>53 pages</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Bo Peng</name>
@@ -10507,28 +10501,35 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.39482v1</id>
+    <id>http://arxiv.org/abs/2610.39482v2</id>
     <title>Substring Complexity in BWT-Runs Bounded Space</title>
-    <updated>2026-10-29T06:48:55Z</updated>
-    <link href="https://arxiv.org/abs/2610.39482v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.39482v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Given a string $T[1..n]$, its substring complexity is defined as $δ=\max_k d_k/k$, where $d_k$ is the number of its distinct substrings of length $k$ in $T$. We show how to compute it in $O(n+r\log r)$ time, using only $O(r)$ words of space, where $r$ denotes the number of runs in the Burrows-Wheeler transform.</summary>
+    <updated>2026-12-10T13:08:19Z</updated>
+    <link href="https://arxiv.org/abs/2610.39482v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39482v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Given a string $T[1..n]$, its substring complexity is defined as $δ=\max_k d_k/k$, where $d_k$ is the number of its distinct substrings of length $k$ in $T$. We show how to compute it in $O(n+r\log r)$ time, using only $O(r)$ words of space, where $r$ denotes the number of runs in the Burrows-Wheeler transform. The same technique gives a data structure of $O(r)$ words that returns any $d_k$ in $O(\log \log_w(n/r))$ time, where $w$ is the word size. Finally, we give a simple algorithm that computes the frequencies of the $h$ smallest longest common prefix values in $O(n + r\log r)$ time and $O(r + h)$ space.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-10-29T06:48:55Z</published>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Johannes Fischer</name>
     </author>
+    <author>
+      <name>Florian Kurpicz</name>
+    </author>
+    <author>
+      <name>Lukas Nalbach</name>
+    </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.39564v2</id>
+    <id>http://arxiv.org/abs/2610.39564v3</id>
     <title>Constant-Factor Approximation for Non-Splitting Coflow Scheduling in Heterogeneous Parallel Networks via Iterative Relaxation</title>
-    <updated>2026-11-01T05:04:01Z</updated>
-    <link href="https://arxiv.org/abs/2610.39564v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.39564v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Coflows capture the collective communication requirements of data-parallel applications, and scheduling them well is essential to the performance of modern data centers. We study non-splitting coflow scheduling in a heterogeneous parallel network whose $m$ network cores may be Electronic Packet Switches (EPS), not-all-stop Optical Circuit Switches (OCS), or all-stop OCS, where every flow must be transmitted entirely through a single core. Previous approximation algorithms for this setting have guarantees that grow linearly with the number of cores $m$ or with the maximum flow degree $τ$ of a port, and therefore become weak as data centers deploy more cores. The source of this dependence is the rounding step: rounding each flow to the core holding its largest fractional value can inflate the load of a port by a factor of $m$. We replace this step with an iterative relaxation rounding scheme that handles the input-port and output-port capacity constraints simultaneously. For minimizing the makespan, this yields approximation ratios of $\min\{τ, 3\}$, $2\min\{τ, 3\}$, and $4\min\{τ, 3\}$ for pure EPS, pure not-all-stop OCS, and pure all-stop OCS networks, respectively. For minimizing the total weighted coflow completion time, we obtain approximation ratios of $8\min\{τ, 4\}$, $16\min\{τ, 4\}$, and $32\min\{τ, 4\}$ for the same three architectures. In a hybrid network, the guarantee is governed by the weakest architecture present, so the overall ratios are at most $4\min\{τ,3\}\le 12$ and $32\min\{τ,4\}\le 128$, respectively. Unlike all previous guarantees for non-splitting coflow scheduling in heterogeneous parallel networks, these bounds are absolute constants that do not grow with the number of cores $m$ or with the flow degree $τ$. We also show that the integrality gap of the underlying linear program is at least $2$.</summary>
+    <updated>2026-12-05T07:39:35Z</updated>
+    <link href="https://arxiv.org/abs/2610.39564v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39564v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study non-splitting coflow scheduling in a heterogeneous parallel network whose $m$ cores may be Electronic Packet Switches (EPS), not-all-stop Optical Circuit Switches (OCS), or all-stop OCS, where every flow must be sent entirely through one core and every flow on an OCS core is served by its own circuit, so that each flow is charged one reconfiguration delay. Previous approximation algorithms for this setting have guarantees that grow linearly with the number of cores $m$ or with the maximum flow degree $τ$ of a port. The source of this dependence is the rounding step, which can inflate the load of a port by a factor of $m$. We replace it with an iterative relaxation rounding scheme that handles the input-port and output-port capacity constraints simultaneously, and prove that the load of every port on every core is at most $\min\{τ,3\}$ times the optimal value of the linear programming relaxation. For minimizing the makespan, this yields approximation ratios of $\min\{τ,3\}$, $2\min\{τ,3\}$, and $4\min\{τ,3\}$ for pure EPS, pure not-all-stop OCS, and pure all-stop OCS networks. For minimizing the total weighted coflow completion time with arbitrary release times, the ratios are $8\min\{τ,4\}$, $16\min\{τ,4\}$, and $32\min\{τ,4\}$. In a hybrid network, the guarantee is governed by the weakest architecture present, so the overall ratios are at most $12$ and $128$. These are the first guarantees for non-splitting coflow scheduling in heterogeneous parallel networks that do not grow with $m$ or $τ$. Since the integrality gap of the underlying linear program is at least $2$, our port-load bound is within a factor of $1.5$ of the best bound obtainable from this relaxation.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-10-29T08:03:42Z</published>
+    <arxiv:comment>v3: model clarified (one circuit per flow; [7] uses circuit reuse); related work and comparison updated</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Chi-Yeh Chen</name>

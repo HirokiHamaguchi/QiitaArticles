@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/8CryHzgatGFE0eYc8lzV+PMr/Xo</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202004010000 TO 202004302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:14:29Z</updated>
+  <updated>2026-12-18T15:02:54Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202004010000+TO+202004302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>218</opensearch:totalResults>
@@ -257,6 +257,7 @@
     <published>2020-04-03T16:44:34Z</published>
     <arxiv:comment>Final version of the paper to appear in Journal of the ACM. Compared to the previous version, we removed any restrictions on the accuracy parameters in the main result and thoroughly revised the paper. 48 pages, 2 figures</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
+    <arxiv:journal_ref>J. ACM 70(5): 30:1-30:48 (2023)</arxiv:journal_ref>
     <author>
       <name>Graham Cormode</name>
     </author>

@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/RT/8yojbQgrVz6UHtvS8dx1CD8g</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202605010000 TO 202605312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:20:13Z</updated>
+  <updated>2026-12-18T15:09:53Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202605010000+TO+202605312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>282</opensearch:totalResults>
@@ -2117,15 +2117,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2605.09472v1</id>
+    <id>http://arxiv.org/abs/2605.09472v2</id>
     <title>Positional LSH: Binary Block Matrix Approximation for Attention with Linear Biases</title>
-    <updated>2026-05-10T10:58:20Z</updated>
-    <link href="https://arxiv.org/abs/2605.09472v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2605.09472v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Positional encoding in transformers is commonly implemented through positional embeddings, attention masks, or bias terms, but formal connections between these mechanisms remain limited. We study attention with positional bias through the lens of locality-sensitive hashing (LSH), focusing on Attention with Linear Biases (ALiBi). We show that the ALiBi bias matrix is the expectation of contiguous block-diagonal binary masks induced by a ``positional LSH'' scheme. The empirical mean of masks sampled from this scheme yields spectral norm and max-norm approximation guarantees with bounded block sizes with high probability. This structural theorem implies a uniform approximation theorem for ALiBi-biased attention: with high probability over the sampled masks, the approximate attention output is accurate simultaneously for all query-key-value inputs and can be computed in near-linear time in the context length, reducing long-context ALiBi to a collection of randomized short-context regular (positionally unbiased) attention operations. Conceptually, this connects positional bias, masks, and positional embeddings in a single formal framework and suggests an approach to efficient ALiBi-biased attention. Experiments on large language models validate our theoretical findings.</summary>
+    <updated>2026-12-01T18:51:41Z</updated>
+    <link href="https://arxiv.org/abs/2605.09472v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.09472v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Positional encoding in transformers is commonly implemented through positional embeddings, attention masks, or bias terms, but formal connections between these mechanisms remain limited. We study attention with positional bias through the lens of locality-sensitive hashing (LSH), focusing on Attention with Linear Biases (ALiBi). We show that the ALiBi bias matrix is the expectation of contiguous block-diagonal binary masks induced by a ``positional LSH'' scheme. The empirical mean of masks sampled from this scheme yields spectral norm and max-norm approximation guarantees with bounded block sizes with high probability. This structural theorem implies an efficient approximation algorithm for ALiBi-biased attention: with high probability over the sampled masks, the approximate attention output is accurate simultaneously for all query-key-value inputs and can be computed in near-linear time in the context length, reducing long-context ALiBi to a collection of randomized short-context regular (positionally unbiased) attention operations. Conceptually, this connects positional bias, masks, and positional embeddings in a single formal framework and suggests an approach to efficient ALiBi-biased attention. Experiments on large language models validate our theoretical findings.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-05-10T10:58:20Z</published>
+    <arxiv:comment>NeurIPS 2026</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Daniel Wolfson</name>
@@ -3190,11 +3191,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2605.14112v2</id>
+    <id>http://arxiv.org/abs/2605.14112v3</id>
     <title>Fast Leaf-to-Ancestor Minimum Query in the Oracle Model</title>
-    <updated>2026-05-26T19:12:27Z</updated>
-    <link href="https://arxiv.org/abs/2605.14112v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2605.14112v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-30T19:33:30Z</updated>
+    <link href="https://arxiv.org/abs/2605.14112v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.14112v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study leaf-to-ancestor path-minimum queries on a rooted, weighted tree in the oracle model, where the only allowed value operation is a comparison oracle on edge (or node) weights. We give a static data structure that, after O(n log h) preprocessing time, space, and oracle calls (where n is the number of nodes and h is the tree height), answers any leaf-to-ancestor query in $O(1)$ worst-case time with zero oracle calls at query time. The method combines (I) an edge-to-node weight conversion with a deterministic tie-break to obtain a total order; (II) ladder (longest-path) decomposition; (III) binary lifting; and (IV) sparse-table RMQ built over ladder arrays, storing indices selected via the oracle during preprocessing. We also show that the preprocessing oracle-comparison bound is tight in the deterministic comparison model.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
@@ -3566,12 +3567,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2605.15819v3</id>
+    <id>http://arxiv.org/abs/2605.15819v4</id>
     <title>Faster PBWT prefix-array access via batching</title>
-    <updated>2026-05-28T18:39:41Z</updated>
-    <link href="https://arxiv.org/abs/2605.15819v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2605.15819v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The positional Burrows-Wheeler Transform (PBWT) is commonly used to store haplotype panels compactly in such a way that, given a query haplotype, we can quickly find the set maximal exact matches (SMEMs) between the query and the haplotypes in a panel. There are generally two steps in this process: first we find the maximal substrings of the query that occur in the same positions in haplotypes in the panel and then, for each such substring, report the haplotypes in the panel in which the substring occurs in the same position as in the query. Very recently, Bonizzoni, Gagie and Gao (2026) gave two time-space tradeoffs for the second step: they use either $O ((r + h) \log n)$ bits and $O (\log \log \min (h, \ell) + k)$ time to report $k$ haplotypes in the panel, or $O (r \log h + h \log n)$ bits and $O (k \log \log h)$ time, where $r$ is the number of runs in the panel's PBWT and $h$, $\ell$ and $n = h \ell$ are the panel's height, length and size, respectively. We observe here that if we can batch queries until we have found $r \lg (h) / \lg r$ such substrings and we report an average of at least $\lg (r) / \lg h$ haplotypes in the panel per substring, for example, then for the second step we can easily use $O (r \log h)$ bits and constant time to report each haplotype. Our approach is based on an algorithm for constructing the prefix arrays quickly from the PBWT, which may be of independent interest.</summary>
+    <updated>2026-11-20T03:13:22Z</updated>
+    <link href="https://arxiv.org/abs/2605.15819v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.15819v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The positional Burrows-Wheeler Transform (PBWT) is commonly used to store haplotype panels compactly in such a way that, given a query haplotype, we can quickly find the set-maximal exact matches (SMEMs) between the query and the haplotypes in a panel. There are generally two steps in this process: first we find the maximal substrings of the query that occur in the same positions in haplotypes in the panel and then, for each such substring, report the IDs of the haplotypes in the panel in which the substring occurs in the same position as in the query. Very recently, Bonizzoni, Gagie and Gao (2026) gave two time-space tradeoffs for the second step: they use either $O ((r + h) \log n)$ bits and $O (\log \log_w \min (h, \ell) + k)$ time to report $k$ haplotype IDs, or $O (r \log h + h \log n)$ bits and $O (k \log \log_w h)$ time, where $r$ is the number of runs in the panel's PBWT, $h$, $\ell$ and $n = h \ell$ are the panel's height, length and size, respectively, and $w$ is the number of bits in a machine word. We observe here that if we can batch queries until we have found $r \lg (h) / \lg r$ such substrings, then for the second step we can easily use $O (r \log h)$ bits and $O (r + K)$ total time to report all $K$ haplotype IDs, which is $O (\log (r) / \log h)$ amortized time for each haplotype ID, assuming the haplotypes in the panel are distinct. With that assumption, this is the same space bound as for Bonizzoni, Gagie and Gao's second tradeoff, with a time bound that is asymptotically smaller when $\lg (r) / \lg h \in o (\log \log_w h)$. Compared to their first tradeoff, our space bound is smaller by a factor of about $\lg (n) / \lg h$ and our time bound is larger by a factor of at most $\lg (r) / \lg h$. Our approach is based on an algorithm for constructing the prefix arrays quickly from the PBWT, which may be of independent interest.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-05-15T10:18:25Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -3853,12 +3854,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2605.17540v4</id>
+    <id>http://arxiv.org/abs/2605.17540v5</id>
     <title>One-Shot Klein Cutting Planes for Lipschitz Geodesically Convex Optimization in Hyperbolic Space</title>
-    <updated>2026-05-28T19:47:08Z</updated>
-    <link href="https://arxiv.org/abs/2605.17540v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2605.17540v4" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Motivated by the COLT 2023 open problem of Criscitiello, Martínez-Rubio, and Boumal on deterministic first-order methods for Lipschitz geodesically convex optimization on Hadamard manifolds, we study hyperbolic space \[ \HH^d_{-\kappaC^2} =\{X\in\R^{d+1}:\ipL{X}{X}=-1,\ X_0&gt;0\}, \qquad \ip{U}{V}_X=\kappaC^{-2}\ipL{U}{V}. \] For every geodesically convex $M$-Lipschitz function \[ f:\bar B_{\HH}(x_0,r)\to\R,\qquad s=\kappaC r, \] we give a one-shot Klein cutting-plane method returning a queried point $\hat x$ such that \[ f(\hat x)-\min_{\bar B_{\HH}(x_0,r)}f\le \eps Mr \] after at most \[ \left\lceil 2d(d+1)\log\!\left(\frac{16\sinh s\cosh s}{s\eps}\right) \right\rceil \] oracle calls. For $d\ge2$, each localization step costs $O(d^2)$ arithmetic operations; for $d=1$, an interval variant gives the same oracle bound. Hence \[ N=O\bigl(d^2(s+\log(e/\eps))\bigr) =O\bigl(d^2ζ_s\log(e/\eps)\bigr), \qquad ζ_s=s/\tanh s . \] Compared with the constant-curvature construction associated with the COLT problem, this replaces chained curvature--accuracy dependence by additive dependence. The proof does not rely on convexity of the Klein pullback, which is generally only quasiconvex. Instead, every Riemannian subgradient halfspace becomes an exact Euclidean central cut: for $θ=\kappaC\dist(X,Y)$, \[ \ip{g}{\log_XY}_X =\fracθ{\kappaC^2\sinhθ}\ipL{g}{Y}, \] and tangency at $X$ converts $\ipL{g}{Y}\le0$ into \[ \gbar^{\mathsf T}(u-c)\le0,\qquad u=Φ(Y),\ c=Φ(X). \] Thus one fixed Euclidean ellipsoid localizes the hyperbolic ball, and curvature enters only through \[ \log\!\left(\frac{\sinh s\cosh s}{s\eps}\right) =\log(1/\eps)+2s-\log(4s)+O(e^{-4s}). \] The general Hadamard-manifold problem remains open.</summary>
+    <updated>2026-12-10T12:21:52Z</updated>
+    <link href="https://arxiv.org/abs/2605.17540v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.17540v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For a geodesically convex, $M$-Lipschitz function on a ball of radius $r$ in $d$-dimensional hyperbolic space, we give a deterministic first-order method that returns a queried point whose objective value is at most $\varepsilon Mr$ above the minimum. Writing $s=κ_C r$ for curvature $-κ_C^2$, the method makes $O(d^2(s+\log(e/\varepsilon)))$ oracle calls for every $0&lt;\varepsilon&lt;1$. Each update takes $O(d^2)$ arithmetic operations. The constant-curvature construction of Criscitiello, Martínez-Rubio, and Boumal uses a sequence of local problems when $s&gt;1$. We run the Euclidean ellipsoid method in one Klein chart on the full ball. A nonzero Riemannian subgradient gives a Euclidean halfspace containing the current sublevel set, even when the objective in Klein coordinates is only quasiconvex. The distortion factor $\cosh^2 s$ in the Lipschitz bound enters the ellipsoid complexity through a logarithm.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-05-17T16:48:58Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -3890,13 +3891,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2605.17760v1</id>
-    <title>Tolerant Testing for Unique Games</title>
-    <updated>2026-05-18T02:28:41Z</updated>
-    <link href="https://arxiv.org/abs/2605.17760v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2605.17760v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We give tolerant testers with sublinear query complexity in the adjacency-list model for Unique Games. Prior tolerant testers required structural assumptions such as expansion or clusterability. For Unique Games, the tester distinguishes instances whose optimum fraction of violated constraints is at most $\varepsilon$ from those whose optimum is at least $ρ$, for $0&lt;\varepsilon&lt;ρ&lt;1$, assuming $\varepsilon\log n\lesssimρ^4$. On instances with $n$ vertices and $m$ constraints, it uses $\widetilde O(\sqrt m\,ρ^{-13/2}+nρ^{-2}/\sqrt m)$ queries.
-  We also give a specialized tester for bipartiteness, the $Q=2$ transposition case of Unique Games. Exploiting its signed structure, the tester achieves substantially better tolerance and query-complexity guarantees than the generic Unique Games tester. Writing $λ=ρ/(1+\log(1/ρ))$, the bipartiteness tester distinguishes graphs that can be made bipartite by deleting at most an $\varepsilon$ fraction of edges from graphs in which every bipartition has at least a $ρ$ fraction of edges with both endpoints on the same side, assuming $\varepsilon\log n\lesssimλ^2$, using $\widetilde O(\sqrt m/λ^2+n/(\sqrt m\,λ))$ queries.</summary>
+    <id>http://arxiv.org/abs/2605.17760v2</id>
+    <title>Tolerant Testing for Bipartiteness and Unique Games</title>
+    <updated>2026-11-23T00:46:52Z</updated>
+    <link href="https://arxiv.org/abs/2605.17760v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.17760v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give a tolerant bipartiteness tester in the adjacency-list model on arbitrary simple undirected graphs. Let \(n\) be the number of vertices and \(m&gt;0\) the known number of edges. For \(0&lt;\varepsilon&lt;ρ&lt;1/10\), write \(λ_ρ:=ρ/(1+\log(1/ρ))\). If \(\varepsilon\log n\le cλ_ρ^2\) for a sufficiently small absolute constant \(c&gt;0\), the tester distinguishes graphs that can be made bipartite by deleting at most an \(\varepsilon\) fraction of their edges from graphs requiring deletion of at least a \(ρ\) fraction, using \[
+  \widetilde O\!\left(
+  \frac{\sqrt{n/ρ}}{λ_ρ^{3/2}}
+  +\frac1{λ_ρ^2}
+  +\frac{n}{\sqrt m\,λ_ρ}\right) \] queries, where the suppressed factors are polylogarithmic in \(n,1/ρ\). For fixed \(ρ\), the query bound is \(\widetilde O(\sqrt n+n/\sqrt m)\). We prove an \(Ω(\sqrt n+n/\sqrt m)\) query lower bound.
+  The tester extends to Unique Games over any alphabet size \(Q\ge2\), under the same tolerance condition with \(c\) independent of \(Q\), with a polylogarithmic overhead in \(Q\) in the query complexity. Each constrained neighbor query returns the entire edge permutation.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-05-18T02:28:41Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -5405,20 +5410,21 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2605.27490v1</id>
+    <id>http://arxiv.org/abs/2605.27490v2</id>
     <title>Tree Search With Predictions</title>
-    <updated>2026-05-26T16:19:48Z</updated>
-    <link href="https://arxiv.org/abs/2605.27490v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2605.27490v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>``Algorithms with predictions'', or ``learning-augmented algorithms'', has proved to be an extremely useful paradigm for combining machine learning with traditional algorithms. One of the textbook settings for this is searching a sorted array. Without a prediction, classical binary search takes $O(\log n)$ queries, while with a prediction we can use ``doubling binary search'' to find the target key using $O(\log η)$ queries, where $η$ is the error of the prediction measured as the absolute value of the difference between the true location and the predicted location. Since an array is just a path graph, in this paper we ask whether similar bounds can be achieved for search on even slightly more general graphs: trees. We show first that the high-level answer is ``no'': there is no search algorithm that uses $O(\log η)$ queries, where $η$ is now the graph distance between the predicted location and the true location. However, as our main result, we show that such bounds can be achieved on trees which are ``path-like'' in that they have low \emph{pathwidth}. In particular, we prove that there is a search algorithm which uses at most $O(k \log η)$ queries, where $k$ is the pathwidth of the tree. We also prove a lower bound showing that our algorithm has existentially optimal query complexity. Finally, we show experimentally, on real-life inputs, that our algorithm has query complexity which is notably better than the simple non-prediction-based algorithm.</summary>
+    <updated>2026-12-07T02:19:19Z</updated>
+    <link href="https://arxiv.org/abs/2605.27490v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.27490v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>"Algorithms with predictions", or "learning-augmented algorithms", has proved to be an extremely useful paradigm for combining machine learning with traditional algorithms. One of the textbook settings for this is searching a sorted array. Without a prediction, classical binary search takes $O(\log n)$ queries, while with a prediction we can use "doubling binary search" to find the target key using $O(\log η)$ queries, where $η$ is the error of the prediction measured as the absolute value of the difference between the true location and the predicted location. Since an array is just a path graph, in this paper we ask whether similar bounds can be achieved for search on even slightly more general graphs: trees. We show first that the high-level answer is "no": there is no search algorithm that uses $O(\log η)$ queries, where $η$ is now the graph distance between the predicted location and the true location. However, as our main result, we show that such bounds can be achieved on trees which are "path-like" in that they have low pathwidth. In particular, we prove that there is a search algorithm which uses at most $O(k \log η)$ queries, where $k$ is the pathwidth of the tree. We also prove a lower bound showing that our algorithm has existentially optimal query complexity. Finally, we show experimentally, on real-life inputs, that our algorithm has query complexity which is notably better than the simple non-prediction-based algorithm.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-05-26T16:19:48Z</published>
+    <arxiv:comment>NeurIPS 2026</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
-      <name>Michael Dinitz</name>
+      <name>Bob Dong</name>
     </author>
     <author>
-      <name>Bob Dong</name>
+      <name>Michael Dinitz</name>
     </author>
   </entry>
   <entry>
@@ -6173,17 +6179,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2606.00289v1</id>
+    <id>http://arxiv.org/abs/2606.00289v2</id>
     <title>Inner Product Aware Quantization: Provably Fast, Accurate, and Adaptive Algorithms</title>
-    <updated>2026-05-29T19:21:16Z</updated>
-    <link href="https://arxiv.org/abs/2606.00289v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2606.00289v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-29T04:43:31Z</updated>
+    <link href="https://arxiv.org/abs/2606.00289v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.00289v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Quantization is a fundamental tool used to compress datasets, neural network weights, and memory usage in a range of computational tasks. Many downstream applications of vector quantization perform inner products with arbitrary inputs. This motivates the study of inner product aware quantization schemes that approximately preserve inner products with unseen vectors -- in contrast to simply minimizing the mean-squared error.
   In this work, we formulate objectives that capture natural desiderata and develop adaptive and unbiased quantization methods that approximately preserve inner products with worst-case and average-case inputs. An analysis of these objectives shows a tight connection with the well-studied notion of Adaptive Stochastic Quantization (ASQ).
   We develop provably fast exact and approximate algorithms for our objectives. Our theoretical results inspire efficient practical algorithms that perform well across a variety of workload distributions. They also lead to practical algorithms for standard ASQ which are 2-10$\times$ faster than prior state-of-the-art methods while maintaining quality. These theoretical and empirical results contribute towards making adaptive quantization techniques more efficient and tractable in practical settings.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-05-29T19:21:16Z</published>
+    <arxiv:comment>NeurIPS 2026</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Nathan White</name>

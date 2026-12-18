@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/yBaoDx/41lOCQOhvILu6j36xTc4</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202405010000 TO 202405312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:45:57Z</updated>
+  <updated>2026-12-18T14:56:22Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202405010000+TO+202405312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>536</opensearch:totalResults>
@@ -1821,15 +1821,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2405.03257v1</id>
-    <title>Null controllability for stochastic fourth order semi-discrete parabolic equations</title>
-    <updated>2024-05-06T08:26:01Z</updated>
-    <link href="https://arxiv.org/abs/2405.03257v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2405.03257v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper is devoted to studying null controllability for a class of stochastic fourth order semi-discrete parabolic equations, where the spatial variable is discretized with finite difference scheme and the time is kept as a continuous variable. For this purpose, we establish a new global Carleman estimate for a backward stochastic fourth order semi-discrete parabolic operators, in which the large parameter is connected to the mesh size. A relaxed observability estimate is established for backward stochastic fourth order semi-discrete parabolic equations by this new Carleman estimate, with an explicit observability constant that depends on the discretization parameter and coefficients of lower order terms. Then, the $φ$-null controllability of the stochastic fourth order semi-discrete parabolic equations is proved using the standard duality technique.</summary>
+    <id>http://arxiv.org/abs/2405.03257v2</id>
+    <title>The $φ$-null controllability for stochastic fourth order semi-discrete parabolic equations</title>
+    <updated>2026-12-06T00:08:28Z</updated>
+    <link href="https://arxiv.org/abs/2405.03257v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.03257v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper is devoted to studying the $φ$-null controllability for a class of stochastic fourth order semi-discrete parabolic equations, where the spatial variable is discretized by a finite difference scheme while the time variable remains continuous. For this purpose, we establish a new global Carleman estimate for a backward stochastic fourth order semi-discrete parabolic operator, in which the large parameter is connected to the mesh size. A relaxed observability estimate is then obtained for backward stochastic fourth order semi-discrete parabolic equations, with an explicit observability constant depending on the discretization parameter and the lower-order coefficients. By the standard duality argument, we finally prove the $φ$-null controllability of the corresponding stochastic fourth order semi-discrete parabolic equations.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-05-06T08:26:01Z</published>
+    <arxiv:comment>38 pages. Revised manuscript. This version is available under CC BY 4.0</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Yu Wang</name>
@@ -3573,16 +3574,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2405.06854v1</id>
+    <id>http://arxiv.org/abs/2405.06854v2</id>
     <title>Optimal Trade Characterizations in Multi-Asset Crypto-Financial Markets</title>
-    <updated>2024-05-10T23:46:50Z</updated>
-    <link href="https://arxiv.org/abs/2405.06854v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2405.06854v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-26T10:12:32Z</updated>
+    <link href="https://arxiv.org/abs/2405.06854v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.06854v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>This work focuses on the mathematical study of constant function market makers. We rigorously establish the conditions for optimal trading under the assumption of a quasilinear, but not necessarily convex (or concave), trade function. This generalizes previous results that used convexity, and also guarantees the robustness against arbitrage of so-designed automatic market makers. The theoretical results are illustrated by families of examples given by generalized means, and also by numerical simulations in certain concrete cases. These simulations along with the mathematical analysis suggest that the quasilinear-trade-function based automatic market makers might replicate the functioning of those based on convex functions, in particular regarding their resilience to arbitrage.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="q-fin.MF" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-05-10T23:46:50Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>Optimization (2026), 1-21</arxiv:journal_ref>
     <author>
       <name>C. Escudero</name>
     </author>
@@ -3592,6 +3594,8 @@
     <author>
       <name>M. Sama</name>
     </author>
+    <arxiv:doi>10.1080/02331934.2026.2751454</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/02331934.2026.2751454" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2405.06889v1</id>
@@ -5131,6 +5135,7 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-05-15T19:38:47Z</published>
     <arxiv:primary_category term="math.AP"/>
+    <arxiv:journal_ref>J. Convex Anal. 33 (2026) 737-764</arxiv:journal_ref>
     <author>
       <name>Andrea Braides</name>
     </author>
@@ -5140,6 +5145,8 @@
     <author>
       <name>Chiara Trifone</name>
     </author>
+    <arxiv:doi>10.68381/jca33042</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca33042" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2405.09727v2</id>
@@ -8147,25 +8154,28 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2405.14973v2</id>
-    <title>Efficiently Training Deep-Learning Parametric Policies using Lagrangian Duality</title>
-    <updated>2025-02-19T19:07:52Z</updated>
-    <link href="https://arxiv.org/abs/2405.14973v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2405.14973v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Constrained Markov Decision Processes (CMDPs) are critical in many high-stakes applications, where decisions must optimize cumulative rewards while strictly adhering to complex nonlinear constraints. In domains such as power systems, finance, supply chains, and precision robotics, violating these constraints can result in significant financial or societal costs. Existing Reinforcement Learning (RL) methods often struggle with sample efficiency and effectiveness in finding feasible policies for highly and strictly constrained CMDPs, limiting their applicability in these environments. Stochastic dual dynamic programming is often used in practice on convex relaxations of the original problem, but they also encounter computational challenges and loss of optimality. This paper introduces a novel approach, Two-Stage Deep Decision Rules (TS-DDR), to efficiently train parametric actor policies using Lagrangian Duality. TS-DDR is a self-supervised learning algorithm that trains general decision rules (parametric policies) using stochastic gradient descent (SGD); its forward passes solve {\em deterministic} optimization problems to find feasible policies, and its backward passes leverage duality theory to train the parametric policy with closed-form gradients. TS-DDR inherits the flexibility and computational performance of deep learning methodologies to solve CMDP problems. Applied to the Long-Term Hydrothermal Dispatch (LTHD) problem using actual power system data from Bolivia, TS-DDR is shown to enhance solution quality and to reduce computation times by several orders of magnitude when compared to current state-of-the-art methods.</summary>
+    <id>http://arxiv.org/abs/2405.14973v3</id>
+    <title>Generalized Decision Rules for Short- and Long-Term Storage Management in Power Systems</title>
+    <updated>2026-12-08T01:18:22Z</updated>
+    <link href="https://arxiv.org/abs/2405.14973v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.14973v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Energy storage, central to renewable integration, poses a multistage stochastic problem typically solved by stochastic dual dynamic programming (SDDP), which requires convex stage problems and stage-wise independent uncertainty, and whose bound only certifies the first-stage decision. However, high-fidelity alternating-current (AC) dispatch, which is increasingly desirable for operating power grids, is nonconvex. To address this functionality gap, this paper proposes two-stage generalized decision rules (TS-GDR) that map realized data to decisions and whose training is a two-stage stochastic problem whose second stage evaluates the decision rule per scenario. Two-stage deep decision rules (TS-DDR) are TS-GDR that use a time-invariant recurrent network to represent the mapping. Under reasonable assumptions, their training decomposes into parallel stage problems, whose duals yield the cost gradient of the predicted decisions. While SDDP must be re-solved at each decision, TS-DDR requires one neural network evaluation and one stage optimization. On the Bolivian hydrothermal system, where SDDP with conic cuts is nearly optimal, TS-DDR operates within 0.15% of SDDP, and outperforms affine rules and model-free reinforcement learning. On a 793-bus battery system, where no convex approximation is both accurate and tractable, TS-DDR improves the best SDDP policy and exhibits orders-of-magnitude runtime gains.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-05-23T18:19:47Z</published>
-    <arxiv:comment>8 Main Pages, 8 Appendices, 7 Figures</arxiv:comment>
+    <arxiv:comment>Substantially revised and retitled. Expands the generalized decision-rule formulation and the Bolivian hydrothermal study, and adds a 793-bus battery-storage case study. 22 pages, 10 figures, 11 appendices</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
-      <name>Andrew Rosemberg</name>
+      <name>Andrew W. Rosemberg</name>
     </author>
     <author>
       <name>Alexandre Street</name>
     </author>
     <author>
       <name>Davi M. Valladão</name>
+    </author>
+    <author>
+      <name>Russell Bent</name>
     </author>
     <author>
       <name>Pascal Van Hentenryck</name>

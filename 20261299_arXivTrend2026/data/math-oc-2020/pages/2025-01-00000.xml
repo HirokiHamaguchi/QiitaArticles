@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/vSP1lMeVB9zMFyYTTeHvRpYal3w</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202501010000 TO 202501312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:47:06Z</updated>
+  <updated>2026-12-18T14:57:44Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202501010000+TO+202501312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>515</opensearch:totalResults>
@@ -743,6 +743,7 @@
     <published>2025-01-03T18:00:09Z</published>
     <arxiv:comment>47 pages</arxiv:comment>
     <arxiv:primary_category term="math.FA"/>
+    <arxiv:journal_ref>Applied and Computational Harmonic Analysis, February 2027, Article: 101962 Volume: 88</arxiv:journal_ref>
     <author>
       <name>Giovanni S. Alberti</name>
     </author>
@@ -755,6 +756,8 @@
     <author>
       <name>S. Ivan Trapasso</name>
     </author>
+    <arxiv:doi>10.1016/j.acha.2026.101962</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.acha.2026.101962" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2501.02067v1</id>
@@ -810,18 +813,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2501.02153v2</id>
-    <title>Resolving the Exploration-Exploitation Dilemma in Evolutionary Algorithms: A Novel Human-Centered Framework</title>
-    <updated>2025-04-01T23:55:35Z</updated>
-    <link href="https://arxiv.org/abs/2501.02153v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2501.02153v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Evolutionary Algorithms (EAs) are widely employed tools for complex search and optimization tasks; however, the absence of an overarching operational framework that permits a systematic regulation of the exploration-exploitation tradeoff--critical for efficient convergence--restricts the full actualization of their potential, leading to the so-called exploration-exploitation dilemma in algorithm design. A systematic resolution to this dilemma requires: (1) an independent yet coordinated control over exploration and exploitation, and (2) an explicit, computationally feasible, adaptive regulation mechanism. The current, almost decentralized, traditional parameter tuning-centeric approach--lacks the foundation to satisfy these requirements under encoding-imposed structural constraints.
-  We propose a Human-Centered Two-Phase Search (HCTPS) framework, in which the actualization of (1) and (2) is enabled through an external configuration variable--the Search Space Control Parameter (SSCP). As the sole control knob of HCTPS, the SSCP centralizes exploration adjustments, sparing users from micromanaging traditional parameters with unintelligible interdependencies. To this construct, the human user serves as a meta-parameter, adaptively steering the regulatory process via SSCP adjustments. We prove that the HCTPS strictly surpasses the current approach in terms of search space coverage without disrupting the EAs' inherent convergence mechanisms, demonstrate a concrete instantiation of it--using the Genetic Algorithm as the underlying heuristic on a suite of global benchmark unconstrained optimization problems, provide a through assessment of the proposed framework, and envision future research directions.
-  Any search algorithm prone to this dilemma can be applied in light of the proposed framework, being algorithm-agnostic by design.</summary>
+    <id>http://arxiv.org/abs/2501.02153v3</id>
+    <title>Resolving the Exploration-Exploitation Dilemma in Evolutionary Algorithms: A Human-Centered Framework</title>
+    <updated>2026-12-12T18:58:48Z</updated>
+    <link href="https://arxiv.org/abs/2501.02153v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.02153v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Evolutionary Algorithms (EAs) are widely employed tools for complex search and optimization tasks; yet, the absence of an overarching operational framework that permits a systematic regulation of the exploration and exploitation dynamics--central to effective search under a finite computational budget--restricts the full actualization of their potential and leads to the persistence of the long-standing exploration-exploitation dilemma in algorithm design. A systematic resolution to this dilemma requires: (1) separately adjustable controls for exploration and exploitation; and (2) an explicit, computationally and theoretically feasible adaptive mechanism for regulating their interaction. The current, largely decentralized, traditional EA parameter-tuning-centric approach lacks the foundation to satisfy these requirements under encoding-imposed structural constraints.
+  We propose a Human-Centered Two-Phase Search (HCTPS) framework, in which the actualization of (1) and (2) is enabled through a single external configuration variable--the Search Space Control Parameter (SSCP). Within this framework, the human user serves as a meta-parameter, adaptively steering the regulatory process via SSCP adjustments.
+  We characterize how this additional degree of control provided by the SSCP affects the search and establish various theoretical properties of HCTPS, including its satisfaction of the adopted resolution requirements under the stated assumptions. To the best of our knowledge, HCTPS is the first algorithm-agnostic framework to provide a systematic resolution to the exploration-exploitation dilemma, while establishing a theoretical foundation for adaptive and domain-guided evolutionary computation. By design, HCTPS can host any guest EA whose search domain can be specified externally.</summary>
     <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-01-04T01:06:46Z</published>
-    <arxiv:comment>22 pages</arxiv:comment>
+    <arxiv:comment>Substantially revised and expanded manuscript, with new theoretical results and a refined characterization of the proposed human-centered search framework</arxiv:comment>
     <arxiv:primary_category term="cs.NE"/>
     <author>
       <name>Ehsan Shams</name>
@@ -1169,15 +1172,15 @@
     <link rel="related" href="https://doi.org/10.47191/ijmcr/v12i10.12" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2501.02752v3</id>
+    <id>http://arxiv.org/abs/2501.02752v4</id>
     <title>Douglas--Rachford algorithm for nonmonotone multioperator inclusion problems</title>
-    <updated>2025-11-06T04:17:02Z</updated>
-    <link href="https://arxiv.org/abs/2501.02752v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2501.02752v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-27T06:08:53Z</updated>
+    <link href="https://arxiv.org/abs/2501.02752v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.02752v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>The Douglas--Rachford algorithm is a classic splitting method for finding a zero of the sum of two maximal monotone operators. It has also been applied to settings that involve one weakly and one strongly monotone operator. In this work, we extend the Douglas--Rachford algorithm to address multioperator inclusion problems involving $m$ ($m\geq 2$) weakly and strongly monotone operators, reformulated as a two-operator inclusion in a product space. By selecting appropriate parameters, we establish the convergence of the algorithm to a fixed point, from which solutions can be extracted. Furthermore, we illustrate its applicability to sum-of-$m$-functions minimization problems characterized by weakly convex and strongly convex functions. For general nonconvex problems in finite-dimensional spaces, comprising Lipschitz continuously differentiable functions and a proper closed function, we provide global subsequential convergence guarantees.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-01-06T03:59:59Z</published>
-    <arxiv:comment>35 pages. Major update: added numerical experiment; code available at https://github.com/jhalcantara/douglas-rachford-multioperator</arxiv:comment>
+    <arxiv:comment>34 pages, 2 figures, 1 table. Accepted for publication in Set-Valued and Variational Analysis</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Jan Harold Alcantara</name>
@@ -2314,6 +2317,7 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-01-08T17:20:55Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Convex Anal. 33 (2026) 903-924</arxiv:journal_ref>
     <author>
       <name>Pham Duy Khanh</name>
     </author>
@@ -2326,6 +2330,8 @@
     <author>
       <name>Le Duc Viet</name>
     </author>
+    <arxiv:doi>10.68381/jca33050</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca33050" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2501.04759v1</id>
@@ -2722,16 +2728,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2501.05270v4</id>
+    <id>http://arxiv.org/abs/2501.05270v6</id>
     <title>Identifiability of Autonomous and Controlled Open Quantum Systems</title>
-    <updated>2026-07-13T13:55:01Z</updated>
-    <link href="https://arxiv.org/abs/2501.05270v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2501.05270v4" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Open quantum systems are a rich area of research in the intersection of quantum mechanics and stochastic analysis. By considering a variety of master equations, we unify multiple views of autonomous and controlled open quantum systems and, through considering their measurement dynamics, connect them to classical linear and bilinear system identification theory. This allows us to formulate corresponding notions of quantum state identifiability for these systems which, in particular, applies to quantum state tomography, providing conditions under which the probed quantum system is reconstructible. Interestingly, the dynamical representation of the system lends itself to considering two types of identifiability: the full master equation recovery and the recovery of the corresponding system matrices of the linear and bilinear systems. These concepts are discussed in detail, and conditions under which reconstruction is possible are given. We set the groundwork for a number of constructive approaches to the identification of open quantum systems.</summary>
+    <updated>2026-12-17T09:13:15Z</updated>
+    <link href="https://arxiv.org/abs/2501.05270v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.05270v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Open quantum systems are a rich area of research {at} the intersection of quantum mechanics and stochastic analysis. {Starting from the Gorini--Kossakowski--Sudarshan--Lindblad master equation and passing to the coherence-vector representation of the measurement dynamics, we connect autonomous and controlled open quantum systems to classical linear and bilinear system identification theory.} This allows us to formulate corresponding notions of identifiability and parameter reconstructability for these systems, taking as input the state estimates produced by quantum state tomography, and providing conditions under which the probed quantum system is reconstructible. By the uniqueness part of the Gorini--Kossakowski--Sudarshan theorem, the master-equation parameters are always determined by the system matrices of these linear and bilinear systems; we give this map explicitly in terms of structure constants, together with an explicit error bound, so that identifiability of the open system reduces to that of the corresponding linear or bilinear system. We give conditions under which the system matrices, and hence the master equation, can be reconstructed from sampled data. For driven systems with full state tomography, known control Hamiltonians and pulses switching at the sampling times, we prove that, under an a priori spectral bound, the parameters are identifiable among Hermitian Kossakowski matrices if and only if a bilinear reachability matrix has full rank; the condition remains sufficient for positive semidefinite ones. Numerical experiments on a driven two-qubit system show that exact reconstruction sets in once these conditions are met, and that driving reduces the estimation error under shot noise, also from a simple initial state. We set the groundwork for a number of constructive approaches to the identification of open quantum systems.</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-01-09T14:27:15Z</published>
-    <arxiv:comment>14 pages</arxiv:comment>
+    <arxiv:comment>22 pages</arxiv:comment>
     <arxiv:primary_category term="quant-ph"/>
     <author>
       <name>Waqas Parvaiz</name>
@@ -3482,18 +3488,21 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2502.05180v4</id>
-    <title>Proof of Soland's conjecture on the efficient solutions to a multicriteria optimization problem</title>
-    <updated>2026-08-20T13:03:27Z</updated>
-    <link href="https://arxiv.org/abs/2502.05180v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2502.05180v4" rel="related" type="application/pdf" title="pdf"/>
+    <id>http://arxiv.org/abs/2502.05180v5</id>
+    <title>A proof of Soland's conjecture</title>
+    <updated>2026-12-05T19:20:27Z</updated>
+    <link href="https://arxiv.org/abs/2502.05180v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.05180v5" rel="related" type="application/pdf" title="pdf"/>
     <summary>This note proves Richard M. Soland's conjecture that given an efficient solution to a multicriteria optimization problem, there need not exist a continuous, strictly increasing and strictly concave criterion space function that attains its maximum at the vector of criteria values achieved by that solution. We work out an important implication of this result for multicriteria decision making.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-01-11T12:25:20Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>Mifrani, A. (2026). A Proof of Soland's Conjecture. The American Mathematical Monthly, 1-4</arxiv:journal_ref>
     <author>
       <name>Anas Mifrani</name>
     </author>
+    <arxiv:doi>10.1080/00029890.2026.2761365</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/00029890.2026.2761365" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2501.06576v1</id>
@@ -5353,16 +5362,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2501.09581v3</id>
+    <id>http://arxiv.org/abs/2501.09581v4</id>
     <title>Faces of homogeneous cones and applications to homogeneous chordality</title>
-    <updated>2025-10-06T12:10:58Z</updated>
-    <link href="https://arxiv.org/abs/2501.09581v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2501.09581v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-16T04:03:32Z</updated>
+    <link href="https://arxiv.org/abs/2501.09581v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.09581v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>A convex cone $\mathcal{K}$ is said to be homogeneous if its group of automorphisms acts transitively on its relative interior. Important examples of homogeneous cones include symmetric cones and cones of positive semidefinite (PSD) matrices that follow a sparsity pattern given by a homogeneous chordal graph. Our goal in this paper is to elucidate the facial structure of homogeneous cones and make it as transparent as the faces of the PSD matrices. We prove that each face of a homogeneous cone $\mathcal{K}$ is mapped by an automorphism of $\mathcal{K}$ to one of its finitely many so-called principal faces. Furthermore, constructing such an automorphism can be done algorithmically by making use of a generalized Cholesky decomposition. Among other consequences, we give a proof that homogeneous cones are projectionally exposed, which strengthens the previous best result that they are amenable. Using our results, we will carefully analyze the facial structure of cones of PSD matrices satisfying homogeneous chordality and discuss consequences for the corresponding family of PSD completion problems.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-01-16T15:04:03Z</published>
-    <arxiv:comment>35 pages. Comments welcome. Added a discussion of other theoretical frameworks for homogeneous cones and added a new example showing that one of our main results may not hold for graphs that are chordal but not homogeneous chordal. Also, some minor fixes</arxiv:comment>
+    <arxiv:comment>38 pages. Comments welcome. Added a discussion on the practical importance of projectional exposedness for facial reduction and on extracting (non)-membership certificates from the generalized Cholesky decomposition. Also, some minor fixes</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>João Gouveia</name>
@@ -9017,18 +9026,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2501.16419v4</id>
+    <id>http://arxiv.org/abs/2501.16419v5</id>
     <title>Near-Optimal Parameter Tuning of Level-1 QAOA for Ising Models</title>
-    <updated>2026-07-03T05:10:24Z</updated>
-    <link href="https://arxiv.org/abs/2501.16419v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2501.16419v4" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-27T08:08:34Z</updated>
+    <link href="https://arxiv.org/abs/2501.16419v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.16419v5" rel="related" type="application/pdf" title="pdf"/>
     <summary>The Quantum Approximate Optimisation Algorithm (QAOA) tackles combinatorial optimisation problems by encoding their solutions into the ground state of an Ising Hamiltonian prepared by a $p$-level parameterised circuit, with the angles tuned classically. Parameter optimisation is widely regarded as a central bottleneck, even for the shallowest circuits. Focusing on QAOA at $p=1$ (QAOA$_1$), we show that tuning the two angles $(γ, β)$ for weighted Ising models is not a black-box search but a structured signal-processing problem. We prove that the QAOA$_1$ expectation value is a partial Fourier series in $γ$ whose frequencies are determined explicitly by the problem's couplings and fields, giving instance-wise bandwidth bounds and, via the Nyquist--Shannon theorem, the sampling resolution needed to avoid the aliasing that causes coarse-grid searches to return spurious optima. We then eliminate the mixer angle analytically, computing $β^*(γ)$ in closed form to reduce the search to one dimension, and apply a subdivision algorithm that locates the globally optimal $γ$ in polynomial time with a certificate of optimality when the weights are commensurable and bounded. For regular weighted graphs, we further prove the conventional wisdom that the globally optimal $γ^* \in \mathbb{R}^+$ concentrates near zero and coincides with the first local optimum, giving a rigorous account of the empirical success of small-angle initialisation and allowing gradient descent to replace exhaustive line searches. Validated within Recursive QAOA (RQAOA) on weighted instances of 128 and 256 qubits, our method consistently outperforms both coarsely optimised RQAOA and semidefinite programming.</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-01-27T19:00:00Z</published>
-    <arxiv:comment>64 pages, 7 Figures, Updated Abstract, Accepted into Quantum</arxiv:comment>
+    <arxiv:comment>64 pages, 7 Figures, Accepted into Quantum, Updated Funding Information</arxiv:comment>
     <arxiv:primary_category term="quant-ph"/>
     <arxiv:journal_ref>Quantum 10, 2158 (2026)</arxiv:journal_ref>
     <author>
@@ -10522,17 +10531,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2501.18385v1</id>
+    <id>http://arxiv.org/abs/2501.18385v2</id>
     <title>Performance guarantees for optimization-based state estimation using turnpike properties</title>
-    <updated>2025-01-30T14:34:55Z</updated>
-    <link href="https://arxiv.org/abs/2501.18385v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2501.18385v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In this paper, we develop novel accuracy and performance guarantees for optimal state estimation of general nonlinear systems (in particular, moving horizon estimation, MHE). Our results rely on a turnpike property of the optimal state estimation problem, which essentially states that the omniscient infinite-horizon solution involving all past and future data serves as turnpike for the solutions of finite-horizon estimation problems involving a subset of the data. This leads to the surprising observation that MHE problems naturally exhibit a leaving arc, which may have a strong negative impact on the estimation accuracy. To address this, we propose a delayed MHE scheme, and we show that the resulting performance (both averaged and non-averaged) is approximately optimal and achieves bounded dynamic regret with respect to the infinite-horizon solution, with error terms that can be made arbitrarily small by an appropriate choice of the delay. In various simulation examples, we observe that already a very small delay in the MHE scheme is sufficient to significantly improve the overall estimation error by 20-25 % compared to standard MHE (without delay). This finding is of great importance for practical applications (especially for monitoring, fault detection, and parameter estimation) where a small delay in the estimation is rather irrelevant but may significantly improve the estimation results.</summary>
+    <updated>2026-11-20T04:59:22Z</updated>
+    <link href="https://arxiv.org/abs/2501.18385v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.18385v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we develop novel accuracy and performance guarantees for optimal state estimation of general nonlinear systems (in particular, moving horizon estimation, MHE). Our results rely on a turnpike property of the optimal state estimation problem, which essentially states that the omniscient infinite-horizon solution involving all past and future data serves as turnpike for the solutions of finite-horizon estimation problems involving a subset of the data. This leads to the surprising observation that MHE problems naturally exhibit a leaving arc, which may have a strong negative impact on the estimation accuracy. To address this, we propose a delayed MHE scheme, and we show that the resulting performance (both averaged and non-averaged) is approximately optimal and achieves bounded regret with respect to the infinite-horizon solution, with error terms that can be made arbitrarily small by an appropriate choice of the delay. In various simulation examples, we observe that already a very small delay in the MHE scheme is sufficient to significantly improve the overall estimation error by 20-25% compared to standard MHE (without delay). This finding is of great importance for practical applications (especially for monitoring, fault detection, and parameter estimation) where a small delay in the estimation is rather irrelevant but may significantly improve the estimation results.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-01-30T14:34:55Z</published>
-    <arxiv:comment>arXiv admin note: text overlap with arXiv:2409.14873</arxiv:comment>
+    <arxiv:comment>replaced with accepted version</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>IEEE Transactions on Automatic Control, 2026</arxiv:journal_ref>
     <author>
       <name>Julian D. Schiller</name>
     </author>
@@ -10542,6 +10552,8 @@
     <author>
       <name>and Matthias A. Müller</name>
     </author>
+    <arxiv:doi>10.1109/TAC.2026.3755562</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TAC.2026.3755562" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2501.18420v2</id>

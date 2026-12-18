@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/dc8e/wjXBbRDnzW20aoT2LDHdHs</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202210010000 TO 202210312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:16:50Z</updated>
+  <updated>2026-12-18T15:05:44Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202210010000+TO+202210312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>172</opensearch:totalResults>
@@ -257,12 +257,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2210.01475v1</id>
-    <title>Designing a parallel suffix sort</title>
-    <updated>2022-10-04T08:57:50Z</updated>
-    <link href="https://arxiv.org/abs/2210.01475v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2210.01475v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Suffix sort plays a critical role in various computational algorithms including genomics as well as in frequently used day to day software applications. The sorting algorithm becomes tricky when we have lot of repeated characters in the string for a given radix. Various innovative implementations are available in this area e.g., Manber Myers. We present here an analysis that uses a concept around generalized polynomial factorization to sort these suffixes. The initial generation of these substring specific polynomial can be efficiently done using parallel threads and shared memory. The set of distinct factors and their order are known beforehand, and this helps us to sort the polynomials (equivalent of strings) accordingly.</summary>
+    <id>http://arxiv.org/abs/2210.01475v2</id>
+    <title>Polynomial encodings and lossless factors for parallel suffix sorting</title>
+    <updated>2026-12-13T13:38:41Z</updated>
+    <link href="https://arxiv.org/abs/2210.01475v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.01475v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Suffix sorting orders the suffixes of a string and supports string-processing applications. We investigate a lossless factor-buffer representation in which repeated symbols are stored as runs and strictly increasing sequences are stored as ordered-symbol masks. An exact comparator skips identical factors and compares the remaining symbols when factors differ. A common padded integer-polynomial encoding supplies an order-preserving mathematical model, while finite-field polynomial evaluation supplies only a collision-prone fingerprint. We also describe the free-associative-algebra interpretation and its commutator Lie algebra, separating structural connections from sorting operations. Correctness arguments establish the exact comparator and first-symbol bucket construction. CPU verification covers all 9,841 ternary strings through length eight, with additional random and boundary cases. Added checks examine integer-polynomial order, finite-field collisions, and Lie identities. A CUDA implementation is supplied, but GPU compilation and performance remain to be evaluated.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2022-10-04T08:57:50Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -938,16 +938,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2210.03961v2</id>
+    <id>http://arxiv.org/abs/2210.03961v3</id>
     <title>Dynamic Tensor Product Regression</title>
-    <updated>2023-01-10T00:53:44Z</updated>
-    <link href="https://arxiv.org/abs/2210.03961v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2210.03961v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In this work, we initiate the study of \emph{Dynamic Tensor Product Regression}. One has matrices $A_1\in \mathbb{R}^{n_1\times d_1},\ldots,A_q\in \mathbb{R}^{n_q\times d_q}$ and a label vector $b\in \mathbb{R}^{n_1\ldots n_q}$, and the goal is to solve the regression problem with the design matrix $A$ being the tensor product of the matrices $A_1, A_2, \dots, A_q$ i.e. $\min_{x\in \mathbb{R}^{d_1\ldots d_q}}~\|(A_1\otimes \ldots\otimes A_q)x-b\|_2$. At each time step, one matrix $A_i$ receives a sparse change, and the goal is to maintain a sketch of the tensor product $A_1\otimes\ldots \otimes A_q$ so that the regression solution can be updated quickly. Recomputing the solution from scratch for each round is very slow and so it is important to develop algorithms which can quickly update the solution with the new design matrix. Our main result is a dynamic tree data structure where any update to a single matrix can be propagated quickly throughout the tree. We show that our data structure can be used to solve dynamic versions of not only Tensor Product Regression, but also Tensor Product Spline regression (which is a generalization of ridge regression) and for maintaining Low Rank Approximations for the tensor product.</summary>
+    <updated>2026-11-25T03:18:40Z</updated>
+    <link href="https://arxiv.org/abs/2210.03961v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.03961v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work, we initiate the study of Dynamic Tensor Product Regression. One has matrices $A_1\in \mathbb{R}^{n_1\times d_1},\ldots,A_q\in \mathbb{R}^{n_q\times d_q}$ and a label vector $b\in \mathbb{R}^{n_1\ldots n_q}$, and the goal is to solve the regression problem with the design matrix $A$ being the tensor product of the matrices $A_1, A_2, \dots, A_q$ i.e. $\min_{x\in \mathbb{R}^{d_1\ldots d_q}} \|(A_1\otimes \ldots\otimes A_q)x-b\|_2$. At each time step, one matrix $A_i$ receives a sparse change, and the goal is to maintain a sketch of the tensor product $A_1\otimes\ldots \otimes A_q$ so that the regression solution can be updated quickly. Recomputing the solution from scratch for each round is very slow and so it is important to develop algorithms which can quickly update the solution with the new design matrix. Our main result is a dynamic tree data structure where any update to a single matrix can be propagated quickly throughout the tree. We show that our data structure can be used to solve dynamic versions of not only Tensor Product Regression, but also Tensor Product Spline regression (which is a generalization of ridge regression) and for maintaining Low Rank Approximations for the tensor product.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <published>2022-10-08T08:06:00Z</published>
-    <arxiv:comment>NeurIPS 2022</arxiv:comment>
+    <arxiv:comment>NeurIPS 2022. Corrections: input-sparsity updates need CountSketch leaves (OSNAP multiplies nnz by sparsity). Main bounds assume oblivious updates. Adaptively, path refresh keeps the tree and low rank approximation valid with a larger sketch, regression gets $\sqrt{1+ε}{\rm OPT}+ξ$ via private medians, and query refresh covers splines. Fixed: [DJSSW19] comparison, spline sketch size</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Aravind Reddy</name>
@@ -2611,15 +2611,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2210.11542v3</id>
+    <id>http://arxiv.org/abs/2210.11542v4</id>
     <title>Sketching Meets Differential Privacy: Fast Algorithm for Dynamic Kronecker Projection Maintenance</title>
-    <updated>2024-09-06T07:24:40Z</updated>
-    <link href="https://arxiv.org/abs/2210.11542v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2210.11542v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Projection maintenance is one of the core data structure tasks. Efficient data structures for projection maintenance have led to recent breakthroughs in many convex programming algorithms. In this work, we further extend this framework to the Kronecker product structure. Given a constraint matrix ${\sf A}$ and a positive semi-definite matrix $W\in \mathbb{R}^{n\times n}$ with a sparse eigenbasis, we consider the task of maintaining the projection in the form of ${\sf B}^\top({\sf B}{\sf B}^\top)^{-1}{\sf B}$, where ${\sf B}={\sf A}(W\otimes I)$ or ${\sf B}={\sf A}(W^{1/2}\otimes W^{1/2})$. At each iteration, the weight matrix $W$ receives a low rank change and we receive a new vector $h$. The goal is to maintain the projection matrix and answer the query ${\sf B}^\top({\sf B}{\sf B}^\top)^{-1}{\sf B}h$ with good approximation guarantees. We design a fast dynamic data structure for this task and it is robust against an adaptive adversary. Following the beautiful and pioneering work of [Beimel, Kaplan, Mansour, Nissim, Saranurak and Stemmer, STOC'22], we use tools from differential privacy to reduce the randomness required by the data structure and further improve the running time.</summary>
+    <updated>2026-11-26T06:08:36Z</updated>
+    <link href="https://arxiv.org/abs/2210.11542v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.11542v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Projection maintenance is one of the core data structure tasks. Efficient data structures for projection maintenance have led to recent breakthroughs in many convex programming algorithms. In this work, we further extend this framework to the Kronecker product structure. Given a constraint matrix $A$ of full row rank and a positive definite matrix $W\in \mathbb{R}^{n\times n}$, we consider the task of maintaining the projection in the form of $B^\top(BB^\top)^{-1}B$, where $B=A(W\otimes I)$ or $B=A(W^{1/2}\otimes W^{1/2})$. At each iteration, the weight matrix $W$ receives a small change that keeps its eigenbasis fixed, and we receive a new vector $h$. The goal is to maintain the projection matrix and answer the query $B^\top(BB^\top)^{-1}Bh$ with good approximation guarantees. We design a dynamic data structure for this task, and it is robust against an adaptive adversary when each query uses a fresh sketching matrix. Its query time is below the $n^4$ time of multiplying a vector by the explicit projection matrix, while our bound on its amortized update time is not below $n^4$. Following the beautiful and pioneering work of [Beimel, Kaplan, Mansour, Nissim, Saranurak and Stemmer, STOC'22], we use tools from differential privacy to reduce the randomness that a set query data structure needs against an adaptive adversary, which improves its preprocessing and update time when the number of iterations exceeds the number of output coordinates.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2022-10-20T19:23:01Z</published>
-    <arxiv:comment>Fixed an error in the set query data structure (Theorem 6.2)</arxiv:comment>
+    <arxiv:comment>ICML 2023. Set query (Thm 6.2): per-coordinate samples fix the privacy proof and raise query time. Thm 1.2 restated (eigenvalue-wise guarantee, amortized update time, missing init term, dense $U$ allowed, range of $a$). Woodbury updates fixed. At $ω=2.25$ the amortized update bound is not $o(n^4)$, and the restored SDP solver (Thm C.1, slack diagonal in a given basis) does not beat [HJSTZ21]</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Zhao Song</name>

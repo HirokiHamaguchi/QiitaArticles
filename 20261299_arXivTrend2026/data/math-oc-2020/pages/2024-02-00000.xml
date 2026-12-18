@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/DOpvRtXrQSdsTIvg8X5SIw9f7Og</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202402010000 TO 202402292359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:45:28Z</updated>
+  <updated>2026-12-18T14:55:55Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202402010000+TO+202402292359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>537</opensearch:totalResults>
@@ -1610,16 +1610,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2402.02552v2</id>
+    <id>http://arxiv.org/abs/2402.02552v3</id>
     <title>Neur2BiLO: Neural Bilevel Optimization</title>
-    <updated>2024-11-01T14:44:44Z</updated>
-    <link href="https://arxiv.org/abs/2402.02552v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2402.02552v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-25T11:57:44Z</updated>
+    <link href="https://arxiv.org/abs/2402.02552v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.02552v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>Bilevel optimization deals with nested problems in which a leader takes the first decision to minimize their objective function while accounting for a follower's best-response reaction. Constrained bilevel problems with integer variables are particularly notorious for their hardness. While exact solvers have been proposed for mixed-integer linear bilevel optimization, they tend to scale poorly with problem size and are hard to generalize to the non-linear case. On the other hand, problem-specific algorithms (exact and heuristic) are limited in scope. Under a data-driven setting in which similar instances of a bilevel problem are solved routinely, our proposed framework, Neur2BiLO, embeds a neural network approximation of the leader's or follower's value function, trained via supervised regression, into an easy-to-solve mixed-integer program. Neur2BiLO serves as a heuristic that produces high-quality solutions extremely fast for four applications with linear and non-linear objectives and pure and mixed-integer variables.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-02-04T15:54:37Z</published>
+    <arxiv:comment>Revised version: corrected an error in Theorem 3.1</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Justin Dumouchelle</name>
@@ -3061,12 +3062,12 @@
     <link rel="related" href="https://doi.org/10.1134/S001226612403008X" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2402.04689v7</id>
+    <id>http://arxiv.org/abs/2402.04689v9</id>
     <title>Stein Boltzmann Sampling: A Variational Approach for Global Optimization</title>
-    <updated>2026-11-12T16:40:15Z</updated>
-    <link href="https://arxiv.org/abs/2402.04689v7" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2402.04689v7" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In this paper, we present a flow-based method for global optimization of continuous Sobolev functions, called Stein Boltzmann Sampling (SBS). SBS initializes uniformly a number of particles representing candidate solutions, then uses the Stein Variational Gradient Descent (SVGD) algorithm to sequentially and deterministically move those particles in order to approximate a target distribution whose mass is concentrated around promising areas of the domain of the optimized function. The target is chosen to be a properly parametrized Boltzmann distribution. For the purpose of global optimization, we adapt the generic SVGD theoretical framework allowing to address more general target distributions over a compact subset of $\mathbb{R}^d$, and we prove SBS's asymptotic convergence. In addition to the main SBS algorithm, we present two variants: the SBS-PF that includes a particle filtering strategy, and the SBS-HYBRID one that uses SBS or SBS-PF as a continuation after other particle- or distribution-based optimization methods. A detailed comparison with state-of-the-art methods on benchmark functions demonstrates that SBS and its variants are highly competitive, while the combination of the two variants provides the best trade-off between accuracy and computational cost.</summary>
+    <updated>2026-12-01T14:51:35Z</updated>
+    <link href="https://arxiv.org/abs/2402.04689v9" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.04689v9" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a deterministic particle-based method for global optimization of continuously differentiable functions, called Stein Boltzmann Sampling (SBS). SBS initializes uniformly a number of particles representing candidate solutions, then uses the Stein Variational Gradient Descent (SVGD) algorithm to sequentially and deterministically move those particles in order to approximate a target distribution whose mass is concentrated around promising areas of the domain of the optimized function. The target is chosen to be a properly parametrized Boltzmann distribution. For the purpose of global optimization, we study SVGD on a compact subset of $\R^d$, without any regularity of its boundary. With a kernel that vanishes on the boundary, we prove that the continuous-time dynamics of SVGD exists, keeps the particles in the domain and decreases the Kullback--Leibler divergence to the target. When the kernel is moreover Stein-universal, this dynamics converges weakly to the target. These results are formalized in the Lean proof assistant. In addition to the main SBS algorithm, we present two variants, the SBS-PF that includes a particle filtering strategy, and the SBS-Hybrid one that uses SBS or SBS-PF as a continuation after other particle- or distribution-based optimization methods. An extensive comparison with state-of-the-art methods on benchmark functions demonstrates that SBS and its variants are highly competitive, while the combination of the two variants provides the best trade-off between accuracy and computational cost.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-02-07T09:28:35Z</published>
@@ -3294,12 +3295,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2402.04895v1</id>
+    <id>http://arxiv.org/abs/2402.04895v2</id>
     <title>Dynamic Coalition Portfolio Selection with Recursive Utility</title>
-    <updated>2024-02-07T14:25:20Z</updated>
-    <link href="https://arxiv.org/abs/2402.04895v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2402.04895v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In this paper, we consider a dynamic coalition portfolio selection problem, with each agent's objective given by an Epstein--Zin recursive utility. To find a Pareto optimum, the coalition's problem is formulated as an optimization problem evolved by a multi-dimensional forward-backward SDE. Since the evolution system has a forward-backward structure, the problem is intrinsically time-inconsistent. With the dynamic-game point of view, we rigorously develop an approach to finding the equilibrium Pareto investment-consumption strategy. We find that the relationship between risk aversion and EIS has more influence on the coalition's problem than that on the one-agent problem. More interestingly, we show that the equilibrium Pareto consumption strategy associated with the recursive utility is much more effective than that associated with the CRRA expected utility, which highlights the feature of recursive utilities that the marginal benefit of consumption can depend on the future consumption.</summary>
+    <updated>2026-12-11T02:44:10Z</updated>
+    <link href="https://arxiv.org/abs/2402.04895v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.04895v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we consider a dynamic coalition portfolio selection problem where each agent's objective is given by an Epstein--Zin recursive utility. To find a Pareto optimum, the coalition's problem is formulated as an optimization problem governed by a multi-dimensional forward-backward SDE. Due to the forward-backward structure of the evolution system, the problem is inherently time-inconsistent. From a dynamic game perspective, we rigorously develop an approach to characterize the equilibrium Pareto investment-consumption strategy. Both the verification theorem and the well-posedness of the associated equilibrium HJB equation are established. A very interesting phenomenon is discovered: under the CRRA expected utility model, agents with different discount factors end up using the same equilibrium consumption strategy, which is unreasonable, whereas under the recursive utility model, agents with different discount factors adopt distinct equilibrium consumption strategies. This finding highlights a key feature of recursive utility, namely that the marginal benefit of consumption can depend on future consumption.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-02-07T14:25:20Z</published>
@@ -5937,29 +5938,30 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2402.08269v2</id>
+    <id>http://arxiv.org/abs/2402.08269v3</id>
     <title>Geometry-induced Regularization in Deep ReLU Neural Networks</title>
-    <updated>2026-01-05T09:58:43Z</updated>
-    <link href="https://arxiv.org/abs/2402.08269v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2402.08269v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Neural networks with a large number of parameters often do not overfit, owing to implicit regularization that favors \lq good\rq{} networks. Other related and puzzling phenomena include properties of flat minima, saddle-to-saddle dynamics, and neuron alignment. To investigate these phenomena, we study the local geometry of deep ReLU neural networks. We show that, for a fixed architecture, as the weights vary, the image of a sample $X$ forms a set whose local dimension changes. The parameter space is partitioned into regions where this local dimension remains constant. The local dimension is invariant under the natural symmetries of ReLU networks (i.e., positive rescalings and neuron permutations). We establish then that the network's geometry induces a regularization, with the local dimension serving as a key measure of regularity. Moreover, we relate the local dimension to a new notion of flatness of minima and to saddle-to-saddle dynamics. For shallow networks, we also show that the local dimension is connected to the number of linear regions perceived by $X$, offering insight into the effects of regularization. This is further supported by experiments and linked to neuron alignment. Our analysis offers, for the first time, a simple and unified geometric explanation that applies to all learning contexts for these phenomena, which are usually studied in isolation. Finally, we explore the practical computation of the local dimension and present experiments on the MNIST dataset, which highlight geometry-induced regularization in this setting.</summary>
+    <updated>2026-12-16T17:41:37Z</updated>
+    <link href="https://arxiv.org/abs/2402.08269v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.08269v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Neural networks with a large number of parameters often do not overfit, owing to implicit regularization that favors ''good'' networks. This phenomenon has attracted significant attention but is not yet fully understood. In this paper, we investigate implicit regularization from a geometric point of view. More precisely, we study the local geometry of deep ReLU neural networks. We show that, for a fixed architecture, as the weights vary, the image of a sample $X$ forms a set whose local dimension changes. The parameter space is partitioned into regions where this local dimension remains constant. The local dimension is invariant under the natural symmetries of ReLU networks (i.e., positive rescalings and neuron permutations). We then establish that the network's geometry induces a regularization, with the local dimension serving as a key measure of regularity. Moreover, we relate the local dimension to a new notion of flatness of minima and the presence of saddles. For shallow networks, we also show that the local dimension is connected to the number of linear regions perceived by $X$, offering insight into the effects of regularization. This is further supported by experiments and linked to neuron alignment. Our analysis offers a simple and unified geometric explanation for these phenomena, which are usually studied in isolation. Moreover, the theoretical results that establish the geometry-induced regularization hold for any smooth objective function arising from a learning task. Finally, we present experiments on the MNIST dataset, which highlight geometry-induced regularization in this setting.</summary>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-02-13T07:49:57Z</published>
+    <arxiv:comment>Mathematical Foundations of Machine Learning, In press</arxiv:comment>
     <arxiv:primary_category term="cs.AI"/>
     <author>
       <name>Joachim Bona-Pellissier</name>
       <arxiv:affiliation>MaLGA</arxiv:affiliation>
     </author>
     <author>
-      <name>François Malgouyres</name>
+      <name>Fran{\c c}ois Malgouyres</name>
       <arxiv:affiliation>IMT</arxiv:affiliation>
     </author>
     <author>
-      <name>François Bachoc</name>
+      <name>Fran{\c c}ois Bachoc</name>
       <arxiv:affiliation>LPP</arxiv:affiliation>
     </author>
   </entry>
@@ -6424,11 +6426,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2402.09014v3</id>
+    <id>http://arxiv.org/abs/2402.09014v4</id>
     <title>Acceleration Exists! Optimization Problems When Oracle Can Only Compare Objective Function Values</title>
-    <updated>2024-12-25T12:04:38Z</updated>
-    <link href="https://arxiv.org/abs/2402.09014v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2402.09014v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-05T13:15:01Z</updated>
+    <link href="https://arxiv.org/abs/2402.09014v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.09014v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>Frequently, the burgeoning field of black-box optimization encounters challenges due to a limited understanding of the mechanisms of the objective function. To address such problems, in this work we focus on the deterministic concept of Order Oracle, which only utilizes order access between function values (possibly with some bounded noise), but without assuming access to their values. As theoretical results, we propose a new approach to create non-accelerated optimization algorithms (obtained by integrating Order Oracle into existing optimization "tools") in non-convex, convex, and strongly convex settings that are as good as both SOTA coordinate algorithms with first-order oracle and SOTA algorithms with Order Oracle up to logarithm factor. Moreover, using the proposed approach, we provide the first accelerated optimization algorithm using the Order Oracle. And also, using an already different approach we provide the asymptotic convergence of the first algorithm with the stochastic Order Oracle concept. Finally, our theoretical results demonstrate effectiveness of proposed algorithms through numerical experiments.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-02-14T08:44:26Z</published>
@@ -10131,6 +10133,7 @@
     <published>2024-02-23T17:27:41Z</published>
     <arxiv:comment>22 pages, 3 figures</arxiv:comment>
     <arxiv:primary_category term="math.AP"/>
+    <arxiv:journal_ref>J. Convex Anal. 33 (2026) 29-55</arxiv:journal_ref>
     <author>
       <name>Dominik Engl</name>
     </author>
@@ -10140,6 +10143,8 @@
     <author>
       <name>Marco Morandotti</name>
     </author>
+    <arxiv:doi>10.68381/jca33003</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca33003" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2402.15486v4</id>

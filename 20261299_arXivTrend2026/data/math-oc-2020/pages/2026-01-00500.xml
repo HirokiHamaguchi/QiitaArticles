@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/vJ6YozCZkDoY4hqrGgR1lR/YlFA</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202601010000 TO 202601312359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T22:28:51Z</updated>
+  <updated>2026-12-18T14:59:39Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202601010000+TO+202601312359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>534</opensearch:totalResults>
@@ -499,12 +499,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.00448v3</id>
+    <id>http://arxiv.org/abs/2602.00448v4</id>
     <title>On the Analysis of Misspecified Variational Inequalities with Nonlinear Constraints</title>
-    <updated>2026-03-16T22:22:32Z</updated>
-    <link href="https://arxiv.org/abs/2602.00448v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.00448v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In this paper, we study a class of misspecified variational inequalities (VIs) where both the monotone operator and nonlinear convex constraints depend on an unknown parameter learned via a secondary VI. Existing data-driven VI methods typically follow a decoupled learn-then-optimize scheme, causing the approximation error from the learning to propagate the main decision-making problem and hinder convergence. We instead consider a simultaneous approach that jointly solves the main and secondary VIs. To efficiently handle nonlinear constraints with parameter misspecification, we propose a single-loop inexact Augmented Lagrangian method that simultaneously updates the primal decision variables, dual multipliers, and the misspecified parameter. The method combines a forward-reflected-backward step with an Augmented Lagrangian penalty, and explicitly handles misspecification on both the operator and constraint functions. Moreover, we introduce a relaxed performance metric based on the Minty VI gap combined with an aggregated infeasibility metric. By proving boundedness of the dual iterates, we establish $\mathcal{O}(1/K)$ ergodic convergence rates for these metrics. Numerical Experiments are provided to showcase the superior performance of our algorithm compared to state-of-the-art methods.</summary>
+    <updated>2026-12-15T21:41:24Z</updated>
+    <link href="https://arxiv.org/abs/2602.00448v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.00448v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study misspecified monotone variational inequalities with nonlinear convex constraints, where both the operator and constraints depend on an unknown parameter characterized by a secondary VI. {We jointly solve} the primary and secondary VIs using a single-loop Augmented Lagrangian method that simultaneously updates the primal variables, dual multipliers, and parameter estimates. The method combines a forward-reflected-backward step with Augmented Lagrangian penalization to address misspecification in both the operator and constraints. Using a relaxed Minty VI gap and an aggregate infeasibility measure, we establish an $\mathcal{O}(1/K)$ ergodic convergence rate by proving boundedness of the dual iterates. Numerical experiments illustrate the performance of the method relative to two benchmark schemes.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-01-31T01:47:42Z</published>
     <arxiv:primary_category term="math.OC"/>

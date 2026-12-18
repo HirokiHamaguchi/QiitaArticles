@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/OeYniqG6Yy1mVH9YfVsnxeHAU00</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202107010000 TO 202107312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:41:23Z</updated>
+  <updated>2026-12-18T14:52:52Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202107010000+TO+202107312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>433</opensearch:totalResults>
@@ -1571,12 +1571,12 @@
     <link rel="related" href="https://doi.org/10.1016/j.ejcon.2021.06.032" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2107.02597v1</id>
+    <id>http://arxiv.org/abs/2107.02597v2</id>
     <title>Physics-informed regularization and structure preservation for learning stable reduced models from data with operator inference</title>
-    <updated>2021-07-06T13:15:54Z</updated>
-    <link href="https://arxiv.org/abs/2107.02597v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2107.02597v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Operator inference learns low-dimensional dynamical-system models with polynomial nonlinear terms from trajectories of high-dimensional physical systems (non-intrusive model reduction). This work focuses on the large class of physical systems that can be well described by models with quadratic nonlinear terms and proposes a regularizer for operator inference that induces a stability bias onto quadratic models. The proposed regularizer is physics informed in the sense that it penalizes quadratic terms with large norms and so explicitly leverages the quadratic model form that is given by the underlying physics. This means that the proposed approach judiciously learns from data and physical insights combined, rather than from either data or physics alone. Additionally, a formulation of operator inference is proposed that enforces model constraints for preserving structure such as symmetry and definiteness in the linear terms. Numerical results demonstrate that models learned with operator inference and the proposed regularizer and structure preservation are accurate and stable even in cases where using no regularization or Tikhonov regularization leads to models that are unstable.</summary>
+    <updated>2026-12-14T08:22:43Z</updated>
+    <link href="https://arxiv.org/abs/2107.02597v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2107.02597v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Operator inference learns low-dimensional dynamical-system models with polynomial nonlinear terms from trajectories of high-dimensional physical systems (non-intrusive model reduction). This work focuses on the large class of physical systems that can be well described by models with quadratic and cubic nonlinear terms and proposes a regularizer for operator inference that induces a stability bias onto learned models. The proposed regularizer is physics informed in the sense that it penalizes higher-order terms with large norms and so explicitly leverages the polynomial model form that is given by the underlying physics. This means that the proposed approach judiciously learns from data and physical insights combined, rather than from either data or physics alone. Additionally, a formulation of operator inference is proposed that enforces model constraints for preserving structure such as symmetry and definiteness in linear terms. Numerical results demonstrate that models learned with operator inference and the proposed regularizer and structure preservation are accurate and stable even in cases where using no regularization and Tikhonov regularization leads to models that are unstable.</summary>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>

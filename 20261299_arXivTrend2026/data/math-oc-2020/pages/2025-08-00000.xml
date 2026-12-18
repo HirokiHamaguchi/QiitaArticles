@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/qJzXmzz3664jNBrMhWYTnPtlwP8</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202508010000 TO 202508312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T23:06:12Z</updated>
+  <updated>2026-12-18T14:58:49Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202508010000+TO+202508312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>454</opensearch:totalResults>
@@ -797,12 +797,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2508.02164v1</id>
+    <id>http://arxiv.org/abs/2508.02164v2</id>
     <title>Distributed Constraint-coupled Resource Allocation: Anytime Feasibility and Violation Robustness</title>
-    <updated>2025-08-04T08:04:22Z</updated>
-    <link href="https://arxiv.org/abs/2508.02164v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2508.02164v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper considers distributed resource allocation problems (DRAPs) with a coupled constraint for real-time systems. Based on primal-dual methods, we adopt a control perspective for optimization algorithm design by synthesizing a safe feedback controller using control barrier functions to enforce constraint satisfaction. On this basis, a distributed anytime-feasible resource allocation (DanyRA) algorithm is proposed. It is shown that DanyRA algorithm converges to the exact optimal solution of DRAPs while ensuring feasibility of the coupled inequality constraint at all time steps. Considering constraint violation arises from potential external interferences, a virtual queue with minimum buffer is incorporated to restore the constraint satisfaction before the pre-defined deadlines. We characterize the trade-off between convergence accuracy and violation robustness for maintaining or recovering feasibility. DanyRA algorithm is further extended to address DRAPs with a coupled equality constraint, and its linear convergence rate is theoretically established. Finally, a numerical example is provided for verification.</summary>
+    <updated>2026-11-23T09:16:46Z</updated>
+    <link href="https://arxiv.org/abs/2508.02164v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.02164v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper considers distributed resource allocation problems (DRAPs) with a coupled constraint for real-time systems. Based on primal-dual methods, we adopt a control perspective for optimization algorithm design by synthesizing a safe feedback controller using control barrier functions to enforce constraint satisfaction. On this basis, a distributed anytime-feasible resource allocation (DanyRA) algorithm is proposed. It is shown that the DanyRA algorithm converges to the exact optimal solution of DRAPs while preserving feasibility of the coupled inequality constraint from a feasible initialization. To address constraint violations caused by external disturbances, we develop a recover-after-violation mechanism using a virtual queue with a minimum buffer, enabling feasibility recovery within a prescribed number of iterations. We characterize the trade-off between convergence accuracy and violation robustness for a fixed positive buffer and establish exact convergence with a suitably decaying buffer. DanyRA is further specialized to coupled equality constraints, with constraint preservation and an explicit linear convergence rate established. Finally, a numerical example is provided for verification.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-08-04T08:04:22Z</published>
@@ -1457,6 +1457,7 @@
     <published>2025-08-06T02:25:15Z</published>
     <arxiv:comment>45 pages, 6 figures. Main result, assumptions revised, some lemmas added, appendix revised. This version to be published in Mathematical Models and Methods in the Applied Sciences</arxiv:comment>
     <arxiv:primary_category term="math.AP"/>
+    <arxiv:journal_ref>Math. Models Methods Appl. Sci., Vol. 36, No. 13, pp. 3061-3123 (2026)</arxiv:journal_ref>
     <author>
       <name>Giacomo Albi</name>
     </author>
@@ -4608,12 +4609,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2508.10658v3</id>
-    <title>Sensitivity of Filter Kernels and Robustness Bounds to Transition and Measurement Kernel Perturbations in Partially Observable Stochastic Control</title>
-    <updated>2025-09-12T13:25:30Z</updated>
-    <link href="https://arxiv.org/abs/2508.10658v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2508.10658v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Studying the stability of partially observed Markov decision processes (POMDPs) with respect to perturbations in either transition or observation kernels is a significant problem. While asymptotic robustness/stability results as approximate transition kernels and/or measurement kernels converge to the true ones have been previously reported, studies on explicit bounds on value differences and mismatch costs have been limited in scope for POMDPs. In this paper, we provide such explicit bounds under both discounted and average cost criteria. To this end, and also as an independent contribution, we first study the perturbations induced on the filter kernels (that is, the kernels of the belief-MDP reduction of POMDPs) as the transition and measurement kernels are perturbed. The bounds are given in terms of Wasserstein and total variation distances between the original and approximate transition and observation kernels. We then show that control policies optimized for approximate models yield performance guarantees when applied to the true model with explicit bounds. As a particular application, we consider the case where the state space and the measurement spaces are quantized to obtain finite models, and we obtain explicit error bounds which decay to zero as the approximations get finer. This provides explicit performance guarantees for model reduction in POMDPs.</summary>
+    <id>http://arxiv.org/abs/2508.10658v4</id>
+    <title>Sensitivity to Information Channel and Model Perturbations in Partially Observable Stochastic Control</title>
+    <updated>2026-11-24T20:38:46Z</updated>
+    <link href="https://arxiv.org/abs/2508.10658v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.10658v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Studying the stability of partially observed Markov decision processes (POMDPs) with respect to perturbations in the transition and observation kernels is a significant problem. While asymptotic robustness/stability results, as approximate transition kernels and/or measurement kernels converge to the true ones, have been previously reported, explicit bounds on value differences and mismatch costs have been limited in scope for POMDPs. The main technical contribution of this paper is a collection of explicit and uniform bounds on the distance between the filter kernels (that is, the kernels of the belief-MDP reduction) of two POMDPs, in the bounded-Lipschitz and Wasserstein metrics, in terms of the total variation and Wasserstein distances between their transition and measurement kernels; we also establish the sharpness of these bounds, demonstrate through counterexamples that the metrics employed cannot be weakened, and present verifiable conditions, stated directly in terms of the defining system functions, under which they apply. Building on these kernel proximity bounds, we show that control policies optimized for approximate models yield explicit performance guarantees when applied to the true model, under both discounted and average cost criteria. Two settings are treated separately: policy transfer, where the controller knows the true model and only the policy is designed for the approximate one, and model misspecification, where the controller also computes its beliefs with the approximate model. As a particular application, we consider the case where the state space and the measurement spaces are quantized to obtain finite models, and we obtain explicit error bounds which decay to zero as the approximations get finer. This provides explicit performance guarantees for model reduction in POMDPs.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-08-14T13:59:37Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -6174,6 +6175,7 @@
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-08-20T03:06:10Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>Journal of Computational and Applied Mathematics, 2026, Article 118375</arxiv:journal_ref>
     <author>
       <name>Zixiang Ni</name>
     </author>
@@ -6183,6 +6185,8 @@
     <author>
       <name>Xuzhou Zhan</name>
     </author>
+    <arxiv:doi>10.1016/j.cam.2026.118375</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.cam.2026.118375" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2508.14422v4</id>
@@ -6383,12 +6387,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2508.15026v2</id>
+    <id>http://arxiv.org/abs/2508.15026v3</id>
     <title>Basis pursuit by inconsistent alternating projections</title>
-    <updated>2026-04-28T17:14:14Z</updated>
-    <link href="https://arxiv.org/abs/2508.15026v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2508.15026v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Basis pursuit is the problem of finding a vector with smallest $\ell_1$-norm among the solutions of a given linear system of equations. It is a well-known convex relaxation of the sparse affine feasibility problem, where sparse solutions to underdetermined systems are sought. Since basis pursuit admits a linear programming reformulation, standard LP solvers are directly applicable. We instead address the basis pursuit directly in its $\ell_1$-minimization form, without LP reformulation, via a scheme that uses alternating projections in its subproblems. These subproblems are designed to be inconsistent in the sense that they relate to two non-intersecting sets. Recently in [R. Behling, Y. Bello-Cruz and L.-R. Santos, SIAM J. Optim., 31 (2021), pp. 2863-2892], inconsistency coming from infeasibility has been shown to accelerate convergence of alternating projections. We deliberately enforce this inconsistency by constructing subproblems whose feasible sets are disjoint by design. We prove that the resulting $\ell_1$-radii converge linearly to the optimal value, and that when the solution is unique, all generated sequences converge linearly to it at a rate governed by a natural error bound between the feasible set and the optimal $\ell_1$-ball. The proposed method is numerically competitive against state-of-the-art open-source solvers on synthetic and real-world instances.</summary>
+    <updated>2026-12-15T09:26:48Z</updated>
+    <link href="https://arxiv.org/abs/2508.15026v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.15026v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Basis pursuit is the problem of finding a vector with smallest $\ell_1$-norm among the solutions of a given linear system of equations. It is a well-known convex relaxation of the sparse affine feasibility problem, where sparse solutions to underdetermined systems are sought. Since basis pursuit admits a linear programming reformulation, standard LP solvers are directly applicable. We instead address the basis pursuit directly in its $\ell_1$-minimization form, without LP reformulation, via a scheme that uses alternating projections in its subproblems. These subproblems are designed to be inconsistent in the sense that they relate to two non-intersecting sets. Recently in [R. Behling, Y. Bello-Cruz and L.-R. Santos, SIAM J. Optim., 31 (2021), pp. 2863-2892], inconsistency coming from infeasibility has been shown to accelerate convergence of alternating projections. We deliberately enforce this inconsistency by constructing subproblems whose feasible sets are disjoint by design. We prove that the resulting $\ell_1$-radii converge linearly to the optimal value, and that when the solution is unique, all generated sequences converge linearly to it at a rate governed by a natural Lipschitzian error bound between the feasible set and the optimal $\ell_1$-ball. The proposed method is numerically competitive against state-of-the-art open-source solvers on synthetic and real-world instances.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-08-20T19:43:31Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -7638,11 +7642,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2508.17252v5</id>
+    <id>http://arxiv.org/abs/2508.17252v6</id>
     <title>Policy Optimization in the Linear Quadratic Gaussian Problem: A Frequency Domain Perspective</title>
-    <updated>2026-11-10T16:24:23Z</updated>
-    <link href="https://arxiv.org/abs/2508.17252v5" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2508.17252v5" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-05T04:47:25Z</updated>
+    <link href="https://arxiv.org/abs/2508.17252v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.17252v6" rel="related" type="application/pdf" title="pdf"/>
     <summary>The Linear Quadratic Gaussian (LQG) problem is a classic and widely studied model in optimal control, providing a fundamental framework for designing controllers for linear systems subject to process and observation noises. In recent years, researchers have increasingly focused on directly parameterizing dynamic controllers and optimizing the LQG cost over the resulting parameterized set. However, this parameterization typically gives rise to a highly non-convex optimization landscape for the resulting parameterized LQG problem. To our knowledge, there is currently no general method for certifying the global optimality of candidate controller parameters in this setting. In this work, we address these gaps with the following contributions. First, we derive a necessary and sufficient condition for the global optimality of stationary points in a parameterized LQG problem. This condition reduces the verification of optimality to a test of the controllability and observability for a novel, specially constructed transfer function, yielding a precise and computationally tractable certificate. Furthermore, our condition provides a rigorous explanation for why traditional parameterizations can lead to suboptimal stationary points. Second, we elevate the controller parameter space from conventional finite-dimensional settings to the infinite-dimensional $\mathcal{RH}_\infty$ space and develop a gradient-based algorithm in this setting, for which we provide a theoretical analysis establishing global convergence. Finally, representative numerical experiments validate the theoretical findings and demonstrate the practical viability of the proposed approach. Additionally, the appendix section explores a data-driven extension to the model-free setting, where we outline a parameter estimation scheme and demonstrate its practical viability through numerical simulation.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-08-24T08:32:00Z</published>
@@ -8614,15 +8618,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2509.10476v1</id>
+    <id>http://arxiv.org/abs/2509.10476v2</id>
     <title>Asymptotic stability properties and a priori bounds for Adam and other gradient descent optimization methods</title>
-    <updated>2025-08-27T10:41:22Z</updated>
-    <link href="https://arxiv.org/abs/2509.10476v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2509.10476v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Gradient descent (GD) based optimization methods are these days the standard tools to train deep neural networks in artificial intelligence systems. In optimization procedures in deep learning the employed optimizer is often not the standard GD method but instead suitable adaptive and accelerated variants of standard GD (including the momentum and the root mean square propagation (RMSprop) optimizers) are considered. The adaptive moment estimation (Adam) optimizer proposed in 2014 by Kingma &amp; Ba is presumably the most popular variant of such adaptive and accelerated GD based optimization methods. Despite the popularity of such sophisticated optimization methods, it remains a fundamental open problem of research to provide a rigorous mathematical analysis for such accelerated and adaptive optimization methods. In particular, it remains an open problem of research to establish boundedness of the Adam optimizer. In this work we solve this problem in the case of a simple class of quadratic strongly convex stochastic optimization problems. Specifically, for the considered class of stochastic optimization problems we reveal a priori bounds for momentum, RMSprop, and Adam. In particular, we prove for the considered class of strongly convex stochastic optimization problems, for the first time, that Adam does not explode but stays bounded for any choices of the learning rates. In this work we also introduce certain stability concepts - such as the notion of the stability region - for deep learning optimizers and we discover that among standard GD, momentum, RMSprop, and Adam we have that Adam is the only optimizer that achieves the optimal higher order convergence speed and also has the maximal stability region.</summary>
+    <updated>2026-12-06T23:21:07Z</updated>
+    <link href="https://arxiv.org/abs/2509.10476v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.10476v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Gradient descent (GD) based optimization methods are these days the standard tools to train deep neural networks in artificial intelligence systems. In optimization procedures in deep learning the employed optimizer is often not the standard GD method but instead suitable adaptive and accelerated variants of standard GD (including the momentum and the root mean square propagation (RMSprop)) are considered. The adaptive moment estimation (Adam) optimizer proposed in 2014 by Kingma &amp; Ba and the momentum orthogonalized by Newton-Schulz (MUON) optimizer introduced 2024 by Jordan et al. are presumably the most popular variants of such adaptive and accelerated GD based optimization methods. It remains an open problem of research to establish boundedness of the Adam optimizer. In this work we solve this problem in the case of a simple class of quadratic strongly convex stochastic optimization problems. Specifically, for the considered class of stochastic optimization problems we reveal a priori bounds for RMSprop, Adam, and, under suitable learning-rate conditions, for momentum. In this work we also introduce certain stability concepts - such as the notion of the stability region - for deep learning optimizers and we discover that among standard GD, momentum, RMSprop, and Adam we have that Adam is the only optimizer that achieves the optimal higher order convergence speed and also has the maximal stability region. Furthermore, we prove that the stability region of Nesterov momentum is strictly smaller than the stability region of standard GD, that the stability region of standard GD is strictly smaller than the stability region of momentum, and that the stability region of momentum is strictly smaller than the stability region of RMSprop, Adam, and MUON, which have the maximal stability region.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-08-27T10:41:22Z</published>
-    <arxiv:comment>60 pages, 7 figures</arxiv:comment>
+    <arxiv:comment>69 pages, 7 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Steffen Dereich</name>
@@ -8751,11 +8755,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2508.20071v2</id>
+    <id>http://arxiv.org/abs/2508.20071v3</id>
     <title>A Partially Derivative-Free Proximal Method for Composite Multiobjective Optimization in the Hölder Setting</title>
-    <updated>2026-01-27T23:36:34Z</updated>
-    <link href="https://arxiv.org/abs/2508.20071v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2508.20071v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-28T21:11:29Z</updated>
+    <link href="https://arxiv.org/abs/2508.20071v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.20071v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>This paper presents an algorithm for solving multiobjective optimization problems involving composite functions, where we minimize a quadratic model that approximates $F(x) - F(x^k)$ and that can be derivative-free. We establish theoretical assumptions about the component functions of the composition and provide comprehensive convergence and complexity analysis. Specifically, we prove that the proposed method converges to a weakly $\varepsilon$-approximate Pareto point in at most $\mathcal{O}\left(\varepsilon^{-\frac{β+1}β}\right)$ iterations, where $β$ denotes the Hölder exponent of the gradient. The algorithm incorporates gradient approximations and a scaling matrix $B_k$ to achieve an optimal balance between computational accuracy and efficiency. Numerical experiments on a collection of benchmark problems are presented, illustrating the practical behavior of the proposed approach and its competitiveness with existing composite algorithms.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-08-27T17:34:28Z</published>
@@ -9003,12 +9007,12 @@
     <link rel="related" href="https://doi.org/10.56082/annalsarscimath.2025.3.83" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2508.20748v2</id>
+    <id>http://arxiv.org/abs/2508.20748v3</id>
     <title>An Efficient Data-Driven Framework for Linear Quadratic Output Feedback Control</title>
-    <updated>2025-09-03T11:28:58Z</updated>
-    <link href="https://arxiv.org/abs/2508.20748v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2508.20748v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Linear quadratic regulator with unmeasurable states and unknown system matrix parameters better aligns with practical scenarios. However, for this problem, balancing the optimality of the resulting controller and the leniency of the algorithm's feasibility conditions remains a non-trivial challenge, as no well-established general method has yet been developed to address this trade-off. To address this gap, this study first develops a comprehensive theoretical framework for state parameterization that equivalently substitutes for unknown states. By analyzing the controllability of consistent systems satisfied by substitute states, this framework quantifies the capability of substitute state data matrices to parameterize unknown closed-loop systems and output feedback controllers, thereby constructing a modified state parameterization form that meets the complete data parameterization condition of Willems' Fundamental Lemma. Leveraging this framework, this study proposes efficient model-free off-policy policy iteration and value iteration algorithms with theoretical guarantees to solve for the optimal output feedback controller. Compared with existing studies, particularly for multi-output problems where existing model-free reinforcement learning algorithms may fail, the proposed method removes redundant information in substitute states and the additional full row rank condition on regression matrices, thereby ensuring the solution of optimal output feedback controllers equivalent to optimal state feedback controllers for multi-output systems. Furthermore, this study pioneers a comprehensive and highly scalable theoretical analysis of state parameterization from a data-driven viewpoint, and the proposed algorithms exhibit significant advantages in implementation conditions, data demand, unknown handling, and convergence speed.</summary>
+    <updated>2026-12-02T08:56:35Z</updated>
+    <link href="https://arxiv.org/abs/2508.20748v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.20748v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper focuses on linear quadratic regulator problems with unmeasurable states and unknown system parameters, aiming to achieve controller optimality while ensuring mild feasibility conditions and high data efficiency of the proposed learning algorithms. To this end, this study first establishes a state parameterization framework to construct an effective substitute for unmeasurable states, centering on two full-row-rank properties: the mapping matrix from substitute states to true states, and the data matrix formed by substitute states. The former guarantees performance equivalence between output feedback and state feedback, while the latter ensures algorithm feasibility for both single-output and multi-output systems. To guarantee both properties, a projection-based state parameterization method is proposed. The proposed framework can also serve as an independent module integrated with other model-free algorithms or applied to other linear optimal control problems. To solve for the optimal output feedback controller, this study uses full-row-rank substitute state data matrices for data augmentation and proposes efficient model-free off-policy policy iteration and value iteration algorithms with theoretical guarantees on optimality, convergence, and robustness. Compared with existing studies, the proposed algorithms are easier to implement, do not rely on least-squares regression, are strictly feasible for multi-output scenarios, and exhibit advantages in data requirements, unknown handling, and computational complexity.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-08-28T13:07:59Z</published>

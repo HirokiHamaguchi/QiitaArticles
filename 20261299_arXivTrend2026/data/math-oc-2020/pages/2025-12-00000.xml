@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/GehZWDPvhI1GnJ68kZuXgeUMpsM</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202512010000 TO 202512312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T23:10:07Z</updated>
+  <updated>2026-12-18T14:59:25Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202512010000+TO+202512312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>548</opensearch:totalResults>
@@ -1598,12 +1598,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2512.04539v2</id>
+    <id>http://arxiv.org/abs/2512.04539v4</id>
     <title>Bounds for Restricted Selections of Random Sets</title>
-    <updated>2026-03-19T01:22:07Z</updated>
-    <link href="https://arxiv.org/abs/2512.04539v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2512.04539v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study constrained selection sets of random closed sets defined on a non-atomic probability space. Given a random interval $Y=[y_L,y_U]$ and scalar constraints on the expectation or the median of admissible selections, we characterize the restricted selection set and establish sharp bounds on the attainable ranges of means, medians, and event probabilities. In particular, we give conditions under which every value in the Aumann expectation range is realized as the mean of a measurable selection, and we obtain explicit formulas for the extremal expectations under median and higher-moment restrictions via rearrangement and convex-duality arguments. We further show that the selection set of any random compact convex set in $\R^d$ can be approximated in $L^1$ by selection sets of disjoint unions of random cubes, each of which decomposes coordinate-wise into one-dimensional interval selection problems. This gives us an approximation-based reduction of constrained selection problems for random compact convex sets in $\R^d$.</summary>
+    <updated>2026-12-14T17:05:01Z</updated>
+    <link href="https://arxiv.org/abs/2512.04539v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.04539v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $Y=[y_L,y_U]$ be an integrably bounded random interval on an atomless probability space. We determine sharp bounds for selections subject to a quantile, mean, or higher-moment restriction. For a prescribed weak quantile, the attainable means form a closed interval whose endpoints are conditional quantile integrals of the endpoint gaps on the event that $Y$ contains the prescribed value. We also characterize exact-quantile feasibility and prove that, when feasible, exact-quantile selections are dense in the corresponding weak-quantile family. Under a mean restriction, the maximal probability of a closed target admits an attained primal optimum, a scalar Lagrangian dual, and an explicit gap-threshold optimizer. The lower probability envelope is obtained by compact exhaustion of the complementary target and need not be attained. For nonnegative intervals with a prescribed $r$th moment, $r&gt;1$, the maximal mean is attained by clipping at a constant level, whereas the minimal mean is attained by endpoint selections governed by a chord-slope threshold. Finally, integrably bounded, full-dimensional random compact convex sets admit increasing finite box approximations. Their selections approximate every selection in $L^1$, preserving prescribed interior means exactly, and yield convergence of uniformly $L^1$-continuous optimization problems.</summary>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-12-04T07:41:16Z</published>
@@ -1904,18 +1904,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2512.05089v7</id>
-    <title>The Blueprints of Intelligence: A Functional-Topological Foundation for Perception and Representation</title>
-    <updated>2026-04-28T11:29:21Z</updated>
-    <link href="https://arxiv.org/abs/2512.05089v7" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2512.05089v7" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Real-world phenomena do not generate arbitrary variability: their signals concentrate on compact, low-variability subsets of functional space, enabling rapid generalisation from few examples. We formalise this principle through a deterministic functional-topological framework in which the set of valid realisations produced by a physical process forms a compact subset of a Banach space, endowed with stable invariants, a finite empirical radius, and an induced continuous perceptual functional. This geometry provides structural constraints on variability, conditions for identifiability, and support for generalisation from sparse evidence.
-  We develop this framework and examine its empirical relevance across five real-world domains: electromechanical railway point machines, electrochemical battery discharge, physiological ECG signals, atmospheric solar irradiance, and geophysical tidal cycles. Where available, we also compare real data with corresponding deterministic simulators. Across these domains, the empirical radius and internal Hausdorff stability of the perceptual manifold saturate after surprisingly few samples, indicating that admissible signal families occupy compact, low-variability regions of function space.
-  These results suggest that compact perceptual manifolds provide a useful organising principle for both physical processes and learned representations, and support deterministic functional topology as a promising framework for understanding perception and representation.</summary>
+    <id>http://arxiv.org/abs/2512.05089v8</id>
+    <title>Compact Functional Manifolds as Blueprints for Perception: Few Exemplars Cover a Signal Class</title>
+    <updated>2026-12-16T19:31:17Z</updated>
+    <link href="https://arxiv.org/abs/2512.05089v8" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.05089v8" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Learning systems, biological and artificial, often recognise a physical category after few examples; this sample efficiency is usually attributed to the learner. We examine the other side: whether part of it belongs to the signals themselves. Uniformly bounded, equicontinuous signal families (e.g. physical processes with limited amplitude and rate of change) are totally bounded and admit a finite epsilon-cover for every epsilon &gt; 0. We call such a set a blueprint. Total boundedness guarantees finiteness, not smallness. We measure its covering number directly, without labels, training, or a learner.
+  We define a class's own resolution as the radius epsilon equal to the median within-class distance of the real class, applied unchanged to surrogates. In three measured waveform domains (railway point machines, electrocardiograms, and battery discharge), five to twenty-one exemplars cover a class at that epsilon (pools of 600). Surrogates preserving both power spectrum and amplitude distribution require several hundred at the same epsilon. Across seven phenomena, adding tides, solar irradiance, and handwritten and spoken digits, the count stays between five and fifty-two (pools of 147 to 600). The radius estimate enters and stays within ten per cent of its limit after ten to twelve realisations, a schedule belonging to the estimator rather than the phenomenon.
+  These results hold where benign class variation forms a declarable group, making the class an orbit rather than a semantic category. The bulk of a class converges, while its boundary (estimated by the sample maximum) does not. The measurements establish that these signal classes are small at their own resolution in the domains measured. Consequences for perceivers are stated as testable hypotheses and are not tested here.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-12-04T18:54:07Z</published>
-    <arxiv:comment>35 pages, 6 figures. This preprint develops a deterministic functional-topological framework showing that physical systems generate compact perceptual manifolds with finite radius. We provide theory, Monte-Carlo estimators, and validation across PM, battery, and ECG domains, unifying biological perception and self-supervised AI</arxiv:comment>
+    <arxiv:comment>76 pages, 13 figures, 29 tables. Major revision: leads with covering numbers vs. IAAFT surrogates (separating estimator 1/n schedule from phenomenon size), adds arbitrary-class, L-infinity, and bulk-boundary controls, pre-registered tides, distillation/coresets related work, and reproducibility package (https://doi.org/10.5281/zenodo.24587690)</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Eduardo Di Santi</name>
@@ -1979,12 +1979,13 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2512.05282v1</id>
+    <id>http://arxiv.org/abs/2512.05282v2</id>
     <title>Entropic selection for optimal transport on the line with distance cost</title>
-    <updated>2025-12-04T22:10:07Z</updated>
-    <link href="https://arxiv.org/abs/2512.05282v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2512.05282v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study the small-regularisation limit of the entropic optimal transport problem on the line with distance cost. While convergence of entropic minimizers is well understood in the discrete setting and in the case where the cost is continuous and there is a unique optimal transport plan, the question of existence and characterization outside these settings remains largely open. We propose a natural candidate for the limiting object and establish its convergence under mutual singularity of the marginals. For arbitrary marginals, we moreover prove that every limit point of entropic minimizers obeys a structural condition known as weak multiplicativity. The construction of our candidate relies on a decomposition theorem for optimal transport plan that we believe is of independent interest. This article complements the previous work of Di Marino and Louet.</summary>
+    <updated>2026-12-02T09:07:35Z</updated>
+    <link href="https://arxiv.org/abs/2512.05282v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.05282v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We solve the entropic selection problem for optimal transport on the real line with distance cost. Given a cost $c$ and marginals $μ$ and $ν$, the entropic minimizers $π_\varepsilon := \arg\min_π{\int c(x,y)\,dπ+ \varepsilon \operatorname{Ent}(π|μ\otimesν)}$ are known to converge as
+$\varepsilon\to 0^+$ when some optimal transport plan has finite relative entropy or when the optimal transport plan is unique. Outside these cases, the convergence and the identification of the limit remain largely open. For the distance cost $c(x,y)=|y-x|$, we prove that these entropic minimizers converge without any assumption on the marginals. The identification of the limit rests on a decomposition theorem: every optimal transport plan splits into components along a partition of the plane determined by the marginals. The limit is then the unique such plan whose components are, up to transposition, restrictions of product measures to the half-plane ${x\le y}$: on each component it is the directed coupling of maximal independence of Kellerer. This article closes the program initiated by Di Marino and Louet, who treated compactly supported, atomless marginals, under some finite entropy assumptions. It also bridges the two approaches to selecting a directed coupling "of maximal independence", by showing that Csiszár's variational selection, extended through vanishing regularization beyond the finite-entropy regime, coincides with Kellerer's selection by form.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-12-04T22:10:07Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -2645,18 +2646,20 @@
     <author>
       <name>Hidekazu Yoshioka</name>
     </author>
+    <arxiv:doi>10.1016/j.nls.2026.100264</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.nls.2026.100264" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2512.06218v1</id>
+    <id>http://arxiv.org/abs/2512.06218v2</id>
     <title>Average-reward reinforcement learning in semi-Markov decision processes via relative value iteration</title>
-    <updated>2025-12-05T23:49:07Z</updated>
-    <link href="https://arxiv.org/abs/2512.06218v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2512.06218v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-21T19:54:57Z</updated>
+    <link href="https://arxiv.org/abs/2512.06218v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.06218v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>This paper applies the authors' recent results on asynchronous stochastic approximation (SA) in the Borkar-Meyn framework to reinforcement learning in average-reward semi-Markov decision processes (SMDPs). We establish the convergence of an asynchronous SA analogue of Schweitzer's classical relative value iteration algorithm, RVI Q-learning, for finite-space, weakly communicating SMDPs. In particular, we show that the algorithm converges almost surely to a compact, connected subset of solutions to the average-reward optimality equation, with convergence to a unique, sample path-dependent solution under additional stepsize and asynchrony conditions. Moreover, to make full use of the SA framework, we introduce new monotonicity conditions for estimating the optimal reward rate in RVI Q-learning. These conditions substantially expand the previously considered algorithmic framework and are addressed through novel arguments in the stability and convergence analysis of RVI Q-learning.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-12-05T23:49:07Z</published>
-    <arxiv:comment>24 pages. This paper presents the reinforcement-learning material previously contained in version 2 of arXiv:2409.03915, which is now being split into two stand-alone papers. Minor corrections and improvements to the main results have also been made in the course of this reformatting</arxiv:comment>
+    <arxiv:comment>26 pages. This paper presents the reinforcement-learning material previously contained in version 2 of arXiv:2409.03915, which was subsequently split into two stand-alone papers. This update adds several examples and discussions, along with minor clarifications and editorial changes. The main technical content remains unchanged</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Huizhen Yu</name>
@@ -2776,16 +2779,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2512.06349v3</id>
-    <title>Stabilizing Rate of Stochastic Control Systems</title>
-    <updated>2026-08-01T11:52:16Z</updated>
-    <link href="https://arxiv.org/abs/2512.06349v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2512.06349v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper develops a quantitative framework for analyzing the mean-square exponential stabilization of stochastic linear systems with multiplicative noise, focusing specifically on the optimal stabilizing rate, which characterizes the fastest exponential stabilization achievable under admissible control policies. The framework consists of two complementary developments. First, we extend the norm-based analysis from deterministic switched systems to the stochastic setting and establish computable upper and lower bounds for the optimal stabilizing rate. Second, by restricting attention to state-feedback policies, we introduce an optimal control formulation of the optimal stabilizing rate problem and derive a Bellman-type equation. Since this Bellman-type equation is not directly tractable, we recast it as a nonlinear matrix eigenvalue problem whose valid solutions require strictly positive-definite matrices. To overcome the possible absence of such solutions, we introduce a regularization scheme and develop a Regularized Normalized Value Iteration (RNVI) algorithm, which in turn generates strictly positive-definite fixed points for a perturbed version of the original nonlinear matrix eigenvalue problem while producing feedback controllers. Evaluating these regularized solutions further yields certified lower and upper bounds for the optimal stabilizing rate, providing a constructive procedure for estimating the fastest achievable mean-square decay rate. We also provide a sufficient condition for the certified gap to close and a necessary structural condition satisfied by each regular nonvanishing-gap fixed-point sequence. Numerical experiments further demonstrate the effectiveness of the proposed framework.</summary>
+    <id>http://arxiv.org/abs/2512.06349v4</id>
+    <title>Stabilizing Rate of Stochastic Linear Systems with Multiplicative Noise</title>
+    <updated>2026-12-03T03:50:22Z</updated>
+    <link href="https://arxiv.org/abs/2512.06349v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.06349v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper develops a quantitative framework for analyzing the mean-square exponential stabilization of stochastic linear systems with multiplicative noise, focusing specifically on the optimal stabilizing rate, which characterizes the fastest exponential stabilization achievable under admissible control policies.The framework consists of two complementary developments. First, we extend the norm-based analysis from deterministic switched systems to the stochastic setting and establish computable upper and lower bounds for the optimal stabilizing rate. Second, by restricting attention to state-feedback policies, we introduce an optimal control formulation of the feedback-restricted optimal stabilizing rate problem and derive a Bellman-type equation. Since this Bellman-type equation is not directly tractable, we recast it as a nonlinear matrix eigenvalue problem whose valid solutions require strictly positive-definite matrices. To overcome the possible absence of such solutions, we introduce a regularization scheme and develop a Regularized Normalized Value Iteration (RNVI) algorithm, which in turn generates strictly positive-definite fixed points for a perturbed version of the original nonlinear matrix eigenvalue problem while producing feedback controllers. Evaluating these regularized solutions further yields certified lower and upper bounds for the feedback-restricted optimal stabilizing rate, providing a constructive procedure for estimating the fastest achievable mean-square decay rate. We also provide a sufficient condition for the certified gap to close and a necessary structural condition satisfied by each regular nonvanishing-gap fixed-point sequence. Numerical experiments further demonstrate the effectiveness of the proposed framework.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-12-06T08:44:23Z</published>
-    <arxiv:comment>47 pages</arxiv:comment>
+    <arxiv:comment>48 pages</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Hui Jia</name>
@@ -2963,9 +2966,12 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-12-07T01:15:32Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>Applied General Topology, Vol. 27, No. 2 (2026), 25174</arxiv:journal_ref>
     <author>
       <name>Abdelhamid Moussaoui</name>
     </author>
+    <arxiv:doi>10.4995/agt.25174</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.4995/agt.25174" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2512.06618v1</id>
@@ -3955,6 +3961,7 @@ For linear systems, we analyze the action of symmetric Lie subgroups $G \subsete
     <published>2025-12-09T09:58:55Z</published>
     <arxiv:comment>15 pages, 9 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Convex Anal. 33 (2026) 765-780</arxiv:journal_ref>
     <author>
       <name>Giuseppe Buttazzo</name>
     </author>
@@ -3964,6 +3971,8 @@ For linear systems, we analyze the action of symmetric Lie subgroups $G \subsete
     <author>
       <name>Faustino Maestre</name>
     </author>
+    <arxiv:doi>10.68381/jca33043</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca33043" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2512.08432v3</id>
@@ -6807,16 +6816,16 @@ For linear systems, we analyze the action of symmetric Lie subgroups $G \subsete
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2512.13993v3</id>
+    <id>http://arxiv.org/abs/2512.13993v4</id>
     <title>Multiscale Methods for Discretized Continuous Optimization: Convergence and Cost Analysis</title>
-    <updated>2026-07-15T20:32:25Z</updated>
-    <link href="https://arxiv.org/abs/2512.13993v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2512.13993v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-11T14:34:38Z</updated>
+    <link href="https://arxiv.org/abs/2512.13993v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.13993v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>Discretized versions of optimization problems over continuous arguments are routinely solved at a single fine resolution, incurring a per-iteration cost that grows, often superlinearly, with the number of grid points. This paper analyzes a multiscale method that instead solves a hierarchy of increasingly fine dyadic discretizations. Linear interpolation of each coarse solution warm starts the next finer scale using any q-linearly convergent update rule as the inner solver. Each coarse problem is a consistent discretization of the continuous problem. Structural properties such as convexity and smoothness are preserved. For problems with Lipschitz-continuous solutions, two variants of the method converge to the fine-scale solution with explicit error bounds. The fine-scale solution in turn approximates the continuous solution once the grid is sufficiently fine, with quantified constants. The total cost to reach a fixed accuracy is provably lower than that of single-scale optimization whenever the cost of one update grows at least linearly in the problem size. Numerical experiments on probability density demixing problems, including geological survey data, show four- to sevenfold speedups while using a fraction of the memory.</summary>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-12-16T01:14:12Z</published>
-    <arxiv:comment>32 pages, 7 figures, 2 tables</arxiv:comment>
+    <arxiv:comment>35 pages, 10 figures, 2 tables</arxiv:comment>
     <arxiv:primary_category term="math.NA"/>
     <author>
       <name>Nicholas J. E. Richardson</name>
@@ -6887,12 +6896,12 @@ For linear systems, we analyze the action of symmetric Lie subgroups $G \subsete
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2512.14240v1</id>
+    <id>http://arxiv.org/abs/2512.14240v2</id>
     <title>Physically consistent model learning for reaction-diffusion systems</title>
-    <updated>2025-12-16T09:51:41Z</updated>
-    <link href="https://arxiv.org/abs/2512.14240v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2512.14240v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper addresses the problem of learning reaction-diffusion (RD) systems from data while ensuring physical consistency and well-posedness of the learned models. Building on a regularization-based framework for structured model learning, we focus on learning parameterized reaction terms and investigate how to incorporate key physical properties, such as mass conservation and quasipositivity, directly into the learning process. Our main contributions are twofold: First, we propose techniques to systematically modify a given class of parameterized reaction terms such that the resulting terms inherently satisfy mass conservation and quasipositivity, ensuring that the learned RD systems preserve non-negativity and adhere to physical principles. These modifications also guarantee well-posedness of the resulting PDEs under additional regularity and growth conditions. Second, we extend existing theoretical results on regularization-based model learning to RD systems using these physically consistent reaction terms. Specifically, we prove that solutions to the learning problem converge to a unique, regularization-minimizing solution of a limit system even when conservation laws and quasipositivity are enforced. In addition, we provide approximation results for quasipositive functions, essential for constructing physically consistent parameterizations. These results advance the development of interpretable and reliable data-driven models for RD systems that align with fundamental physical laws.</summary>
+    <updated>2026-12-03T17:18:14Z</updated>
+    <link href="https://arxiv.org/abs/2512.14240v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.14240v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Learning physical models, or components thereof, from data is an active field of research. When the reaction of a reaction-diffusion (RD) system is unknown and is replaced by a parameterized function, learned from data, it is not guaranteed that the resulting model is a well-posed system, nor that it is physically meaningful, e.g., that non-negativity of the state is preserved. Penalizing violations of the corresponding conditions during the learning process enforces them only approximately, whereas the properties they encode are not approximate ones. In this paper, we introduce a framework for adapting a given class of parameterized reaction terms, such as neural networks, in a way that each of its elements satisfies quasipositivity and mass control, so that the learned RD systems preserve non-negativity and are well-posed under additional regularity and growth conditions. In particular, we show that the adapted class preserves the approximation capacity of the original one, and that within a regularization-based learning framework, solutions of the learning problem converge to a unique, regularization-minimizing solution of a limit system even when quasipositivity and mass control are enforced. We test the approach numerically on five RD systems and compare it with an unconstrained and a penalty-based approach, which, in contrast to the proposed approach, do not ensure quasipositivity of the learned reaction terms.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -6953,17 +6962,18 @@ For linear systems, we analyze the action of symmetric Lie subgroups $G \subsete
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2512.14263v2</id>
+    <id>http://arxiv.org/abs/2512.14263v3</id>
     <title>DT-PBO: an Interpretable Tree-based Surrogate Model for Preferential Bayesian Optimization</title>
-    <updated>2026-05-08T11:06:22Z</updated>
-    <link href="https://arxiv.org/abs/2512.14263v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2512.14263v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-07T19:00:33Z</updated>
+    <link href="https://arxiv.org/abs/2512.14263v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.14263v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>Preferential Bayesian Optimization (PBO) aims to find a decision-maker's most preferred solution in as few pairwise comparisons as possible. Existing approaches rely on Gaussian Process (GP) surrogates, which provide strong performance but limited interpretability. This limits real-world usability in high-stakes domains, such as healthcare, where interpretability and trust are essential. We propose DT-PBO, a novel tree-based surrogate model for PBO that is inherently interpretable while capturing preference uncertainty. Specifically, we introduce a novel splitting heuristic that constructs interpretable shallow decision trees directly from pairwise comparison data, and use Laplace approximation to obtain probabilistic estimates for each leaf. This enables efficient preference modeling without sacrificing interpretability. Across eight benchmark functions, our method achieves competitive convergence to GP-based PBO, particularly on functions with rugged optimization landscapes. Additional experiments show robustness against noise and a fast computational running time. Experiments on real-world datasets further demonstrate that our model provides interpretable insights into decision-maker preferences that would remain opaque under GP-based approaches.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-12-16T10:17:31Z</published>
     <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>NeurIPS 2026</arxiv:journal_ref>
     <author>
       <name>Nick Leenders</name>
     </author>
@@ -9774,17 +9784,17 @@ For linear systems, we analyze the action of symmetric Lie subgroups $G \subsete
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2512.20582v1</id>
+    <id>http://arxiv.org/abs/2512.20582v2</id>
     <title>Relu and softplus neural nets as zero-sum turn-based games</title>
-    <updated>2025-12-23T18:27:41Z</updated>
-    <link href="https://arxiv.org/abs/2512.20582v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2512.20582v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-16T14:00:09Z</updated>
+    <link href="https://arxiv.org/abs/2512.20582v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.20582v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We show that the output of a ReLU neural network can be interpreted as the value of a zero-sum, turn-based, stopping game, which we call the ReLU net game. The game runs in the direction opposite to that of the network, and the input of the network serves as the terminal reward of the game. In fact, evaluating the network is the same as running the Shapley-Bellman backward recursion for the value of the game. Using the expression of the value of the game as an expected total payoff with respect to the path measure induced by the transition probabilities and a pair of optimal policies, we derive a discrete Feynman-Kac-type path-integral formula for the network output. This game-theoretic representation can be used to derive bounds on the output from bounds on the input, leveraging the monotonicity of Shapley operators, and to verify robustness properties using policies as certificates. Moreover, training the neural network becomes an inverse game problem: given pairs of terminal rewards and corresponding values, one seeks transition probabilities and rewards of a game that reproduces them. Finally, we show that a similar approach applies to neural networks with Softplus activation functions, where the ReLU net game is replaced by its entropic regularization.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-12-23T18:27:41Z</published>
-    <arxiv:comment>24 pages, 2 figures</arxiv:comment>
+    <arxiv:comment>25 pages, 2 figures; minor revision (improved figures, extended bibliography, corrected typos)</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Stephane Gaubert</name>
@@ -9883,12 +9893,12 @@ For linear systems, we analyze the action of symmetric Lie subgroups $G \subsete
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2512.20826v1</id>
+    <id>http://arxiv.org/abs/2512.20826v2</id>
     <title>Optimal Algorithms for Nonlinear Estimation with Convex Models</title>
-    <updated>2025-12-23T23:01:31Z</updated>
-    <link href="https://arxiv.org/abs/2512.20826v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2512.20826v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>A linear functional of an object from a convex symmetric set can be optimally estimated, in a worst-case sense, by a linear functional of observations made on the object. This well-known fact is extended here to a nonlinear setting: other simple functionals of the object can be optimally estimated by functionals of the observations that share a similar simple structure. This is established for the maximum of several linear functionals and even for the $\ell$th largest among them. Proving the latter requires an unusual refinement of the analytical Hahn--Banach theorem. The existence results are accompanied by practical recipes relying on convex optimization to construct the desired functionals, thereby justifying the term of estimation algorithms.</summary>
+    <updated>2026-11-24T01:36:02Z</updated>
+    <link href="https://arxiv.org/abs/2512.20826v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.20826v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A linear functional of an object from a convex symmetric set can be optimally estimated, in a worst-case sense, by a linear functional of observations made on the object. This well-known fact is extended here to a nonlinear setting: other simple functionals of the object can be optimally estimated by functionals of the observations that share a similar simple structure. This is established for the maximum of several linear functionals and even for the $\ell$th largest among them. Proving the latter requires an unusual variation of the analytical Hahn--Banach theorem. The existence results are accompanied by practical recipes relying on convex optimization to construct the desired functionals, thereby justifying the term of estimation algorithms.</summary>
     <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>

@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/IcB+F8NzqIHApMLzUIzJX8fEILU</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202603010000 TO 202603312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:20:04Z</updated>
+  <updated>2026-12-18T15:09:43Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202603010000+TO+202603312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>218</opensearch:totalResults>
@@ -323,11 +323,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2603.04689v4</id>
+    <id>http://arxiv.org/abs/2603.04689v5</id>
     <title>Generalizing Fair Top-$k$ Selection: An Integrative Approach</title>
-    <updated>2026-06-09T17:00:32Z</updated>
-    <link href="https://arxiv.org/abs/2603.04689v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2603.04689v4" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-17T13:21:20Z</updated>
+    <link href="https://arxiv.org/abs/2603.04689v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.04689v5" rel="related" type="application/pdf" title="pdf"/>
     <summary>Fair top-$k$ selection, which ensures appropriate proportional representation of members from minority or historically disadvantaged groups among the top-$k$ selected candidates, has drawn significant attention. We study the problem of finding a fair (linear) scoring function with multiple protected groups while also minimizing the disparity from a reference scoring function. This generalizes the prior setup, which was restricted to the single-group setting without disparity minimization. Previous studies imply that the number of protected groups may have a limited impact on the runtime efficiency. However, driven by the need for experimental exploration, we find that this implication overlooks a critical issue that may affect the fairness of the outcome. Once this issue is properly considered, our hardness analysis shows that the problem may become computationally intractable even for a two-dimensional dataset and small values of $k$. However, our analysis also reveals a gap in the hardness barrier, enabling us to recover the efficiency for the case of small $k$ when the number of protected groups is sufficiently small. Furthermore, beyond measuring disparity as the "distance" between the fair and the reference scoring functions, we introduce an alternative disparity measure$\unicode{x2014}$utility loss$\unicode{x2014}$that may yield a more stable scoring function under small weight perturbations. Through careful engineering trade-offs that balance implementation complexity, robustness, and performance, our augmented two-pronged solution demonstrates strong empirical performance on real-world datasets, with experimental observations also informing algorithm design and implementation decisions.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
@@ -681,17 +681,19 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2603.07579v2</id>
-    <title>Succinct QUBO formulations for permutation problems by sorting networks</title>
-    <updated>2026-03-13T16:59:38Z</updated>
-    <link href="https://arxiv.org/abs/2603.07579v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2603.07579v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Quadratic Unconstrained Binary Optimization (QUBO) is a standard NP-hard optimization problem. Recently, it has gained renewed interest through quantum computing, as QUBOs directly reduce to the Ising model, on which quantum annealing devices are based. We introduce a QUBO formulation for permutations using compare-exchange networks, with only $O(n \log^2 n)$ binary variables. This is a substantial improvement over the standard permutation matrix encoding, which requires $n^2$ variables and has a much denser interaction graph. A central feature of our approach is uniformity: each permutation corresponds to a unique variable assignment, enabling unbiased sampling.
-  Our construction also allows additional constraints, including fixed points and parity. Moreover, it provides a representation of permutations that supports the operations multiplication and inversion, and also makes it possible to check the order of a permutation. This can be used to uniformly generate permutations of a given order or, for example, permutations that commute with a specified permutation. To our knowledge, this is the first result linking oblivious compare-exchange networks with QUBO encodings. While similar functionality can be achieved using permutation matrices, our method yields QUBOs that are both smaller and sparser. We expect this method to be practically useful in areas where unbiased sampling of constrained permutations is important, including cryptography and combinatorial design.</summary>
+    <id>http://arxiv.org/abs/2603.07579v3</id>
+    <title>Succinct QUBO Formulations for Permutation Problems by Sorting Networks</title>
+    <updated>2026-12-08T21:48:39Z</updated>
+    <link href="https://arxiv.org/abs/2603.07579v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.07579v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We construct a permutation penalty for quadratic unconstrained binary optimization. Each of the $n$ entries is represented as an ordinary binary number using $\lceil\log_2 n\rceil$ bits. The penalty uses $O(n\log^2 n)$ variables and interactions, with $O(\log n)$ interactions per variable. We prove that every permutation penalty in this representation requires $Ω(n)$ auxiliary variables. Our construction encodes the computations of sorting or switching networks by combining penalties for individual gates. With sorting networks, each permutation has a unique minimizing assignment of the auxiliary variables. We establish a general lemma for auxiliary-variable lower bounds, from which the permutation bound follows. Using the same lemma, we show that our penalties for switch and compare gates are optimal in the number of auxiliary variables. For the sort gate, this count is within a factor of two of the optimum. We extend the network construction to express permutation constraints such as composition, inversion, order and parity. We illustrate the approach on a few combinatorial optimization problems.</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-03-08T10:37:52Z</published>
     <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Viktória Nemkin</name>
+    </author>
     <author>
       <name>Katalin Friedl</name>
     </author>
@@ -700,9 +702,6 @@
     </author>
     <author>
       <name>László Kabódi</name>
-    </author>
-    <author>
-      <name>Viktória Nemkin</name>
     </author>
   </entry>
   <entry>
@@ -2171,12 +2170,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2603.16297v2</id>
+    <id>http://arxiv.org/abs/2603.16297v3</id>
     <title>Quantum Pattern Matching in Generalised Degenerate Strings</title>
-    <updated>2026-06-17T05:48:02Z</updated>
-    <link href="https://arxiv.org/abs/2603.16297v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2603.16297v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>A degenerate string is a sequence of sets of characters. A generalized degenerate (GD) string extends this notion to the sequence of sets of strings, where strings of the same set are of equal length. Finding an exact match for a pattern string inside a GD string can be done in $O(mn+N)$ time (Ascone et al., WABI 2024), where $m$ is the pattern length, $n$ is the number of strings and $N$ the total length of strings constituting the GD string. This is the best classical algorithm achieved so far, and no matching lower bound, neither unconditional nor conditional, has been shown. We make progress on this problem proposing a quantum algorithm that achieves running time $\tilde{O}(\sqrt{mnN})$, thus beating the current best classical solution. To the best of our knowledge, this is the first quantum algorithm proposed in the context of GD strings. We present our results starting from the framework of classical parallel computing, which we believe makes them intuitive to understand and possibly easy to generalise to other similar structures.</summary>
+    <updated>2026-12-14T13:58:00Z</updated>
+    <link href="https://arxiv.org/abs/2603.16297v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.16297v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A degenerate string is a sequence of sets of characters. A generalized degenerate (GD) string extends this notion to a sequence of sets of strings, where strings of the same set are of equal length. Finding an exact match for a pattern string inside a GD string can be done in $O(mn+N)$ time (Ascone et al., WABI 2024), or in $\tilde{O}(N\sqrt{m})$ time (Gabory, arXiv 2026), where $m$ is the pattern length, $n$ is the number of segments and $N$ the total length of strings constituting the GD string. These are the best classical algorithms known so far, and no matching lower bound, either unconditional or conditional, has been shown. We make progress on this problem by proposing a quantum algorithm that achieves running time $\tilde{O}(\sqrt{mN})$, using poly-logarithmic working space, thus beating the current best classical solutions. To the best of our knowledge, this is the first quantum algorithm proposed in the context of GD strings.</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-03-17T09:35:02Z</published>
@@ -3110,13 +3109,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2603.21533v3</id>
+    <id>http://arxiv.org/abs/2603.21533v4</id>
     <title>Non-Exclusive Notifications for Ride-Hailing at Lyft I: Single-Cycle Approximation Algorithms</title>
-    <updated>2026-10-12T17:11:55Z</updated>
-    <link href="https://arxiv.org/abs/2603.21533v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2603.21533v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Ride-hailing platforms increasingly rely on non-exclusive notifications--broadcasting a single request to multiple drivers simultaneously--to mitigate inefficiencies caused by uncertain driver acceptance. In this paper, the first in a two-part collaboration with Lyft, we formally model the Notification Set Selection Problem for a single decision cycle, where the platform determines the optimal subset of drivers to notify for each incoming ride request. We analyze this combinatorial optimization problem under two contention-resolution protocols: First Acceptance (FA), which prioritizes speed by assigning the ride to the first responder, and Best Acceptance (BA), which prioritizes match quality by selecting the highest-valued accepting driver.
-  We show that welfare maximization under both mechanisms is NP-hard, ruling out a polynomial-time exact algorithm unless P=NP. Despite this hardness, we establish several positive algorithmic results. For FA, we develop a Polynomial Time Approximation Scheme (PTAS) for the single-rider problem. For the general matching setting, we provide a (1-1/e)-approximation algorithm that applies to both FA and BA. Along the way, we show that the FA valuation function constitutes a novel discrete choice model with structural properties of independent interest. For BA, we further prove that the welfare objective is monotone and submodular and exploit additional structure to obtain an approximation guarantee that surpasses the classical (1-1/e) barrier. Finally, when acceptance probabilities are independent of the drivers, we show that the BA problem can be solved exactly in polynomial time through a linear programming formulation. We evaluate our algorithms on synthetic instances and on instances calibrated using real ride-sharing data from Lyft, demonstrating strong empirical performance.</summary>
+    <updated>2026-12-17T03:48:47Z</updated>
+    <link href="https://arxiv.org/abs/2603.21533v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.21533v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Ride-hailing platforms increasingly rely on non-exclusive notifications---broadcasting a ride request to several drivers at once---to hedge against uncertain driver acceptance. In the first of two papers with Lyft, we study the single-cycle optimization problem: the platform chooses disjoint sets of drivers to notify for the rides, given rider-driver scores and acceptance probabilities, to maximize the expected total score. We consider two contention resolution protocols that capture a speed-quality trade-off: First Accept assigns the ride to the first acceptor, while Best Accept waits and assigns it to the highest-scoring acceptor. We show that this problem is APX-hard under both protocols. Our main result is a simple deterministic algorithm whose notification sets simultaneously achieve a (1-1/e) $\approx$ 0.63 fraction of the optimal welfare under both protocols. It derandomizes an attenuated rounding of a common linear programming relaxation, and is a greedy rule that looks ahead at future notifications. We give improved algorithms for Best Accept, and an approximation scheme for the NP-hard single-rider problem under First Accept that can filter the notifications proposed by any policy. In simulations calibrated using real-world data from Lyft, our algorithm attains on average 99.4% (First Accept) and 99.9% (Best Accept) of the optimal welfare.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
@@ -3444,11 +3442,11 @@ All minimal common supersequences between two input strings can be enumerated wi
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2603.22909v2</id>
+    <id>http://arxiv.org/abs/2603.22909v3</id>
     <title>Gabow's $O(\sqrt{n}m)$ Maximum Cardinality Matching Algorithm, Revisited</title>
-    <updated>2026-04-21T12:27:26Z</updated>
-    <link href="https://arxiv.org/abs/2603.22909v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2603.22909v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-23T14:50:49Z</updated>
+    <link href="https://arxiv.org/abs/2603.22909v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.22909v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We revisit Gabow's $O(\sqrt{n} m)$ maximum cardinality matching algorithm (The Weighted Matching Approach to Maximum Cardinality Matching, Fundamenta Informaticae, 2017). It adapts the weighted matching algorithm of Gabow and Tarjan~\cite{GT91} to maximum cardinality matching. Gabow's algorithm works iteratively. In each iteration, it constructs a maximal number of edge-disjoint shortest augmenting paths with respect to the current matching and augments them. It is well-known that $O(\sqrt{n})$ iterations suffice. Each iteration consists of three parts. In the first part, the length of the shortest augmenting path is computed. In the second part, an auxiliary graph $H$ is constructed with the property that shortest augmenting paths in $G$ correspond to augmenting paths in $H$. In the third part, a maximal set of edge-disjoint augmenting paths in $H$ is determined, and the paths are lifted to and augmented to $G$. We give a new algorithm for the first part. Gabow's algorithm for the first part is derived from Edmonds' primal-dual algorithm for weighted matching. We believe that our approach is more direct and will be easier to teach. We have implemented the algorithm; the implementation is available at the companion webpage (https://people.mpi-inf.mpg.de/~mehlhorn/CompanionPageGenMatchingImplementation.html).</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-03-24T07:58:36Z</published>
@@ -3807,11 +3805,11 @@ All minimal common supersequences between two input strings can be enumerated wi
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2603.24880v3</id>
+    <id>http://arxiv.org/abs/2603.24880v4</id>
     <title>The Four Color Theorem with Linearly Many Reducible Configurations and Near-Linear Time Coloring</title>
-    <updated>2026-10-01T23:00:26Z</updated>
-    <link href="https://arxiv.org/abs/2603.24880v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2603.24880v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-10T09:54:45Z</updated>
+    <link href="https://arxiv.org/abs/2603.24880v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.24880v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>We give a near-linear time 4-coloring algorithm for planar graphs, improving on the previous quadratic time algorithm by Robertson et al. from 1996. Such an algorithm cannot be achieved by the known proofs of the Four Color Theorem (4CT). Technically speaking, we show the following significant generalization of the 4CT: every planar triangulation contains linearly many pairwise non-touching reducible configurations or pairwise non-crossing obstructing cycles of length at most 5 (which all allow for making effective 4-coloring reductions).
   The known proofs of the 4CT only show the existence of a single reducible configuration or obstructing cycle in the above statement. The existence is proved using the discharging method based on combinatorial curvature. It identifies reducible configurations in parts where the local neighborhood has positive combinatorial curvature. Our result significantly strengthens the known proofs of 4CT, showing that we can also find reductions in large ``flat" parts where the curvature is zero, and moreover, we can make reductions almost anywhere in a given planar graph. This also opens possibilities for extensions to higher surfaces since we can find such flat parts in any large-width triangulation of any fixed surface.
   From a computational perspective, the old proofs allowed us to apply induction on a problem that is smaller by some additive constant. The inductive step took linear time, resulting in a quadratic total time. With our linear number of reducible configurations or obstructing cycles, we can reduce the problem size by a constant factor. Our inductive step takes $O(n\log n)$ time, yielding a 4-coloring in $O(n\log n)$ total time. To efficiently handle a linear number of reducible configurations, we need them to be sufficiently robust to be useful in other applications. All our reducible configurations are what is known as D-reducible.</summary>
@@ -3820,7 +3818,7 @@ All minimal common supersequences between two input strings can be enumerated wi
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-03-25T23:51:40Z</published>
-    <arxiv:comment>A preliminary version of this paper will appear in FOCS'26. Source files are available at Github: https://github.com/near-linear-4ct/</arxiv:comment>
+    <arxiv:comment>A preliminary version of this paper appears in FOCS'26. Source files are available at Github: https://github.com/near-linear-4ct/</arxiv:comment>
     <arxiv:primary_category term="math.CO"/>
     <author>
       <name>Yuta Inoue</name>

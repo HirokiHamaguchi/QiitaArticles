@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/a3jt7s593J6+aYL8XPWY+SZquWo</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202001010000 TO 202001312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:38:50Z</updated>
+  <updated>2026-12-18T14:42:59Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202001010000+TO+202001312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>357</opensearch:totalResults>
@@ -6295,16 +6295,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2001.10040v4</id>
+    <id>http://arxiv.org/abs/2001.10040v5</id>
     <title>Quantitative results on a Halpern-type proximal point algorithm</title>
-    <updated>2021-02-26T14:13:46Z</updated>
-    <link href="https://arxiv.org/abs/2001.10040v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2001.10040v4" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-09T10:59:31Z</updated>
+    <link href="https://arxiv.org/abs/2001.10040v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2001.10040v5" rel="related" type="application/pdf" title="pdf"/>
     <summary>We apply proof mining methods to analyse a result of Boikanyo and Moroşanu on the strong convergence of a Halpern-type proximal point algorithm. As a consequence, we obtain quantitative versions of this result, providing uniform effective rates of asymptotic regularity and metastability.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.LO" scheme="http://arxiv.org/schemas/atom"/>
     <published>2020-01-27T19:55:10Z</published>
-    <arxiv:comment>This is a preprint of an article published in Computational Optimization and Applications. The final authenticated version is available online at: https://doi.org/10.1007/s10589-021-00263-w</arxiv:comment>
+    <arxiv:comment>Minor typographical corrections based on the formalization notes released by Google DeepMind as part of the Formal Papers project</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Laurentiu Leustean</name>

@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api//vB3RqeO4JH7sI8ybS1tilwxF14</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202601010000 TO 202601312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:19:55Z</updated>
+  <updated>2026-12-18T15:09:33Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202601010000+TO+202601312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>155</opensearch:totalResults>
@@ -1150,11 +1150,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2601.08396v1</id>
+    <id>http://arxiv.org/abs/2601.08396v2</id>
     <title>Kantorovich Distance via Spanning Trees: Properties and Algorithms</title>
-    <updated>2026-01-13T10:02:59Z</updated>
-    <link href="https://arxiv.org/abs/2601.08396v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2601.08396v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-23T15:57:37Z</updated>
+    <link href="https://arxiv.org/abs/2601.08396v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.08396v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study optimal transport between probability measures supported on the same finite metric space, where the ground cost is a distance induced by a weighted connected graph. Building on recent work showing that the resulting Kantorovich distance can be expressed as a minimization problem over the set of spanning trees of this underlying graph, we investigate the implications of this reformulation on the construction of an optimal transport plan and a dual potential based on the solution of such an optimization problem. In this setting, we derive an explicit formula for the Kantorovich potential in terms of the imbalanced cumulative mass (a generalization of the cumulative distribution in R) along an optimal spanning tree solving such a minimization problem, under a weak non-degeneracy condition on the pair of measures that guarantees the uniqueness of a dual potential. Our second contribution establishes the existence of an optimal transport plan that can be computed efficiently by a dynamic programming procedure once an optimal spanning tree is known. Finally, we propose a stochastic algorithm based on simulated annealing on the space of spanning trees to compute such an optimal spanning tree. Numerical experiments illustrate the theoretical results and demonstrate the practical relevance of the proposed approach for optimal transport on finite metric spaces.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
@@ -1272,16 +1272,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2601.08976v1</id>
-    <title>Continuous Fairness On Data Streams</title>
-    <updated>2026-01-13T20:51:20Z</updated>
-    <link href="https://arxiv.org/abs/2601.08976v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2601.08976v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study the problem of enforcing continuous group fairness over windows in data streams. We propose a novel fairness model that ensures group fairness at a finer granularity level (referred to as block) within each sliding window. This formulation is particularly useful when the window size is large, making it desirable to enforce fairness at a finer granularity. Within this framework, we address two key challenges: efficiently monitoring whether each sliding window satisfies block-level group fairness, and reordering the current window as effectively as possible when fairness is violated. To enable real-time monitoring, we design sketch-based data structures that maintain attribute distributions with minimal overhead. We also develop optimal, efficient algorithms for the reordering task, supported by rigorous theoretical guarantees. Our evaluation on four real-world streaming scenarios demonstrates the practical effectiveness of our approach. We achieve millisecond-level processing and a throughput of approximately 30,000 queries per second on average, depending on system parameters. The stream reordering algorithm improves block-level group fairness by up to 95% in certain cases, and by 50-60% on average across datasets. A qualitative study further highlights the advantages of block-level fairness compared to window-level fairness.</summary>
+    <id>http://arxiv.org/abs/2601.08976v2</id>
+    <title>Reordering Stream Output for Group Fairness: Algorithms, Proofs, and Extended Experiments</title>
+    <updated>2026-12-17T05:11:54Z</updated>
+    <link href="https://arxiv.org/abs/2601.08976v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.08976v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the problem of restoring continuous group fairness over sliding windows in data streams through reordering the output. We introduce a fairness model that partitions each sliding window into application-defined blocks (e.g., pages), providing a page-level approximation of group exposure fairness for applications with heavy-tailed relevance distributions. We develop optimal and efficient reordering algorithms that, upon detecting a fairness violation, rearrange items to maximize the number of fair blocks. We prove the optimality of our algorithms and show that they are suitable for real-time deployment. Experiments on five large-scale real-world datasets demonstrate improvements of up to 99.3% in block-level fairness (typically 80-90%), while achieving millisecond-level latency and high throughput. Finally, a user study with 200 Prolific participants across two recommendation applications shows that users significantly prefer our block-level fairness model over traditional window-level fairness (p &lt; 0.05).</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-01-13T20:51:20Z</published>
+    <arxiv:comment>Extended version of the paper accepted at KDD 2027. 16 pages, 11 figures, 9 tables, 7 algorithms</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Subhodeep Ghosh</name>
@@ -1296,7 +1297,7 @@
       <name>Manish Kumar</name>
     </author>
     <author>
-      <name>David Bader</name>
+      <name>David A. Bader</name>
     </author>
     <author>
       <name>Senjuti Basu Roy</name>
@@ -2371,12 +2372,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2601.15682v1</id>
+    <id>http://arxiv.org/abs/2601.15682v2</id>
     <title>Tight Bounds for Gaussian Mean Estimation under Personalized Differential Privacy</title>
-    <updated>2026-01-22T06:04:41Z</updated>
-    <link href="https://arxiv.org/abs/2601.15682v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2601.15682v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study mean estimation for Gaussian distributions under \textit{personalized differential privacy} (PDP), where each record has its own privacy budget. PDP is commonly considered in two variants: \textit{bounded} and \textit{unbounded} PDP. In bounded PDP, the privacy budgets are public and neighboring datasets differ by replacing one record. In unbounded PDP, neighboring datasets differ by adding or removing a record; consequently, an algorithm must additionally protect participation information, making both the dataset size and the privacy profile sensitive. Existing works have only studied mean estimation over bounded distributions under bounded PDP. Different from mean estimation for distributions with bounded range, where each element can be treated equally and we only need to consider the privacy diversity of elements, the challenge for Gaussian is that, elements can have very different contributions due to the unbounded support. we need to jointly consider the privacy information and the data values. Such a problem becomes even more challenging under unbounded PDP, where the privacy information is protected and the way to compute the weights becomes unclear. In this paper, we address these challenges by proposing optimal Gaussian mean estimators under both bounded and unbounded PDP, where in each setting we first derive lower bounds for both problems, following PDP mean estimators with the algorithmic upper bounds matching the corresponding lower bounds up to logarithmic factors.</summary>
+    <updated>2026-12-11T12:07:33Z</updated>
+    <link href="https://arxiv.org/abs/2601.15682v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.15682v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study mean estimation for Gaussian distributions under \textit{personalized differential privacy} (PDP), where each element has its own privacy budget. PDP is commonly considered in two variants: \textit{bounded} and \textit{unbounded} PDP. In bounded PDP, the privacy budgets are public and neighboring datasets differ by replacing one element. In unbounded PDP, neighboring datasets differ by adding or removing an element; consequently, an algorithm must additionally protect participation information, making both the dataset size and the privacy profile sensitive. Prior work has studied mean estimation under bounded PDP only for bounded-support distributions. The Gaussian case is fundamentally different: since the support is unbounded, elements can have vastly different influences on the mean. Thus, unlike bounded range mean estimation, where one can treat elements equally and focus mainly on heterogeneity in privacy budgets, Gaussian mean estimation requires jointly accounting for privacy budgets and data magnitudes. This becomes even more challenging under unbounded PDP, where privacy budgets themselves are sensitive, and the way to compute the weights becomes unclear. To address these challenges, we propose (near-)optimal estimators for the Gaussian mean under both bounded and unbounded PDP. For each setting, we first establish minimax lower bounds, and then provide matching upper bounds via concrete PDP mean estimators, achieving optimal rates up to logarithmic factors.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-01-22T06:04:41Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -3483,19 +3484,19 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.00874v1</id>
+    <id>http://arxiv.org/abs/2602.00874v2</id>
     <title>Sublinear Time Quantum Algorithm for Attention Approximation</title>
-    <updated>2026-01-31T19:33:52Z</updated>
-    <link href="https://arxiv.org/abs/2602.00874v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.00874v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Given the query, key and value matrices $Q, K, V\in \mathbb{R}^{n\times d}$, the attention module is defined as $\mathrm{Att}(Q, K, V)=D^{-1}AV$ where $A=\exp(QK^\top/\sqrt{d})$ with $\exp(\cdot)$ applied entrywise, $D=\mathrm{diag}(A{\bf 1}_n)$. The attention module is the backbone of modern transformers and large language models, but explicitly forming the softmax matrix $D^{-1}A$ incurs $Ω(n^2)$ time, motivating numerous approximation schemes that reduce runtime to $\widetilde O(nd)$ via sparsity or low-rank factorization.
-  We propose a quantum data structure that approximates any row of $\mathrm{Att}(Q, K, V)$ using only row queries to $Q, K, V$. Our algorithm preprocesses these matrices in $\widetilde{O}\left( ε^{-1} n^{0.5} \left( s_λ^{2.5} + s_λ^{1.5} d + α^{0.5} d \right) \right)$ time, where $ε$ is the target accuracy, $s_λ$ is the $λ$-statistical dimension of the exponential kernel defined by $Q$ and $K$, and $α$ measures the row distortion of $V$ that is at most $d/{\rm srank}(V)$, the stable rank of $V$. Each row query can be answered in $\widetilde{O}(s_λ^2 + s_λd)$ time.
-  To our knowledge, this is the first quantum data structure that approximates rows of the attention matrix in sublinear time with respect to $n$. Our approach relies on a quantum Nyström approximation of the exponential kernel, quantum multivariate mean estimation for computing $D$, and quantum leverage score sampling for the multiplication with $V$.</summary>
+    <updated>2026-11-23T04:18:45Z</updated>
+    <link href="https://arxiv.org/abs/2602.00874v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.00874v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Given the query, key and value matrices $Q, K, V\in \mathbb{R}^{n\times d}$, the attention module is defined as $\mathrm{Att}(Q, K, V)=D^{-1}AV$ where $A=\exp(QK^\top/\sqrt{d})$ with $\exp(\cdot)$ applied entrywise, $D=\mathrm{diag}(A\mathbf{1}_n)$. The attention module is the backbone of modern transformers and large language models, but explicitly forming the softmax matrix $D^{-1}A$ incurs $Ω(n^2)$ time, motivating numerous approximation schemes that reduce runtime to $\widetilde O(nd)$ via sparsity or low-rank factorization.
+  We propose a quantum data structure that approximates any row of $\mathrm{Att}(Q, K, V)$ using only row queries to $Q, K, V$. Our algorithm preprocesses these matrices in $\widetilde{O}(ε^{-1} n^{0.5} (s_λ^{3} + s_λ^{2} d + d) + ε^{-2} s_λd)$ time, where $ε$ is the target accuracy and $s_λ$ is the $λ$-statistical dimension of the exponential kernel defined by $Q$ and $K$. Each row query can be answered in $\widetilde{O}(s_λ^2 + s_λd)$ time. If every row sum of $A$ exceeds $ε\|A\|+λ\sqrt n$, then with probability $1-1/\mathrm{poly}(n)$ the answers have Frobenius-norm error $O(β\|D^{-1}\|(ε\|A\|_F+λ\sqrt n)\|V\|_F)$. Here $β=(1-(ε\|A\|+λ\sqrt n)\|D^{-1}\|)^{-1}\geq 1$ is close to $1$ when every row sum is much larger than $ε\|A\|+λ\sqrt n$.
+  To our knowledge, this is the first quantum data structure that approximates rows of the attention matrix in sublinear time with respect to $n$. Our approach relies on a quantum Nyström approximation of the exponential kernel, quantum multivariate mean estimation for computing $D$, and quantum sampling of the rows of $V$ by their squared norms, with a median over independent samples, for the multiplication with $V$.</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-01-31T19:33:52Z</published>
-    <arxiv:comment>ICLR 2026</arxiv:comment>
+    <arxiv:comment>ICLR 2026. This version corrects the main theorem: the preprocessing time, the row-query count, and the error bound, whose $λ\sqrt{n}$ term is additive and which needs large row sums and a full-rank Nystrom factor. The product with V now samples rows by squared norms, as the published leverage-score step and its boosting were invalid, and the error proof is completed</arxiv:comment>
     <arxiv:primary_category term="quant-ph"/>
     <author>
       <name>Zhao Song</name>

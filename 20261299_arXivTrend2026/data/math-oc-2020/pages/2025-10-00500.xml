@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/Jk8MAj/4L0+HakKWyDaAWEVuGsM</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202510010000 TO 202510312359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T23:09:47Z</updated>
+  <updated>2026-12-18T14:59:10Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202510010000+TO+202510312359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>670</opensearch:totalResults>
@@ -285,18 +285,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2510.21607v1</id>
+    <id>http://arxiv.org/abs/2510.21607v2</id>
     <title>Multilevel Picard scheme for solving high-dimensional drift control problems with state constraints</title>
-    <updated>2025-10-24T16:13:27Z</updated>
-    <link href="https://arxiv.org/abs/2510.21607v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2510.21607v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-11T17:09:22Z</updated>
+    <link href="https://arxiv.org/abs/2510.21607v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.21607v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Motivated by applications to the dynamic control of queueing networks, we develop a simulation-based scheme, the so-called multilevel Picard (MLP) approximation, for solving high-dimensional drift control problems whose states are constrained to stay within the nonnegative orthant, over a finite time horizon. We prove that under suitable conditions, the MLP approximation overcomes the curse of dimensionality in the following sense: To approximate the value function and its gradient evaluated at a given time and state to within a prescribed accuracy $\varepsilon$, the computational complexity grows at most polynomially in the problem dimension $d$ and $1/\varepsilon$. To illustrate the effectiveness of the scheme, we carry out numerical experiments for a class of test problems that are related to the dynamic scheduling problem of parallel server systems in heavy traffic, and demonstrate that the scheme is computationally feasible up to dimension at least $20$.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-10-24T16:13:27Z</published>
-    <arxiv:comment>108 pages, 3 figures</arxiv:comment>
+    <arxiv:comment>128 pages, 3 figures. Revised version</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Yuan Zhong</name>
@@ -1152,12 +1152,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2510.23491v2</id>
+    <id>http://arxiv.org/abs/2510.23491v3</id>
     <title>An Error-Based Safety Buffer for Safe Adaptive Control (Extended Version)</title>
-    <updated>2026-01-12T06:50:42Z</updated>
-    <link href="https://arxiv.org/abs/2510.23491v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2510.23491v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We consider the problem of adaptive control of a class of feedback linearizable plants with matched parametric uncertainties whose states are accessible, subject to state constraints, which often arise due to safety considerations. In this paper, we combine adaptation and control barrier functions into a real-time control architecture that guarantees stability, ensures control performance, and remains safe even with the parametric uncertainties. Two problems are considered, differing in the nature of the parametric uncertainties. In both cases, the control barrier function is assumed to have an arbitrary relative degree. In addition to guaranteeing stability, it is proved that both the control objective and safety objective are met with near-zero conservatism. No excitation conditions are imposed on the command signal. Simulation results demonstrate the non-conservatism of all of the theoretical developments.</summary>
+    <updated>2026-12-01T03:03:23Z</updated>
+    <link href="https://arxiv.org/abs/2510.23491v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.23491v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the problem of adaptive control of a class of feedback linearizable plants with matched parametric uncertainties whose states are accessible, subject to state constraints, which often arise due to safety considerations. In this paper, we combine adaptation and control barrier functions into a real-time control architecture that guarantees stability, ensures control performance, and remains safe even with parametric uncertainties. Two problems are considered, differing in the nature of the parametric uncertainties. In both cases, the control barrier function is assumed to have an arbitrary relative degree. In addition to guaranteeing stability, it is proved that both the control objective and the safety objective are met with a buffer window that asymptotically decays to an arbitrarily small value. No excitation conditions are imposed on the command signal. Simulation results demonstrate the non-conservatism of all of the theoretical developments.</summary>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-10-27T16:26:37Z</published>

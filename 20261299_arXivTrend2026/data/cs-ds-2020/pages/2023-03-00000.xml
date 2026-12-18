@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/SW7lLOMK4bWIa3CuA9OHuJwtgtU</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202303010000 TO 202303312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:17:13Z</updated>
+  <updated>2026-12-18T15:06:20Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202303010000+TO+202303312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>149</opensearch:totalResults>
@@ -2566,15 +2566,15 @@ We show that all past results continue to hold for annotated databases, assuming
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2303.12325v3</id>
+    <id>http://arxiv.org/abs/2303.12325v4</id>
     <title>Critical Relaxed-Stable Matchings with Ties in the Many-to-Many Setting</title>
-    <updated>2026-03-07T10:03:09Z</updated>
-    <link href="https://arxiv.org/abs/2303.12325v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2303.12325v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study the many-to-many bipartite matching problem in the presence of preferences where ties, as well as lower quotas, may appear on both sides of the bipartition. The input is a bipartite graph $G=(A \cup B, E)$, where each vertex in $A \cup B$ has a positive upper quota and a non-negative lower quota denoting the maximum and minimum number of vertices that can be assigned to it from its neighborhood. Additionally, each vertex specifies a preference ordering, possibly containing ties, over its neighbors. A \textit{critical} matching is a matching which fulfills vertex lower quotas to the maximum possible extent. We seek to compute a matching that is critical as well as optimal with respect to the preferences of vertices. Stability, a well-accepted notion of optimality in the presence of two-sided preferences, is generalized to weak-stability in the presence of ties. However, a matching that is critical as well as weakly stable may not exist. Popularity is another well-investigated notion of optimality for the two-sided preference model; however, in the presence of ties (even without lower quotas), a popular matching may not exist. We, therefore, consider the notion of relaxed stability, which was introduced and studied by Krishnaa, Limaye, Nasre, and Nimbhorkar~(JoCO 2023). We show that a matching that is critical as well as relaxed-stable always exists, although computing a maximum-size relaxed-stable matching turns out to be NP-hard. Our main contribution achieves a $\frac{2}{3}$-approximation to the maximum cardinality critical relaxed-stable matching in polynomial time.</summary>
+    <updated>2026-12-01T10:14:00Z</updated>
+    <link href="https://arxiv.org/abs/2303.12325v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.12325v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the many-to-many bipartite matching problem in the presence of preferences where ties, as well as lower quotas, may appear on both sides of the bipartition. Each vertex has a positive upper quota limiting the number of vertices it can be assigned to, a non-negative lower quota specifying its desired minimum, and a preference ordering, possibly containing ties, over its neighbors. A critical matching is a matching that fulfills vertex lower quotas to the maximum possible extent in aggregate. We seek to compute a matching that is both critical and optimal with respect to the preferences of the vertices.
+  Stability, a well-accepted notion of optimality in the presence of two-sided preferences, is generalized to weak stability in the presence of ties. However, a matching that is both critical and weakly stable need not exist. We show that deciding whether such a matching exists is NP-complete, even in the one-to-one setting with complete preference lists and lower quotas on only one side of the bipartition. Popularity is another well-investigated notion of optimality for the two-sided preference model; however, a popular matching need not exist in the presence of ties, even without lower quotas. We therefore generalize the notion of relaxed stability, introduced by Krishnaa, Limaye, Nasre, and Nimbhorkar (JoCO 2023), to our setting. We prove that a critical relaxed-stable matching always exists, although computing one of maximum size is NP-hard. Our polynomial-time algorithm computes a critical relaxed-stable matching whose size is at least 2/3 times that of a maximum-size relaxed-stable matching, even when the latter is not critical.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-03-22T05:50:43Z</published>
-    <arxiv:comment>29 pages, 3 figures</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Meghana Nasre</name>

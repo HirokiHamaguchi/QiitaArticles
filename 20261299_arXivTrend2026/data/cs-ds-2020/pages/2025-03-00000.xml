@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/tByyansUMBDIWwpqXvTSgBYVnwA</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202503010000 TO 202503312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:19:08Z</updated>
+  <updated>2026-12-18T15:08:45Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202503010000+TO+202503312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>177</opensearch:totalResults>
@@ -260,11 +260,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2503.01662v2</id>
+    <id>http://arxiv.org/abs/2503.01662v3</id>
     <title>Scanning HTML at Tens of Gigabytes per Second on ARM Processors</title>
-    <updated>2025-03-11T20:47:12Z</updated>
-    <link href="https://arxiv.org/abs/2503.01662v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2503.01662v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-14T20:12:20Z</updated>
+    <link href="https://arxiv.org/abs/2503.01662v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.01662v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>Modern processors have instructions to process 16 bytes or more at once. These instructions are called SIMD, for single instruction, multiple data. Recent advances have leveraged SIMD instructions to accelerate parsing of common Internet formats such as JSON and base64. During HTML parsing, they quickly identify specific characters with a strategy called vectorized classification. We review their techniques and compare them with a faster alternative. We measure a 20-fold performance improvement in HTML scanning compared to traditional methods on recent ARM processors. Our findings highlight the potential of SIMD-based algorithms for optimizing Web browser performance.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
@@ -3007,12 +3007,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2503.18397v5</id>
+    <id>http://arxiv.org/abs/2503.18397v6</id>
     <title>${\varepsilon}$-Cost Sharding: Scaling Hypergraph-Based Data Structures to Trillions of Keys</title>
-    <updated>2026-10-20T05:45:06Z</updated>
-    <link href="https://arxiv.org/abs/2503.18397v5" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2503.18397v5" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We describe a simple and yet very scalable implementation of static functions (VFunc) and of static filters (VFilter) based on hypergraphs. We introduce the idea of $\varepsilon$-cost sharding, which allows us to build structures that can manage trillions of keys, at the same time increasing memory locality in hypergraph-based constructions. Contrarily to the commonly used HEM sharding method, $\varepsilon$-cost sharding does not require to store of additional information, and does not introduce dependencies in the computation chain; its only cost is that of few arithmetical instructions, and of a relative increase $\varepsilon$ in space usage. We apply $\varepsilon$-cost sharding to the classical MWHC construction, but we obtain the best result by combining Dietzfelbinger and Walzer's fuse graphs for large shards with lazy Gaussian elimination for small shards. We obtain large structures with an overhead of 10.5% with respect to the information-theoretical lower bound and with a query time that is a few nanoseconds away from the query time of the non-sharded version, which is the fastest currently available within the same space bounds. Besides comparing our structures with a non-sharded version, we contrast its tradeoffs with bumped ribbon constructions, a space-saving alternative to hypergraph-based static functions and filters, which provide optimum space consumption but slow construction and query time (though construction can be parallelized very efficiently). We build offline a trillion-key filter using commodity hardware in just 60 ns/key. Finally, we show that $\varepsilon$-cost sharding and fuse graphs carry over with no effort to data structures that reduce to static functions, such as monotone minimal perfect hash functions and compressed static functions.</summary>
+    <updated>2026-11-30T10:47:50Z</updated>
+    <link href="https://arxiv.org/abs/2503.18397v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.18397v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We describe a simple yet very scalable implementation of static functions (VFunc) and of static filters (VFilter) based on hypergraphs. We introduce $\varepsilon$-cost sharding, which makes it possible to build structures with trillions of keys while increasing the memory locality of hypergraph-based constructions. Unlike the commonly used HEM sharding method, $\varepsilon$-cost sharding stores no additional information and introduces no dependencies in the computation chain; its only costs are a few arithmetic instructions and a relative increase $\varepsilon$ in space usage. We apply $\varepsilon$-cost sharding to the classical MWHC construction, but we obtain the best results with Dietzfelbinger and Walzer's fuse graphs. For large key sets, the resulting structures have an overhead of 10.5% over the information-theoretical lower bound, and a query time within a few nanoseconds of that of the unsharded version, which is the fastest hypergraph-based construction within the same space bounds. We contrast them with bumped ribbon constructions, which have almost optimal space usage, but slower sequential construction (although construction can be parallelized very efficiently) and, in general, slower queries. We also introduce PHunc, a static function that stores its values in an array indexed by the PHastR minimal perfect hash function: in all our experiments, the structure with the fastest queries among those that scale to large key sets in comparable space is one of VFunc, VFilter, and PHunc. We build a trillion-key 2-bit filter offline on a single machine in 78 ns/key, using little more memory than the filter itself. Finally, $\varepsilon$-cost sharding and fuse graphs carry over with no effort to data structures that reduce to static functions, such as monotone minimal perfect hash functions and compressed static functions, with the fastest queries available.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-03-24T07:09:54Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -3425,20 +3425,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2503.20162v3</id>
-    <title>Beyond Worst-Case Subset Sum: An Adaptive, Structure-Aware Solver with Sub-$2^{n/2}$ Enumeration</title>
-    <updated>2025-12-03T03:49:30Z</updated>
-    <link href="https://arxiv.org/abs/2503.20162v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2503.20162v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The Subset Sum problem, which asks whether a set of $n$ integers has a subset summing to a target $t$, is a fundamental NP-complete problem in cryptography and combinatorial optimization. The classical meet-in-the-middle (MIM) algorithm of Horowitz--Sahni runs in $\mathcal{O}^*(2^{n/2})$, which remains the best-known deterministic bound. Yet in practice, many instances exhibit abundant collisions in partial sums, so the true difficulty is often governed by $U = |Σ(S)|$, the number of unique subset sums.
-  We present a structure-aware, adaptive solver that enumerates only the distinct subset sums, pruning duplicates on the fly and achieving deterministic runtime $\mathcal{O}(U \cdot n^2)$ and expected randomized runtime $\mathcal{O}(U \cdot n)$. Its core is a canonical unique-subset-sums enumerator combined with a double meet-in-the-middle strategy, supporting anytime and online modes.
-  To ensure worst-case gains even on unstructured inputs, we introduce a Controlled Aliasing technique that provably reduces the enumeration space by a fixed constant factor. This yields a guaranteed global runtime of $\mathcal{O}^*(2^{n/2 - \varepsilon})$ for some $\varepsilon &gt; 0$, strictly improving upon classical bounds.
-  Empirical results show that the solver adapts efficiently to structured inputs with low entropy (e.g., instances with small doubling constants, duplicates, or additive progressions) often approaching near-dynamic programming performance. We conclude by outlining how this adaptive framework can be extended to other NP-complete problems.</summary>
+    <id>http://arxiv.org/abs/2503.20162v4</id>
+    <title>Beyond Worst-Case Subset Sum: An Adaptive, Structure-Aware Solver</title>
+    <updated>2026-12-07T07:11:57Z</updated>
+    <link href="https://arxiv.org/abs/2503.20162v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.20162v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Subset Sum solver presented here grows ordered prefixes one item at a time. Different paths through this permutation graph reach the same subset, and different subsets can have the same sum. We use these identifications to organise a two-half search. A newly discovered sum can be tested immediately against the other half, both directly and through its complement.
+  We describe a column-by-column traversal and an anytime schedule that develops selected branches through several columns before returning to deferred branches. We specify which representative of a sum can safely continue the search and what must be saved when work is deferred. For half sumsets of sizes $U_0,U_1$, the certified column traversal runs in $O^*(U_0+U_1)$ time, giving an $O^*(2^{n/2})$ worst-case upper bound. Experiments illustrate the effects of density, repeated elements, arithmetic progressions and the order of expansion. A separate comparison with iterative-deepening sparse dynamic programming measures when earlier witness discovery saves candidate trials.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-03-26T02:32:13Z</published>
-    <arxiv:comment>33 pages, 6 figures, includes full algorithmic framework and empirical validation. Companion to the theory paper "Certificate-Sensitive Subset Sum and the Realization of Instance Complexity"</arxiv:comment>
+    <arxiv:comment>30 pages, 7 figures. Corrects the Controlled Aliasing runtime statement, proves coverage of the layered and sliced traversals, and adds a same-split sparse-DP comparison. Companion to the theory paper "Certificate-Sensitive Subset Sum and the Realization of Instance Complexity"</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Jesus Salas</name>

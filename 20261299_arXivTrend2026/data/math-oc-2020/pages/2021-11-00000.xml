@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/odSEAaUUSvZTocxkKZOU10yMolA</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202111010000 TO 202111302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:41:46Z</updated>
+  <updated>2026-12-18T14:53:13Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202111010000+TO+202111302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>430</opensearch:totalResults>
@@ -1522,15 +1522,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2111.02836v2</id>
+    <id>http://arxiv.org/abs/2111.02836v3</id>
     <title>Uncertainty Quantification for Gradient and Accelerated Gradient Descent Methods on Strongly Convex Functions</title>
-    <updated>2021-12-01T01:37:03Z</updated>
-    <link href="https://arxiv.org/abs/2111.02836v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2111.02836v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We consider the problem of minimizing a strongly convex function that depends on an uncertain parameter $θ$. The uncertainty in the objective function means that the optimum, $x^*(θ)$, is also a function of $θ$. We propose an efficient method to compute $x^*(θ)$ and its statistics. We use a chaos expansion of $x^*(θ)$ along a truncated basis and study first-order methods that compute the optimal coefficients. We establish the convergence rate of the method as the number of basis functions, and hence the dimensionality of the optimization problem is increased. We give the first non-asymptotic rates for the gradient descent and the accelerated gradient descent methods. Our analysis exploits convexity and does not rely on a diminishing step-size strategy. As a result, it is much faster than the state-of-the-art both in theory and in our preliminary numerical experiments. A surprising side-effect of our analysis is that the proposed method also acts as a variance reduction technique to the problem of estimating $x^*(θ)$.</summary>
+    <updated>2026-11-28T12:41:24Z</updated>
+    <link href="https://arxiv.org/abs/2111.02836v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2111.02836v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider minimising a strongly convex function that depends on an uncertain parameter $θ$, so that the optimum $x^*(θ)$ is itself a function of $θ$. We propose an efficient method to compute $x^*(θ)$ and its statistics, using a chaos expansion of $x^*(θ)$ in a truncated basis and first-order methods that compute the optimal coefficients. We give non-asymptotic convergence rates for gradient descent and accelerated gradient descent when the truncation level, and hence the dimension of the optimisation problem, grows within a single run, and the objective is observed only through noisy gradients. Our analysis exploits convexity and does not rely on diminishing step sizes: with a constant step size, the iterates converge linearly to a neighbourhood of the solution whose radius is set by the truncation error and the Monte Carlo variance. When the gradient is exact at each $θ$, the error then decays at the optimal rate of the truncation error, and we bound the number of gradient evaluations needed to reach a given accuracy in terms of the smoothness of the solution. The accelerated method improves the iteration complexity from order $κ$ to order $\sqrtκ$, and in our experiments needs fewer gradient evaluations than the state of the art, with a speedup that grows with the condition number. Growing the basis also reduces the variance of early gradient estimates compared with a large fixed basis, which permits larger step sizes.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2021-11-04T12:56:20Z</published>
-    <arxiv:comment>Minor presentation edits only. Submitted to SIAM UQ Journal</arxiv:comment>
+    <arxiv:comment>36 pages (25+11 appendix). Revamp of paper for submission to SIAM UQ. Comparison of paper to Dong et.al. (published post v2 of this submission), broadening experiments beyond simple quadratic</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Conor McMeel</name>
@@ -2484,15 +2484,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2111.04406v3</id>
-    <title>Null controllability for stochastic fourth order parabolic equations</title>
-    <updated>2022-01-19T09:51:58Z</updated>
-    <link href="https://arxiv.org/abs/2111.04406v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2111.04406v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We establish the null controllability for linear stochastic fourth order parabolic equations. Utilizing the duality argument, the null controllability is reduced to the observability for backward fourth order stochastic parabolic equations, and the desired observability estimate is obtained by a new global Carleman estimate. Our Carleman estimate is based on a new fundamental identity for a stochastic fourth order parabolic operator.</summary>
+    <id>http://arxiv.org/abs/2111.04406v4</id>
+    <title>Null Controllability for Fourth Order Stochastic Parabolic Equations</title>
+    <updated>2026-12-06T00:13:24Z</updated>
+    <link href="https://arxiv.org/abs/2111.04406v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2111.04406v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We establish the null controllability for fourth order stochastic parabolic equations. Utilizing the duality argument, the null controllability is reduced to the observability for fourth order backward stochastic parabolic equations, and the desired observability estimate is obtained by a new global Carleman estimate. Our Carleman estimate is based on a new fundamental identity for a fourth order stochastic parabolic operator.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2021-11-08T12:17:38Z</published>
-    <arxiv:comment>v3</arxiv:comment>
+    <arxiv:comment>26 pages. v3. Revised manuscript. This version is available under CC BY 4.0</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Qi Lü</name>

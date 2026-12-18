@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/riasWC7De5sjk00PzcN+bHc10wg</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202109010000 TO 202109302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:41:34Z</updated>
+  <updated>2026-12-18T14:53:02Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202109010000+TO+202109302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>433</opensearch:totalResults>
@@ -6245,11 +6245,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2109.11465v3</id>
+    <id>http://arxiv.org/abs/2109.11465v4</id>
     <title>Laplace-Carleson embeddings and infinity-norm admissibility</title>
-    <updated>2026-04-13T15:00:50Z</updated>
-    <link href="https://arxiv.org/abs/2109.11465v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2109.11465v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-30T07:41:00Z</updated>
+    <link href="https://arxiv.org/abs/2109.11465v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2109.11465v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>A full characterization of the boundedness of Laplace--Carleson embeddings on $L^\infty$ is provided, in terms of the Carleson intensity of the respective measure and of a suitable weighted Berezin transform of the measure. Moreover, boundedness results, and in some cases full characterizations of boundedness, are proved for a large class of Orlicz spaces. These findings are crucial for characterizing admissibility of control operators for linear diagonal semigroup systems in a variety of contexts. A particular focus is laid on essentially bounded inputs.</summary>
     <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -6446,12 +6446,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2109.11655v2</id>
+    <id>http://arxiv.org/abs/2109.11655v3</id>
     <title>A note on mean field games of controls with state constraints: existence of mild solutions</title>
-    <updated>2023-01-23T04:44:17Z</updated>
-    <link href="https://arxiv.org/abs/2109.11655v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2109.11655v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We show the existence of "mild solutions" for a first-order mean field game of controls under the state constraint that trajectories be confined in a closed and bounded set in euclidean space. This extends the results of Cannarsa and Capuani to the case of a mean field game of controls. Our controls are velocities and we find that the existence of an equilibrium is complicated by the requirement that they should have enough regularity. We solve this by imposing a small Lipschitz constant on the dependence of the Lagrangian on the joint measure of states and controls, and showing that regular paths can be approximated within the same class of functions despite the constraint.</summary>
+    <updated>2026-11-25T12:41:52Z</updated>
+    <link href="https://arxiv.org/abs/2109.11655v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2109.11655v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show the existence of mild solutions for a first-order mean field game of controls under the state constraint that trajectories be confined in a closed and bounded set in euclidean space. This extends the results of Cannarsa and Capuani to the case of a mean field game of controls. Our controls are velocities and we find that the existence of an equilibrium is complicated by the requirement that they should have enough regularity. We solve this by imposing a small Lipschitz constant on the dependence of the Lagrangian on the joint measure of states and controls.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2021-09-23T21:33:55Z</published>
     <arxiv:primary_category term="math.OC"/>

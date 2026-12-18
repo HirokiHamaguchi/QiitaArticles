@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/Hfa1hgMk1xLkbDoHPOt0IjhRf3k</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202403010000 TO 202403312359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T22:45:46Z</updated>
+  <updated>2026-12-18T14:56:10Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202403010000+TO+202403312359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>670</opensearch:totalResults>
@@ -19,12 +19,15 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-03-24T23:36:42Z</published>
     <arxiv:primary_category term="math.NA"/>
+    <arxiv:journal_ref>J. Convex Anal. 34 (2027) 366-390</arxiv:journal_ref>
     <author>
       <name>Vladimir Yu. Protasov</name>
     </author>
     <author>
       <name>Rinat Kamalov</name>
     </author>
+    <arxiv:doi>10.68381/jca34025</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca34025" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2403.16337v3</id>
@@ -479,17 +482,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2403.16874v1</id>
+    <id>http://arxiv.org/abs/2403.16874v2</id>
     <title>Optimality of spherical codes via exact semidefinite programming bounds</title>
-    <updated>2024-03-25T15:39:45Z</updated>
-    <link href="https://arxiv.org/abs/2403.16874v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2403.16874v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We show that the spectral embeddings of all known triangle-free strongly regular graphs are optimal spherical codes (the new cases are $56$ points in $20$ dimensions, $50$ points in $21$ dimensions, and $77$ points in $21$ dimensions), as are certain mutually unbiased basis arrangements constructed using Kerdock codes in up to $1024$ dimensions (namely, $2^{4k} + 2^{2k+1}$ points in $2^{2k}$ dimensions for $2 \le k \le 5$). As a consequence of the latter, we obtain optimality of the Kerdock binary codes of block length $64$, $256$, and $1024$, as well as uniqueness for block length $64$. We also prove universal optimality for $288$ points on a sphere in $16$ dimensions. To prove these results, we use three-point semidefinite programming bounds, for which only a few sharp cases were known previously. To obtain rigorous results, we develop improved techniques for rounding approximate solutions of semidefinite programs to produce exact optimal solutions.</summary>
+    <updated>2026-12-04T14:36:01Z</updated>
+    <link href="https://arxiv.org/abs/2403.16874v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.16874v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that spectral embeddings of all known triangle-free strongly regular graphs are optimal spherical codes (the new cases are $56$~points in $20$~dimensions, $50$~points in $21$~dimensions, and $77$~points in $21$~dimensions), as are certain mutually unbiased basis arrangements constructed using Kerdock codes in up to $1024$ dimensions (namely, $2^{4k} + 2^{2k+1}$ points in $2^{2k}$ dimensions for $2 \le k \le 5$). As a consequence of the latter, we obtain optimality of the Kerdock binary codes of block length $64$, $256$, and $1024$, as well as uniqueness for block length~$64$. We also prove universal optimality for $288$ points on a sphere in $16$ dimensions. To prove these results, we use three-point semidefinite programming bounds, for which only a few sharp cases were known previously; we also give a direct proof for the triangle-free graphs. To obtain rigorous results, we develop improved techniques for rounding approximate solutions of semidefinite programs to produce exact optimal solutions.</summary>
     <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-03-25T15:39:45Z</published>
-    <arxiv:comment>32 pages, 1 figure</arxiv:comment>
+    <arxiv:comment>36 pages, 1 figure</arxiv:comment>
     <arxiv:primary_category term="math.MG"/>
     <author>
       <name>Henry Cohn</name>
@@ -3146,6 +3149,7 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-03-29T15:11:53Z</published>
     <arxiv:primary_category term="math.FA"/>
+    <arxiv:journal_ref>J. Convex Anal. 32 (2025) 431-446</arxiv:journal_ref>
     <author>
       <name>Pham Duy Khanh</name>
     </author>
@@ -3158,6 +3162,8 @@
     <author>
       <name>Boris S. Mordukhovich</name>
     </author>
+    <arxiv:doi>10.68381/jca32021</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca32021" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2403.20238v1</id>

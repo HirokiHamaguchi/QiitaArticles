@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/GDUdFmzTMgEVUnDgmnBE50HgJkU</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202406010000 TO 202406302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:46:10Z</updated>
+  <updated>2026-12-18T14:56:41Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202406010000+TO+202406302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>493</opensearch:totalResults>
@@ -3183,6 +3183,7 @@
     <link href="https://arxiv.org/pdf/2406.04889v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>This paper investigates sequential flexibility markets consisting of a first market layer for distribution system operators (DSOs) to procure local flexibility to resolve their own needs (e.g., congestion management) followed by a second layer, in which the transmission system operator (TSO) procures remaining flexibility forwarded from the distribution system layer as well as flexibility from its own system for providing system services. As the TSO does not necessarily have full knowledge of the distribution grid constraints, this bid forwarding can cause an infeasibility problem for distribution systems, i.e., cleared distribution-level bids in the TSO layer might not satisfy local network constraints. To address this challenge, we introduce and examine three methods aiming to enable the grid-safe use of distribution-located resources in markets for system services, namely: a corrective three-layer market scheme, a bid prequalification/filtering method, and a bid aggregation method. Technically, we provide conditions under which these methods can produce a grid-safe use of distributed flexibility. We also characterize the efficiency of the market outcome under these methods. Finally, we carry out a representative case study to evaluate the performances of the three methods, focusing on economic efficiency, grid-safety, and computational load.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-06-07T12:34:46Z</published>
     <arxiv:comment>13 pages</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
@@ -5979,15 +5980,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2406.10472v2</id>
+    <id>http://arxiv.org/abs/2406.10472v3</id>
     <title>Exploiting Overlap Information in Chance-constrained Program with Random Right-hand Side</title>
-    <updated>2026-01-27T03:52:02Z</updated>
-    <link href="https://arxiv.org/abs/2406.10472v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2406.10472v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We consider the chance-constrained program (CCP) with random right-hand side under a finite discrete distribution. It is known that the standard mixed integer linear programming (MILP) reformulation of the CCP is generally difficult to solve by general-purpose solvers as the branch-and-cut search trees are enormously large, partly due to the weak linear programming relaxation. In this paper, we identify another reason for this phenomenon: the intersection of the feasible regions of the subproblems in the search tree could be nonempty, leading to a wasteful duplication of effort in exploring the uninteresting overlap in the search tree. To address the newly identified challenge and enhance the capability of the MILP-based approach in solving CCPs, we first show that the overlap in the search tree can be completely removed by a family of valid nonlinear if-then constraints, and then propose two practical approaches to tackle the highly nonlinear if-then constraints. In particular, we use the concept of dominance relations between different scenarios of the random variables, and propose a novel branching, called dominance-based branching, which is able to create a valid partition of the problem with a much smaller overlap than the classic variable branching. Moreover, we develop overlap-oriented node pruning and variable fixing techniques, applied at each node of the search tree, to remove more overlaps in the search tree. Computational results demonstrate the effectiveness of the proposed dominance-based branching with the overlap-oriented node pruning and variable fixing techniques in reducing the search tree size and improving the overall solution efficiency.</summary>
+    <updated>2026-12-05T12:38:29Z</updated>
+    <link href="https://arxiv.org/abs/2406.10472v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.10472v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the chance-constrained program (CCP) with random right-hand side under a finite discrete distribution. It is known that the standard mixed integer linear programming (MILP) reformulation of the CCP is generally difficult to solve by general-purpose solvers as the branch-and-cut search trees are enormously large, partly due to the weak linear programming relaxation. In this paper, we identify another reason for this phenomenon: the intersection of the feasible regions of the subproblems in the search tree could be nonempty, leading to a wasteful duplication of effort in exploring the uninteresting overlap in the search tree. To address the newly identified challenge and enhance the capability of the MILPbased approach in solving CCPs, we first show that the overlap in the search tree can be completely removed by a family of valid nonlinear if-then constraints, and then propose two practical approaches to tackle the highly nonlinear if-then constraints. In particular, we use the concept of dominance relations between different scenarios of the random variables, and propose a novel branching, called dominance-based branching, which is able to create a valid partition of the problem with a much smaller overlap than the classic variable branching. Moreover, we develop overlap oriented node pruning and variable fixing techniques, applied at each node of the search tree, to remove more overlaps in the search tree. Computational results demonstrate the effectiveness of the proposed dominance-based branching with the overlap-oriented node pruning and variable fixing techniques in reducing the search tree size and improving the overall solution efficiency.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-06-15T02:28:50Z</published>
-    <arxiv:comment>37 pages, 3 figures, submitted for possible publication</arxiv:comment>
+    <arxiv:comment>41 pages, 3 figures, accepted for publication in Mathematical Programming Computation</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Wei Lv</name>
@@ -6179,11 +6180,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2406.10758v4</id>
+    <id>http://arxiv.org/abs/2406.10758v5</id>
     <title>Finite-difference least square methods for solving Hamilton-Jacobi equations using neural networks</title>
-    <updated>2024-12-29T12:59:57Z</updated>
-    <link href="https://arxiv.org/abs/2406.10758v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2406.10758v4" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-19T18:06:36Z</updated>
+    <link href="https://arxiv.org/abs/2406.10758v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.10758v5" rel="related" type="application/pdf" title="pdf"/>
     <summary>We present a simple algorithm to approximate the viscosity solution of Hamilton-Jacobi (HJ) equations by means of an artificial deep neural network. The algorithm uses a stochastic gradient descent-based method to minimize the least square principle defined by a monotone, consistent numerical scheme. We analyze the least square principle's critical points and derive conditions that guarantee that any critical point approximates the sought viscosity solution. The use of a deep artificial neural network on a finite difference scheme lifts the restriction of conventional finite difference methods that rely on computing functions on a fixed grid. This feature makes it possible to solve HJ equations posed in higher dimensions where conventional methods are infeasible. We demonstrate the efficacy of our algorithm through numerical studies on various canonical HJ equations across different dimensions, showcasing its potential and versatility.</summary>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
@@ -6955,12 +6956,15 @@
     <published>2024-06-18T16:05:57Z</published>
     <arxiv:comment>6 pages, 7 figures, to be published in IEEE Control Systems Letters (L-CSS)</arxiv:comment>
     <arxiv:primary_category term="eess.SY"/>
+    <arxiv:journal_ref>IEEE Control Systems Letters, vol. 8, pp. 1685-1690, 2024</arxiv:journal_ref>
     <author>
       <name>Hamidreza Montazeri Hedesh</name>
     </author>
     <author>
       <name>Milad Siami</name>
     </author>
+    <arxiv:doi>10.1109/LCSYS.2024.3416237</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/LCSYS.2024.3416237" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2406.12763v3</id>
@@ -7397,6 +7401,8 @@
     <author>
       <name>Nicola Picenni</name>
     </author>
+    <arxiv:doi>10.4171/AIHPC/189</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.4171/AIHPC/189" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2406.13726v1</id>
@@ -8441,12 +8447,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2406.15793v3</id>
+    <id>http://arxiv.org/abs/2406.15793v4</id>
     <title>Complexity of Adagrad and other first-order methods for nonconvex optimization problems with bounds constraints</title>
-    <updated>2024-11-01T07:39:08Z</updated>
-    <link href="https://arxiv.org/abs/2406.15793v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2406.15793v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>A parametric class of trust-region algorithms for constrained nonconvex optimization is analyzed, where the objective function is never computed. By defining appropriate first-order stationarity criteria, we are able to extend the Adagrad method to the newly considered problem and retrieve the standard complexity rate of the projected gradient method that uses both the gradient and objective function values. Furthermore, we propose an additional iteration-dependent scaling with slightly inferior theoretical guarantees. In both cases, the bounds are essentially sharp, and curvature information can be used to compute the stepsize. Initial experimental results for noisy bound-constrained instances illustrate the benefits of the objective-free approach.</summary>
+    <updated>2026-12-10T10:22:25Z</updated>
+    <link href="https://arxiv.org/abs/2406.15793v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.15793v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A parametric class of trust-region algorithms for constrained nonconvex optimization is analyzed, where the objective function is never computed. By defining appropriate first-order stationarity criteria, we are able to extend the Adagrad method to the newly considered problem and retrieve the standard complexity rate of the projected gradient method that uses both the gradient and objective function values. Furthermore, we propose an additional iteration-dependent scaling with slightly inferior theoretical guarantees. In both cases, the bounds are essentially sharp, and curvature information can be used to compute the stepsize. Numerical experiments on deterministic and stochastic bound-constrained problems illustrate the practical behaviour of the proposed objective-free methods.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-06-22T09:18:13Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -8455,6 +8461,9 @@
     </author>
     <author>
       <name>Sadok Jerad</name>
+    </author>
+    <author>
+      <name>Alena Kopanicakova</name>
     </author>
     <author>
       <name>Philippe L. Toint</name>

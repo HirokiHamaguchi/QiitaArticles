@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/VW3/wZZjridjSpFBXSiFwO0dVJk</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202009010000 TO 202009302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:14:53Z</updated>
+  <updated>2026-12-18T15:03:26Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202009010000+TO+202009302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>168</opensearch:totalResults>
@@ -1426,18 +1426,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2009.06106v4</id>
+    <id>http://arxiv.org/abs/2009.06106v5</id>
     <title>Space-Efficient Interior Point Method, with applications to Linear Programming and Maximum Weight Bipartite Matching</title>
-    <updated>2023-05-18T17:32:41Z</updated>
-    <link href="https://arxiv.org/abs/2009.06106v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2009.06106v4" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study the problem of solving linear program in the streaming model. Given a constraint matrix $A\in \mathbb{R}^{m\times n}$ and vectors $b\in \mathbb{R}^m, c\in \mathbb{R}^n$, we develop a space-efficient interior point method that optimizes solely on the dual program. To this end, we obtain efficient algorithms for various different problems:
-  * For general linear programs, we can solve them in $\widetilde O(\sqrt n\log(1/ε))$ passes and $\widetilde O(n^2)$ space for an $ε$-approximate solution. To the best of our knowledge, this is the most efficient LP solver in streaming with no polynomial dependence on $m$ for both space and passes.
-  * For bipartite graphs, we can solve the minimum vertex cover and maximum weight matching problem in $\widetilde O(\sqrt{m})$ passes and $\widetilde O(n)$ space.
-  In addition to our space-efficient IPM, we also give algorithms for solving SDD systems and isolation lemma in $\widetilde O(n)$ spaces, which are the cornerstones for our graph results.</summary>
+    <updated>2026-11-20T03:22:55Z</updated>
+    <link href="https://arxiv.org/abs/2009.06106v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2009.06106v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the problem of solving linear programs in the streaming model. Given a constraint matrix $A\in\mathbb{R}^{m\times n}$ and vectors $b\in\mathbb{R}^m, c\in\mathbb{R}^n$, we develop a space-efficient interior point method that optimizes solely on the dual program. To this end, we obtain efficient algorithms for various different problems. For general linear programs whose feasible region lies in a ball of radius $R$ and contains a ball of radius $r$ with known center, we can solve them in $\widetilde{O}(\sqrt{n}\log(mR^2\|c\|_2/(rε)))$ passes and $\widetilde{O}(n^2)$ space for an $ε$-approximate solution. To the best of our knowledge, this is the most efficient LP solver in streaming with no polynomial dependence on $m$ for both space and passes. For bipartite graphs, we can solve the minimum vertex cover and maximum weight matching problems (with polynomially bounded integer weights) in $\widetilde{O}(\sqrt{m})$ passes and $\widetilde{O}(n)$ space.
+  In addition to our space-efficient IPM, we also give algorithms for solving SDD systems and the isolation lemma in $\widetilde{O}(n)$ space, which are the cornerstones for our graph results.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2020-09-13T22:54:25Z</published>
-    <arxiv:comment>72 pages, full version</arxiv:comment>
+    <arxiv:comment>ICALP 2023. This version corrects the pass bound for linear programs of treewidth $τ$ (the previous bound holds only when $m = O(n τ)$) and fixes several algorithms and proofs: the small-space Lewis weight computation, the structure of optimal solutions used for vertex cover, and the final matching step</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>S. Cliff Liu</name>
@@ -3128,6 +3126,7 @@
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2020-09-25T19:47:36Z</published>
     <arxiv:primary_category term="q-bio.PE"/>
+    <arxiv:journal_ref>IEEE/ACM Transactions on Computational Biology and Bioinformatics, 18(6), 2823-2827 (2021)</arxiv:journal_ref>
     <author>
       <name>Nathan Davidov</name>
     </author>

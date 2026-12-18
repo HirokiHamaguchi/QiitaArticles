@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/vdqWDbt30cncax/z35NlFbpKlnI</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202506010000 TO 202506302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:19:22Z</updated>
+  <updated>2026-12-18T15:08:59Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202506010000+TO+202506302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>200</opensearch:totalResults>
@@ -1052,15 +1052,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2506.05503v1</id>
+    <id>http://arxiv.org/abs/2506.05503v2</id>
     <title>On Differential Privacy for Adaptively Solving Search Problems via Sketching</title>
-    <updated>2025-06-05T18:40:33Z</updated>
-    <link href="https://arxiv.org/abs/2506.05503v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2506.05503v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-26T06:14:37Z</updated>
+    <link href="https://arxiv.org/abs/2506.05503v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.05503v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Recently differential privacy has been used for a number of streaming, data structure, and dynamic graph problems as a means of hiding the internal randomness of the data structure, so that multiple possibly adaptive queries can be made without sacrificing the correctness of the responses. Although these works use differential privacy to show that for some problems it is possible to tolerate $T$ queries using $\widetilde{O}(\sqrt{T})$ copies of a data structure, such results only apply to numerical estimation problems, and only return the cost of an optimization problem rather than the solution itself. In this paper, we investigate the use of differential privacy for adaptive queries to search problems, which are significantly more challenging since the responses to queries can reveal much more about the internal randomness than a single numerical query. We focus on two classical search problems: nearest neighbor queries and regression with arbitrary turnstile updates. We identify key parameters to these problems, such as the number of $c$-approximate near neighbors and the matrix condition number, and use different differential privacy techniques to design algorithms returning the solution vector with memory and time depending on these parameters. We give algorithms for each of these problems that achieve similar tradeoffs.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-06-05T18:40:33Z</published>
-    <arxiv:comment>ICML 2025</arxiv:comment>
+    <arxiv:comment>ICML 2025. Adds missing hypotheses and fixes bounds in the main theorems, proves the sketching lemma per coordinate, fixes the regression privacy proof, deletes via stored sketches instead of fast matrix multiplication, proves $\ell_p$ deletion for large $n$, proves terminal embeddings correct on sparse queries among any adaptive ones (no space gain over [CN21]), narrows the [KMS24] claim</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Shiyuan Feng</name>
@@ -1783,18 +1783,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2506.10845v1</id>
+    <id>http://arxiv.org/abs/2506.10845v2</id>
     <title>Faster CONGEST Approximation Algorithms for Maximum Weighted Independent Set in Sparse Graphs</title>
-    <updated>2025-06-12T16:05:36Z</updated>
-    <link href="https://arxiv.org/abs/2506.10845v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2506.10845v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The maximum independent set problem is a classic optimization problem that has also been studied quite intensively in the distributed setting. While the problem is hard to approximate in general, there are good approximation algorithms known for several sparse graph families. In this paper, we consider deterministic distributed CONGEST algorithms for the weighted version of the problem in trees and graphs of bounded arboricity.
-  For trees, we prove that the task of deterministically computing a $(1-ε)$-approximate solution to the maximum weight independent set (MWIS) problem has a tight $Θ(\log^*(n) / ε)$ complexity. The lower bound already holds on unweighted oriented paths. On the upper bound side, we show that the bound can be achieved even in unrooted trees.
-  For graphs $G=(V,E)$ of arboricity $β&gt;1$, we give two algorithms. If the sum of all node weights is $w(V)$, we show that for any $ε&gt;0$, an independent set of weight at least $(1-ε)\cdot \frac{w(V)}{4β}$ can be computed in $O(\log^2(β/ε)/ε+ \log^* n)$ rounds. This result is obtained by a direct application of the local rounding framework of Faour, Ghaffari, Grunau, Kuhn, and Rozhoň [SODA '23]. We further show that for any $ε&gt;0$, an independent set of weight at least $(1-ε)\cdot\frac{w(V)}{2β+1}$ can be computed in $O(\log^3(β)\cdot\log(1/ε)/ε^2 \cdot\log n)$ rounds. This improves on a recent result of Gil [OPODIS '23], who showed that a $1/\lfloor(2+ε)β\rfloor$-approximation to the MWIS problem can be computed in $O(β\cdot\log n)$ rounds. As an intermediate step, we design an algorithm to compute an independent set of total weight at least $(1-ε)\cdot\sum_{v\in V}\frac{w(v)}{deg(v)+1}$ in time $O(\log^3(Δ)\cdot\log(1/ε)/ε+ \log^* n)$, where $Δ$ is the maximum degree of the graph.</summary>
+    <updated>2026-11-23T19:28:25Z</updated>
+    <link href="https://arxiv.org/abs/2506.10845v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.10845v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give deterministic distributed CONGEST algorithms for the weighted version of the problem in trees and graphs of bounded arboricity. All weights are nonnegative integers bounded by $n^{O(1)}$.
+  For trees and $\log(n)/n&lt;\varepsilon\leq1/8$, we prove that the task of deterministically computing a $(1-\varepsilon)$-approximate solution to the maximum weight independent set (MWIS) problem has a tight $Θ(\log^*(n)/\varepsilon)$ complexity. The lower bound already holds on unweighted oriented paths. The upper bound holds even for unrooted trees.
+  For graphs $G=(V,E)$ of arboricity $β&gt;1$, we give two algorithms. If the sum of all node weights is $w(V)$, we show that for any $0&lt;\varepsilon\leq1/2$, an independent set of weight at least $(1-\varepsilon)\cdot\frac{w(V)}{4β}$ can be computed in $O(\log^2(β/\varepsilon)/\varepsilon + \log(β/\varepsilon)\cdot\log^* n)$ rounds. We further show that for any $0&lt;\varepsilon\leq1/2$, an independent set of weight at least $(1-\varepsilon)\cdot\frac{w(V)}{2β+1}$ can be computed in $O(\log^3(β)\cdot\log(1/\varepsilon)/\varepsilon^2\cdot\log n)$ rounds. For $\varepsilon=ω(1/\sqrtβ)$, this significantly improves on a recent result of Gil [OPODIS '23], whose algorithm yields a $1/\lfloor(2+\varepsilon)β\rfloor$-approximation in $O(β/\varepsilon\cdot\log n)$ rounds when its accuracy dependence is tracked. As an intermediate step to our result, we design an algorithm to compute an independent set of total weight at least $(1-\varepsilon)\cdot\sum_{v\in V}\frac{w(v)}{°(v)+1}$ in time $O(\log^3(Δ)\cdot\log(1/\varepsilon)/\varepsilon + \log^* n)$, where $Δ$ is the maximum degree of the graph and logarithmic runtime factors are lower-bounded by one.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-06-12T16:05:36Z</published>
-    <arxiv:comment>23 pages</arxiv:comment>
+    <arxiv:comment>30 pages. Revised full version of the OPODIS 2026 paper</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Salwa Faour</name>
@@ -2588,12 +2588,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2506.15097v2</id>
-    <title>Efficient space reduction techniques by optimized majority rules for the Kemeny aggregation problem and beyond</title>
-    <updated>2026-03-14T16:32:41Z</updated>
-    <link href="https://arxiv.org/abs/2506.15097v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2506.15097v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The Kemeny aggregation problem consists of computing the consensus rankings of an election with respect to the well-known Kemeny-Young voting method. These consensus rankings satisfy various fundamental properties and are the geometric medians of the votes in the election under the Kendall-tau distance which counts the number of pairwise disagreements. The Kemeny aggregation problem admits important applications in various domains such as computational social choice, machine learning, operations research, and biology but it is unfortunately NP-hard. Recently, Milosz and the second author presented an approach to reduce the search space of the problem by solving the relative order of pairs of elements in those consensus. In this article, we prove an optimized extension of this approach achieving significantly more refined space reduction techniques without adding much to the running time of the algorithms in practice, as illustrated by experimental results and analysis on real and synthetic data. We show how the constraints built by our approach can be used in combination with other methods such as Integer Programming and Finest Condorcet Partitioning to achieve an efficient and scalable solution approach to the Kemeny aggregation problem. Relaxed and approximate versions of our algorithms are also described and evaluated. We also provide practical methods to compute provable guarantees for the quality of the approximate rankings obtained.</summary>
+    <id>http://arxiv.org/abs/2506.15097v3</id>
+    <title>Efficient space reduction techniques by optimized majority rules for the Kemeny aggregation problem</title>
+    <updated>2026-11-23T13:52:57Z</updated>
+    <link href="https://arxiv.org/abs/2506.15097v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.15097v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Kemeny aggregation problem consists of computing the consensus rankings of an election with respect to the Kemeny-Young voting method. These consensus rankings satisfy various fundamental properties and are the geometric medians of the votes in the election under the Kendall tau distance, which counts the number of pairwise disagreements. The NP-hard Kemeny aggregation problem admits important applications in various domains such as operations research, computational social choice, machine learning, and biology but faces a severe bottleneck in practice. In 2020, Milosz and the second author presented an approach to reduce the search space of the problem by solving the relative order of pairs of elements in those consensus rankings. In this article, we prove an optimized and fully parallelizable extension of this approach. We achieve significantly more space reduction while the parallel design reduces the time complexity from ${O}(n^3)$ to essentially ${O}(n^2)$ with significant computational speedups in practice. We then show how the constraints built by our approach can be rigorously combined with other methods such as Integer Programming and Finest Condorcet Partitioning to achieve a highly efficient, robust, and scalable solution approach to the Kemeny aggregation problem. Our methods are applicable to the more general constrained Kemeny aggregation ranking problem with immutable input pairwise constraints. Experiments with benchmark against the commercial solver Gurobi are performed on real and synthetic data.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
@@ -2633,17 +2633,19 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2506.15397v1</id>
+    <id>http://arxiv.org/abs/2506.15397v2</id>
     <title>Learn to Vaccinate: Combining Structure Learning and Effective Vaccination for Epidemic and Outbreak Control</title>
-    <updated>2025-06-18T12:15:13Z</updated>
-    <link href="https://arxiv.org/abs/2506.15397v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2506.15397v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The Susceptible-Infected-Susceptible (SIS) model is a widely used model for the spread of information and infectious diseases, particularly non-immunizing ones, on a graph. Given a highly contagious disease, a natural question is how to best vaccinate individuals to minimize the disease's extinction time. While previous works showed that the problem of optimal vaccination is closely linked to the NP-hard Spectral Radius Minimization (SRM) problem, they assumed that the graph is known, which is often not the case in practice. In this work, we consider the problem of minimizing the extinction time of an outbreak modeled by an SIS model where the graph on which the disease spreads is unknown and only the infection states of the vertices are observed. To this end, we split the problem into two: learning the graph and determining effective vaccination strategies. We propose a novel inclusion-exclusion-based learning algorithm and, unlike previous approaches, establish its sample complexity for graph recovery. We then detail an optimal algorithm for the SRM problem and prove that its running time is polynomial in the number of vertices for graphs with bounded treewidth. This is complemented by an efficient and effective polynomial-time greedy heuristic for any graph. Finally, we present experiments on synthetic and real-world data that numerically validate our learning and vaccination algorithms.</summary>
+    <updated>2026-11-21T20:06:59Z</updated>
+    <link href="https://arxiv.org/abs/2506.15397v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.15397v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Susceptible-Infected-Susceptible (SIS) model is a widely used model for the spread of information and infectious diseases, particularly non-immunizing ones, on a graph. Given a highly contagious disease, a natural question is how to best vaccinate individuals to minimize the disease's extinction time. While previous works showed that the problem of optimal vaccination is closely linked to the NP-hard Spectral Radius Minimization (SRM) problem, they assumed that the graph is known, which is often not the case in practice. In this work, we consider the problem of minimizing the extinction time of an outbreak modeled by an SIS model where the graph on which the disease spreads is unknown and only the infection states of the vertices are observed. To this end, we split the problem into two: learning the graph and determining effective vaccination strategies. We propose a novel inclusion-exclusion-based learning algorithm and, unlike previous approaches, establish its sample complexity for graph recovery. We then detail an optimal SRM algorithm whose running time is polynomial in the number of vertices for bounded treewidth and a fixed vaccination budget. This is complemented by an efficient and effective polynomial-time greedy heuristic for any graph. Finally, we present experiments on synthetic and real-world data that numerically validate our learning and vaccination algorithms.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.SI" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-06-18T12:15:13Z</published>
+    <arxiv:comment>v2: Corrects the running-time bound of Theorem 4.2 and its proof; the dynamic programming algorithm is unchanged</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>Proceedings of the 42nd International Conference on Machine Learning (ICML 2025), PMLR 267</arxiv:journal_ref>
     <author>
       <name>Sepehr Elahi</name>
     </author>

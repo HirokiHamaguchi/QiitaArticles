@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/DqL179GAx9LaWv3fptpIr9oayuI</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202504010000 TO 202504302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:19:13Z</updated>
+  <updated>2026-12-18T15:08:49Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202504010000+TO+202504302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>240</opensearch:totalResults>
@@ -1683,16 +1683,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2504.06980v3</id>
+    <id>http://arxiv.org/abs/2504.06980v4</id>
     <title>Clustering under Constraints: Efficient Parameterized Approximation Schemes</title>
-    <updated>2026-02-07T14:02:41Z</updated>
-    <link href="https://arxiv.org/abs/2504.06980v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2504.06980v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-04T05:49:36Z</updated>
+    <link href="https://arxiv.org/abs/2504.06980v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.06980v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>We present a unified framework that yields EPASes for constrained $(k,z)$-clustering in metric spaces of bounded (algorithmic) scatter dimension, a notion introduced by Abbasi et al. (FOCS 2023). They showed that several well known metric families, including continuous Euclidean spaces, bounded doubling spaces, planar metrics, and bounded treewidth metrics, have bounded scatter dimension. Subsequently, Bourneuf and Pilipczuk (SODA 2025) proved that this also holds for metrics induced by graphs from any fixed proper minor closed class. Our result, in particular, addresses a major open question of Abbasi et al., whose approach to $k$-clustering in such metrics was inherently limited to \emph{Voronoi-based} objectives, where each point is connected only to its nearest chosen center.
   As a consequence, we obtain EPASes for several constrained clustering problems, including capacitated and matroid $(k,z)$-clustering, fault tolerant and fair $(k,z)$-clustering, as well as for metrics of bounded highway dimension. In particular, our results on capacitated and fair $k$-Median and $k$-Means provide the first EPASes for these problems across broad families of structured metrics. Previously, such results were known only in continuous Euclidean spaces, due to the works of Cohen-Addad and Li (ICALP 2019) and Bandyapadhyay, Fomin, and Simonov (ICALP 2021; JCSS 2024), respectively. Along the way, we also obtain faster EPASes for uncapacitated $k$-Median and $k$-Means, improving upon the running time of the algorithm by Abbasi et al. (FOCS 2023).</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-04-09T15:36:17Z</published>
-    <arxiv:comment>Abstract shortened due to character limit</arxiv:comment>
+    <arxiv:comment>Abstract shortened due to character limit. Accepted at ITCS 2027</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Sujoy Bhore</name>

@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/pui7pt8Iw4XMLcMusVCW0yZ9pSo</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202003010000 TO 202003312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:39:05Z</updated>
+  <updated>2026-12-18T14:43:11Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202003010000+TO+202003312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>472</opensearch:totalResults>
@@ -2368,20 +2368,20 @@ To take into account in a simple way the sum constraint, we introduce the class 
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2003.03731v4</id>
+    <id>http://arxiv.org/abs/2003.03731v6</id>
     <title>A Positivstellensatz for Conditional SAGE Signomials</title>
-    <updated>2020-10-24T11:18:26Z</updated>
-    <link href="https://arxiv.org/abs/2003.03731v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2003.03731v4" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Recently, the conditional SAGE certificate has been proposed as a sufficient condition for signomial positivity over a convex set. In this article, we show that the conditional SAGE certificate is $\textit{complete}$. That is, for any signomial $f(\mathbf{x}) = \sum_{j=1}^{\ell}c_j \exp(\mathbf{A}_j\mathbf{x})$ defined by rational exponents that is positive over a compact convex set $\mathcal{X}$, there is $p \in \mathbb{Z}_+$ and a specific positive definite function $w(\mathbf{x})$ such that $w(\mathbf{x})^p f(\mathbf{x})$ may be verified by the conditional SAGE certificate. The completeness result is analogous to Positivstellensatz results from algebraic geometry, which guarantees representation of positive polynomials with sum of squares polynomials. The result gives rise to a convergent hierarchy of lower bounds for constrained signomial optimization over an $\textit{arbitrary}$ compact convex set that is computable via the conditional SAGE certificate.</summary>
+    <updated>2026-12-09T11:26:07Z</updated>
+    <link href="https://arxiv.org/abs/2003.03731v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.03731v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Conditional SAGE certificates were introduced as sufficient conditions for constrained signomial nonnegativity over a convex set. In this article, we show that the Conditional SAGE certificate has a hierarchy that is complete. That is, for any signomial $f(\mathbf{x}) = \sum_{j=1}^{\ell} c_j \exp(\mathbf{A}_j \mathbf{x})$ defined by rational exponents that is positive over a compact convex set $\mathcal{X}$, there exist $p \in \mathbb{Z}_+$ and a specific positive definite function $w(\mathbf{x})$ such that $w(\mathbf{x})^p f(\mathbf{x})$ may be verified by the Conditional SAGE certificate. The completeness result is analogous to Positivstellensatz results from algebraic geometry, which guarantee representations of positive polynomials with sum-of-squares polynomials. The result gives rise to a convergent hierarchy of lower bounds for a constrained signomial optimization problem over an arbitrary compact convex set that is computable via the Conditional SAGE certificate.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
     <published>2020-03-08T06:20:10Z</published>
-    <arxiv:comment>19 pages, preprint</arxiv:comment>
+    <arxiv:comment>20 pages. The first version of the article was made public in March 2020. This version corrects errors in several proofs and the toy example, and fixes typos. The main result and proof strategy are unchanged</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
-      <name>Allen Houze Wang</name>
+      <name>Allen H. Wang</name>
     </author>
     <author>
       <name>Priyank Jaini</name>

@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/bhKL3cIKo8qPd53QsMlSb6kdZQY</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202510010000 TO 202510312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T23:09:41Z</updated>
+  <updated>2026-12-18T14:59:04Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202510010000+TO+202510312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>670</opensearch:totalResults>
@@ -578,19 +578,19 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2510.01377v2</id>
+    <id>http://arxiv.org/abs/2510.01377v3</id>
     <title>DeMuon: A Decentralized Muon for Matrix Optimization over Graphs</title>
-    <updated>2026-06-02T08:11:16Z</updated>
-    <link href="https://arxiv.org/abs/2510.01377v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2510.01377v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In this paper, we propose DeMuon, a method for decentralized matrix optimization over a given communication topology. DeMuon incorporates matrix orthogonalization via Newton-Schulz iterations-a technique inherited from its centralized predecessor, Muon-and employs gradient tracking to mitigate heterogeneity among local functions. Under heavy-tailed noise conditions and additional mild assumptions, we establish the iteration complexity of DeMuon for reaching an approximate stochastic stationary point. This complexity result matches the best-known complexity bounds of centralized algorithms in terms of dependence on the target tolerance. To the best of our knowledge, DeMuon is the first direct extension of Muon to decentralized optimization over graphs with provable complexity guarantees. We conduct preliminary numerical experiments on decentralized transformer pretraining over graphs with varying degrees of connectivity. Our numerical results demonstrate a clear margin of improvement of DeMuon over other popular decentralized algorithms across different network topologies.</summary>
+    <updated>2026-12-15T16:20:22Z</updated>
+    <link href="https://arxiv.org/abs/2510.01377v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.01377v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Matrix optimization problems arise frequently in signal processing and machine learning, where exploiting the spectral structure of matrix-valued gradient information can offer advantages over conventional Euclidean updates. In this paper, we investigate fully decentralized stochastic matrix optimization over communication graphs. We propose \emph{DeMuon}, which integrates the spectral-norm-based updates of its centralized predecessor, \emph{Muon}, with momentum and gradient tracking. Under smoothness assumptions formulated in terms of the spectral and nuclear norms, we establish non-asymptotic convergence guarantees for stationarity and consensus errors. By preserving the spectral structure of stochastic gradient noise, our analysis avoids additional worst-case matrix-dimension factors and establishes an $\mathcal{O}(K^{-1/4})$ stationarity convergence rate, with a topology-independent leading iteration complexity exhibiting linear speedup in the number of agents. We further propose an accelerated variant, \emph{DeMuon-A}, that exploits higher-order smoothness through multi-extrapolated momentum, achieving an improved stationarity convergence rate of $\mathcal{O}(K^{-p/(3p+1)})$ for smoothness order $p\geq2$. Numerical experiments on decentralized low-rank matrix sensing, associative memory reconstruction, and transformer training demonstrate the benefits of spectral normalization in recovering weakly represented information, provide insights into the extrapolation mechanism, and illustrate the potential of the proposed methods for communication-efficient decentralized learning.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-10-01T19:06:11Z</published>
-    <arxiv:comment>Add an accelerated variant of the proposed method. New proofs of proposed methods</arxiv:comment>
+    <arxiv:comment>Substantially revised version with refined convergence analyses, expanded numerical investigations on decentralized matrix sensing, associative memory reconstruction, and transformer training, and updated discussions of related work</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Chuan He</name>
@@ -699,16 +699,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2510.03332v1</id>
+    <id>http://arxiv.org/abs/2510.03332v2</id>
     <title>Non-conservative optimal transport</title>
-    <updated>2025-10-01T22:43:29Z</updated>
-    <link href="https://arxiv.org/abs/2510.03332v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2510.03332v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Motivated by optimal re-balancing of a portfolio, we formalize an optimal transport problem in which the transported mass is scaled by a mass-change factor depending on the source and destination. This allows direct modeling of the creation or destruction of mass. We discuss applications and position the framework alongside unbalanced, entropic, and unnormalized optimal transport. The existence of optimal transport plans and strong duality are established. The existence of optimal maps are deduced in two central regimes, i.e., perturbative mass-change and quadratic mass-loss. For $\ell_p$ costs we derive the analogue of the Benamou-Brenier dynamic formulation.</summary>
+    <updated>2026-12-10T21:31:35Z</updated>
+    <link href="https://arxiv.org/abs/2510.03332v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.03332v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Motivated by optimal rebalancing of a portfolio, we formalize an optimal transport problem in which the transported mass is scaled by a mass-change factor depending on the source and destination, allowing direct modeling of the creation or destruction of mass. We discuss applications and position the framework alongside unbalanced, entropic, and unnormalized optimal transport. On complete, separable metric spaces, we establish the existence of optimal plans and the equality of the primal and dual values; dual attainment and the existence of optimal maps -- in the perturbative and the quadratic mass-loss regimes -- are obtained under compactness. For power costs, we derive a dynamical-plan analogue of the Benamou-Brenier formulation.</summary>
     <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-10-01T22:43:29Z</published>
+    <arxiv:comment>43 pages, 4 figures. v2: revised version; existence and strong duality on complete separable metric spaces, new section on entropic regularization and computation</arxiv:comment>
     <arxiv:primary_category term="q-fin.PM"/>
     <author>
       <name>Gabriela Kováčová</name>
@@ -1125,16 +1126,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2510.02039v1</id>
-    <title>Universal vector and matrix optimal transport</title>
-    <updated>2025-10-02T14:09:56Z</updated>
-    <link href="https://arxiv.org/abs/2510.02039v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2510.02039v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In this paper we propose a gauge-theoretic approach to the problems of optimal mass transport for vector and matrix densities. This resolves both the issues of positivity and action transitivity constraints. Bures-type metrics on the corresponding semi-direct product groups of diffeomorphisms and gauge transformations are related to Wasserstein-type metrics on vector half-densities and matrix densities via Riemannian submersions. We also describe their relation to Poisson geometry and demonstrate how the momentum map allows one to prove the Riemannian submersion properties. The obtained geodesic equations turn out to be vector versions of the Burgers equations.</summary>
+    <id>http://arxiv.org/abs/2510.02039v2</id>
+    <title>Riemannian geometry of vector and matrix optimal transport</title>
+    <updated>2026-12-03T12:54:48Z</updated>
+    <link href="https://arxiv.org/abs/2510.02039v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.02039v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we propose a gauge-theoretic approach to the problems of optimal mass transport for vector and matrix densities. This resolves both the issues of positivity and action transitivity constraints. Bures-type metrics on the corresponding semi-direct product groups of diffeomorphisms and gauge transformations are related to Wasserstein-type metrics on vector half-densities and matrix densities via Riemannian submersions. We also describe their relation to Poisson geometry and demonstrate how the momentum map allows one to prove the Riemannian submersion properties. The obtained geodesic equations turn out to be elaborate vector and matrix versions of Burgers equation.</summary>
     <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-10-02T14:09:56Z</published>
-    <arxiv:comment>29 pages, 2 figures</arxiv:comment>
+    <arxiv:comment>33 pages, 2 figures</arxiv:comment>
     <arxiv:primary_category term="math.DG"/>
     <author>
       <name>Boris Khesin</name>
@@ -4377,15 +4378,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2510.08714v2</id>
+    <id>http://arxiv.org/abs/2510.08714v3</id>
     <title>Cubic Regularized Newton Method with Variance Reduction for Finite-sum Non-convex Problems</title>
-    <updated>2026-04-27T13:20:29Z</updated>
-    <link href="https://arxiv.org/abs/2510.08714v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2510.08714v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-29T05:40:25Z</updated>
+    <link href="https://arxiv.org/abs/2510.08714v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.08714v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study finite-sum non-convex optimization $\min_{x\in\mathbb{R}^d} F(x) \;=\; \frac{1}{n}\sum_{i=1}^n f_i(x)$ and analyze a variance-reduced cubic Newton method based on EMA-smoothed SARAH estimators for both gradient and Hessian information. The method combines a coarse stochastic backbone with a terminal homotopy refinement: once the iterates enter a certified small-step regime, the algorithm decreases the regularization level geometrically, shortens the stage length, and increases the mini-batch size at the reciprocal rate while restarting exact finite-sum snapshots at each stage. We work under average squared gradient smoothness and average mean-cubed Hessian smoothness, thereby avoiding the trajectory-wise Hessian boundedness assumption that is often used in related analyses. Under these assumptions and a standard inexact cubic-subproblem certificate, we establish that the method returns an $(\varepsilon,\sqrt{L_2\varepsilon})$-second-order stationary point with total finite-sum oracle complexity $n+\widetilde{\mathcal O}\!\left(n^{1/2}\varepsilon^{-3/2}\right)$. The analysis separates into a coarse progress phase, which yields the $n^{1/2}$-scaled stochastic backbone, and a terminal local bootstrap, which supplies the pointwise accuracy needed to turn the model step certificate into a true second-order certificate.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-10-09T18:19:12Z</published>
-    <arxiv:comment>14 pages</arxiv:comment>
+    <arxiv:comment>Reviewers identified gaps in the proofs of Lemmas 5.4, 5.5, 6.2, and 6.5 and Proposition 5.8. Some can be fixed, while others require a different approach. The combination of VR, regularization, and EMA may still be viable, but the claimed eps^(-3/2) rate is unproven. See arXiv:2611.05807 for a related problem class. Whether eps^(-2) can be improved here remains open</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Dmitry Pasechnyuk-Vilensky</name>
@@ -4536,14 +4537,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2510.08843v1</id>
+    <id>http://arxiv.org/abs/2510.08843v2</id>
     <title>Smooth Uncertainty Sets: Dependence of Uncertain Parameters via a Simple Polyhedral Set</title>
-    <updated>2025-10-09T22:07:41Z</updated>
-    <link href="https://arxiv.org/abs/2510.08843v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2510.08843v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We propose a novel polyhedral uncertainty set for robust optimization, termed the smooth uncertainty set, which captures dependencies of uncertain parameters by constraining their pairwise differences. The bounds on these differences may be dictated by the underlying physics of the problem and may be expressed by domain experts. When correlations are available, the bounds can be set
-  to ensure that the associated probabilistic constraints are satisfied for any given probability. We explore specialized solution methods for the resulting optimization problems, including compact reformulations that exploit special structures when
-  they appear, a column generation algorithm, and a reformulation of the adversarial problem as a minimum-cost flow problem. Our numerical experiments, based on problems from literature, illustrate (i) that the performance of the smooth uncertainty set model solution is similar to that of the ellipsoidal uncertainty model solution, albeit, it is computed within significantly shorter running times, and (ii) our column-generation algorithm can outperform the classical cutting plane algorithm and dualized reformulation, respectively in terms of solution time and memory consumption.</summary>
+    <updated>2026-12-17T11:21:11Z</updated>
+    <link href="https://arxiv.org/abs/2510.08843v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.08843v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose a novel polyhedral uncertainty set for robust optimization, termed the smooth uncertainty set, which captures dependencies of uncertain parameters by constraining their pairwise differences. The bounds on these differences may be dictated by the underlying physics of the problem and may be expressed by domain experts. When correlations are available, the bounds can be set to ensure that the associated probabilistic constraints are satisfied for any given probability. We explore specialized solution methods for the resulting optimization problems, including compact reformulations that exploit special structures when they appear, a column generation algorithm, and a reformulation of the adversarial problem as a minimum-cost flow problem. Our numerical experiments, based on problems from literature, illustrate (i) that the performance of the smooth uncertainty set model solution is similar to that of the ellipsoidal uncertainty model solution, though it is computed within significantly shorter running times, and (ii) our column-generation algorithm outperforms the standard cutting plane algorithm by requiring significantly less memory and similar solution times.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-10-09T22:07:41Z</published>
@@ -5097,16 +5096,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2510.10371v1</id>
-    <title>Optimal annuitization with labor income under age-dependent force of mortality</title>
-    <updated>2025-10-11T23:57:35Z</updated>
-    <link href="https://arxiv.org/abs/2510.10371v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2510.10371v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We consider the problem of optimal annuitization with labour income, where an agent aims to maximize utility from consumption and labour income under age-dependent force of mortality. Using a dynamic programming approach, we derive closed-form solutions for the value function and the optimal consumption, portfolio, and labor supply strategies. Our results show that before retirement, investment behavior increases with wealth until a threshold set by labor supply. After retirement, agents tend to consume a larger portion of their wealth. Two main factors influence optimal annuitization decisions as people get older. First, the agent's perspective (demand side); the agent's personal discount rate rises with age, reducing their desire to annuitize. Second, the insurer's perspective (supply side); insurers offer higher payout rates (mortality credits). Our model demonstrates that beyond a certain age, sharply declining survival probabilities make annuitization substantially optimal, as the powerful incentive of mortality credits outweighs the agent's high personal discount rate. Finally, post-retirement labor income serves as a direct substitute for annuitization by providing an alternative stable income source. It enhances the financial security of retirees.</summary>
+    <id>http://arxiv.org/abs/2510.10371v2</id>
+    <title>Optimal annuitization with labor income under age-dependent and stochastic mortality</title>
+    <updated>2026-12-15T20:35:26Z</updated>
+    <link href="https://arxiv.org/abs/2510.10371v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.10371v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper studies optimal annuitization with flexible labor supply and endogenous retirement under mortality risk, modelled in two ways: an age-dependent Gompertz law and an autonomous Cox-Ingersoll-Ross (CIR) model of stochastic mortality intensity. Before an optimally chosen retirement time, the agent chooses consumption, portfolio allocation between a risk-free and a risky asset, and labor supply; at retirement, the entire fund is converted into a life annuity. Using dynamic programming, we derive candidate retirement rules and policies and give in a verification theorem the conditions under which they are optimal. We construct semi-analytical dual candidates for a frozen-hazard benchmark under Gompertz mortality, with the hazard and payout rate held at their values at the attained age, and for a frozen-intensity benchmark under the CIR model, which holds the current intensity fixed before retirement. The candidate policies are governed by two wealth thresholds, one for labor and one for retirement. Under Gompertz mortality, age raises both the effective discount rate and the payout rate at the purchase date. Under the CIR model, the annuity payout is fixed, and the mortality intensity enters through the discount rate and the value of the annuity. In the numerical examples, the computed candidates are not admissible, so their roots are not optimal retirement thresholds. In one example, delaying annuitization gives a higher payoff than annuitizing immediately. Late-life labor income provides a partial substitute for annuity income.</summary>
     <category term="q-fin.PM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-10-11T23:57:35Z</published>
-    <arxiv:comment>36 pages, 9 figures</arxiv:comment>
+    <arxiv:comment>v2: 39 pages, 4 figures, 2 tables</arxiv:comment>
     <arxiv:primary_category term="q-fin.PM"/>
     <author>
       <name>Criscent Birungi</name>
@@ -5741,14 +5740,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2510.11497v1</id>
-    <title>The Branch-and-Bound Tree Closure</title>
-    <updated>2025-10-13T15:05:10Z</updated>
-    <link href="https://arxiv.org/abs/2510.11497v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2510.11497v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper investigates the a-posteriori analysis of Branch-and-Bound~(BB) trees to extract structural information about the feasible region of mixed-binary linear programs. We introduce three novel outer approximations of the feasible region, systematically constructed from a BB tree. These are: a tight formulation based on disjunctive programming, a branching-based formulation derived from the tree's branching logic, and a mixing-set formulation derived from the on-off properties inside the tree. We establish an inclusion hierarchy, which ranks the approximations by their theoretical strength \wrt to the original feasible region. The analysis is extended to the generation of valid inequalities, revealing a separation-time hierarchy that mirrors the inclusion hierarchy in reverse. This highlights a trade-off between the tightness of an approximation and the computational cost of generating cuts from it. Motivated by the computational expense of the stronger approximations, we introduce a new family of valid inequalities called star tree inequalities. Although their closure forms the weakest of the proposed approximations, their practical appeal lies in an efficient, polynomial-time combinatorial separation algorithm. A computational study on multi-dimensional knapsack and set-covering problems empirically validates the theoretical findings. Moreover, these experiments confirm that computationally useful valid inequalities can be generated from BB trees obtained by solving optimization problems considered in practice.</summary>
+    <id>http://arxiv.org/abs/2510.11497v2</id>
+    <title>A Hierarchy of Polyhedral Outer Approximations from Branch-and-Bound Trees</title>
+    <updated>2026-11-29T01:09:12Z</updated>
+    <link href="https://arxiv.org/abs/2510.11497v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.11497v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper investigates the a posteriori analysis of Branch-and-Bound (BB) trees to extract structural information about the feasible region of mixed-binary linear programs. Using only the branching decisions of a tree and one dual bound per node, we introduce three polyhedral outer approximations of the feasible region, namely a disjunctive, a network-flow-based, and a mixing-set-based approximation. We show that they are the projections of the convex hull and of two continuous relaxations of a single mixed-binary set, and that they form an inclusion hierarchy. Separating over the network-flow-based and the mixing-set-based approximations reduces to a minimum-cost flow problem and to a maximum flow problem on a network obtained from the tree. Both are solved in strongly polynomial time, and their optimal dual solutions provide separating inequalities. We further introduce star tree inequalities, which generalize the strong-branching inequalities of Kılınç et al. to BB trees of arbitrary depth and are separated in strongly polynomial time. Finally, we show that every inclusion of the hierarchy can be strict.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-10-13T15:05:10Z</published>
+    <arxiv:comment>30 pages, 5 figures, 2 tables. v2: revised version, with a new title</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Marius Roland</name>
@@ -5787,11 +5787,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2510.11539v5</id>
+    <id>http://arxiv.org/abs/2510.11539v6</id>
     <title>Simultaneous Calibration of Noise Covariance and Kinematics for State Estimation of Legged Robots via Bi-level Optimization</title>
-    <updated>2026-07-17T03:49:57Z</updated>
-    <link href="https://arxiv.org/abs/2510.11539v5" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2510.11539v5" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-06T06:29:47Z</updated>
+    <link href="https://arxiv.org/abs/2510.11539v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.11539v6" rel="related" type="application/pdf" title="pdf"/>
     <summary>Accurate state estimation is critical for legged and aerial robots operating in dynamic, uncertain environments. A key challenge lies in specifying process and measurement noise covariances, which are typically unknown or manually tuned. In this work, we introduce a bi-level optimization framework that jointly calibrates covariance matrices and kinematic parameters in an estimator-in-the-loop manner. The upper level treats noise covariances and model parameters as optimization variables, while the lower level executes a full-information estimator. Differentiating through the estimator allows direct optimization of trajectory-level objectives, resulting in accurate and consistent state estimates. We validate our approach on quadrupedal and humanoid robots, demonstrating significantly improved estimation accuracy and uncertainty calibration compared to hand-tuned baselines. Our method unifies state estimation, sensor, and kinematics calibration into a principled, data-driven framework applicable across diverse robotic platforms.</summary>
     <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -5970,14 +5970,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2510.11990v1</id>
+    <id>http://arxiv.org/abs/2510.11990v2</id>
     <title>Linear Convergence of a Unified Primal--Dual Algorithm for Convex--Concave Saddle Point Problems with Quadratic Growth</title>
-    <updated>2025-10-13T22:31:20Z</updated>
-    <link href="https://arxiv.org/abs/2510.11990v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2510.11990v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-29T19:45:11Z</updated>
+    <link href="https://arxiv.org/abs/2510.11990v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.11990v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this paper, we study saddle point (SP) problems, focusing on convex-concave optimization involving functions that satisfy either two-sided quadratic functional growth (QFG) or two-sided quadratic gradient growth (QGG)--novel conditions tailored specifically for SP problems as extensions of quadratic growth conditions in minimization. These conditions relax the traditional requirement of strong convexity-strong concavity, thereby encompassing a broader class of problems. We propose a generalized accelerated primal-dual (GAPD) algorithm to solve SP problems with non-bilinear objective functions, unifying and extending existing methods. We prove that our method achieves a linear convergence rate under these relaxed conditions. Additionally, we provide examples of structured SP problems that satisfy either two-sided QFG or QGG, demonstrating the practical applicability and relevance of our approach.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-10-13T22:31:20Z</published>
+    <arxiv:comment>Revised the mathematical errors in the proofs of Theorems 2.1 and 4.4. Accepted for publication in Optimization Letters Journal</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Cody Melcher</name>
@@ -6096,17 +6097,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2510.12244v5</id>
+    <id>http://arxiv.org/abs/2510.12244v6</id>
     <title>Bilateral facial reduction: qualification-free subdifferential calculus and exact duality</title>
-    <updated>2026-02-10T03:36:00Z</updated>
-    <link href="https://arxiv.org/abs/2510.12244v5" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2510.12244v5" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Qualification conditions (also termed constraint qualifications) help avoid pathological behavior at domain boundaries in convex analysis. By generalizing facial reduction from conic programming to general convex programs of the form $f(x) + g(Ax)$, we provide qualification-free generalizations of several key results: an exact Fenchel-Rockafellar dual, KKT optimality conditions, an attained infimal convolution for the conjugate of a sum, subdifferential sum and chain rules, and normal cones of intersections. All our results reduce seamlessly to their original formulations when qualification conditions hold.
-  The core insight is that for a sum of two convex functions, there is an affine subspace$\unicode{x2014}$the joint supporting subspace$\unicode{x2014}$that contains the feasible region, and such that qualification conditions hold when restricting the effective domain of each function to it. We offer a number of characterizations for the joint supporting subspace, including one that obtains the affine subspace via iterative, bilateral reduction between the two domains. In our proofs, which are self-contained, we develop a structured induction on faces where inductive steps are associated with normal vectors nested in supporting subspaces (a generalization of supporting hyperplanes). With this tool, we characterize the facial structure of the difference of two convex sets from the facial structures of the individual convex sets.</summary>
+    <updated>2026-12-05T19:26:56Z</updated>
+    <link href="https://arxiv.org/abs/2510.12244v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.12244v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work, we generalize facial reduction to a bilateral reduction between the domains of any two convex functions, applicable to programs of the form $f(x) + g(Ax)$. We identify the affine subspace resulting from the reduction, the joint supporting flat, and provide for it a number of analytical characterizations, some in terms of generated faces. The reduction restricts the effective domains of the individual functions $f$ and $g$ without altering the values of the combined objective function, because the joint supporting flat is shown to contain the feasible region. After this reduction, qualification conditions are guaranteed to hold. Consequently, applying classical convex analysis results to the reduced formulation yields qualification-free statements that apply to the original problem. When a qualification condition already holds for the original program, the reduction is inactive and the resulting statements coincide with their classical counterparts.
+  We obtain qualification-free versions of the following: an exact Fenchel-Rockafellar dual, KKT optimality conditions, an attained infimal convolution formula for the conjugate of a sum, subdifferential sum and chain rules, and normal cone formulas for intersections.
+  Our proofs, which are self-contained, develop a structured induction on faces, with inductive steps associated with normal vectors nested in supporting flats (a generalization of supporting hyperplanes). We also obtain a characterization of the facial structure of the difference of two convex sets in terms of the facial structures of the individual sets.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-10-14T07:54:41Z</published>
-    <arxiv:comment>Revision: Shortening the introduction and prior works, removing the conic facial reduction section, removing Theorem 6.2, adding Example 6.1 and Corollary 6.2 for differences of convex sets; Submitted to the SIAM Journal on Optimization; 29 pages</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Matthew S. Scott</name>
@@ -6452,6 +6453,8 @@
     <author>
       <name>Maruthi R. Akella</name>
     </author>
+    <arxiv:doi>10.2514/1.G009665</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.2514/1.G009665" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2510.12961v1</id>
@@ -7240,12 +7243,15 @@
     <published>2025-10-16T13:14:49Z</published>
     <arxiv:comment>38 pages (v2: fixed typos, internal and external references, and proofs of Lemmas 7.4-7.6)</arxiv:comment>
     <arxiv:primary_category term="math.PR"/>
+    <arxiv:journal_ref>Electron. J. Probab. 31, 193 (2026)</arxiv:journal_ref>
     <author>
       <name>Amarjit Budhiraja</name>
     </author>
     <author>
       <name>Francesco Coghi</name>
     </author>
+    <arxiv:doi>10.1214/26-EJP1640</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1214/26-EJP1640" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2510.14663v1</id>
@@ -8632,6 +8638,7 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-10-19T14:57:10Z</published>
     <arxiv:primary_category term="math.SP"/>
+    <arxiv:journal_ref>Appl Math Optim 94, 83 (2026)</arxiv:journal_ref>
     <author>
       <name>Baruch Schneider</name>
     </author>
@@ -8641,6 +8648,8 @@
     <author>
       <name>Yifan Zhang</name>
     </author>
+    <arxiv:doi>10.1007/s00245-026-10529-6</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s00245-026-10529-6" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2510.16981v1</id>
@@ -9635,15 +9644,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2510.18566v2</id>
+    <id>http://arxiv.org/abs/2510.18566v3</id>
     <title>Don't Look Back in Anger: Wasserstein Distributionally Robust Optimization with Nonstationary Data</title>
-    <updated>2025-12-24T01:48:38Z</updated>
-    <link href="https://arxiv.org/abs/2510.18566v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2510.18566v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study data-driven decision problems where historical observations are generated by a time-evolving distribution whose consecutive shifts are bounded in Wasserstein distance. We address this nonstationarity using a distributionally robust optimization model with an ambiguity set that is a Wasserstein ball centered at a weighted empirical distribution, thereby allowing for the time decay of past data in a way which accounts for the drift of the data-generating distribution. Our main technical contribution is a concentration bound for weighted empirical distributions that explicitly captures both the effective sample size (i.e., the equivalent number of equally weighted observations) and the distributional drift. Using our concentration bound, we select observation weights that optimally balance variance, determined by the effective sample size, and drift, induced by the temporal changes in the data-generating process. The family of optimal weightings reveals a polynomial relationship between the order of the Wasserstein ambiguity ball and the time-decay profile of the optimal weights. We further characterize how the ambiguity radius must grow with the distributional drift to guarantee a prescribed confidence level. Classical weighting schemes, such as time windowing and simple exponential smoothing, emerge as special cases of our framework, for which we derive principled choices of parameters. Numerical experiments demonstrate the effectiveness of our proposed approach.</summary>
+    <updated>2026-11-19T22:41:56Z</updated>
+    <link href="https://arxiv.org/abs/2510.18566v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.18566v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study data-driven decision problems where historical observations are generated by a time-evolving distribution whose change over time is bounded in Wasserstein distance. We address this nonstationarity using a distributionally robust optimization model with an ambiguity set that is a Wasserstein ball centered at a weighted empirical distribution, thereby allowing for the time decay of past data in a way which accounts for the drift of the data-generating distribution. Our main technical contribution is a concentration bound for weighted empirical distributions that explicitly captures both the effective sample size (i.e., the equivalent number of equally weighted observations) and the distributional drift. Using our concentration bound, we select observation weights that optimally balance the effective sample size against the distributional drift of the data-generating process, taking into account the order of the Wasserstein ball. We also consider simple weighting schemes, and find that across a wide range of problem settings, a triangular weighting scheme is an effective choice that outperforms the classical weighting schemes of time windowing and simple exponential smoothing. Numerical experiments on a multi-item newsvendor problem illustrate the benefits of our approach.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-10-21T12:21:30Z</published>
-    <arxiv:comment>23 pages, 1 table, 3 figures</arxiv:comment>
+    <arxiv:comment>26 pages, 1 table, 5 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Dominic S. T. Keehan</name>

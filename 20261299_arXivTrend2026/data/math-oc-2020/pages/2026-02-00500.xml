@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/EGi3L8zH6i7ev63rVE78p5d8MQ0</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202602010000 TO 202602282359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T23:10:34Z</updated>
+  <updated>2026-12-18T14:59:49Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202602010000+TO+202602282359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>591</opensearch:totalResults>
@@ -455,12 +455,15 @@
     <published>2026-02-25T15:21:24Z</published>
     <arxiv:comment>28 pages, 22 figures</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>J. Sci. Comput. 108, 39 (2026)</arxiv:journal_ref>
     <author>
       <name>Hailiang Liu</name>
     </author>
     <author>
       <name>Yan-Han Chen</name>
     </author>
+    <arxiv:doi>10.1007/s10915-026-03359-9</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10915-026-03359-9" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2602.22047v2</id>
@@ -504,17 +507,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.22110v3</id>
+    <id>http://arxiv.org/abs/2602.22110v4</id>
     <title>Robust Permutation Flowshops Under Budgeted Uncertainty</title>
-    <updated>2026-05-24T08:57:52Z</updated>
-    <link href="https://arxiv.org/abs/2602.22110v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.22110v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-17T11:22:33Z</updated>
+    <link href="https://arxiv.org/abs/2602.22110v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.22110v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>We consider the robust permutation flowshop problem under the budgeted uncertainty model, where at most a given number of job processing times may deviate on each machine. We show that solutions for this problem can be determined by solving polynomially many instances of the corresponding nominal problem. As a direct consequence, our result implies that this robust flowshop problem can be solved in polynomial time for two machines, and can be approximated in polynomial time for any fixed number of machines. The reduction that is our main result follows from an analysis similar to Bertsimas and Sim (2003) except that dualization is applied to the terms of a min-max objective rather than to a linear objective function. Our result may be surprising considering that heuristic and exact integer programming based methods have been developed in the literature for solving the two-machine flowshop problem. Next, we show a logarithmic factor improvement in the overall running time implied by a naive reduction to nominal problems in the case of two machines and three machines. We conclude by noting that our reduction appears to have more general consequences for robust optimization problems under budgeted uncertainty having a similar form.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-25T16:57:43Z</published>
-    <arxiv:comment>Error in the analysis (proof of the main claim)</arxiv:comment>
+    <arxiv:comment>error in result/proof</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Noam Goldberg</name>
@@ -710,15 +713,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.22608v2</id>
+    <id>http://arxiv.org/abs/2602.22608v3</id>
     <title>Lower Bounds for Linear Minimization Oracle Methods Optimizing over Strongly Convex Sets</title>
-    <updated>2026-07-14T11:34:23Z</updated>
-    <link href="https://arxiv.org/abs/2602.22608v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.22608v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We consider the oracle complexity of constrained convex optimization given access to a Linear Minimization Oracle (LMO) for the constraint set and a gradient oracle for the $L$-smooth, $L$-strongly convex objective. This model includes Frank-Wolfe methods and their many variants. Over the problem class of $α$-strongly convex constraint sets $S$, we demonstrate that one can construct hard ``zero-chain'' instances in the classical style of Nemirovski and Yudin. From our new approach to adversarial oracle construction, we prove that no such deterministic method can guarantee a final objective gap less than $\varepsilon$ in fewer than $Ω(\sqrt{L\, \mathrm{diam}(S)^2/\varepsilon})$ iterations. Our lower bound partly matches the accelerated Frank-Wolfe theory of Garber and Hazan (2015) of $O(\sqrt{L(\mathrm{diam}(S)^2+1/α^2)/\varepsilon})$. Second, we consider optimization over $β$-smooth sets, finding that in the modestly smooth regime of $β=Ω(1/\sqrt{\varepsilon})$, no complexity improvement for span-based LMO methods is possible against either compact convex sets or strongly convex sets.</summary>
+    <updated>2026-12-11T15:00:00Z</updated>
+    <link href="https://arxiv.org/abs/2602.22608v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.22608v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the oracle complexity of constrained convex optimization given access to a Linear Minimization Oracle (LMO) for the constraint set and a gradient oracle for the $L$-smooth, $L$-strongly convex objective. This model includes Frank-Wolfe methods and their many variants. Over the problems with $α$-strongly convex constraint sets $S$, we demonstrate that one can construct hard ``zero-chain'' instances in the classical style of Nemirovski and Yudin. Depending on whether one parameterizes our lower bound in diameter or strong convexity terms, we prove that no such $T$ step deterministic method can guarantee a final objective gap less than $Ω(L\, \mathrm{diam}(S)^2/T^2)$ or $Ω(L/(α^2T^4))$. The first partially matches the accelerated Frank-Wolfe theory of Garber and Hazan~\cite{garber2015faster} of $O(L(\mathrm{diam}(S)^2+1/α^2)/T^2)$, while the second leaves a gap in the order of $T$. We provide a matching accelerated LMO method for our perfectly conditioned setting with an $O(L/(α^2T^4))$ rate, proving tightness of our lower bound. Second, we consider optimization over $β=Ω(1/\sqrt{\varepsilon})$-smooth sets, finding that no complexity improvement for span-based LMO methods is possible against either compact convex sets or strongly convex sets.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-26T04:29:27Z</published>
-    <arxiv:comment>17 pages</arxiv:comment>
+    <arxiv:comment>24 pages, this revision added a matching upper bound proving the T^-4 rate is optimal. Concurrent work at https://arxiv.org/abs/2612.16902 also provided an algorithm proving this optimal rate</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Benjamin Grimmer</name>
@@ -892,15 +895,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2602.23076v1</id>
-    <title>Iteration Complexity of Frank-Wolfe and Its Variants for Bilevel Optimization</title>
-    <updated>2026-02-26T15:04:43Z</updated>
-    <link href="https://arxiv.org/abs/2602.23076v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.23076v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study Frank-Wolfe (FW) methods for constrained bilevel optimization when the lower-level problem is solved only approximately, yielding biased and inexact hypergradients. We analyze inexact variants of vanilla FW as well as away-step and pairwise FW, and provide convergence rates in the nonconvex setting under gradient errors. By combining these results with recent bounds on hypergradient errors from iterative and approximate implicit differentiation, we derive overall iteration complexity guarantees for bilevel FW. Experiments on two real-world applications validate the theory and demonstrate practical effectiveness.</summary>
+    <id>http://arxiv.org/abs/2602.23076v2</id>
+    <title>Iteration Complexity of Inexact Projection-free Methods for Bilevel Optimization</title>
+    <updated>2026-12-15T14:06:59Z</updated>
+    <link href="https://arxiv.org/abs/2602.23076v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.23076v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study projection-free methods for constrained bilevel optimization when the lower-level problem is solved only approximately, yielding biased and inexact hypergradients. We analyze inexact variants of vanilla Frank-Wolfe (FW) as well as away-step and pairwise FW, and provide convergence rates in the nonconvex setting under gradient errors. By combining these results with recent bounds on hypergradient errors from iterative and approximate implicit differentiation, we derive overall iteration-complexity guarantees for bilevel FW. Experiments on a real-world application validate the theory and demonstrate practical effectiveness.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-02-26T15:04:43Z</published>
-    <arxiv:comment>23 pages, 2 figures</arxiv:comment>
+    <arxiv:comment>25 pages, 4 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Anthony Palmieri</name>

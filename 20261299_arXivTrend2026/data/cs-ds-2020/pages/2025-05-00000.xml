@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/+GHsBTY2eOuq+NKHkCdNYc0bRdA</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202505010000 TO 202505312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:19:17Z</updated>
+  <updated>2026-12-18T15:08:54Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202505010000+TO+202505312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>189</opensearch:totalResults>
@@ -182,12 +182,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2505.00970v1</id>
+    <id>http://arxiv.org/abs/2505.00970v2</id>
     <title>LZD-style Compression Scheme with Truncation and Repetitions</title>
-    <updated>2025-05-02T03:10:37Z</updated>
-    <link href="https://arxiv.org/abs/2505.00970v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2505.00970v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Lempel-Ziv-Double (LZD) is a variation of the LZ78 compression scheme that achieves better compression on repetitive datasets. Nevertheless, prior research has identified computational inefficiencies and a weakness in its compressibility for certain datasets. In this paper, we introduce LZD+, an enhancement of LZD, which enables expected linear-time online compression by allowing truncated references. To avoid the compressibility weakness exhibited by a lower bound example, we propose LZDR (LZD-runlength compressed), a further enhancement on top of LZD+, which introduces a repetition-based factorization rule while maintaining linear expected time complexity. The both time bounds can be de-randomized by a lookup data structure like a balanced search tree with a logarithmic dependency on the alphabet size. Additionally, we present three flexible parsing variants of LZDR that yield fewer factors in practice. Comprehensive benchmarking on standard corpora reveals that LZD+, LZDR, and its flexible variants outperform existing LZ-based methods in the number of factors while keeping competitive runtime efficiency. However, we note that the difference in the number of factors becomes marginal for large datasets like those of the Pizza&amp;Chili corpus.</summary>
+    <updated>2026-11-20T01:11:00Z</updated>
+    <link href="https://arxiv.org/abs/2505.00970v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.00970v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Lempel-Ziv-Double (LZD) is a variation of the LZ78 compression scheme that achieves better compression on repetitive datasets. Nevertheless, prior research has identified computational inefficiencies and a weakness in its compressibility for certain datasets. In this paper, we introduce LZD+, an enhancement of LZD, which enables expected linear-time online compression by allowing truncated references. To address the compressibility weakness exhibited by a lower bound example, we propose LZDR}(LZD-runlength compressed), a further enhancement on top of LZD+, which introduces a repetition-based factorization rule while maintaining linear expected time complexity for offline compression. Both time bounds can be de-randomized by a lookup data structure like a balanced search tree with a logarithmic dependency on the alphabet size. We prove that LZD+ and LZDR, like LZD, have an approximation ratio of $Ω(n^{1/3})$ with respect to the smallest grammar, already on a single family of binary strings. Conversely, all three produce $O(n^{2/3}δ^{1/3})$ factors, where $δ$ is the substring complexity of the text. Additionally, we present three flexible parsing variants of LZDR that yield fewer factors in practice; for one of them, we prove that it never yields more factors than greedy LZDR. Comprehensive benchmarking on standard corpora reveals that LZD+, LZDR, and its flexible variants outperform existing LZ-based methods in the number of factors while keeping competitive runtime efficiency. However, we note that the difference in the number of factors becomes marginal for large datasets like those of the Pizza&amp;Chili corpus.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-05-02T03:10:37Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -515,12 +515,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2505.02977v4</id>
+    <id>http://arxiv.org/abs/2505.02977v5</id>
     <title>Tackling Parallelization Challenges of Randomized Preconditioners With Dependency Tracking</title>
-    <updated>2026-11-18T16:59:28Z</updated>
-    <link href="https://arxiv.org/abs/2505.02977v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2505.02977v4" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Incomplete Cholesky (IC) preconditioners are the standard black-box, memory-efficient first resort for large graph Laplacian systems, but classical IC can break down on irregular graphs. Approximate Cholesky (AC) addresses this with randomized dropping that is provably breakdown-free. Its stochastic fill-in pattern, however, resists static parallelization, creating a "setup bottleneck." We present ParAC, which parallelizes the sequential rchol algorithm on CPUs and GPUs using dynamic dependency tracking and architecture-aware memory management, without altering its numerics. Total time-to-solution speedups over deterministic IC reach $57.3\times$ on CPU and $52.2\times$ on GPU. Algebraic multigrid (AMG) remains preferable on structured PDE discretizations; on irregular graph Laplacians where AMG struggles, ParAC attains up to $7.2\times$ and $6.0\times$. On 200 adversarial SDD systems, ParAC converges on every instance, whereas the AMG solvers fail on 15 and 19, on CPU and GPU, respectively.</summary>
+    <updated>2026-12-13T15:26:30Z</updated>
+    <link href="https://arxiv.org/abs/2505.02977v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.02977v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Incomplete Cholesky (IC) is a common memory-efficient preconditioner for large graph Laplacian systems, but classical IC can break down on irregular graphs. Approximate Cholesky (AC) addresses this with randomized dropping that is provably breakdown-free. Its stochastic fill-in pattern, however, resists static parallelization, creating a "setup bottleneck." We present ParAC, which parallelizes the AC sampling rule of Gao, Kyng, and Spielman using dynamic dependency tracking and architecture-aware memory management to execute it efficiently on CPUs and GPUs while preserving its numerical updates. Total time-to-solution speedups over deterministic IC reach $57.3\times$ on CPU and $52.2\times$ on GPU. Algebraic multigrid (AMG) generally remains preferable on structured PDE discretizations. On the irregular graph Laplacians tested, ParAC is up to $7.2\times$ faster than AMG on CPUs and $6.0\times$ faster on GPUs. On 200 heterogeneous SDDM systems, ParAC converges on every instance, whereas the AMG solvers fail on 15 and 19, on CPU and GPU, respectively.</summary>
     <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
@@ -3681,12 +3681,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2505.21331v2</id>
+    <id>http://arxiv.org/abs/2505.21331v4</id>
     <title>Scheduling in Queueing Systems with Uncertain and Evolving Holding Costs</title>
-    <updated>2026-06-02T18:46:22Z</updated>
-    <link href="https://arxiv.org/abs/2505.21331v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2505.21331v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In content moderation for social media platforms, the cost of delaying the review of a content is proportional to its view trajectory, which fluctuates and is apriori unknown. Motivated by such uncertain and evolving holding costs, we consider a queueing model where job states evolve based on a Markov chain with state-dependent instantaneous holding costs. We demonstrate that in the presence of such uncertain and evolving holding costs, the two canonical algorithmic principles, instantaneous-cost ($cμ$-rule) and expected-remaining-cost ($cμ/θ$-rule), are suboptimal. By viewing each job as a Markovian ski-rental problem, we develop a new index-based algorithm, Opportunity-adjusted Remaining Cost (OaRC), that adjusts to the opportunity of serving jobs in the future when uncertainty partly resolves. We show that the suboptimality gap of OaRC scales as $\tilde{O}(\sqrt{N})$, where $N$ is the system size. This bound shows that OaRC achieves asymptotic optimality for overloaded systems when the system size $N$ scales to infinity. Moreover, the bound is independent of the state-space size, which is a desirable property when job states contain contextual information. We corroborate our results with an extensive simulation study based on two holding cost patterns (online ads and user-generated content) that arise in content moderation for social media platforms. Our simulations based on synthetic and real datasets demonstrate that OaRC consistently outperforms existing practice, which is based on the two canonical algorithmic principles.</summary>
+    <updated>2026-11-27T18:12:57Z</updated>
+    <link href="https://arxiv.org/abs/2505.21331v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.21331v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In queueing systems, the holding costs of jobs may evolve in uncertain ways. For example, in content moderation for social media platforms, the cost of delaying the review of a content piece is proportional to its view trajectory, which fluctuates and is a priori unknown. To capture such uncertain and evolving holding cost patterns, we consider a queueing model where job states evolve based on a Markov chain with state-dependent instantaneous holding costs. We demonstrate that in the presence of such uncertain and evolving holding costs, the two canonical algorithmic principles, instantaneous-cost ($cμ$-rule) and expected-remaining-cost ($cμ/θ$-rule), are suboptimal. By viewing each job as a Markovian ski-rental problem, we develop a new index-based algorithm, Opportunity-adjusted Remaining Cost (OaRC), that adjusts to the opportunity of serving jobs in the future when uncertainty partly resolves. We show that the suboptimality gap of OaRC scales as $\tilde{O}(\sqrt{N})$, where $N$ is the system size. This bound shows that OaRC achieves asymptotic optimality for overloaded systems when the system size $N$ scales to infinity. Moreover, the bound is independent of the state-space size, which is a desirable property when job states contain contextual information. We corroborate our results with an extensive simulation study based on two holding cost patterns (online ads and user-generated content) that arise in content moderation for social media platforms. Our simulations based on synthetic and real datasets demonstrate that OaRC consistently outperforms existing practice, which is based on the two canonical algorithmic principles.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>

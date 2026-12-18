@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/ThX/1rN7fMcnr88XzHFGEI8Z8hc</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202504010000 TO 202504302359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T23:00:22Z</updated>
+  <updated>2026-12-18T14:58:19Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202504010000+TO+202504302359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>563</opensearch:totalResults>
@@ -834,12 +834,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2504.20790v2</id>
+    <id>http://arxiv.org/abs/2504.20790v3</id>
     <title>Charge Schedule Optimization and Infrastructure Planning for Solar-Integrated Electric Bus Transit Systems</title>
-    <updated>2026-07-27T10:17:56Z</updated>
-    <link href="https://arxiv.org/abs/2504.20790v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2504.20790v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>As urban transit systems transition towards electrification, using renewable energy sources (RES), such as solar, is essential to make them efficient and sustainable. However, the intermittent nature of renewables poses a challenge in deciding the solar panel requirements and battery energy storage system (BESS) capacity at charging locations. To address these challenges, we propose a two-stage multi-scenario model that considers seasonality in solar energy generation while incorporating temperature-based variations in bus energy consumption and dynamic time-of-use electricity prices. Specifically, we formulate the problem as a multi-scenario linear program (LP) where the first-stage long-term variables determine the charging station power capacity, BESS capacity, and the solar panel area at each charging location. The second-stage scenario-specific variables prescribe the energy transferred to buses directly from the grid or the BESS during layovers. We demonstrate the effectiveness of this framework using data from Durham Transit Network (Ontario) and Action Buses (Canberra), where bus schedules and charging locations are determined using a concurrent scheduler-based heuristic. Solar energy data is collected from the National Renewable Energy Laboratory (NREL) database. We solve the multi-scenario LP using Benders' decomposition, which performs better than the dual simplex method, especially when the number of scenarios is high. With solar energy production at select terminals, our model estimated a cost savings of 9.72% and 23.79% for the Durham and Canberra networks, respectively. Our results also show that the scenario-based schedule adapts better to seasonal variations than a schedule estimated from average input parameters.</summary>
+    <updated>2026-12-04T13:31:45Z</updated>
+    <link href="https://arxiv.org/abs/2504.20790v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.20790v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As urban transit systems transition towards electrification, using renewable energy sources (RES), such as solar, is essential to make them efficient and sustainable. However, the intermittent nature of renewables poses a challenge in deciding the solar panel requirements and battery energy storage system (BESS) capacity at charging locations. To address these challenges, we propose a two-stage multi-scenario model that considers seasonality in solar energy generation while incorporating temperature-based variations in bus energy consumption and dynamic time-of-use electricity prices. Specifically, we formulate the problem as a multi-scenario linear program (LP) where the first-stage long-term variables determine the charging station power capacity, BESS capacity, and the solar panel area at each charging location. The second-stage scenario-specific variables prescribe the energy transferred to buses directly from the grid or the BESS during layovers. We demonstrate the effectiveness of this framework using data from Durham Transit Network (Ontario) and Action Buses (Canberra), where bus schedules and charging locations are determined using a concurrent scheduler-based heuristic. Solar energy data is collected from the National Laboratory of the Rockies (NLR) database. We solve the multi-scenario LP using Benders' decomposition, which performs better than the dual simplex method, especially when the number of scenarios is high. With solar energy production at select terminals, our model estimated a cost savings of 11.18% and 21.57% for the Durham and Canberra networks, respectively. Our results also show that the scenario-based schedule adapts better to seasonal variations than a schedule estimated from average input parameters.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-04-29T14:04:32Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -855,6 +855,8 @@
     <author>
       <name>Tarun Rambha</name>
     </author>
+    <arxiv:doi>10.1016/j.tre.2026.105416</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.tre.2026.105416" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2504.20804v1</id>

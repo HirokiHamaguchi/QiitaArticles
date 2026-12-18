@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/vG3qUurmK5/A8M6Gd1jNremNfF0</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202607010000 TO 202607312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:20:23Z</updated>
+  <updated>2026-12-18T15:10:03Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202607010000+TO+202607312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>387</opensearch:totalResults>
@@ -1644,13 +1644,13 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.06029v1</id>
-    <title>Chunky Chains: Graph Drawings on Small Screens</title>
-    <updated>2026-07-07T09:09:05Z</updated>
-    <link href="https://arxiv.org/abs/2607.06029v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.06029v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We introduce Chunky Chains, a graph drawing style designed for small screens such as smartphones, where vertical scrolling is the dominant means of interaction. A Chunky Chain consists of a vertical chain of chord diagrams, called buckets. Vertices are placed as circular arcs on bucket boundaries, and edges are drawn inside a bucket or through gate nodes connecting consecutive buckets. Since every bucket contains only a bounded number of vertices, the drawing has bounded width. The combinatorial core is the choice of a bucket arrangement. Given a capacity $c$, the vertices are partitioned into an ordered set of buckets, each of size at most $c$. Edges whose endpoints lie in the same or in adjacent buckets are short. Edges that are "skipping" at least one bucket are long, and we draw them only partially. The goal is to minimize the number of long edges.
-  We present a combinatorial framework for producing high quality Chunky Chains and analyze the complexity of its steps. We develop exact and heuristic algorithms, and experimentally evaluate their effectiveness. Our experiments show that many real-world graphs have good Chunky Chain visualizations. In a case study, we discuss Chunky Chains for graphs with certain temporal features.</summary>
+    <id>http://arxiv.org/abs/2607.06029v3</id>
+    <title>A Combinatorial Framework for Narrow Graph Drawings</title>
+    <updated>2026-11-30T21:19:48Z</updated>
+    <link href="https://arxiv.org/abs/2607.06029v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.06029v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce a combinatorial framework for narrow graph drawings via bucket arrangements designed for small screens such as smartphones, where vertical scrolling is the dominant means of interaction. Given a capacity $c$, the vertices are partitioned into an ordered set of buckets, each of size at most $c$. Edges whose endpoints lie in the same or in adjacent buckets are short. Edges that are "skipping" at least one bucket are long, and we draw them only partially. The goal is to minimize the number of long edges.
+  We develop exact and heuristic algorithms for computing bucket arrangements, and experimentally evaluate their effectiveness. We devise an implementation of our framework, called Chunky Chains, that draws each bucket as a chord diagram. Our experiments show that many real-world graphs have good Chunky Chain visualizations.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-07T09:09:05Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -1748,13 +1748,13 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.06221v1</id>
+    <id>http://arxiv.org/abs/2607.06221v2</id>
     <title>Breadth-First Search in Succinct Planar Graphs</title>
-    <updated>2026-07-07T12:45:03Z</updated>
-    <link href="https://arxiv.org/abs/2607.06221v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.06221v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We present a succinct encoding of planar graphs that supports executing a breadth-first search directly on the encoding. The succinct encoding can be constructed in expected $O(n)$ time using $O(n)$ bits during construction; a compact variant can be constructed in deterministic $O(n)$ time using $O(n)$ bits. Once the encoding is constructed, a BFS from any start vertex can be computed in $O(n)$ time using $o(n)$ additional bits, including the space needed to represent the BFS tree. The resulting BFS tree $T$ remains available for standard tree operations, such as traversal, parent and child queries, layer queries, and lowest common ancestor queries, in constant time per query or output element. The encoding also supports standard graph queries. For plane graphs $G=(V, E)$, we provide traversal of the interdigitating tree $\hat T$, i.e., the spanning tree of the dual graph whose edges correspond to $E \setminus E(T)$.
-  As our main application, we implement the well-known planar separator theorem in a space-efficient way. For biconnected plane graphs, our encoding allows us to compute a balanced separator of size $O(\sqrt n)$ in $O(n)$ time using $o(n)$ additional bits. Along the way, we show that biconnected plane graphs encoded by our representation can be triangulated in expected $O(n)$ time and $o(n)$ bits in the succinct variant, or in deterministic $O(n)$ time using $O(n)$ bits in the compact variant. Further applications include computation of a tree decomposition of width $O(d)$ where $d$ is the diameter of the plane graph at hand and testing for bipartiteness. Finally, all results that do not rely on a plane embedding generalize to separable graph classes.</summary>
+    <updated>2026-11-23T09:11:56Z</updated>
+    <link href="https://arxiv.org/abs/2607.06221v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.06221v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>An encoding for a graph class $\mathcal{G}$ is called succinct if it uses $Z_{\mathcal{G}}(n)+o(Z_{\mathcal{G}}(n))$ bits, where $Z_{\mathcal{G}}(n)$ is the information-theoretic minimum number of bits needed to distinguish between $n$-vertex graphs of $\mathcal{G}$; it is called compact if it uses $O(Z_{\mathcal{G}}(n))$ bits. For planar graphs, $Z_{\mathcal{G}}(n)=Θ(n)$.
+  We present a succinct encoding of planar graphs that supports executing a breadth-first search directly on the encoding. The succinct encoding can be constructed in expected $O(n)$ time using $O(n)$ bits during construction; a compact variant can be constructed in deterministic $O(n)$ time using $O(n)$ bits. Once the encoding is constructed, a BFS from any start vertex can be computed in $O(n)$ time using $o(n)$ additional bits, including the space needed to represent the BFS tree. The resulting BFS tree $T$ remains available for standard tree operations, such as traversal, parent and child queries, layer queries, and lowest common ancestor queries, in constant time per query and amortized constant time per output element. The encoding also supports standard graph queries. Finally, all BFS and tree-query results generalize to separable graph classes, with graph-class-specific construction time and space for the encoding.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-07T12:45:03Z</published>
@@ -2170,15 +2170,15 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.07439v3</id>
+    <id>http://arxiv.org/abs/2607.07439v4</id>
     <title>On the Assadi Liu Tarjan Auction Algorithm for Bipartite Matching: Simplification, Alternative Analysis, and Hard Instance</title>
-    <updated>2026-10-21T14:18:39Z</updated>
-    <link href="https://arxiv.org/abs/2607.07439v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.07439v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-25T13:59:49Z</updated>
+    <link href="https://arxiv.org/abs/2607.07439v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.07439v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>Assadi, Liu, and Tarjan [SOSA'21] gave an auction algorithm that outputs a $(1-ε)$-approximation to Maximum Matching in bipartite graphs. Their algorithm computes a sequence of $O(\frac{1}{ε^2})$ maximal matchings in subgraphs of the input graph and can be implemented in the multi-pass streaming setting with $O(\frac{1}{ε^2})$ passes in a straightforward manner, which constitutes the state-of-the-art pass/approximation trade-off result in the multi-pass streaming setting. Their analysis uses tools from combinatorial auctions and, at its heart, relies on a clever potential function argument. Their proof, however, provides only limited insight into the inner workings of the algorithm. In this paper, we revisit the ALT-algorithm and present the following contributions. Simplification: The ALT-algorithm is built upon a freezing mechanism where vertices on one side of the bipartition that have already been rematched $Θ(\frac{1}ε)$ times over the course of the algorithm remain matched to their current partner forever. We show that this mechanism is in fact unnecessary, i.e., no special treatment of such vertices is needed. Alternative Analysis: We give an alternative analysis of the algorithm that is based on augmenting paths. Our analysis allows for a reinterpretation as one that follows the traditional approach of searching for and eliminating augmenting paths. Our analysis also copes with the removal of the freezing mechanism in a natural way, whereas the analysis of Assadi et al. strictly depends on its use. Hard Instance: We provide the first hard instance on which the algorithm requires $Ω(\frac{1}{ε^2})$ iterations/maximal matching computations. The instance is a simple path graph, where we exhibit a cyclic behaviour that prevents fast progress.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-08T14:11:13Z</published>
-    <arxiv:comment>ESA 2026 (track S). Fixed bug in proofs in Section 3, fixed typos</arxiv:comment>
+    <arxiv:comment>ESA 2026 (track S). Update to author details</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Christian Konrad</name>
@@ -2190,7 +2190,7 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
       <name>Archie Walton</name>
     </author>
     <author>
-      <name>Eric Wang</name>
+      <name>Yiquan Wang</name>
     </author>
   </entry>
   <entry>
@@ -2412,12 +2412,12 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.07842v1</id>
+    <id>http://arxiv.org/abs/2607.07842v2</id>
     <title>Domination and Coverage Problems under Vulnerability Constraints</title>
-    <updated>2026-07-08T18:22:47Z</updated>
-    <link href="https://arxiv.org/abs/2607.07842v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.07842v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In various domination and coverage problems, certain vertices or edges should not be dominated/covered and are designated as vulnerable. Motivated by this, we define the $k$-Vertex Maximum Domination Ratio with Vulnerable Vertices $(k\textit{-}Max \ \mathit{DRVV})$ problem, which extends the budgeted dominating set problem to include vulnerability constraints. We propose an approximation algorithm based on an unbudgeted variant of $k\textit{-}Max \ \mathit{DRVV}$, termed the Maximum Domination Ratio with Vulnerable Vertices $(\mathit{DRVV})$ problem. For bounded-degree graphs of order $n$, our algorithm provides an $O(k/n)$-approximation for the $k\textit{-}Max \ \mathit{DRVV}$ problem. We introduce the Dominating Set with Vulnerable Vertices $(\mathit{DSV})$ problem, reduce it to the Red-Blue Set Cover problem, and derive a $2\sqrt{|V|\cdot(H(Δ_{N})-\frac{1}{2}})$-approximation algorithm, where $|V|$ is the order of the graph, $Δ_N$ is the maximum degree among non-vulnerable vertices and $H$ is the harmonic function. Finally, we examine the Vertex Cover with Vulnerable Edges $(\mathit{VCVE})$ problem, which can be naturally expressed as a special case of the Red-Blue Set Cover problem. We present a polynomial-time $2$-approximation algorithm for the $VCVE$ problem, achieving the best possible ratio.</summary>
+    <updated>2026-12-15T21:17:27Z</updated>
+    <link href="https://arxiv.org/abs/2607.07842v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.07842v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In various domination and coverage problems, certain vertices or edges should not be dominated/covered and are designated as vulnerable. Motivated by this, we define the $k$-Vertex Maximum Domination Ratio with Vulnerable Vertices $(k\textit{-}Max \ \mathit{DRVV})$ problem, which extends the budgeted dominating set problem to include vulnerability constraints. We propose an approximation algorithm based on an unbudgeted variant of $k\textit{-}Max \ \mathit{DRVV}$, termed the Maximum Domination Ratio with Vulnerable Vertices $(\mathit{DRVV})$ problem. For bounded-degree graphs of order $n$, our algorithm provides an $Ω(k/n)$-approximation for the $k\textit{-}Max \ \mathit{DRVV}$ problem. We introduce the Dominating Set with Vulnerable Vertices $(\mathit{DSV})$ problem, reduce it to the Red-Blue Set Cover problem, and derive a $2\sqrt{|V|\cdot H(δ_{N})}$-approximation algorithm, where $|V|$ is the order of the graph, $δ_N$ is the maximum number of non-vulnerable vertices in the closed neighborhood of a non-vulnerable vertex that has at least one vulnerable neighbor and $H(d)$ is the $d$-th harmonic number. Finally, we examine the Vertex Cover with Vulnerable Edges $(\mathit{VCVE})$ problem, which can be naturally expressed as a special case of the Red-Blue Set Cover problem. We present a polynomial-time $2$-approximation algorithm for the $VCVE$ problem, which is the best possible under the Unique Games Conjecture.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-08T18:22:47Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -2865,19 +2865,21 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.09268v1</id>
+    <id>http://arxiv.org/abs/2607.09268v2</id>
     <title>Matroid Contention Resolution with Concentration</title>
-    <updated>2026-07-10T10:34:51Z</updated>
-    <link href="https://arxiv.org/abs/2607.09268v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.09268v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Contention resolution schemes (CRS) are a fundamental and widely applied tool for rounding fractional solutions subject to combinatorial constraints. However, the known analyses of CRS generally only guarantee lower bounds on the expected value and concentration on the upper tail, but no concentration on the lower tail. Thus, CRS are generally not applicable to problems that contain covering constraints, since certifying a covering constraint holds requires a lower tail bound.
-  Our main contribution is to derive lower tail bounds for the output of a particular contention resolution scheme, the random-order CRS of Adamczyk and Włodarczyk, which we call AW. We show that every linear function of the rounded solution attains a constant fraction of its expectation with a failure probability that is dimension-free, depending only on the expected value and on the number of matroids, but not on the size of the ground set.
-  Our analysis is driven by a new property we call \emph{strong $λ$-boundedness}, which strengthens the known $λ$-boundedness of AW by providing two-sided control on how rounding propagates between elements. We then introduce a random process capturing AW, a \emph{sequential selection process}, that may be of independent interest. We prove lower tail bounds for any strongly $λ$-bounded sequential selection process.
-  To demonstrate the applicability of our new tail bounds, we apply them to two problems involving covering constraints. The first result is an $O(k \log k)$-approximation for $k$-matroid intersection coloring (improving the prior $O(k^2)$) when the chromatic number of at least one matroid is $Ω(k^3 \log n)$, where $n$ is the number of elements. The second is the first bicriteria approximation algorithm for monotone submodular maximization under $k$ matroid constraints together with packing and covering constraints.</summary>
+    <updated>2026-11-19T22:02:34Z</updated>
+    <link href="https://arxiv.org/abs/2607.09268v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.09268v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Contention resolution schemes (CRS) are widely used for rounding fractional solutions subject to combinatorial constraints. Their guarantees are typically in expectation. Such guarantees alone do not ensure that covering constraints hold, limiting the applicability to problems with covering requirements.
+  We prove lower-tail concentration bounds for the random-order CRS of Adamczyk and Włodarczyk (AW) under the intersection of $k$ matroid constraints. For every linear function with coefficients in $[0,1]$,the output attains nearly the fractional value divided by $k+1$ with failure probability exponentially small in this benchmark,independently of the ground-set size. We extend this bound to normalized monotone submodular functions: the fractional value is given by the multilinear extension, and the concentration bound accounts for the largest singleton value. These guarantees apply to both objectives and covering requirements. Our analysis bounds the fractional value lost in each update and applies a general gain--loss concentration theorem whose bounds are independent of the number of updates.
+  We apply these bounds to obtain new approximation guarantees for matroid intersection coloring and for monotone submodular maximization under matroid, packing, and covering constraints.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-10T10:34:51Z</published>
     <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Marek Adamczyk</name>
+    </author>
     <author>
       <name>Stephen Arndt</name>
     </author>
@@ -3069,14 +3071,13 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.09588v1</id>
+    <id>http://arxiv.org/abs/2607.09588v2</id>
     <title>Improved Approximation of Min-Distances in Near-Linear Time</title>
-    <updated>2026-07-10T16:39:18Z</updated>
-    <link href="https://arxiv.org/abs/2607.09588v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.09588v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-20T21:41:06Z</updated>
+    <link href="https://arxiv.org/abs/2607.09588v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.09588v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study the problem of approximating the diameter of directed graphs under the min-distance measure, defined as $d_{\min}(u,v) = \min(d(u,v), d(v,u))$. Unlike standard shortest-path distance, min-distance is not a metric, which renders many classical techniques inapplicable. Prior work has therefore focused on approximating this parameter, culminating in an approximation-runtime tradeoff by Dalirrooyfard et al. [ICALP'19] giving a $4k-1$ approximation in $\tilde{O}(mn^{1/(k+1)})$ time for any positive integer $k$ and, more recently, the first near-linear time constant approximation by Chechik and Zhang [FOCS'22], where they obtained a 4-approximation to the min-diameter.
-  In this work we present a randomized near-linear time algorithm that achieves a $3$-approximation to the min-diameter, outperforming all known approximation-runtime tradeoffs. Our approach introduces a novel type-classification framework that may be of independent interest.
-  We further extend our techniques to the more general setting of multimode graphs, recently introduced as a generalization of min-distance by Kirkpatrick and Vassilevska W. [MFCS'25]. For directed $2$-mode graphs, we obtain a $3$-approximation to the diameter in near-linear time, dramatically improving over the previously best known $n$-approximation. Our results significantly narrow the gap between min-distance and multimode distance approximations, and open new directions for understanding graph parameters under non-metric distance measures.</summary>
+  In this work we present a randomized near-linear time algorithm that achieves a $3$-approximation to the min-diameter, outperforming all known approximation-runtime tradeoffs. Our approach introduces a novel type-classification framework that may be of independent interest.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-10T16:39:18Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -3731,14 +3732,14 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.11413v1</id>
-    <title>Minimum Degree Spanning Tree: $(1+ε,1)$-Approximation in Near-Linear Time</title>
-    <updated>2026-07-13T11:22:21Z</updated>
-    <link href="https://arxiv.org/abs/2607.11413v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.11413v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The minimum degree spanning tree problem is a classic NP-hard problem whose optimal approximation guarantee was established since the early 1990s: Fürer and Raghavachari [FR92] gave an $\tilde O(mn)$-time algorithm that computes a spanning tree with maximum degree $Δ^\star+1$, where $Δ^\star$ denotes the optimum value. Whether similarly strong guarantees can be achieved in near-linear time has remained open for over three decades.
-  We give the first near-linear-time algorithm that computes a spanning tree with maximum degree $\lceil (1+ε)Δ^\star\rceil+1$ in $\tilde O(m/ε^2)$ time. Prior near-linear-time algorithms either achieved the weaker bound $\lceil (1+ε)Δ^\star\rceil + O(\log n/ε^2)$ [DHZ20] or required dense graphs with $m\ge n^{7/4}$ [CQT21,BFW26].
-  Using the same framework, our algorithm can also compute a spanning tree with maximum degree $Δ^\star+1$ in $\tilde O(mn^{2/3})$ time, improving upon the recent $\tilde O(mn^{3/4})$-time algorithm of [BFW26]. These two results strictly improve all previous construction algorithms for the minimum degree spanning tree problem.</summary>
+    <id>http://arxiv.org/abs/2607.11413v2</id>
+    <title>Faster Algorithms for Minimum Degree Spanning Tree</title>
+    <updated>2026-12-16T08:24:12Z</updated>
+    <link href="https://arxiv.org/abs/2607.11413v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.11413v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The minimum degree spanning tree problem is a classic NP-hard problem whose optimal approximation guarantee was established in the early 1990s: Fürer and Raghavachari [FR92] gave an $\tilde O(mn)$-time algorithm that computes a spanning tree with maximum degree $Δ^\star+1$, where $Δ^\star$ denotes the optimum value. It remains wide open as to whether similarly strong guarantees can be achieved by algorithms with faster runtimes.
+  We make substantial progress towards this question, by obtaining: (i) An $\hat{O}(m\sqrt{n})$-time algorithm that computes a spanning tree with maximum degree $Δ^\star+1$, and (ii) an $\tilde O(m/ε^3)$-time algorithm that computes a spanning tree with maximum degree $\lceil (1+ε)Δ^\star\rceil+1$. Both our algorithms are deterministic.
+  Prior to our work, the fastest algorithm for computing a spanning tree with maximum degree $Δ^\star+1$ had a runtime bound of $\tilde{O}(mn^{3/4})$ [BFW26]. In contrast, prior near-linear-time algorithms either achieved the weaker bound $\lceil (1+ε)Δ^\star\rceil + O(\log n/ε^2)$ [DHZ20] or required dense graphs with $m\ge n^{7/4}$ [CQT21,BFW26].</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-13T11:22:21Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -3801,16 +3802,16 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.11726v1</id>
-    <title>Improving Upper Bounds for the Maximum Clique Problem using Reduction Rules</title>
-    <updated>2026-07-13T15:51:12Z</updated>
-    <link href="https://arxiv.org/abs/2607.11726v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.11726v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study the interaction between reduction rules and upper-bound functions for the Maximum Clique Problem (MCP). We show how MCP upper-bound functions can strengthen classical core and truss reductions by replacing local size conditions with upper-bound tests. This leads to the \((k,ω^u)\)-core, the \((k,ω^u)\)-truss, and the more general \((k,d,ω^u)\)-truss, where the parameter \(d\) controls the trade-off between stronger reductions and additional computational cost. For each of these notions, we prove clique-preservation properties, correctness of the corresponding peeling algorithm, and running-time bounds. Based on these reductions, we introduce a general framework for improving upper-bound values for MCP. We give two concrete instantiations of the framework: one that uses only the combined truss and core reductions, and one that combines the truss and core reductions with repeated applications of structions. Computational experiments on 73 benchmark graphs show that the proposed reductions can substantially improve several standard upper-bound functions and that combining multiple reduction methods can be beneficial in practice. In particular, the combination of structions, truss and core reductions with a DSatur-based bound often reached SDP-level upper-bound values faster than direct SDP computation; on the tested graphs with edge density below \(0.7\), it did so in every case. Using the truss and core reduction with the Lovász theta upper-bound function, we also improve the previously best certified integer upper-bound values for three difficult DIMACS instances whose exact clique numbers are not known. In particular, we improve upper-bound values for graph
-  \texttt{C500.9} from 83 to 73, for graph \texttt{C1000.9} from 122 to 115, and for graph \texttt{C2000.9} from 177 to 168.</summary>
+    <id>http://arxiv.org/abs/2607.11726v2</id>
+    <title>Improving Upper Bounds for the Maximum Clique Problem Using Reduction Rules</title>
+    <updated>2026-12-14T13:34:37Z</updated>
+    <link href="https://arxiv.org/abs/2607.11726v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.11726v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the interaction between reduction rules and upper-bound functions for the Maximum Clique Problem (MCP). We strengthen classical core and truss reductions by replacing local size conditions with upper-bound tests, obtaining the $(k,ω^u)$-core and the $(k,ω^u)$-truss. We introduce a new generalization, the $(k,d,ω^u)$-truss, where $d$ controls the trade-off between reduction strength and computational cost. We prove clique-preservation properties, correctness of the corresponding peeling algorithms, and running-time bounds. We introduce a general framework for improving MCP upper-bound values, with instantiations using truss and core reductions, repeated struction, and their combination. Experiments on 73 benchmark graphs show substantial improvements in upper-bound values. With a DSatur-based upper-bound function, the combined instantiation often reaches the initial semidefinite programming (SDP) upper-bound value faster than direct SDP computation, including every tested graph with edge density below 0.7. We also compare our algorithms with sequential implementations of three existing upper-bound improvement methods from the literature and show that our framework produces a tighter upper bound for nearly every test instance. Using truss and core reductions with the SDP upper-bound function, we improve the previously best certified integer upper-bound values for three difficult DIMACS instances whose exact clique numbers are unknown: from 83 to 73 for C500.9, from 122 to 115 for C1000.9, and from 177 to 168 for C2000.9.</summary>
     <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-13T15:51:12Z</published>
+    <arxiv:comment>Revised and extended version with additional computational experiments and comparisons with existing methods</arxiv:comment>
     <arxiv:primary_category term="math.CO"/>
     <author>
       <name>Aljaž Krpan</name>
@@ -4032,12 +4033,12 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.12902v1</id>
+    <id>http://arxiv.org/abs/2607.12902v2</id>
     <title>Accelerated Mixing Time of Randomized Hamiltonian Monte Carlo</title>
-    <updated>2026-07-14T15:38:04Z</updated>
-    <link href="https://arxiv.org/abs/2607.12902v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.12902v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We show the Randomized Hamiltonian Monte Carlo (RHMC) algorithm has accelerated mixing time guarantees for sampling from log-concave probability distributions. RHMC proceeds by repeatedly simulating the continuous-time Hamiltonian dynamics for some random integration times, and resetting the velocity to be an independent Gaussian random variable between each simulation. We show that when the target distribution is log-concave and satisfies an $α$-Talagrand inequality (for example, if the target distribution is $α$-strongly log-concave), if we use a random integration time from either the triangular or the exponential distribution with mean $Θ(α^{-1/2})$, then RHMC converges exponentially fast in KL divergence, and the total integration time to reach error $\varepsilon$ in KL divergence scales as $O(α^{-1/2} \log(\varepsilon^{-1}))$. We also show that when the target distribution is log-concave, if we use a sequence of random integration times from the triangular distribution with exponentially increasing means, then the total integration time to reach error $\varepsilon$ in KL divergence scales as $O(\varepsilon^{-1/2})$. Our analysis relies on a bound on the average KL divergence along Hamiltonian dynamics, which is inspired by an analogous result on accelerated optimization methods based on Hamiltonian dynamics.</summary>
+    <updated>2026-11-27T13:36:37Z</updated>
+    <link href="https://arxiv.org/abs/2607.12902v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.12902v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that idealized Randomized Hamiltonian Monte Carlo (RHMC) has accelerated mixing guarantees for log-concave densities $ν\propto e^{-f}$ supported on $\mathbb{R}^d$, where $f$ is twice continuously differentiable with Lipschitz-continuous gradient. RHMC alternates exact Hamiltonian flow for independent random integration times with Gaussian velocity refreshments. Our guarantee holds for every integration-time distribution with non-increasing log-concave density on $[0,\infty)$, including the uniform, triangular, and exponential distributions. We measure accuracy by the KL divergence of the output law after a prescribed number of iterations, and cost by the total expected integration time. For a log-concave target satisfying Talagrand's inequality with constant $α$, we use a constant integration-time scale of order $1/\sqrtα$ and obtain a total expected integration time of order $(1/\sqrtα)\log(1/\varepsilon)$ to reach error $\varepsilon$. Without assuming Talagrand's inequality, we use geometrically increasing integration-time scales and obtain a total expected integration time of order $1/\sqrt{\varepsilon}$, with a constant that depends on the initial KL divergence and Wasserstein distance to the target. The proof uses an averaging property of Hamiltonian flow under convexity and is inspired by an analogous acceleration result for optimization.</summary>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
@@ -4045,7 +4046,7 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.CO" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-14T15:38:04Z</published>
-    <arxiv:comment>74 pages</arxiv:comment>
+    <arxiv:comment>40 pages</arxiv:comment>
     <arxiv:primary_category term="stat.ML"/>
     <author>
       <name>Siddharth Mitra</name>
@@ -4252,17 +4253,17 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.13284v3</id>
+    <id>http://arxiv.org/abs/2607.13284v4</id>
     <title>Tight Bounds for $(1+ε)$-Approximation for Minimum Spanning Trees in Doubling Metrics</title>
-    <updated>2026-11-03T12:40:19Z</updated>
-    <link href="https://arxiv.org/abs/2607.13284v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.13284v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-22T21:14:24Z</updated>
+    <link href="https://arxiv.org/abs/2607.13284v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.13284v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>The minimum spanning tree (MST) problem is one of the most basic optimization problems on metric spaces and graphs. We study the problem of computing a $(1+ε)$-approximation to the MST of an $n$-point metric space of doubling dimension $\mathrm{ddim}$. In doubling metrics, previous deterministic algorithms incur a running time with dependence $ε^{-O(\mathrm{ddim})}$.
   We give a deterministic algorithm that computes a $(1+ε)$-approximate MST in time $$ O_{\mathrm{ddim}}\left(n\log n+ \min\left\{n^2,\frac{n}ε\log(1/ε)\right\}\right) $$ in the standard real RAM model with a unit-cost exact-distance oracle. For bounded doubling dimension, this improves the previous dependence on $ε$ to essentially linear in $ε^{-1}$. We complement this algorithm with a lower bound of $$ Ω\!\left(n\log n+ \min\left\{n^2,\frac{n}ε\log(1/ε)\right\}\right) $$ on running time in the same model, already for metrics of doubling dimension at most seven, showing that our running time is essentially tight.
   For points in $\mathbb R^d$ with $d = O(1)$, exploiting Euclidean geometry allows us to further improve the dependence on $ε$. We obtain a $(1+ε)$-approximate MST in expected time $$ O_d\left( n \log n + \min\left\{n^2, \frac{n}{ε^{1 - β_d}} \log^{1-β_d}(1/ε) \right\} \right) $$ for some $β_d=Θ(1/d)$, improving the accuracy-dependent term $nε^{-2}\log^2(1/ε)$ of Arya and Mount [SODA'16].</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-14T21:36:53Z</published>
-    <arxiv:comment>Improved running time for MST in doubling metrics, new upper bound for MST in Euclidean spaces, and lower bounds for MST in doubling metrics</arxiv:comment>
+    <arxiv:comment>v2: Updated version with corrected citations v3: Improved running time for MST in doubling metrics, new upper bound for MST in Euclidean spaces, and lower bounds for MST in doubling metrics v4: Added references on WSPC</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Jan Höckendorff</name>
@@ -4293,17 +4294,17 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.13476v1</id>
+    <id>http://arxiv.org/abs/2607.13476v2</id>
     <title>Quantum memory advantage for quantum process tomography</title>
-    <updated>2026-07-15T06:09:08Z</updated>
-    <link href="https://arxiv.org/abs/2607.13476v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.13476v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-01T09:34:47Z</updated>
+    <link href="https://arxiv.org/abs/2607.13476v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.13476v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Quantum process tomography, the task of learning an unknown quantum channel from black-box access, is a central problem in quantum information. In this setting, protocols with quantum memory can coherently store and jointly process quantum information obtained from multiple channel uses, whereas protocols without quantum memory must measure after each use and retain only a classical transcript of the measurement outcomes. A fundamental open question is whether quantum memory provides a query-complexity advantage even when protocols without quantum memory may adapt their experiments based on all previous outcomes with unbounded classical computational power. In this work, we show that it does. We determine the optimal query complexity of quantum process tomography without quantum memory up to a constant factor to be $Θ(d_{\mathrm{in}}^3 d_{\mathrm{out}}^3/\varepsilon^2)$, where $d_{\mathrm{in}}$ and $d_{\mathrm{out}}$ are the channel input and output dimensions, respectively, and $\varepsilon$ is the target diamond-norm accuracy. More precisely, we prove that any incoherent protocol for this task, including adaptive protocols, requires $Ω(d_{\mathrm{in}}^3 d_{\mathrm{out}}^3/\varepsilon^2)$ queries, even when each channel use may be assisted by arbitrary fresh ancilla, and we present a non-adaptive, ancilla-free incoherent protocol achieving the matching upper bound $O(d_{\mathrm{in}}^3 d_{\mathrm{out}}^3/\varepsilon^2)$. Our results thereby generalize the optimal sample-complexity bounds for single-copy state tomography, recovered as the special case $d_{\mathrm{in}}=1$. By contrast, coherent protocols with quantum memory achieve query complexity $Θ(d_{\mathrm{in}}^2 d_{\mathrm{out}}^2/\varepsilon^2)$. Hence, our results establish a rigorous learning separation between quantum process tomography with and without quantum memory.</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-15T06:09:08Z</published>
-    <arxiv:comment>11 + 15 pages, 1 figure</arxiv:comment>
+    <arxiv:comment>13 + 15 pages, 2 figures</arxiv:comment>
     <arxiv:primary_category term="quant-ph"/>
     <author>
       <name>Carlos Bravo-Prieto</name>
@@ -4709,18 +4710,18 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.14644v1</id>
+    <id>http://arxiv.org/abs/2607.14644v2</id>
     <title>Semi-Streaming Matching in a Single Pass I: A New Framework for Lower Bounds via Blueprints</title>
-    <updated>2026-07-16T07:12:52Z</updated>
-    <link href="https://arxiv.org/abs/2607.14644v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.14644v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-28T22:31:35Z</updated>
+    <link href="https://arxiv.org/abs/2607.14644v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.14644v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>In the semi-streaming model, we have an $n$-vertex graph $G=(V,E)$ whose edges arrive in an arbitrary order in a stream. The goal is to make one or a few passes over the stream, use a limited memory of $\tilde O(n)$ bits, and output a solution to the problem at hand at the end. A central open question in this area is to determine the best approximation ratio possible for the maximum matching problem via single-pass semi-streaming algorithms.
   This problem admits a simple $0.5$-approximation algorithm, by maintaining a maximal matching greedily, which, despite extensive efforts, has remained the state of the art. Lower bounds for this problem have also been few and far between with best known bounds ruling out better than $1/(1+\ln{(2)}) \sim 0.590$ approximation, using a highly complicated construction motivated by the literature on RS graphs from extremal graph theory.
   We develop a new framework for proving lower bounds for the semi-streaming matching problem. Our framework abstracts out the extremal graph theory and information theoretic arguments in the lower bounds, and reduces the problem to constructing certain constant-size graphs, which we call blueprints. Not only existing lower bounds can be captured by these blueprints, leading to far simpler and more concise arguments, but also we can design new blueprints that can be used to rule out $(8-2\sqrt{10})/3 \sim 0.558$-approximation for the semi-streaming matching problem. We believe this approach can be of its own independent interest and lead to further improvements on this tantalizing open question.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-16T07:12:52Z</published>
-    <arxiv:comment>Full version of the paper in STOC 2026. 56 pages, 9 figures</arxiv:comment>
+    <arxiv:comment>Full version of the paper in STOC 2026. 56 pages, 9 figures. New version only includes minor error fixes throughout the paper</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Sepehr Assadi</name>
@@ -4771,18 +4772,18 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.14656v2</id>
+    <id>http://arxiv.org/abs/2607.14656v3</id>
     <title>Semi-Streaming Matching in a Single Pass II: Greedy is Optimal</title>
-    <updated>2026-07-20T02:47:00Z</updated>
-    <link href="https://arxiv.org/abs/2607.14656v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.14656v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-28T22:39:28Z</updated>
+    <link href="https://arxiv.org/abs/2607.14656v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.14656v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We prove that no single-pass semi-streaming algorithm (deterministic or randomized) can achieve a better-than-half approximation to the maximum matching problem. This implies the optimality of the naive greedy algorithm, answering an outstanding open question in the graph streaming literature since the introduction of the model over two decades ago.
   Our proof follows the "blueprint framework" introduced previously by the authors, which reduced proving lower bounds for semi-streaming matching to constructing certain combinatorial objects called blueprints. We present an optimal construction of blueprints that when used in this framework implies our semi-streaming matching lower bound.
   Our results also imply that the optimal competitive ratio of online matching with preemption is half, again matching the naive greedy algorithm, settling this open question as well.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-16T07:22:45Z</published>
-    <arxiv:comment>23 pages, 3 figures. Version 2: Fixed typos and minor language issues throughout</arxiv:comment>
+    <arxiv:comment>42 pages, 10 figures. Version 3: major update to the text to include more details and further discussion of prior work</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Sepehr Assadi</name>
@@ -5106,17 +5107,17 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.15737v1</id>
-    <title>NP-Hardness of Connected Components Reconfiguration under Component Jumping on Caterpillar Graphs</title>
-    <updated>2026-07-17T08:17:32Z</updated>
-    <link href="https://arxiv.org/abs/2607.15737v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.15737v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study the Connected Components Reconfiguration problem (CCR), in which connected components on a graph are transformed according to a specified reconfiguration rule. CCR generalizes Independent Set Reconfiguration by treating tokens not as individual vertices but as connected components of prescribed sizes. Among the variants of CCR, we focus on the component-jumping model, denoted by \CCRCJ. Nakahata.\ introduced this problem and showed that the decision problem for \CCRCJ~can be solved in $O(n^2)$ time on path graphs for arbitrary component sizes, and in polynomial time on chordal graphs when all connected components have the same size. However, the complexity on chordal graphs under a multiset size constraint remained open.
-  In this paper, we study this multiset version of \CCRCJ~from both complexity-theoretic and algorithmic viewpoints. First, we prove that \CCRCJ~is NP-hard even on caterpillar graphs, which is a very restricted subclass of trees and chordal graphs minimally above path graphs. This result immediately implies NP-hardness for chordal graphs under a multiset size constraint, thereby resolving Nakahata's open problem on chordal graphs under multiset size constraints. Second, we revisit \CCRCJ~on path graphs. We improve the previous $O(n^2)$-time algorithm for the decision problem by giving an $O(n\log n)$-time decision algorithm. Moreover, when the instance has sufficiently large empty space, we show that there exists a reconfiguration sequence of length $O(n\log n)$, and such a sequence can be output efficiently.</summary>
+    <id>http://arxiv.org/abs/2607.15737v2</id>
+    <title>Connected Components Reconfiguration on Trees: Hardness and Algorithms</title>
+    <updated>2026-11-28T23:29:26Z</updated>
+    <link href="https://arxiv.org/abs/2607.15737v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.15737v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Independent Set Reconfiguration asks whether a given independent set $S$ of a graph can be transformed into another independent set $T$ by a sequence of moves following a specified reconfiguration rule, while maintaining independence throughout. Recently, Nakahata [COCOON 25] introduced Connected Components Reconfiguration (CCR), which generalizes this problem by replacing individual selected vertices with connected components of prescribed sizes. In CCR, each move relocates one component while preserving its size and keeping all components vertex-disjoint and pairwise nonadjacent. We consider two reconfiguration rules: component jumping (CJ) and component sliding (CS). Under CJ, a component may be relocated to any connected vertex set satisfying the above conditions. CS additionally requires the union of the component's vertex sets before and after the move to induce a connected subgraph.
+  Nakahata showed that CCR under both CJ and CS is solvable in polynomial time on paths, and that CCR under CJ is solvable in linear time on chordal graphs when all components have the same size. However, Nakahata left open whether CCR under CJ and under CS is solvable in polynomial time on trees. In this paper, we answer this question in the negative. Specifically, we prove that CCR under CJ is NP-hard on caterpillars and on spiders, and that CCR under CS is NP-hard on spiders.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-17T08:17:32Z</published>
-    <arxiv:comment>28 pages,6 figures</arxiv:comment>
+    <arxiv:comment>Appears in the Proceedings of the 52nd International Conference on Current Trends in Theory and Practice of Computer Science (Sofsem 2027) 17 pages, 1 figure. Revised to match the camera-ready version; full proofs are included in the appendix</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Naoki Kitamura</name>
@@ -5126,6 +5127,9 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
     <author>
       <name>Yuya Terashima</name>
+    </author>
+    <author>
+      <name>Yota Otachi</name>
     </author>
     <author>
       <name>Taisuke Izumi</name>
@@ -5227,16 +5231,15 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.16163v2</id>
+    <id>http://arxiv.org/abs/2607.16163v3</id>
     <title>Revisiting Real-Time Interval and Throughput Maximization</title>
-    <updated>2026-07-22T20:52:53Z</updated>
-    <link href="https://arxiv.org/abs/2607.16163v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.16163v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Job throughput maximization is the central maximization problem in scheduling. Interval scheduling is the special case of throughput maximization when jobs are intervals and therefore there is no slack available in which to schedule a job. It is interesting to know to what extent results for interval scheduling can be extended to the more general throughput problem in the real-time model. For the unweighted and proportionally weighted throughput problem (where the weight or value $w_i$ of a job $J_i$ is its processing time $p_i$), there are constant competitive real-time scheduling algorithms using preemption with restarting. More generally, the result for proportionally weighted interval scheduling can be extended to C-Benevolent weight functions. We also introduce a new real-time model in which jobs are announced before the actual release time of a job. We show that with sufficient advance notice, we can obtain a constant competitive ratio for proportionally weighted throughput {\it without any preemption}.
-  However, this advance notice result does not extend to arbitrary C-Benevolent and D-Benevolent weight functions. Finally, we show that unlike interval scheduling, unweighted throughput using preemption with revoking admits no constant competitive ratio when the number of distinct processing times is unrestricted. More precisely, for instances with at most $k$ distinct processing times, we give a lower bound of $1/(k+1)$ and a deterministic $1/(2k)$-competitive algorithm.</summary>
+    <updated>2026-12-07T18:36:44Z</updated>
+    <link href="https://arxiv.org/abs/2607.16163v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.16163v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Job throughput maximization is the central maximization problem in scheduling. Interval scheduling is the special case of throughput maximization when jobs are intervals and therefore there is no slack available in which to schedule a job. For the unweighted throughput problem, Hoogeveen et al. provide an optimal 1/2-competitive real-time scheduling algorithm using preemption with restarting. We show that a deterministic constant competitive algorithm is impossible in the preemption with revoking model. More precisely, we show that for instances with at most $k$ distinct processing times, the optimal competitive ratio for the unweighted throughput problem is $1/(k+1)$. Fung obtains an optimal 1/4-competitive algorithm using preemption with revoking for the proportionally weighted throughput problem where the weight or value $w_i$ of a job $J_i$ is its processing time $p_i$. With modification of the Fung algorithm, the 1/4 competitive ratio for proportionally weighted throughput can be extended to all C-Benevolent weight functions. We also obtain an optimal 1/4-competitive algorithm for instances with identical processing times and arbitrary weights. By modifying Woeginger's algorithm for interval selection, we establish a 1/5-competitive algorithm for D-Benevolent weight functions in the preemption with restarting model. Since D-Benevolent functions include the unweighted case, restarting is necessary. We also introduce a new real-time model in which jobs are announced before the actual release time of a job. We show that with sufficient advance notice, we can obtain constant competitive ratios without any preemption for the throughput maximization problem for instances with C-Benevolent weight functions, and for instances with arbitrary weights when all processing times are identical. However, advance notice does not extend to any D-Benevolent weight function.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-17T17:43:35Z</published>
-    <arxiv:comment>arXiv admin note: text overlap with arXiv:2511.16023</arxiv:comment>
+    <arxiv:comment>28 pages, 11 figures</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Allan Borodin</name>
@@ -5449,16 +5452,19 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.17289v1</id>
-    <title>Online Sorting with Our Eyes Wide Shut</title>
-    <updated>2026-07-19T15:13:18Z</updated>
-    <link href="https://arxiv.org/abs/2607.17289v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.17289v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In Online Sorting, we are given an array $A$ of $n$ initially empty cells. At each time step $t\in[n]$, an element $x_t\in[0,1]$ arrives and must be placed irrevocably into an empty cell, without knowledge of future arrivals. The objective is to minimize the sum of absolute differences between elements assigned to adjacent cells. The problem has been studied under both adversarial and stochastic input models. For adversarial sequences, Aamand, Abrahamsen, Beretta, and Kleist (SODA'23) gave a tight $O\sqrt n)$-competitive algorithm, fully resolving the worst-case setting. For stochastic sequences, in which the elements are drawn i.i.d.\ from $U[0,1]$, Hu (SODA'26) gave an $\log n\cdot 2^{O(\log^* n)}$-competitive algorithm in expectation and proved an $Ω(\log n)$ lower bound, while Kalavas, Platanos, and Tolias (STACS'26) gave an $O(\log^2 n)$-competitive algorithm with high probability. Very recently, Hermansen (ESA'26) closed the remaining gap by designing an $O(\log n)$-competitive algorithm in expectation.
-  In this work, we study Random-Order Online Sorting, a model interpolating between the adversarial and stochastic settings, that was posed as a challenging open question by Hermansen (ESA'26). Here, the input is a multiset chosen adversarially, but its elements arrive in uniformly random order. We take a different point of view by solving the problem in rank space, and prove an $O(\log^2 n)$-competitive algorithm with high probability, matching the state-of-the-art high probability guarantee for the stochastic setting in this more general model. We also study a multidimensional generalization, which we call Random-Order Online TSP, and obtain an $O(\log^3 n)$-competitive algorithm with high probability.</summary>
+    <id>http://arxiv.org/abs/2607.17289v2</id>
+    <title>Random-Order Online Metric TSP</title>
+    <updated>2026-12-08T17:08:59Z</updated>
+    <link href="https://arxiv.org/abs/2607.17289v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.17289v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In Online Metric TSP, we are given a metric space $(M,d)$ and an array of $n$ initially empty cells. At each time step $t \in [n]$, a point $x_t \in M$ arrives and must be placed irrevocably into an empty cell, without knowledge of future arrivals. The goal is to minimize the total distance between points in adjacent cells. Online Sorting is the special case in which $M$ is the unit interval and $d(x,y)=|x-y|$. On adversarial inputs both problems force a polynomial competitive ratio, whereas for i.i.d.\ uniform inputs a logarithmic ratio is achievable.
+  We initiate the study of Online Metric TSP in the random-order model, in which an adversary chooses the multiset of points but the points arrive in uniformly random order. We show that random order suffices to obtain logarithmic guarantees in every metric space. First, we give an $O(\log n)$-competitive algorithm in expectation for Random-Order Online Metric TSP, which is tight even on the line. Second, we show that any $α$-competitive algorithm with high probability for Random-Order Online Sorting yields an $O(α\log n)$-competitive algorithm with high probability for Random-Order Online Metric TSP. Combined with the recent $O(\log n)$ bound of Fan and Kang for Random-Order Online Sorting, this gives an $O(\log^2 n)$-competitive algorithm with high probability.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-19T15:13:18Z</published>
     <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Daniel Anker Hermansen</name>
+    </author>
     <author>
       <name>Charalampos Platanos</name>
     </author>
@@ -5784,12 +5790,12 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.18739v1</id>
+    <id>http://arxiv.org/abs/2607.18739v2</id>
     <title>Indexing Range Maximum-Sum Segment Queries with Offsets</title>
-    <updated>2026-07-21T05:57:56Z</updated>
-    <link href="https://arxiv.org/abs/2607.18739v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.18739v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Given an array of $n$ real numbers, the maximum segment sum (MSS) problem is to find a contiguous subarray that has the largest sum. While the MSS problem can be solved optimally with Kadane's algorithm in $O(n)$ time, the study of its indexing version spawned new extensions such as (a) retrieving the MSS after subtracting a query offset parameter for all array entries or (b) retrieving the MSS for arbitrary query ranges. We here study the combination of both problems (a) and (b), which requires retrieving the MSS for arbitrary query ranges after subtracting a query offset parameter for all array entries. For that, we present an index whose query time is only slower than the best known for (a) by a factor of $O(\log n)$. In detail, our index uses $O(n \log n)$ space, supports queries in $O(\log^2 n)$ time, and can be constructed in $O(n \log^3 n)$ time. More generally, for every integer $d$ with $1\le d\le\lceil\log_2 n\rceil$, we give an $O(dn)$-space index with $O(dn^{1/d}\log n)$ query time; in particular, for every fixed $\varepsilon&gt;0$, we obtain linear space and $O(n^\varepsilon\log n)$ query time. As side results, we obtain the same time-space trade-off in terms of the number of runs of a run-length encoded input, deduce a solution for (a) that works in run-length compressed space and time, and prove a tight $Θ(n^{2/3})$ bound on the number of non-compatible offsets for binary arrays. Finally, we give supportive lower bounds for our query problem, showing that there is only a polylogarithmic gap of improvement left.</summary>
+    <updated>2026-12-15T03:42:00Z</updated>
+    <link href="https://arxiv.org/abs/2607.18739v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.18739v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Given an array of $n$ real numbers, the maximum segment sum (MSS) problem is to find a contiguous subarray that has the largest sum. While the MSS problem can be solved optimally with Kadane's algorithm in $O(n)$ time, the study of its indexing version spawned new extensions such as (a) retrieving the MSS after subtracting a query offset parameter for all array entries or (b) retrieving the MSS for arbitrary query ranges. We here study the combination of both problems (a) and (b), which requires retrieving the MSS for arbitrary query ranges after subtracting a query offset parameter for all array entries. For that, we present an index whose query time is only slower than the best known for (a) by a factor of $O(\log n)$. In detail, our index uses $O(n \log n)$ space, supports queries in $O(\log^2 n)$ time, and can be constructed in $O(n\log n)$ time. More generally, for every integer $d$ with $1\le d\le\lceil\log_2 n\rceil$, we give an $O(dn)$-space index with $O(dn^{1/d}\log n)$ query time; in particular, for every fixed $\varepsilon&gt;0$, we obtain linear space and $O(n^\varepsilon\log n)$ query time. As side results, we observe that the geometric framework of Bernholt et al. yields a linear-time construction of the best known index for (a), obtain the same time--space trade-off in terms of the number of runs of a run-length encoded input, deduce a solution for (a) that works in run-length compressed space and time, and prove a tight $Θ(n^{2/3})$ bound on the number of non-compatible offsets for binary arrays. Finally we give supportive lower bounds for our query problem, showing that there is only a polylogarithmic gap of improvement left.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-21T05:57:56Z</published>
     <arxiv:comment>Full version of the SWAT 2026 conference paper</arxiv:comment>
@@ -6680,13 +6686,13 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.22840v1</id>
-    <title>The Knapsack Secretary Problem is Strictly Harder Than the Secretary Problem</title>
-    <updated>2026-07-24T18:30:55Z</updated>
-    <link href="https://arxiv.org/abs/2607.22840v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.22840v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The knapsack secretary problem is a generalization of the classical secretary problem where the accepted items must satisfy a knapsack constraint. A line of work has developed constant-competitive algorithms for this problem, with successive improvements culminating in the current best-known competitive ratio of $0.153$. A natural open question was whether the optimal $1/e$ competitive ratio for the classical secretary problem is also achievable for the knapsack secretary problem.
-  We answer this question negatively by showing that no $(1/e - 0.0001)$-competitive algorithm exists for the knapsack secretary problem. The analysis of the family of hard instances we construct proceeds in three steps. First, we reduce the cardinal problem on these instances to an almost-ordinal problem. Second, we formulate a linear program that captures the performance of almost-ordinal algorithms on this instance family. Finally, we exhibit a feasible dual solution whose objective value is strictly below $1/e$. We also give an algorithm that improves the best-known competitive ratio from $0.153$ to $0.178$.</summary>
+    <id>http://arxiv.org/abs/2607.22840v2</id>
+    <title>The Knapsack Secretary Problem is Strictly Harder Than Matroid Secretary</title>
+    <updated>2026-12-04T21:45:13Z</updated>
+    <link href="https://arxiv.org/abs/2607.22840v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.22840v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The knapsack secretary problem is a generalization of the classical secretary problem where the accepted items must satisfy a knapsack constraint. A line of work has developed constant-competitive algorithms for this problem, with successive improvements culminating in the current best-known competitive ratio of $0.153$~\cite{klimm2025}. A natural open question was whether the optimal $1/e$ competitive ratio for the classical secretary problem is also achievable for the knapsack secretary problem.
+  We answer this question negatively by showing that no $(1/e - 0.001)$-competitive algorithm exists for the knapsack secretary problem. \textcolor{black}{Together with the recently established $1/e$ guarantee for matroid secretary~\cite{huang2026settling}, our impossibility result establishes a strict separation between knapsack and matroid secretary.} The analysis of the family of hard instances we construct proceeds in three steps. First, we reduce the cardinal problem on these instances to an almost-ordinal problem. Second, we formulate a linear program that captures the performance of almost-ordinal algorithms on this instance family. Finally, we exhibit a feasible dual solution whose objective value is strictly below $1/e$. We also give an algorithm that improves the best-known competitive ratio from $0.153$ to $0.178$.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-24T18:30:55Z</published>
     <arxiv:comment>39 pages</arxiv:comment>
@@ -6829,15 +6835,15 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.23359v1</id>
+    <id>http://arxiv.org/abs/2607.23359v2</id>
     <title>Pricing Pandora's Boxes: Revenue Maximization in Sequential Information Acquisition</title>
-    <updated>2026-07-25T20:53:40Z</updated>
-    <link href="https://arxiv.org/abs/2607.23359v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.23359v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study a mechanism design problem in which a seller controls access to information about a set of stochastic alternatives, and a buyer sequentially acquires information in order to choose a single alternative with high value. The value distributions of the alternatives are known to both parties. The seller posts non adaptive prices for revealing each alternative's realized value, and the buyer responds optimally by following a Pandora's Box strategy: deciding which alternatives to inspect and when to stop by accepting the best inspected alternative. The seller's goal is to maximize his expected revenue, i.e. the total payment collected from all inspections.
-  We study the revenue objective through the lens of simplicity versus optimality. Our main result is that a simple and efficiently computable pricing scheme obtains a 4 approximation in the worst case to the optimal revenue. This pricing rule equalizes the Weitzman indices across all alternatives. In contrast, we show that equalizing the prices themselves can be an unbounded factor worse than the optimum. Furthermore, for several natural special cases, including identically distributed alternatives and monotone hazard rate distributions, we fully characterize the optimal pricing.
-  Finally, we also study a variant of our model under optional inspection, where the buyer may select an alternative without observing its realization. In this setting, we obtain an n/(n-1) approximation for the special case of n identically distributed alternatives, as well as a 2 approximation for the special case where each alternative's value distribution has support size two.
-  Overall, our results highlight both the computational challenges and the power of simple pricing schemes in selling information to a sequential searcher.</summary>
+    <updated>2026-12-08T22:23:21Z</updated>
+    <link href="https://arxiv.org/abs/2607.23359v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.23359v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study a mechanism design problem in which a seller controls access to information about a set of stochastic alternatives, and a buyer sequentially acquires information to choose a single alternative with high value. The value distributions of the alternatives are known to both parties. The seller posts non-adaptive prices for revealing each alternative's realized value, and the buyer responds optimally by following a Pandora's Box strategy---deciding which alternatives to inspect and when to stop by accepting the best inspected alternative. The seller's goal is to maximize his expected revenue.
+  We study the revenue objective through the lens of simplicity versus optimality. We show that a simple and efficiently computable pricing scheme that equalizes the Weitzman indices across all alternatives obtains a $4$-approximation in the worst case, while a multilevel generalization yields a PTAS for finite-support distributions. Furthermore, for several natural special cases, we fully characterize the optimal pricing.
+  In contrast to uniform-index pricing, requiring the prices themselves to be uniform incurs a tight $Θ(\log n)$ loss in the worst case, where $n$ denotes the number of alternatives. On the positive side, this logarithmic guarantee is robust: uniform prices achieve an $O(\log n)$-approximation even when the buyer is allowed to select a set of alternatives from some arbitrary feasible family, and even if selection without inspection is allowed.
+  We obtain stronger guarantees for several structured extensions. Our PTAS extends to sellers with revelation costs and buyers with outside options, as well as to uniform and partition matroid selection constraints. Under optional inspection, we additionally obtain an $n/(n-1)$-approximation for identically distributed alternatives and a $2$-approximation for two-point distributions.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-25T20:53:40Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -7645,12 +7651,12 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.26388v2</id>
+    <id>http://arxiv.org/abs/2607.26388v3</id>
     <title>Sensitivity and Differential Privacy in Metric Voting with Distortion below Three</title>
-    <updated>2026-07-31T14:50:43Z</updated>
-    <link href="https://arxiv.org/abs/2607.26388v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.26388v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Voting rules aggregate individual preferences into collective decisions, but the rankings they receive contain only ordinal information. The metric distortion framework studies ordinal voting rules in settings where voters and candidates are embedded in an unknown metric space. Deterministic rules have optimal worst-case distortion $3$, while recent randomized rules break the $3$ barrier. We study whether such improvements can coexist with low worst-case sensitivity with respect to the Wasserstein distance of lotteries under one-voter deletion and approximate differential privacy under one-voter replacement. On the sensitivity side, we give a randomized rule with distortion at most $3-\varepsilon$ for an absolute constant $\varepsilon&gt;0$ and, for $m$ candidates and $n$ voters, a worst-case sensitivity bound of $O((\log m+1)/n)$. On the privacy side, for every $δ\in(0,1)$ and all $n$ above an absolute constant, we construct a variant rule whose mechanism releasing a single sampled winner has distortion at most $3-\varepsilon$ and is $(O((\log m+\log(1/δ)+1)/n),δ)$-differentially private. Both constructions use the same family of Gibbs distributions over constant-size candidate lists, with only the temperature parameter differing between the sensitivity and differential-privacy guarantees. Our analysis builds on the biased-metric viewpoint behind the recent improvement over the $3$ barrier and proves a stability property for the biased-metric ratio.</summary>
+    <updated>2026-12-13T14:47:26Z</updated>
+    <link href="https://arxiv.org/abs/2607.26388v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.26388v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Voting rules aggregate individual preferences into collective decisions, but the rankings they receive contain only ordinal information. In metric voting, voters and candidates are embedded in an unknown metric space, and metric distortion is defined as the worst-case ratio of the winner's expected average distance from the voters to the minimum over candidates. Deterministic rules have optimal worst-case distortion $3$, while recent randomized rules break the $3$ barrier. We study whether such improvements can coexist with low worst-case sensitivity with respect to the normalized Wasserstein distance of lotteries under one-voter deletion and approximate differential privacy under one-voter replacement. For $m$ candidates and $n$ voters, we give a rule that achieves distortion smaller than $3$ by an absolute constant and has worst-case sensitivity $O((\log m)/n)$ under deletion of a voter; also, releasing a single winner from the same rule is $(O((\log m)/n),1/n)$-differentially private. These results establish optimal rates for sensitivity and differential privacy under the distortion bound. The proposed rule samples from a distribution over constant-size candidate lists. Our analysis builds on the biased-metric viewpoint behind the recent improvement over the 3 barrier and proves a stability property for the biased-metric ratio.</summary>
     <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-29T01:46:09Z</published>
@@ -8274,16 +8280,17 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     <link rel="related" href="https://doi.org/10.4230/LIPIcs.ESA.2026.105" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.28240v1</id>
+    <id>http://arxiv.org/abs/2607.28240v2</id>
     <title>Improved Learning with Structure: Fine-Grained Complexity of Minimum Consistent Subset</title>
-    <updated>2026-07-30T14:06:17Z</updated>
-    <link href="https://arxiv.org/abs/2607.28240v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.28240v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-10T17:05:28Z</updated>
+    <link href="https://arxiv.org/abs/2607.28240v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.28240v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Instance selection is a vital technique for mitigating the computational bottlenecks of nearest-neighbor classification in large-scale supervised clustering. A classical theoretical formulation of this objective is the Minimum Consistent Subset (MCS) problem. While recent research has explored its complexity on unweighted graphs to uncover structural boundaries of tractability, arbitrary metric spaces are much more accurately modeled by (edge-)weighted graphs.
   In this paper, we develop a comprehensive fine-grained complexity map of MCS on both unweighted and weighted graphs. As our main result, we introduce a $3^{c \cdot(\mathrm{tw}+1)}\cdot n^{\mathrm{tw}+\mathcal{O}(1)}$ algorithm for $n$-vertex $c$-colored MCS instances on weighted graphs of treewidth $\mathrm{tw}$, substantially improving upon the previous state-of-the-art algorithm for unweighted MCS on trees both in terms of generality and running time. We complement this positive result with a series of lower bounds that rule out asymptotic improvements to the running time for both weighted and unweighted graphs under the Exponential Time Hypothesis (ETH). Moreover, we improve the recent slightly superexponential vertex-cover based algorithm for unweighted MCS (AAAI 2026) to a single-exponential one, and rule out further improvements to subexponential running times under the ETH. Together, our results strictly delineate the algorithmic boundaries of consistent subset selection across diverse metric structures.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-07-30T14:06:17Z</published>
+    <arxiv:comment>AAAI 2027</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Robert Ganian</name>
@@ -8374,11 +8381,11 @@ Within the bounded total-degree regime, this yields a deterministic polynomial-t
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2607.28574v4</id>
+    <id>http://arxiv.org/abs/2607.28574v5</id>
     <title>Finite Pinwheel Covering</title>
-    <updated>2026-10-07T17:48:55Z</updated>
-    <link href="https://arxiv.org/abs/2607.28574v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2607.28574v4" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-03T05:45:20Z</updated>
+    <link href="https://arxiv.org/abs/2607.28574v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.28574v5" rel="related" type="application/pdf" title="pdf"/>
     <summary>In perpetual scheduling theory, the Pinwheel Covering problem asks, given $n$ frequencies $f_i$, whether there exists an infinite schedule such that every $f_i$ consecutive entries contain at most one occurrence of $i\in [n]$. This models $n$ agents taking turns at executing a job, with a recovery period before working again. Pinwheel Covering is, in a sense, the dual of Pinwheel Packing (also known as Pinwheel Scheduling), which similarly asks for at least one occurrence of $i$ in every $f_i$ consecutive entries. The complexity of both problems is a major open question: both are known to be in PSPACE, but PSPACE-hardness remains unknown.
   Recently, a finite version of Pinwheel Packing requiring only $k$ occurrences of $i\in [n]$ was introduced by [Kanellopoulos et al., SODA 2026] and proven to be strongly NP-complete. In this work we introduce $k$-Visits Covering, the analogous finite version of Pinwheel Covering, establishing strong NP-completeness even for $k=2$. As a corollary, we obtain that a generalization of Pinwheel Covering with varying frequencies is strongly NP-hard. To the best of our knowledge, this is the first strong NP-hardness result in the covering setting. We complement these results with a linear-time algorithm for $2$-Visits Covering with two distinct frequencies and a randomized polynomial-time algorithm when the number of distinct frequencies is constant. Lastly, we study the density thresholds of $k$-Visits Covering and prove that no non-trivial density bounds exist, contrasting the finite packing version.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>

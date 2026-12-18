@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/KWZNoOdMs2iRr4+rWNlt/uIJbgg</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202506010000 TO 202506302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T23:01:01Z</updated>
+  <updated>2026-12-18T14:58:34Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202506010000+TO+202506302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>509</opensearch:totalResults>
@@ -682,11 +682,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2506.02564v2</id>
+    <id>http://arxiv.org/abs/2506.02564v3</id>
     <title>Mirror descent for constrained stochastic control problems</title>
-    <updated>2026-09-08T10:22:43Z</updated>
-    <link href="https://arxiv.org/abs/2506.02564v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2506.02564v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-25T09:18:23Z</updated>
+    <link href="https://arxiv.org/abs/2506.02564v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.02564v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>Mirror descent is a well established tool for solving convex optimization problems with convex constraints. This article introduces continuous-time mirror descent dynamics for approximating optimal Markov controls for stochastic control problems with the action space being bounded and convex. We show that if the Hamiltonian is uniformly convex in its action variable then mirror descent converges linearly while if it is uniformly strongly convex relative to an appropriate Bregman divergence, then the mirror flow converges exponentially. The two fundamental difficulties that must be overcome to prove such results are: first, the inherent lack of convexity of the map from Markov controls to the corresponding value function. Second, maintaining sufficient regularity of the value function and the Markov controls along the mirror descent updates. The first issue is handled using the performance difference lemma, while the second using careful Sobolev space estimates for the solutions of the associated linear PDEs. Finally, we complement the theoretical analysis with numerical experiments. We provide a model-based algorithm which uses finite difference discretization and discrete mirror descent updates. Empirical results confirm the theoretically predicted convergence rates. We also provide a model-free algorithm which uses martingale differences to learn the advantage rate function and applies this in the mirror descent updates of the policy.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-06-03T07:49:17Z</published>
@@ -1883,20 +1883,22 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2506.04644v3</id>
+    <id>http://arxiv.org/abs/2506.04644v4</id>
     <title>Gordian split links in the Gehring ropelength problem</title>
-    <updated>2026-08-06T15:18:13Z</updated>
-    <link href="https://arxiv.org/abs/2506.04644v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2506.04644v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-14T17:57:30Z</updated>
+    <link href="https://arxiv.org/abs/2506.04644v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.04644v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>A thick link is a link in $\mathbb{R}^3$ such that each component of the link lies at distance at least $1$ from every other component. Strengthening the notion of thickness, a thickly embedded link is a thick link whose open radius-$\tfrac{1}{2}$ normal disk bundles of all components are embedded. A thick homotopy is a link homotopy of a thick link that preserves thickness and total length throughout. A thick isotopy is a link isotopy of a thickly embedded link that preserves thick-embeddedness and total length throughout. We construct an isotopically Gordian split link, that is, a thickly embedded 4-component link which is topologically split but which cannot be split by a thick isotopy. This is the first time a Gordian split link is shown to exist in this most permissive setting where length trading between components is allowed. We then prove for the first time that local, non-global minima for Gehring ropelength exist. In particular, we construct a 2-component homotopically Gordian unlink, that is, a link in the link homotopy class of the unlink which cannot be split by any thick homotopy.</summary>
     <category term="math.GT" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-06-05T05:27:06Z</published>
-    <arxiv:comment>45 pages, 9 figures, 1 table. version 3: improved exposition, fixed some mistakes (most of them very minor)</arxiv:comment>
+    <arxiv:comment>45 pages, 9 figures, 1 table. version 4 and final version</arxiv:comment>
     <arxiv:primary_category term="math.GT"/>
     <author>
       <name>Friedrich Bauermeister</name>
     </author>
+    <arxiv:doi>10.4064/fm251117-9-9</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.4064/fm251117-9-9" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2506.04680v4</id>
@@ -3018,6 +3020,8 @@
     <author>
       <name>Nikolai Nikolov</name>
     </author>
+    <arxiv:doi>10.68381/jca34004</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca34004" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2506.07290v1</id>
@@ -3235,9 +3239,12 @@
     <published>2025-06-09T08:56:03Z</published>
     <arxiv:comment>10 pages</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>Electronic Journal of Linear Algebra, 2026</arxiv:journal_ref>
     <author>
       <name>Nguyen Thanh Son</name>
     </author>
+    <arxiv:doi>10.13001/ela.2026.10547</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.13001/ela.2026.10547" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2506.07622v1</id>
@@ -4346,12 +4353,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2506.09924v3</id>
+    <id>http://arxiv.org/abs/2506.09924v4</id>
     <title>On the Linear Programming Model for Dynamic Stochastic Matching and Its Application to Pricing</title>
-    <updated>2026-02-11T07:53:49Z</updated>
-    <link href="https://arxiv.org/abs/2506.09924v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2506.09924v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Important pricing problems in centralized matching markets -- such as carpooling, food delivery and freight shipping platforms -- often exhibit a bi-level structure. At the upper level, the platform sets prices for heterogeneous demand types (e.g., rides across origin-destination pairs, food delivery orders across restaurant-customer pairs, or less-than-truckload shipments). The lower level subsequently matches converted demands to minimize operational costs; for example, by pooling riders into shared vehicles or consolidating multiple orders into single courier or trailer routes. Motivated by these applications, we study the optimal value (cost) function of a linear programming model with respect to demand arrival rates, originally proposed by Aouad and Saritac (2022) for cost-minimizing dynamic stochastic matching under limited time. In particular, we study the concavity properties of this cost function. We show that it suffices for every optimal basic feasible solution of the linear program to be nondegenerate in order to guarantee weak concavity. Leveraging this insight, we further establish that weak concavity holds when all demand types have strictly positive unmatched rates -- a natural condition in stochastic environments when demands have limited patience -- and characterize conditions under which this property is satisfied in the fluid linear program. Building on these theoretical insights, we develop a Minorization-Maximization (MM) algorithm that exploits the resulting difference-of-concave structure of the pricing problem. The algorithm requires little stepsize tuning and delivers substantial performance improvements over projected gradient methods on a large-scale, real-world ridesharing dataset with thousands of rider types (origin-destination pairs). This makes it a compelling algorithmic choice for solving such pricing problems in practice.</summary>
+    <updated>2026-12-08T05:28:45Z</updated>
+    <link href="https://arxiv.org/abs/2506.09924v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.09924v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Important pricing problems in centralized matching markets -- such as ridesharing and food delivery platforms -- often exhibit a bilevel structure. At the upper level, the platform sets prices for heterogeneous demand types. At the lower level, the platform matches the resulting demand to minimize operational costs, for example, by pooling riders with similar itineraries into shared vehicles or consolidating multiple food delivery orders into a single courier route. Motivated by these applications, we investigate the optimal cost function of a dynamic stochastic matching problem with limited patience, focusing on its curvature properties with respect to demand arrival rates. We first establish that this cost function is weakly concave. We then investigate whether this property extends to a computationally tractable fluid linear programming relaxation originally proposed by Aouad and Saritac (2022). We show that weak concavity is guaranteed if the linear program admits a nondegenerate optimal basic feasible solution at each arrival-rate vector in the interior of the feasible domain. We further derive an equivalent sufficient condition in terms of strictly positive unmatched rates for all demand types -- a natural feature of stochastic matching systems with limited patience -- and characterize when this condition holds in the fluid linear program. Building on these theoretical insights, we develop a Minorization-Maximization (MM) algorithm that exploits the resulting difference-of-concave structure of the pricing problem with convergence guarantees. The algorithm requires no step-size tuning and substantially outperforms projected gradient methods on a large-scale, real-world ridesharing dataset involving thousands of rider types. These results highlight the practical value of the proposed approach for solving large-scale pricing problems in centralized dynamic matching markets.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-06-11T16:43:36Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -5760,16 +5767,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2506.12543v1</id>
+    <id>http://arxiv.org/abs/2506.12543v2</id>
     <title>Is your batch size the problem? Revisiting the Adam-SGD gap in language modeling</title>
-    <updated>2025-06-14T15:37:31Z</updated>
-    <link href="https://arxiv.org/abs/2506.12543v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2506.12543v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Adam is known to perform significantly better than Stochastic Gradient Descent (SGD) in language models, a phenomenon for which a number of explanations have been proposed. In this work, we revisit this "optimizer gap" through a series of comprehensively tuned baseline training runs for language modeling with Transformers. We exhaustively study how momentum, gradient clipping, and batch size affect the gap between SGD and Adam. Our empirical findings show that SGD with momentum can actually perform similarly to Adam in small-batch settings, if tuned correctly. We revisit existing explanations for Adam's advantage, including heavy-tailed class imbalance, directional sharpness, and Hessian heterogeneity, which struggle to directly explain this phenomenon. Towards bridging this gap in our understanding, by analyzing our Transformer training runs and simple quadratic settings inspired by the literature, we provide new insights, driven by stochastic differential equation models, into the role of batch size on the training dynamics.</summary>
+    <updated>2026-12-07T23:02:55Z</updated>
+    <link href="https://arxiv.org/abs/2506.12543v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.12543v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Adam is often observed to significantly outperform Stochastic Gradient Descent~(SGD) on Transformer-based language models, a phenomenon that has puzzled optimization researchers for years and for which several explanations have been proposed. In this work, we revisit this ``optimizer gap'' by training over 1000 Transformer language models and studying how batch size, training budget, model scale, momentum, and gradient clipping affect rankings. The resulting picture is not a monolithic Adam-SGD separation: at a fixed token budget, SGD is inefficient compared to Adam when common batch size values are used; however, while Adam's performance is only marginally affected when reducing the batch size, well-tuned SGD quickly catches up in this regime, drastically shrinking the gap. Interestingly, SignSGD with momentum behaves similarly to Adam as the batch size varies. We revisit existing explanations for the optimizer gap, including heavy-tailed class imbalance, directional sharpness, and heterogeneity. These lenses describe important aspects of SGD failure, but do not explain why increasing stochasticity can shrink the Adam-SGD gap without performance deterioration. Motivated by this, we study SignSGD as the simplest algorithm that exhibits the relevant batch-size dependence. Combining intuition from stochastic differential equations with nonconvex bounds, we isolate a simple mechanism directly affecting convergence rates: signed methods have a batch-dependent mean update, whereas unclipped SGD's drift is unchanged by batch size.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-06-14T15:37:31Z</published>
-    <arxiv:comment>Short version accepted at the 2025 HiLD Workshop at ICML</arxiv:comment>
+    <arxiv:comment>Short version accepted at the 2025 HiLD Workshop at ICML v2 accepted at TMLR: https://openreview.net/forum?id=1spcnOJogl</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Teodora Srećković</name>
@@ -6941,11 +6948,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2506.15216v2</id>
+    <id>http://arxiv.org/abs/2506.15216v3</id>
     <title>Contribution of expert aggregation to temperature prediction part II: Second order bounds with sleeping experts</title>
-    <updated>2026-07-13T13:23:27Z</updated>
-    <link href="https://arxiv.org/abs/2506.15216v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2506.15216v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-13T16:17:32Z</updated>
+    <link href="https://arxiv.org/abs/2506.15216v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.15216v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this paper we improve on the temperature predictions made with (online) Expert Aggregation (EA) [Cesa-Bianchi and Lugosi, 2006] in Part I. In particular, we make the aggregation more reactive, whilst maintaining at least the same root mean squared error and reducing the number of large errors. We have achieved this by using the Sleeping Expert Framework (SEF) [Freund et al., 1997, Devaine et al., 2013], which allows the more efficient use of biased experts (bad on average but which may be good at some point). To deal with the fact that, unlike in Devaine et al. [2013], we do not know in advance when to use these biased experts, we resorted to gradient boosted regression trees [Chen and Guestrin, 2016] and provide regret bounds against sequences of experts [Mourtada and Maillard, 2017] which take into account this uncertainty. We applied this in a fully online way on BOA [Wintenberger, 2024], an adaptive aggregation with second order regret bounds, which had the best results in Part I. Finally, we made a meta-aggregation with the EA follow the leader. This chooses whether or not to use the SEF in order to limit the possible noise added by the SEF.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-06-18T07:52:32Z</published>
@@ -8221,12 +8228,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2506.18075v5</id>
+    <id>http://arxiv.org/abs/2506.18075v6</id>
     <title>On the Linear Speedup of the Push-Pull Method for Decentralized Optimization over Digraphs</title>
-    <updated>2026-07-22T03:00:03Z</updated>
-    <link href="https://arxiv.org/abs/2506.18075v5" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2506.18075v5" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The linear speedup property is essential for demonstrating the advantage of distributed algorithms over their single-node counterparts. In this paper, we study the stochastic Push-Pull method, a widely adopted decentralized optimization algorithm over directed graphs (digraphs). Unlike methods that rely solely on row-stochastic or column-stochastic mixing matrices, Push-Pull avoids nonlinear correction and has shown superior empirical performance across a variety of settings. However, its theoretical analysis remains challenging, and the linear speedup property has not been generally establishe--revealing a significant gap between empirical success and limited theoretical understanding. To bridge this gap, we propose a novel analysis framework and prove that Push-Pull achieves linear speedup over arbitrary strongly connected digraphs. Our results provide the comprehensive theoretical understanding for stochastic Push-Pull, aligning its theory with empirical performance. Code: https://github.com/pkumelon/PushPull.</summary>
+    <updated>2026-12-10T07:06:54Z</updated>
+    <link href="https://arxiv.org/abs/2506.18075v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.18075v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The linear speedup property is essential for demonstrating the advantage of distributed algorithms over their single-node counterparts. This paper studies the stochastic Push-Pull method, a widely adopted decentralized optimization algorithm for directed graphs (digraphs). Unlike methods that rely on Push-Only or Pull-Only communications, Push-Pull avoids nonlinear correction and has shown superior empirical performance across various settings. Despite its success, whether Push-Pull achieves linear speedup has remained an open question, revealing a significant gap between its empirical performance and theoretical understanding. Using a multi-step descent analysis, we show that stochastic Push-Pull achieves linear speedup on strongly connected digraphs once the iteration budget exceeds a network-dependent threshold. Our results provide a comprehensive theoretical understanding of the stochastic Push-Pull method, finally aligning its theoretical convergence with empirical performance. Code: https://github.com/pkumelon/PushPull.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-06-22T15:41:29Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -8590,15 +8597,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2506.19075v3</id>
+    <id>http://arxiv.org/abs/2506.19075v4</id>
     <title>First-Order Sparse Convex Optimization: Better Rates with Sparse Updates</title>
-    <updated>2026-03-19T15:35:07Z</updated>
-    <link href="https://arxiv.org/abs/2506.19075v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2506.19075v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>It was recently established that for convex optimization problems with sparse optimal solutions (be it entry-wise sparsity or matrix rank-wise sparsity) it is possible to design first-order methods with linear convergence rates that depend on an improved mixed-norm condition number of the form $\frac{β_1{}s}{α_2}$, where $β_1$ is the $\ell_1$-Lipschitz continuity constant of the gradient, $α_2$ is the $\ell_2$-quadratic growth constant, and $s$ is the sparsity of optimal solutions. However, beyond the improved convergence rate, these methods are unable to leverage the sparsity of optimal solutions towards improving the runtime of each iteration as well, which may still be prohibitively high for high-dimensional problems. In this work, we establish that linear convergence rates which depend on this improved condition number can be obtained using only sparse updates, which may result in overall significantly improved running times. Moreover, our methods are considerably easier to implement.</summary>
+    <updated>2026-11-29T15:27:26Z</updated>
+    <link href="https://arxiv.org/abs/2506.19075v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.19075v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>It was recently established that for convex optimization problems with sparse optimal solutions (be it entry-wise sparsity or matrix rank-wise sparsity), it is possible to design first-order methods with linear convergence rates that depend on an improved mixed-norm condition number of the form $β_1 s/α_2$, where $β_1$ is the $\ell_1$-Lipschitz continuity constant of the gradient, $α_2$ is the $\ell_2$-quadratic growth constant, and $s$ is the sparsity of optimal solutions. However, these methods do not leverage the sparsity of optimal solutions towards also reducing the runtime of each iteration. In particular, for optimization over matrix nuclear norm balls, the existing methods rely on non-Euclidean proximal subproblems which, to the best of our knowledge, do not admit known efficient implementations. In this work, we establish that linear convergence rates depending on this improved condition number can be obtained using only sparse updates, which may result in significantly improved overall running times. For example, for nuclear-norm-constrained optimization, our method requires only low-rank SVD computations on each iteration. Moreover, our algorithms are considerably simpler to implement.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-06-23T19:44:37Z</published>
+    <arxiv:comment>This is a major revision. This version consider a more general model with weaker assumptions and with more robust convergence result</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Dan Garber</name>
@@ -9109,12 +9117,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2506.20335v3</id>
+    <id>http://arxiv.org/abs/2506.20335v4</id>
     <title>CLARSTA: A random subspace trust-region algorithm for convex-constrained derivative-free optimization</title>
-    <updated>2026-09-07T21:29:52Z</updated>
-    <link href="https://arxiv.org/abs/2506.20335v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2506.20335v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper proposes a random subspace trust-region algorithm for general convex-constrained derivative-free optimization (DFO) problems. Similar to previous random subspace DFO methods, the convergence of our algorithm requires a certain accuracy of models and a certain quality of subspaces. For model accuracy, we define a new class of models that is only required to provide reasonable accuracy on the projection of the constraint set onto the subspace. We provide a new geometry measure to make these models easy to analyze, construct, and manage. For subspace quality, we use a normalized random orthogonal projection matrix to provide a method to sample subspaces that preserve the first-order criticality measure by a certain fraction with a probability lower bound independent of the ambient dimension. Based on all these new theoretical results, we present an almost-sure liminf convergence result and an $\mathcal{O}(ε^{-2})$ expected iteration complexity analysis of our algorithm. Numerical experiments on problems with dimensions up to 10000 demonstrate the reliable performance of our algorithm in high dimensions.</summary>
+    <updated>2026-12-16T07:44:35Z</updated>
+    <link href="https://arxiv.org/abs/2506.20335v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.20335v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper proposes a random subspace trust-region algorithm for general convex-constrained derivative-free optimization (DFO) problems. Similar to previous random subspace DFO methods, the convergence of our algorithm requires a certain accuracy of models and a certain quality of subspaces. For model accuracy, we define a new class of models that is only required to provide reasonable accuracy on the projection of the constraint set onto the subspace. We provide a new geometry measure to make these models easy to analyze, construct, and manage. For subspace quality, we use a normalized random orthogonal projection matrix to provide a method to sample subspaces that preserve the first-order criticality measure by a certain fraction with a probability lower bound independent of the ambient dimension. We show that, with the stopping test disabled, almost surely either the first-order criticality measure has liminf zero or the sum of the trust-region radii is finite. We also give an $\mathcal{O}(ε^{-2})$ bound on the expected number of iterations until an iterate with criticality measure less than $ε$ is found or the stopping test is triggered. Numerical results demonstrate the reliable performance of our algorithm in dimensions up to $1000$ with three-dimensional subspaces and up to $10000$ with one-dimensional subspaces.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-06-25T11:44:32Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -9557,12 +9565,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2506.21470v1</id>
-    <title>Linear and Second-order-cone Valid Inequalities for Problems with Storage</title>
-    <updated>2025-06-26T16:58:47Z</updated>
-    <link href="https://arxiv.org/abs/2506.21470v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2506.21470v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Batteries are playing an increasingly central role as distributed energy resources in the shift toward power systems dominated by renewable energy sources. However, existing battery models must invariably rely on complementarity constraints to prevent simultaneous charging and discharging, rendering models of a disjunctive nature and NP-hard. In this paper, we analyze the disjunctive structure of the battery's feasible operational set and uncover a submodularity property in its extreme power trajectories. Leveraging this structure, we propose a systematic approach to derive linear valid inequalities that define facets of the convex hull of the battery's feasible operational set, including a distinguished family that generalizes and dominates existing formulations in the literature. To evaluate the practical utility of these inequalities, we conduct computational experiments on two representative problems whose continuous relaxations frequently result in simultaneous charge and discharge: energy arbitrage under negative prices and set-point tracking. For the latter, we further introduce second-order cone inequalities that remarkably and efficiently reduce simultaneous charging and discharging. Our results highlight the potential of structured relaxations to enhance the tractability and fidelity of battery models in optimization-based energy system tools.</summary>
+    <id>http://arxiv.org/abs/2506.21470v2</id>
+    <title>The Polyhedral Structure of Energy Storage Operations: Convex Hull and Valid Inequalities</title>
+    <updated>2026-11-18T20:33:05Z</updated>
+    <link href="https://arxiv.org/abs/2506.21470v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.21470v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Energy storage models rely on complementarity constraints to prevent simultaneous charging and discharging, which turn them into disjunctive, nonconvex programs. Their linear relaxations, widely used in power system operation and planning, often violate these constraints. This paper studies the polyhedral structure of the multi-period operational set of a storage unit with conversion losses. We characterize the extreme points of its convex hull and show that, over any sub-horizon, the maximum energy that can be charged, or discharged, during a subset of periods is a submodular function of that subset, computable by a greedy rule. This structure yields an exponential family of linear valid inequalities, which we strengthen with the continuous power variables, and for which we establish necessary and sufficient conditions to define facets of the convex hull. The family contains inequalities that strictly dominate the storage capacity inequalities available in the literature. We further develop a separation algorithm that computes all the coefficients of a cut in linear time and can be made exact over contiguous sets of periods, together with a lifting procedure for the cuts that fail a facet condition. In 2000 instances of energy arbitrage with negative prices, the linear relaxation strengthened with the separated cuts returns an optimal schedule, free of simultaneous charging and discharging, in every instance, mostly after a single round of separation, whereas the strongest linear relaxation in the literature charges and discharges simultaneously in 43% to 77% of them.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-06-26T16:58:47Z</published>
     <arxiv:primary_category term="math.OC"/>

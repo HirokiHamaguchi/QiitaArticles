@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/6Kl8xVinG6tr82fcUQnA4OQOAKA</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202410010000 TO 202410312359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T22:46:44Z</updated>
+  <updated>2026-12-18T14:57:21Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202410010000+TO+202410312359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>592</opensearch:totalResults>
@@ -132,6 +132,7 @@
     <published>2024-10-28T18:02:47Z</published>
     <arxiv:comment>25 pages</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Convex Anal. 32 (2025) 199-226</arxiv:journal_ref>
     <author>
       <name>Luis Briceño-Arias</name>
     </author>
@@ -141,6 +142,8 @@
     <author>
       <name>Emilio Vilches</name>
     </author>
+    <arxiv:doi>10.68381/jca32013</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca32013" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2410.21466v1</id>
@@ -427,20 +430,22 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2410.21886v1</id>
+    <id>http://arxiv.org/abs/2410.21886v2</id>
     <title>Bayesian Optimization for Hyperparameters Tuning in Neural Networks</title>
-    <updated>2024-10-29T09:23:24Z</updated>
-    <link href="https://arxiv.org/abs/2410.21886v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2410.21886v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This study investigates the application of Bayesian Optimization (BO) for the hyperparameter tuning of neural networks, specifically targeting the enhancement of Convolutional Neural Networks (CNN) for image classification tasks. Bayesian Optimization is a derivative-free global optimization method suitable for expensive black-box functions with continuous inputs and limited evaluation budgets. The BO algorithm leverages Gaussian Process regression and acquisition functions like Upper Confidence Bound (UCB) and Expected Improvement (EI) to identify optimal configurations effectively. Using the Ax and BOTorch frameworks, this work demonstrates the efficiency of BO in reducing the number of hyperparameter tuning trials while achieving competitive model performance. Experimental outcomes reveal that BO effectively balances exploration and exploitation, converging rapidly towards optimal settings for CNN architectures. This approach underlines the potential of BO in automating neural network tuning, contributing to improved accuracy and computational efficiency in machine learning pipelines.</summary>
+    <updated>2026-12-01T12:46:51Z</updated>
+    <link href="https://arxiv.org/abs/2410.21886v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21886v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While neural network performance depends on integer hyperparameters like layer widths, depth, and batch size, finding good configurations is costly since every evaluation requires a full training run. Bayesian Optimization (BO) with a Gaussian Process (GP) surrogate is commonly used for such expensive, black-box, non-differentiable objectives. Often, integer hyperparameters are relaxed to real numbers and rounded at the acquisition optimum. However, this Relax-and-Round (RR) strategy can re-propose already-evaluated configurations, wasting training runs. We study when RR actually hurts and what its alternatives cost, comparing eight integer-handling variants in Ax/BoTorch (seven sharing one surrogate) with seven Hyperparameter Optimization (HPO) baselines across 36 synthetic tasks, 20 tabular neural network HPO benchmarks, and a CIFAR-10 Convolutional Neural Network (CNN), totaling ~31,000 paired runs. Our experiments show that: (1) RR barely changes final regret but delays search by about four evaluations because the relaxed acquisition often peaks inside an evaluated point's cell, and neither Ax's native deduplication nor replacing proposals with the best unobserved neighbor (on 2D tasks) removes this delay; (2) RR wastes up to 49% of trials on coarse grids and 63% under exploitative acquisitions, primarily from failing to exclude observed points, with rounding adding up to ~7 percentage points; and (3) GP lengthscales modulate this waste, though fixing or bounding them does not eliminate it. We also identify duplicates at boundary optima of mixed spaces, which only excluding observed points avoids. Finally, on CIFAR-10, all methods finish within 0.35 percentage points of test accuracy (comparable to seed noise). Thus, optimizing the acquisition over the grid avoids the delay, and excluding observed points eliminates waste at no cost in regret.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-10-29T09:23:24Z</published>
-    <arxiv:comment>Bachelor Thesis in Optimization for Machine Learning, 57 pages</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Gabriele Onorato</name>
+    </author>
+    <author>
+      <name>Giampaolo Liuzzi</name>
     </author>
   </entry>
   <entry>
@@ -483,22 +488,22 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2410.22009v4</id>
+    <id>http://arxiv.org/abs/2410.22009v5</id>
     <title>On uniqueness in structured model learning</title>
-    <updated>2026-02-16T10:34:03Z</updated>
-    <link href="https://arxiv.org/abs/2410.22009v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2410.22009v4" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper addresses the problem of uniqueness in learning physical laws for systems of partial differential equations (PDEs). Contrary to most existing approaches, it considers a framework of structured model learning, where existing, approximately correct physical models are augmented with components that are learned from data. The main results of the paper are a uniqueness and a convergence result that cover a large class of PDEs and a suitable class of neural networks used for approximating the unknown model components. The uniqueness result shows that, in the limit of full, noiseless measurements, a unique identification of the unknown model components as functions is possible as classical regularization-minimizing solutions of the PDE system. This result is complemented by a convergence result showing that model components learned as parameterized neural networks from incomplete, noisy measurements approximate the regularization-minimizing solutions of the PDE system in the limit. These results are possible under specific properties of the approximating neural networks and due to a dedicated choice of regularization. With this, a practical contribution of this analytic paper is to provide a class of model learning frameworks different to standard settings where uniqueness can be expected in the limit of full measurements.</summary>
+    <updated>2026-11-27T14:25:29Z</updated>
+    <link href="https://arxiv.org/abs/2410.22009v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.22009v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper addresses the problem of uniqueness in learning physical laws for systems of partial differential equations (PDEs). Contrary to most existing approaches, it considers a framework of structured model learning, where existing, approximately correct physical models are augmented with components that are learned from data. The main results of the paper are a uniqueness and a consistency result that cover a large class of PDEs and a suitable class of neural networks used for approximating the unknown model components. The uniqueness result shows that, in the limit of full, noiseless measurements, a unique identification of the unknown model components as functions is possible as classical regularization-minimizing solutions of the PDE system. These reproduce the data-generating dynamics along the states visited by the data, while their behavior elsewhere is determined by the choice of regularization. This result is complemented by a consistency result showing that model components learned as parameterized neural networks from incomplete, noisy measurements approximate the regularization-minimizing solutions of the PDE system in the limit. These results are possible under specific properties of the approximating neural networks and due to a dedicated choice of regularization. With this, a practical contribution of this analytic paper is to provide a class of model learning frameworks different to standard settings where uniqueness can be expected in the limit of full measurements.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-10-29T12:56:39Z</published>
     <arxiv:primary_category term="math.OC"/>
     <author>
-      <name>Martin Holler</name>
+      <name>Erion Morina</name>
     </author>
     <author>
-      <name>Erion Morina</name>
+      <name>Martin Holler</name>
     </author>
   </entry>
   <entry>

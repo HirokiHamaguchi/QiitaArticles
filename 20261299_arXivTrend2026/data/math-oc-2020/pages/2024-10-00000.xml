@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/tzFuqVKWbITvY1c/kFSNwozHKqs</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202410010000 TO 202410312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:46:38Z</updated>
+  <updated>2026-12-18T14:57:16Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202410010000+TO+202410312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>592</opensearch:totalResults>
@@ -1255,16 +1255,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2410.02589v1</id>
-    <title>Expected Maximin Fairness in Max-Cut and other Combinatorial Optimization Problems</title>
-    <updated>2024-10-03T15:32:04Z</updated>
-    <link href="https://arxiv.org/abs/2410.02589v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2410.02589v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Maximin fairness is the ideal that the worst-off group (or individual) should be treated as well as possible. Literature on maximin fairness in various decision-making settings has grown in recent years, but theoretical results are sparse. In this paper, we explore the challenges inherent to maximin fairness in combinatorial optimization. We begin by showing that (1) optimal maximin-fair solutions are bounded by non-maximin-fair optimal solutions, and (2) stochastic maximin-fair solutions exceed their deterministic counterparts in expectation for a broad class of combinatorial optimization problems. In the remainder of the paper, we use the special case of Max-Cut to demonstrate challenges in defining and implementing maximin fairness.</summary>
+    <id>http://arxiv.org/abs/2410.02589v2</id>
+    <title>Stochastic Advantage in Minimax Group-Fair Combinatorial Optimization</title>
+    <updated>2026-12-14T19:27:05Z</updated>
+    <link href="https://arxiv.org/abs/2410.02589v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.02589v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Maximin objectives can be used to ensure that the utility incurred by the worst-off group (or individual) is as large as possible. In this paper, we explore the challenges inherent to maximin combinatorial optimization problems in which the minimum is taken over groups of stakeholders. We provide general results comparing (1) maximin-optimal and aggregate-optimal solutions, and (2) stochastic maximin-optimal solutions with their deterministic counterparts, and we connect stochastic solutions to temporal notions of performance or fairness. We provide an exact LP-based approach for the general stochastic problem and a deterministic greedy algorithm with approximation guarantees under a submodular assumption. We apply our algorithms and perform analysis for the special cases of facility location and Max-Cut.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-10-03T15:32:04Z</published>
+    <arxiv:comment>Comments: 43 pages. v2: title changed (previously "Expected Maximin Fairness in Max-Cut and other Combinatorial Optimization Problems")</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Jad Salem</name>
@@ -3731,9 +3732,12 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-10-09T21:34:58Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Convex Anal. 32 (2025) 789-800</arxiv:journal_ref>
     <author>
       <name>Biagio Ricceri</name>
     </author>
+    <arxiv:doi>10.68381/jca32039</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca32039" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2410.07488v1</id>
@@ -5542,17 +5546,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2410.10523v3</id>
+    <id>http://arxiv.org/abs/2410.10523v4</id>
     <title>Machine Learning for Inverse Problems and Data Assimilation</title>
-    <updated>2026-08-09T23:47:32Z</updated>
-    <link href="https://arxiv.org/abs/2410.10523v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2410.10523v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The aim of this book is to demonstrate the potential for ideas in machine learning to impact on the fields of inverse problems and data assimilation. The perspective is one that is primarily aimed at researchers from inverse problems and/or data assimilation who wish to see a mathematical presentation of machine learning as it pertains to their fields. As a by-product, we include a succinct mathematical treatment of various fundamental underpinning topics in machine learning, and adjacent areas of (computational) mathematics.</summary>
+    <updated>2026-12-10T18:24:56Z</updated>
+    <link href="https://arxiv.org/abs/2410.10523v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.10523v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Machine learning is changing how researchers combine mathematical models with data, in applications from medical imaging to weather and climate prediction. This book gives a unified mathematical account of these developments for inverse problems, where unknown parameters are inferred from indirect measurements, and data assimilation, where the evolving state of a dynamical system is estimated from sequential observations. Both are framed in Bayesian terms, enabling principled uncertainty quantification.
+  Parts I and II address these two topics in parallel, organized around four principal ideas: variational approximation, learning the prior, transport, and amortization. Part III gives a self-contained overview of the underpinning machine learning concepts: metrics, divergences, and scoring rules; neural networks and other function approximators; generative models; time-series forecasting; and optimization and sampling. Alongside established methods, the book presents previously unpublished foundations and highlights open research directions. Written for graduate students and researchers, it supports both application-led and theory-led study.</summary>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-10-14T14:01:35Z</published>
-    <arxiv:comment>377 pages</arxiv:comment>
+    <arxiv:comment>405 pages</arxiv:comment>
     <arxiv:primary_category term="stat.ML"/>
     <author>
       <name>Eviatar Bach</name>
@@ -6731,12 +6736,15 @@
     <published>2024-10-16T16:00:54Z</published>
     <arxiv:comment>22 pages</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>ESAIM: COCV 32 (2026) 82</arxiv:journal_ref>
     <author>
       <name>Felix L. Schwenninger</name>
     </author>
     <author>
       <name>Alexander A. Wierzba</name>
     </author>
+    <arxiv:doi>10.1051/cocv/2026062</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1051/cocv/2026062" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2410.12935v3</id>
@@ -7535,12 +7543,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2410.14443v3</id>
+    <id>http://arxiv.org/abs/2410.14443v4</id>
     <title>Sensitivity analysis for linear changes of the constraint matrix of a (mixed-integer) linear program</title>
-    <updated>2026-02-27T15:59:59Z</updated>
-    <link href="https://arxiv.org/abs/2410.14443v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2410.14443v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Understanding how the optimal value of an optimisation problem changes when its input data is modified is an old question in mathematical optimisation. This paper investigates the computation of the optimal values of a family of (possibly mixed-integer) linear optimisation problems in which the constraint matrix is subject to linear perturbations controlled by a scalar parameter that varies within a given interval. This is a largely unresolved question with the additional burden that the resulting value function may be largely irregular. We propose several bounding techniques that provide formal guarantees on the behaviour of the objective value across the entire parameter range. The proposed bounds rely on tools from robust optimisation, Lagrangian relaxation, and ad-hoc reformulations. Each method is assessed in terms of accuracy, precision, and computational performance. Experimental results on a large benchmark set show that the proposed bounding techniques effectively address this class of problems, delivering strong guarantees and good precision. In addition, we introduce a spatial branch-and-bound algorithm that incorporates these bounds to compute an anytime approximation of the value function within a given error tolerance, and we analyse its computational performance.</summary>
+    <updated>2026-11-27T19:41:46Z</updated>
+    <link href="https://arxiv.org/abs/2410.14443v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.14443v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Understanding how the optimal value of an optimisation problem changes when its input data is modified is an old question in mathematical optimisation. This paper investigates the computation of the optimal values of a family of (possibly mixed-integer) linear optimisation problems in which the constraint matrix is subject to linear perturbations controlled by a scalar parameter that varies within a given interval. This is a largely unresolved question with the additional burden that the resulting value function may be largely irregular. We propose several bounding techniques that provide formal guarantees on the behaviour of the objective value across the entire parameter range. The proposed bounds rely on tools from robust optimisation, Lagrangian relaxation, and ad-hoc reformulations. Each method is assessed in terms of accuracy, precision, and computational performance. Experimental results on synthetic instances derived from Netlib and MIPLIB and on 126 mixed-integer instances from seven application domains show that the proposed bounding techniques effectively address this class of problems, delivering strong guarantees and good precision. In addition, we introduce an adaptive refinement algorithm that incorporates these bounds to compute an anytime approximation of the value function within a given error tolerance, and we analyse its computational performance.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-10-18T13:02:11Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -9122,6 +9130,7 @@
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-10-22T07:41:39Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Convex Anal. 32 (2025) 227-262</arxiv:journal_ref>
     <author>
       <name>Jean-Philippe Chancelier</name>
       <arxiv:affiliation>CERMICS</arxiv:affiliation>
@@ -9130,6 +9139,8 @@
       <name>Michel de Lara</name>
       <arxiv:affiliation>CERMICS</arxiv:affiliation>
     </author>
+    <arxiv:doi>10.68381/jca32014</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca32014" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2410.16793v1</id>

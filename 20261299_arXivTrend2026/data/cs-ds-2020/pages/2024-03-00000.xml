@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/d6VHIDDu69VR9mZidXjuEgMOpkI</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202403010000 TO 202403312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:18:09Z</updated>
+  <updated>2026-12-18T15:07:46Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202403010000+TO+202403312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>174</opensearch:totalResults>
@@ -1466,19 +1466,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2403.05943v3</id>
+    <id>http://arxiv.org/abs/2403.05943v4</id>
     <title>Path Cover, Hamiltonicity, and Independence Number: An FPT Perspective</title>
-    <updated>2026-03-06T17:28:52Z</updated>
-    <link href="https://arxiv.org/abs/2403.05943v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2403.05943v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The classic theorem of Gallai and Milgram (1960) generalizes several fundamental results in Graph Theory, such as Dilworth's theorem on posets and Kőnig's theorem on matchings in bipartite graphs. The theorem asserts that for every graph G, the vertex set of G can be partitioned into at most α(G) vertex-disjoint paths, where α(G) is the maximum size of an independent set in G. The proof of the Gallai-Milgram theorem is constructive and yields a polynomial-time algorithm that computes a covering of G by at most α(G) vertex-disjoint paths. While the Gallai-Milgram theorem is tight, it was not known prior to our work whether deciding if a graph G could be covered by fewer than α(G) vertex-disjoint paths can be done in polynomial time. We resolve this question by proving the following algorithmic extension of the Gallai-Milgram theorem for undirected graphs: There is an algorithm that, for an n-vertex graph G and an integer parameter k \ge 1, runs in time 2^{2^{O(k^4\log{k})}} \cdot n^{O(1)} and outputs a path cover P of G together with
-  - a correct conclusion that P is a minimum-size path cover, or
-  - an independent set of size |P|+k, certifying that P contains at most α(G) - k paths.
-  The proof of our algorithmic extension of the Gallai-Milgram theorem is non-trivial and builds on several novel algorithmic ideas. One of the key subroutines in our algorithm is an FPT algorithm, parameterized by α(G), for deciding whether G contains a Hamiltonian path. This result is of independent interest - prior to our work no polynomial-time algorithm for deciding Hamiltonicity was known even for graphs with independence number at most three. Moreover, the algorithmic techniques we develop apply to a wide array of problems in undirected graphs, including Hamiltonian Cycle, Path Cover, Largest Linkage, and Topological Minor Containment.</summary>
+    <updated>2026-11-24T09:42:09Z</updated>
+    <link href="https://arxiv.org/abs/2403.05943v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.05943v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The classic theorem of Gallai and Milgram (1960) asserts that for every graph \(G\), the vertex set of \(G\) can be partitioned into at most \(α(G)\) vertex-disjoint paths, where \(α(G)\) is the maximum size of an independent set in \(G\). While the Gallai-Milgram theorem is tight, it was not known prior to our work whether deciding if a graph \(G\) could be covered by fewer than \(α(G)\) vertex-disjoint paths can be done in polynomial time.
+  We resolve this question by proving the following algorithmic extension of the Gallai-Milgram theorem for undirected graphs: There is an algorithm that, for an \(n\)-vertex graph \(G\) and an integer parameter \(k \ge 1\), runs in time \(2^{2^{\Oh(k^4\log{k})}} \cdot n^{\Oh(1)}\) and outputs a path cover \(\mathcal{P}\) of \(G\) together with either a correct conclusion that \(\mathcal{P}\) is a minimum-size path cover, or an independent set of size \(\lvert \mathcal{P}\rvert + k\), certifying that \(\mathcal{P}\) contains at most \(α(G) - k\) paths.
+  One of the key subroutines in our algorithm is a fixed-parameter tractable FPT algorithm, parameterized by \(α(G)\), for deciding whether \(G\) contains a Hamiltonian path. This result is of independent interest---prior to our work, no polynomial-time algorithm for deciding Hamiltonicity was known even for graphs with independence number at most three. Moreover, the algorithmic techniques we develop apply to a wide array of problems in undirected graphs, including Hamiltonian Cycle, Path Cover, Largest Linkage, and Topological Minor Containment. We show that all these problems are FPT when parameterized by the independence number of the graph.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-03-09T15:48:43Z</published>
-    <arxiv:comment>This is a joint paper combining the results of N. Jedličková and J. Kratochvíl, Hamiltonian path and Hamiltonian cycle are solvable in polynomial time in graphs of bounded independence number. CoRR, abs/2309.09228, 2023 and F. V. Fomin, P. A. Golovach, D. Sagunov, and K. Simonov, Hamiltonicity, path cover, and independence number: An FPT perspective. CoRR, abs/2403.05943, 2024</arxiv:comment>
+    <arxiv:comment>This is the full version of a STOC 2026 paper. This version fixes some minor mistakes and inconsistencies</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Fedor V. Fomin</name>

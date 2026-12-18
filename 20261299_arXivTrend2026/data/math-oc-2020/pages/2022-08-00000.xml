@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/ZsJfnReDZewHTQ5+nrWfXVI0InQ</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202208010000 TO 202208312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:42:58Z</updated>
+  <updated>2026-12-18T14:54:04Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202208010000+TO+202208312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>377</opensearch:totalResults>
@@ -5463,9 +5463,12 @@
     <published>2022-08-23T02:01:57Z</published>
     <arxiv:comment>Some typos corrected; Accepted in Journal of Convex Analysis; 30 pages</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>J. Convex Anal. 32 (2025) 1199-1226</arxiv:journal_ref>
     <author>
       <name>M. Marques Alves</name>
     </author>
+    <arxiv:doi>10.68381/jca32063</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.68381/jca32063" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2208.10691v1</id>
@@ -5678,11 +5681,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2208.11010v6</id>
+    <id>http://arxiv.org/abs/2208.11010v7</id>
     <title>Convex mixed-integer optimization with Frank-Wolfe methods</title>
-    <updated>2024-07-18T09:10:11Z</updated>
-    <link href="https://arxiv.org/abs/2208.11010v6" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2208.11010v6" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-03T10:04:04Z</updated>
+    <link href="https://arxiv.org/abs/2208.11010v7" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2208.11010v7" rel="related" type="application/pdf" title="pdf"/>
     <summary>Mixed-integer nonlinear optimization encompasses a broad class of problems that present both theoretical and computational challenges. We propose a new type of method to solve these problems based on a branch-and-bound algorithm with convex node relaxations. These relaxations are solved with a Frank-Wolfe algorithm over the convex hull of mixed-integer feasible points instead of the continuous relaxation via calls to a mixed-integer linear solver as the linear minimization oracle. The proposed method computes feasible solutions while working on a single representation of the polyhedral constraints, leveraging the full extent of mixed-integer linear solvers without an outer approximation scheme and can exploit inexact solutions of node subproblems.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
@@ -5702,6 +5705,8 @@
     <author>
       <name>Sebastian Pokutta</name>
     </author>
+    <arxiv:doi>10.1007/s12532-025-00288-w</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s12532-025-00288-w" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2208.11040v1</id>

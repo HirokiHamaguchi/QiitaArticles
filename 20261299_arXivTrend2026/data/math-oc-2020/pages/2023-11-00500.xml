@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/izXCPkcSNlB2Dee985oUxBc6cX8</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202311010000 TO 202311302359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T22:44:52Z</updated>
+  <updated>2026-12-18T14:55:39Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202311010000+TO+202311302359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>557</opensearch:totalResults>
@@ -1013,14 +1013,15 @@
     <link rel="related" href="https://doi.org/10.1016/j.compchemeng.2024.108646" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2311.18556v2</id>
+    <id>http://arxiv.org/abs/2311.18556v3</id>
     <title>Null controllability for stochastic coupled systems of fourth order parabolic equations</title>
-    <updated>2024-04-12T00:29:44Z</updated>
-    <link href="https://arxiv.org/abs/2311.18556v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2311.18556v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-06T00:10:17Z</updated>
+    <link href="https://arxiv.org/abs/2311.18556v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.18556v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>This paper aims to establish null controllability for systems coupled by two backward fourth order stochastic parabolic equations. The main goal is to control both equations with only one control act on the drift term. To achieve this, we develop a new global Carleman estimate for fourth order stochastic parabolic equations, which allows us to deduce a suitable observability inequality for the adjoint systems.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-11-30T13:48:03Z</published>
+    <arxiv:comment>28 pages. Revised manuscript. This version is available under CC BY 4.0</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Yu Wang</name>

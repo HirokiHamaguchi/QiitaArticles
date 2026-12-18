@@ -2,11 +2,50 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/gCXEzZcYXynJQ9+ML0fcNB6ZoBc</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202608010000 TO 202608312359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T23:11:53Z</updated>
+  <updated>2026-12-18T15:01:29Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202608010000+TO+202608312359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
-  <opensearch:totalResults>698</opensearch:totalResults>
+  <opensearch:totalResults>705</opensearch:totalResults>
   <opensearch:startIndex>500</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2608.22829v3</id>
+    <title>Sign Propagation of Principal Minors in Fully Semimonotone Matrices and Stone's Conjecture</title>
+    <updated>2026-10-19T20:41:13Z</updated>
+    <link href="https://arxiv.org/abs/2608.22829v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.22829v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Stone conjectured in 1981 that every fully semimonotone $\mathbf{Q}_0$-matrix is a $\mathbf{P}_0$-matrix; Murthy and Parthasarathy (1995) proved this for orders up to $4$ and for several special classes. We study the principal minors of fully semimonotone matrices $A\in\Ezerof$ without using $\Qzero$. Let $\G(A)$ be the graph whose vertices are the index sets $α$ with $\det A_{αα}\neq 0$ (including $α=\emptyset$), two vertices being adjacent when they differ in exactly one index. We prove that the sign of the principal minor is constant on every connected component of $\G(A)$, and positive on the component of $\emptyset$. Consequences: an $\Ezerof$-matrix with no vanishing principal minor is a $\mathbf{P}$-matrix, and any $\Ezerof$-matrix satisfying a simple ``descending'' condition on its nonvanishing minors is a $\mathbf{P}_0$-matrix. We show that a sign change across two steps through vanishing minors forces strictly positive coupling in the corresponding principal pivotal transform, and that a principal submatrix of minimal order with negative determinant is an almost-$\mathbf{P}_0$ matrix whose inverse lies in $\Ezerof\cap\Nzero$ and has zero diagonal. Explicit examples show that the component structure can contain negative components, that $\det A&gt;0$ does not force $A\in\Pzero$ in $\Ezerof$, that $\Ezerof$ is not invariant under $A\mapsto A+\varepsilon I$, and that $\Ezerof\cap\Pzero$ contains matrices with $\det A&gt;0$ outside $\Qzero$. Stone's conjecture itself remains open.</summary>
+    <category term="math.RA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-24T05:46:18Z</published>
+    <arxiv:primary_category term="math.RA"/>
+    <author>
+      <name>Sajal Ghosh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.22834v2</id>
+    <title>Mirror descent algorithms with logarithmic barriers</title>
+    <updated>2026-10-26T13:43:33Z</updated>
+    <link href="https://arxiv.org/abs/2608.22834v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.22834v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We derive convergence guarantees for mirror descent and proximal mirror descent with a logarithmic barrier as the distance-generating function. When the solution lies on the boundary, the Bregman divergence blows up and classical guarantees become vacuous. While existing remedies recover $O(\log k/k)$ rates by adapting classical bounds, we propose a more direct route in which the Bregman distance to the solution never appears, and which achieves the same rate with constant stepsize. We also construct an example showing that this rate cannot be improved in general. Finally, we compare the proposed approach with interior-point methods.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-24T05:57:06Z</published>
+    <arxiv:comment>18 pages</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Alberto De Marchi</name>
+    </author>
+    <author>
+      <name>Yura Malitsky</name>
+    </author>
+    <author>
+      <name>Adrien B. Taylor</name>
+    </author>
+  </entry>
   <entry>
     <id>http://arxiv.org/abs/2609.29478v1</id>
     <title>Exact Methods for Solving k-Delete Recoverable Robust 0-1 Problems Under Budgeted Uncertainty</title>
@@ -603,11 +642,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.24184v1</id>
+    <id>http://arxiv.org/abs/2608.24184v2</id>
     <title>Quadratic Optimization over Probability Measures with Coupling Constraints</title>
-    <updated>2026-08-25T07:49:08Z</updated>
-    <link href="https://arxiv.org/abs/2608.24184v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.24184v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-08T09:12:33Z</updated>
+    <link href="https://arxiv.org/abs/2608.24184v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.24184v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We consider solving an optimization instance in which the objective is quadratic and where the decision variable is a probability measure. Our class of problems are motivated by applications arising from optimal transport (with the Gromov-Wasserstein problem being a prominent example) as well as energy landscape minimization. Because the objective depends quadratically on the decision variable, our class of problems fall outside the standard modeling framework of the Generalized Moment Problems (which requires the objective to be linear). To this end, we propose a hierarchy of convex relaxations based on searching over probability measures over products of the base space. These have a natural interpretation with the moment Sum-of-squares hierarchy-a prominent framework for solving polynomial optimization instances, which we adapt to accommodate probability measures. A key conceptual contribution is to introduce a notion of positive-semidefiniteness that extends the usual notion over matrices. Under the assumption that the decision variables satisfy certain marginal constraints (as in the Kantorovich formulation of the optimal transport problem), we establish convergence of our hierarchy towards the globally optimal solution. Under the additional assumption that the objective is a polynomial, we propose a moment-SOS type hierarchy of finite dimensional semidefinite programs whose optimal solution converges to that of the original quadratic optimization over measures. We demonstrate our framework with numerical experiments. More generally, optimization over measures where the objective and/or constraint depends on the decision in a polynomial way is a fundamental problem. It is hoped that our work provides a road-map as to how the ideas of the SOS-ordinarily developed for polynomial optimization-may be applied to a broader class of non-linear problems involving measures.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-25T07:49:08Z</published>
@@ -617,6 +656,21 @@
     </author>
     <author>
       <name>Yong Sheng Soh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.15520v1</id>
+    <title>Dynamics-Shaped Ellipsoidal Tubes for Chance-Constrained MPC: Error Prediction and the Region of Attraction</title>
+    <updated>2026-08-25T08:50:09Z</updated>
+    <link href="https://arxiv.org/abs/2612.15520v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.15520v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Tube-based stochastic model predictive control tightens chance constraints by a back-off from a probabilistic reachable set (PRS). The PRS propagates a Gaussian-mixture disturbance model through the error dynamics, so the tube is a superlevel set of a barrier read off that density, not of a family fitted to error trajectories. The covariance is propagated, not estimated, reducing the excess of predicted over true reach. The barrier scores a whole trajectory, so one order statistic on its worst step certifies the whole path. The density supports two members, a moment-matched ellipsoid and a union of ellipsoids, both with closed-form support functions. Since the level is an order statistic of measured error, a mis-specified mixture degrades tightness rather than coverage, which holds at confidence $1-α$ for any trajectory law meeting the sampling assumptions, over the transient and without input saturation. The region of attraction (ROA) the tightening leaves separates the two: the ellipsoid is sharper and carries the bulk of it, while the union, not sharper, admits initial states the ellipsoid refuses. Since the member is chosen from the initial condition alone, both are calibrated at a shared budget and their ROAs certified together, recovering, in the constrained cases tested, all but 0.5% of what a tightening given the true reach profile admits. On the i.i.d. marginal of four years of wind at six stations a moment-matched Gaussian quantile misses the level in all eighteen cells, as does a per-facet empirical one; the distribution-free joint level holds.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-25T08:50:09Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Bongsob Song</name>
     </author>
   </entry>
   <entry>
@@ -929,6 +983,22 @@
     </author>
   </entry>
   <entry>
+    <id>http://arxiv.org/abs/2612.15523v1</id>
+    <title>Constraint-Induced Estimation Sheaves for Decentralized Load-Pose Estimation in GNSS-Denied Multi-Vessel Towing</title>
+    <updated>2026-08-25T18:37:41Z</updated>
+    <link href="https://arxiv.org/abs/2612.15523v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.15523v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A fleet towing a load through taut cables in a GNSS-denied harbor has no absolute frame or fusion center: each agent has drifting odometry and senses only its own cable direction. We treat the cable constraint as organizing joint estimation rather than as a disturbance. It trivializes the agent-frame bundle over the shape torus, and its induced adjoints are locally computable restriction maps of a cellular estimation sheaf. This sheaf is isomorphic to the constant $\se$ sheaf through a mechanics-supplied vertex-wise transformation, enabling load beliefs to be compared without an absolute frame. Its static fusion kernel encodes exactly one global $\SE$ gauge: a full-pose anchor removes it, whereas a position-only anchor leaves one rotation about the pinned point. The metric sets the fusion rate: under a pullback metric, the sheaf Laplacian is similar to the graph Laplacian and fusion matches the graph rate, whereas a shape-blind Euclidean metric incurs a closed-form worst-case slowdown reaching a factor of $146$ at deployment cable lengths. A distributed invariant filter realizes the construction; its frozen fixed-gain surrogate contracts on a declared subspace transverse to the gauge, under a coercivity condition that fails on the shape block pointwise and along the own-heading direction, which no cable channel observes. Under frozen shapes, composing lagged transports without restriction maps can make traversal order matter. For a two-agent round trip, the defect is a bounded, periodic pure translation with exact closed-form amplitude; interleaving the maps removes it at every order. We verify predictions on the reduced plant, with selected robustness claims evaluated on an independent, non-reduced plant.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-25T18:37:41Z</published>
+    <arxiv:primary_category term="eess.SY"/>
+    <author>
+      <name>Hadi Hajieghrary</name>
+    </author>
+  </entry>
+  <entry>
     <id>http://arxiv.org/abs/2608.25095v2</id>
     <title>Scalable Self-Supervised Learning for Multiphase AC-OPF in Distribution Systems with Topology Reconfiguration</title>
     <updated>2026-09-02T00:38:10Z</updated>
@@ -1144,11 +1214,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.25281v1</id>
+    <id>http://arxiv.org/abs/2608.25281v3</id>
     <title>Schrödinger Bridges over Kinetic Swarming Models</title>
-    <updated>2026-08-26T01:34:36Z</updated>
-    <link href="https://arxiv.org/abs/2608.25281v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.25281v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-10T01:24:17Z</updated>
+    <link href="https://arxiv.org/abs/2608.25281v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.25281v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>Paradigmatic interaction models explain how collective behaviors can emerge in complex systems from interactions among the constituent agents. In bio-inspired swarms, however, interactions alone may not suffice to bring the population to a desired aggregate configuration within a prescribed time horizon, as needed in applications ranging from targeted therapy to collective transport and emergency evacuation. In the present work, we consider finite-horizon minimum-energy collective steering for inertial swarms that are subject to stochastic disturbances. We focus on the mean-field representations of these multi-agent systems driven by Cucker--Smale alignment or Morse attraction--repulsion interactions. Our objective is to steer the swarm between prescribed endpoint distributions using a state-feedback control, where the endpoint specifications can be full phase-space distributions (positions and velocities) or position marginals alone. Our formalism is rooted in the theory of Schrödinger bridges, which has inspired contemporary developments spanning statistical inference, biological modeling, stochastic control, and generative learning. Within the bridges framework, the uncontrolled interacting stochastic dynamics are viewed as a prior model, and the optimal control as the minimum-energy corrective drift needed to realize the prescribed distributions. We derive nonlinear, coupled necessary optimality systems with a time-symmetric structure reminiscent of classical Schrödinger bridges, and propose nested fixed-point schemes to numerically solve them. Numerical examples show that the obtained optimal control (corrective drift) can dynamically exploit or counteract the interaction forces, depending on whether the latter are favorable or adversarial to the steering task.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
@@ -1449,6 +1519,30 @@
     </author>
     <author>
       <name>Hongfeng Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.15527v1</id>
+    <title>Beyond 0.99: Practical Discount Factor Selection in Production Control</title>
+    <updated>2026-08-26T15:23:53Z</updated>
+    <link href="https://arxiv.org/abs/2612.15527v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.15527v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In discounted Markov Decision Processes, selecting the discount factor is a practical bottleneck when the objective is steady-state production performance. Exact threshold results show that sufficiently large discount factors yield average- and Blackwell-optimal policies, but these results do not provide an operational selection rule for industrial models with large state spaces. This paper addresses that gap for a reentrant-flow production control problem. We combine policy iteration with a guided search over the discount factor and evaluate each resulting policy by steady-state throughput. We connect this search strategy to Blackwell-optimality theory and show the runtime-accuracy trade-off near a discount factor of one.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-26T15:23:53Z</published>
+    <arxiv:comment>Accepted for publication in the Proceedings of the 2026 Winter Simulation Conference (WSC)</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Tobias Bosse</name>
+    </author>
+    <author>
+      <name>Darius Kiabi</name>
+    </author>
+    <author>
+      <name>Christophe Senger</name>
+    </author>
+    <author>
+      <name>Andrej Gisbrecht</name>
     </author>
   </entry>
   <entry>
@@ -2080,12 +2174,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.27271v1</id>
+    <id>http://arxiv.org/abs/2608.27271v2</id>
     <title>Marine Autonomous Vehicle Fleet Scheduling to Maximise Scientific Impact</title>
-    <updated>2026-08-27T15:49:49Z</updated>
-    <link href="https://arxiv.org/abs/2608.27271v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.27271v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The marine science community increasingly relies on Marine Autonomous Vehicles (MAVs) to collect the critical environmental data required to understand global ocean systems. However, as these operations scale, manually routing and planning large autonomous fleets becomes exponentially complex and time-consuming. To address this, we propose a mixed-integer linear programming (MILP) model designed to automate and optimise MAV deployment schedules. The model accounts for strict operational constraints, including battery capacities and time windows for data collection, while aiming to maximise total data collection and minimise both the number of deployed vehicles and their energy consumption. A key novelty of this framework is integrating conventional ship itineraries, allowing MAVs to support vessels with mid-mission battery swapping or accelerated transit between waypoints. Computational experiments demonstrate that the model is highly scalable, solving routing problems for fleets of dozens of MAVs in seconds, and scaling to hundreds of vehicles in only a few minutes. Beyond operational scheduling, the framework serves as a robust simulation tool for evaluating 'what-if' scenarios and analysing the impact of varying parameters on deployment strategies. Finally, the solution generates a suite of visualisations designed to enhance explainability and support strategic decision-making for stakeholders.</summary>
+    <updated>2026-12-04T14:59:23Z</updated>
+    <link href="https://arxiv.org/abs/2608.27271v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.27271v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The marine science community increasingly relies on Marine Autonomous Vehicles (MAVs) to collect the critical environmental data required to understand global ocean systems. However, as these operations scale, manually routing and planning large autonomous fleets becomes exponentially complex and time-consuming. To address this, we propose a new decision-support tool designed to automate and optimise MAV deployment schedules. The model accounts for strict operational constraints, including battery capacities and time windows for data collection, while aiming to maximise total data collection and minimise both the number of deployed vehicles and their energy consumption. Compared to existing MAV planners, the key novelty of this framework is integrating conventional ship itineraries, allowing MAVs to support vessels with mid-mission battery swapping or accelerated transit between waypoints. Computational experiments demonstrate that the model is highly scalable, solving routing problems for fleets of dozens of MAVs in seconds, and scaling to hundreds of vehicles in only a few minutes. Beyond operational scheduling, the framework serves as a robust simulation tool for evaluating 'what-if' scenarios and analysing the impact of varying parameters on deployment strategies. Finally, the solution generates a suite of visualisations designed to enhance explainability and support strategic decision-making for stakeholders.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-27T15:49:49Z</published>
@@ -2095,9 +2189,6 @@
     </author>
     <author>
       <name>Jonathan Smith</name>
-    </author>
-    <author>
-      <name>Maria Fox</name>
     </author>
   </entry>
   <entry>
@@ -2550,6 +2641,29 @@
     </author>
   </entry>
   <entry>
+    <id>http://arxiv.org/abs/2612.15533v1</id>
+    <title>Algorithms for Parking and Dispatching Electric Buses</title>
+    <updated>2026-08-28T19:00:19Z</updated>
+    <link href="https://arxiv.org/abs/2612.15533v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.15533v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Efficient depot management is essential for reliable public transport operations. It requires the assignment of arriving vehicles to parking positions in real time so that they can later be dispatched to scheduled trips. The transition to electric bus fleets introduces additional operational challenges, as parking decisions must also account for charging infrastructure, battery state of charge, and charging time. Existing approaches address these constraints only partially and have mostly been evaluated only on artificial or relatively small datasets. In this paper, we study the Electric Bus Dispatching Problem (EBDP), whose objective is to minimise the number of scheduled departures that cannot be served by a suitable vehicle. We develop a modular heuristic framework, along with an integer linear programming formulation, to provide benchmark solutions for evaluating heuristic performance. Our algorithms are assessed using real-world operational data from a German public transport company. The proposed heuristics consistently produce optimal or near-optimal solutions. Furthermore, a small number of failures persist even when key resource constraints, such as depot parking capacity and charging rates, are substantially relaxed. Our analysis shows that these failures arise primarily from structural mismatches between vehicle arrivals and departure requirements rather than from physical depot limitations. These findings demonstrate that efficient real-time dispatching algorithms can maintain high service levels in electric bus depots while also providing new insights into the operational factors that limit depot performance.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-28T19:00:19Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Michelle Döring</name>
+    </author>
+    <author>
+      <name>Lara Kursawe</name>
+    </author>
+    <author>
+      <name>Jurek Sander</name>
+    </author>
+    <author>
+      <name>George Skretas</name>
+    </author>
+  </entry>
+  <entry>
     <id>http://arxiv.org/abs/2608.28799v1</id>
     <title>Separable Nonnegative Matrix Factorization Using Powered Ratio-of-Norms Regularization</title>
     <updated>2026-08-28T19:06:31Z</updated>
@@ -2616,11 +2730,11 @@
     <link rel="related" href="https://doi.org/10.1016/j.epsr.2026.113779" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.28899v1</id>
+    <id>http://arxiv.org/abs/2608.28899v2</id>
     <title>Differentiating Minimal-Norm Solutions to Parametric Optimization Problems</title>
-    <updated>2026-08-28T21:59:04Z</updated>
-    <link href="https://arxiv.org/abs/2608.28899v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.28899v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-03T10:02:48Z</updated>
+    <link href="https://arxiv.org/abs/2608.28899v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.28899v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Differentiating through parametric optimization problems is central to bilevel programming and meta-learning, often accomplished using approximate implicit differentiation. The implicit function theorem requires inverting a partial Jacobian of the optimality condition, which fails when there are many solutions. Nonetheless, in such cases it is possible to relax invertibility to a strictly weaker uniform range condition, under which it is shown that the minimal-norm solution mapping admits generalized derivatives by using a limiting Tikhonov regularization argument and conservative set-valued field theory. With additional control on the eigenvalues of the generalized Hessians, a pseudoinverse formula is justified. This is established for a class of smooth convex objectives and extended to nonsmooth composite problems. These assumptions are verified for Least-Squares, Huber regression and LASSO. The resulting extension of nonsmooth implicit differentiation to ill-posed settings is examined experimentally on data poisoning and data hypercleaning problems.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-28T21:59:04Z</published>
@@ -2705,11 +2819,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.28993v1</id>
+    <id>http://arxiv.org/abs/2608.28993v2</id>
     <title>A New Primal-Dual Algorithm with Two Convex Combinations and Linesearch for General Convex-Concave Saddle-Point Problems</title>
-    <updated>2026-08-29T01:57:35Z</updated>
-    <link href="https://arxiv.org/abs/2608.28993v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.28993v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-08T07:17:50Z</updated>
+    <link href="https://arxiv.org/abs/2608.28993v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.28993v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Convex-concave saddle-point problems are ubiquitous across diverse domains, including machine learning, image processing, economics, and equilibrium problems. Primal-dual algorithms provide a highly effective and powerful framework for convex-concave saddle-point problems. Convex combination has become a crucial acceleration technique for primal-dual algorithms, and the integration of this technique has recently made these algorithms a highly active research topic. The choice of the convex combination parameter often has a significant impact on both the theoretical analysis and the numerical performance of the corresponding algorithms. However, the requirements on this parameter imposed by theory are sometimes inconsistent with those suggested by numerical experiments. For instance, theoretical analysis often requires the parameter to be small, while numerical experiments tend sometimes to favor larger values. To address this inconsistency and further advance primal-dual algorithms with convex combination, we develop a novel strategy based on two convex combinations, integrate it into a primal-dual framework, and propose a new primal-dual algorithm with linesearch, termed NPDAL-n, for general convex-concave saddle-point problems. The proposed two convex combinations in NPDAL-n ensure that the permissible range of the convex combination parameters is mainly determined by theoretical considerations, with little regard for numerical performance. Through rigorous Lyapunov energy descent analysis, we establish the global convergence and a sublinear ergodic convergence rate of $\mathcal{O}(1/N)$ for NPDAL-n under standard assumptions. When the primal function is strongly convex, we develop an accelerated version of NPDAL-n that achieves an optimal $\mathcal{O}(1/N^2)$ rate.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-29T01:57:35Z</published>
@@ -2722,6 +2836,9 @@
     </author>
     <author>
       <name>Jialong Li</name>
+    </author>
+    <author>
+      <name>Ting Wang</name>
     </author>
   </entry>
   <entry>
@@ -3305,19 +3422,22 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.29690v1</id>
-    <title>Transformer-Based Flow Shop Scheduling Using MILP-Generated Training Data</title>
-    <updated>2026-08-30T09:58:30Z</updated>
-    <link href="https://arxiv.org/abs/2608.29690v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.29690v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Advances in machine learning (ML) have created new opportunities to complement traditional operations research (OR) methods. In particular, transformer models can capture complex interactions in token sequences by mapping tokens into a high-dimensional embedding space and propagating contextual information via attention. This makes them a candidate to model non-permutation flow shop scheduling with secondary resources as a next-token prediction task, where tokens represent job-machine-secondary resource tuples. For training, mixed-integer linear programming (MILP)-generated schedules are tokenized and used as next-token prediction data. During inference, partial token sequences (prefixes) are randomly generated and completed by the trained transformer through constrained decoding. A computational study is conducted on a flow shop with 8 jobs, 4 machines, and 3 secondary resources, where jobs are selected from a fixed pool of 20 jobs that is sampled during training and provides the candidates during prefix completion. The transformer achieves better solution quality (smaller makespans) compared to a genetic algorithm (GA), the NEH heuristic, and random search. It is outperformed only by the MILP model and the iterated greedy (IG) heuristic. The study concludes that transformer models can, to some extent, learn patterns from MILP-optimized non-permutation flow shop schedules and that transformer-based scheduling represents an interesting direction for future research, particularly in settings with a fixed, recurring job set.</summary>
+    <id>http://arxiv.org/abs/2608.29690v2</id>
+    <title>A Transformer-Based Learning Framework for Flow Shop Scheduling Using Optimization-Generated Training Data</title>
+    <updated>2026-12-09T10:18:21Z</updated>
+    <link href="https://arxiv.org/abs/2608.29690v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.29690v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Transformer models have shown strong capabilities in learning complex interactions in token sequences, but their potential for learning optimized scheduling decisions natively, that is, as next-token prediction over job operations, remains largely unexplored. In contrast to reinforcement learning (RL) approaches, which rely on reward design, hand-crafted features, or problem-specific architectures, this work follows a supervised approach, in which a transformer learns non-permutation flow shop scheduling with secondary resources directly from optimized schedules. Each operation is encoded as a token representing a job-machine-secondary resource tuple, so that job selection, sequencing, and resource assignment are expressed in a single sequence. A standard transformer is trained on 40,000 schedules generated by a mixed-integer linear programming (MILP) model. At inference, randomly generated partial schedules are completed by constrained decoding, which guarantees feasibility. A computational study is conducted on a flow shop with 8 jobs, 4 machines, and 3 secondary resource groups, where jobs are selected from a fixed pool of 20 jobs. With an identical budget of candidate evaluations, the transformer achieves smaller makespans than a genetic algorithm (GA), the NEH heuristic, and random search, and is outperformed by the MILP model and the iterated greedy (IG) heuristic. The results indicate that a transformer can learn patterns from MILP-optimized schedules and produce competitive schedule completions in a small, fixed-pool setting, as encountered in production scheduling with an established product portfolio.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-30T09:58:30Z</published>
     <arxiv:primary_category term="math.OC"/>
+    <arxiv:journal_ref>Decision Analytics Journal (2026): 100769</arxiv:journal_ref>
     <author>
       <name>Roderich Wallrath</name>
     </author>
+    <arxiv:doi>10.1016/j.dajour.2026.100769</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.dajour.2026.100769" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2608.29693v1</id>
@@ -3709,6 +3829,23 @@
     </author>
   </entry>
   <entry>
+    <id>http://arxiv.org/abs/2612.15538v1</id>
+    <title>Optimal Accuracy Dependence for Markovian Fixed-Point Computation in Banach Spaces</title>
+    <updated>2026-08-31T08:34:56Z</updated>
+    <link href="https://arxiv.org/abs/2612.15538v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.15538v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study approximate fixed-point computation for a non-expansive operator on an arbitrary Banach space from one continuing finite-state Markov chain. In the exact-state oracle model, the mean operator is the stationary mixture $Tx=\sum_sπ(s)H(x,s)$, and observing state $s$ allows exact evaluation of the deterministic component map $H(\cdot,s)$ at chosen query points. We propose a two-phase method that estimates the stationary law, reconstructs the empirical operator through support-cover blocks, and runs a Tikhonov-regularized recursion whose successive displacements contract in the original norm. The method attains $\widetilde O(\eps^{-2})$ transition complexity in expectation and with high probability, including in nonsmooth sup and block-sup geometries. Matching $Ω(\eps^{-2})$ lower bounds hold for arbitrary adaptive randomized algorithms, both for target-$\eps$ expected residual and at any fixed failure probability $\del&lt;3/8$. Thus the optimal accuracy exponent is $2$ for finite observable state spaces with exact conditional component maps.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-31T08:34:56Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Dhruv Sarkar</name>
+    </author>
+    <author>
+      <name>Vaneet Aggarwal</name>
+    </author>
+  </entry>
+  <entry>
     <id>http://arxiv.org/abs/2608.30512v1</id>
     <title>Trajectory-Initialized Neural Double Q-Routing for Large-Scale Overhead Hoist Transport Systems</title>
     <updated>2026-08-31T09:47:23Z</updated>
@@ -4053,13 +4190,14 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.00261v1</id>
+    <id>http://arxiv.org/abs/2609.00261v2</id>
     <title>An Inexact Augmented Lagrangian Method for $(L_0, L_1)$-Smooth Convex Optimization</title>
-    <updated>2026-08-31T19:02:27Z</updated>
-    <link href="https://arxiv.org/abs/2609.00261v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.00261v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Augmented Lagrangian methods are among the most effective approaches for solving constrained convex optimization problems. However, classical complexity analyses of first-order methods applied within the augmented Lagrangian framework usually rely on the assumption that the objective function has a Lipschitz continuous gradient. This assumption excludes an important class of generalized smooth functions whose gradients may grow unboundedly.
-  In this paper, we study an inexact augmented Lagrangian method for solving linearly constrained convex optimization problems with $(L_0,L_1)$-smooth objective functions. We show that the augmented Lagrangian subproblems preserve the $(L_0,L_1)$-smooth structure, with parameters depending on the penalty coefficient. This property allows us to employ recent accelerated first-order schemes designed for generalized smooth optimization instead of classical smooth optimization methods. In particular, we combine the inexact augmented Lagrangian framework with a two-stage acceleration procedure based on clipped gradient descent and accelerated optimization.</summary>
+    <updated>2026-12-11T10:03:26Z</updated>
+    <link href="https://arxiv.org/abs/2609.00261v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.00261v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Augmented Lagrangian methods are among the most effective approaches for solving constrained convex optimization problems. However, classical complexity analyses of first-order methods within the augmented Lagrangian framework typically rely on the assumption that the objective function has a Lipschitz continuous gradient. This assumption excludes an important class of generalized smooth functions whose gradients may be unbounded.
+  In this paper, we study an inexact augmented Lagrangian method for solving linearly constrained convex optimization problems with \((L_0,L_1)\)-smooth objective functions. We show that the augmented Lagrangian subproblems inherit the \((L_0,L_1)\)-smoothness property, with smoothness parameters depending on the penalty coefficient. This allows us to employ recent accelerated first-order methods developed for generalized smooth optimization rather than relying on classical methods designed for functions with Lipschitz continuous gradients. In particular, we combine the inexact augmented Lagrangian framework with the AGMsDR method, which incorporates clipped gradient descent and accelerated optimization.
+  We establish first-order oracle complexity bounds of \(O(\varepsilon^{-1})\) for a geometrically increasing penalty schedule and \(O(\varepsilon^{-3/2})\) for a constant penalty schedule. These bounds hold under the assumptions that the inner-subproblem radii are uniformly bounded and a global lower bound on the objective function is known. Finally, numerical experiments demonstrate the practical benefits of exploiting the generalized smoothness structure of the objective.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-31T19:02:27Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -4126,26 +4264,32 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2609.00471v1</id>
+    <id>http://arxiv.org/abs/2609.00471v2</id>
     <title>Operational Regimes in Non-Convex Optimization: A Multiplier-Based Taxonomy</title>
-    <updated>2026-08-31T23:22:05Z</updated>
-    <link href="https://arxiv.org/abs/2609.00471v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2609.00471v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>This paper introduces a structural taxonomy for constrained non-convex optimization based on the signature of Lagrange multipliers at KKT stationary points. Leveraging a unified game-theoretic interpretation of eight classical algorithm families--including block coordinate descent, ADMM, generalized Benders decomposition, successive convex approximation, interior-point methods, mirror descent, Frank-Wolfe, and Riemannian gradient descent--we show that the normalized multiplier vector carries an algorithm-independent structural fingerprint. Four scale-free shape features of this vector partition the dual space into five operational regimes: Unconstrained, Resource-Limited, Saturation, Strongly-Coupled, and Hybrid. We establish four structural theorems characterizing the partition: invariance under natural KKT symmetries, local stability under data perturbation with explicit Lipschitz margins from Robinson's strong regularity, codimension-one regime transitions, and the topological identification of the Hybrid regime as the Lebesgue-null boundary of the core regimes. A linear-time classifier is proposed with provable guarantees on correctness, iteration stabilization, sample complexity, and online tracking under data drift. Numerical experiments on 104 mixed-integer nonlinear programs and a downlink beamforming instance validate the theoretical predictions. The framework provides a foundational tool for regime-aware algorithm design and robustness analysis in non-convex optimization.</summary>
+    <updated>2026-12-09T18:18:32Z</updated>
+    <link href="https://arxiv.org/abs/2609.00471v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.00471v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Solving a constrained optimization problem inside a dynamic system, such as the resource allocation of a wireless network, returns a primal decision and a vector of Lagrange multipliers whose entries depend on constraint scaling and whose length grows with the number of constraints.
+  We turn the dual information into a small set of classes.
+  A scale-free signature of three numbers, computed from the multipliers and constraint gradients (the total gradient-normalised reaction, the effective number of constraints that share it, and an interference index comparing the individual reactions with their net force), is partitioned by thresholds into four open operational regimes and a null hybrid interface.
+  Under LICQ, second-order sufficiency and strict complementarity, we prove that the regime label is invariant under constraint permutations, positive rescalings of constraints and objective, and Euclidean similarities; that it is locally constant with an explicit radius; that transversal parameter paths cross regime boundaries at finitely many points; and that the hybrid set is the closed null boundary of the regimes.
+  A linear-time classifier is exact at zero tolerance and sound otherwise, with sufficient accuracy bounds for solver iterates, sampled data and drifting data, so that a label can be reported with a margin that indicates when it can be trusted.
+  Synthetic experiments verify the implementation and show that the bounds hold, though conservatively; Maros--Mészáros quadratic programs and multi-user MIMO beamforming show which regimes occur in practice and, with calibrated thresholds, that they correspond to identifiable operating zones.
+  The outcome depends on the thresholds and on all variables sharing a unit, and few benchmark instances satisfy the regularity assumptions.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-31T23:22:05Z</published>
-    <arxiv:comment>45 pages. SNMP</arxiv:comment>
+    <arxiv:comment>72 pages. COAP</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Seyed Mohsen Kazemi</name>
     </author>
     <author>
-      <name>Ali Movaghar</name>
+      <name>Shaahin Hessabi</name>
     </author>
     <author>
-      <name>Shaahin hessabi</name>
+      <name>Ali Movaghar</name>
     </author>
   </entry>
   <entry>

@@ -2,10 +2,10 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/UYlycglOKRxnsenDM7MtZX3z+Pg</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202608010000 TO 202608312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:20:28Z</updated>
+  <updated>2026-12-18T15:10:09Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202608010000+TO+202608312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
-  <opensearch:totalResults>333</opensearch:totalResults>
+  <opensearch:totalResults>334</opensearch:totalResults>
   <opensearch:startIndex>0</opensearch:startIndex>
   <entry>
     <id>http://arxiv.org/abs/2608.00451v4</id>
@@ -143,14 +143,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.00987v1</id>
-    <title>Testing Full Quartet Consistency: Adaptive Reconstruction, Random Verification, and Constant-Query Testability</title>
-    <updated>2026-08-02T04:38:15Z</updated>
-    <link href="https://arxiv.org/abs/2608.00987v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.00987v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study dense property testing for full systems of resolved quartet topologies on $n$ taxa: determining whether a system is induced by a phylogenetic tree or is $\varepsilon$-far from every tree-induced system. Our main result is an explicit polynomial-time adaptive one-sided-error tester. It reconstructs a candidate tree through anchored quartet queries and verifies the candidate using uniformly random quartet queries. With error probability $δ$, it uses $O\!\left(n\log n+\varepsilon^{-1}\log(1/δ)\right)$ queries. We also give a non-adaptive cached-anchor variant using $\binom{n-1}{3}+O\!\left(\varepsilon^{-1}\log(1/δ)\right)$ queries. Both improve the previous explicit $O(n^3/\varepsilon)$ query bound. Since the input contains $\binom{n}{4}=Θ(n^4)$ quartet entries, both testers use $o\!\left(\binom{n}{4}\right)$ queries for fixed~$\varepsilon$ and~$δ$.
-  We additionally encode full quartet systems, equivariantly under relabeling, as directed, three-colored $4$-ary structures. Hereditary directed-hypergraph testing then yields an $n$-independent one-sided-error tester, although its dependence on $\varepsilon$ is quantitatively impractical.
-  Finally, we prove lower bounds. In ordinary property testing, every adaptive randomized tester, even with two-sided error, requires asymptotically at least $\ln((1-δ)/δ)/\ln(1/(1-\varepsilon))$ queries as $n\to\infty$. Every one-sided-error tester requires $\ln(1/δ)/\ln(1/(1-\varepsilon))$ queries, matching the random-verification term up to rounding. For the stronger reconstruct-or-reject task, our upper bounds are optimal up to constant factors: the adaptive and non-adaptive complexities are $Θ(n\log n+\varepsilon^{-1}\log(1/δ))$ and $Θ(n^3+\varepsilon^{-1}\log(1/δ))$, respectively.</summary>
+    <id>http://arxiv.org/abs/2608.00987v2</id>
+    <title>Strong Testability of Full Quartet Consistency with Polynomial Query Bounds</title>
+    <updated>2026-11-23T13:03:26Z</updated>
+    <link href="https://arxiv.org/abs/2608.00987v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.00987v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study dense property testing of full quartet systems on~$n$ taxa, where one resolved topology is specified for every four-set. We give an explicit polynomial-time adaptive one-sided tester using $O(\varepsilon^{-1}\log(2/\varepsilon)\log(1/δ))$ quartet queries to distinguish tree-like inputs from inputs that are $\varepsilon$-far from every tree-induced system, with soundness error at most $δ$, for $0&lt;δ\leq1/3$. The bound is independent of $n$. The tester reconstructs trees on a small random sample and its verification taxa, then checks their individual attachment edges. Soundness follows by comparing with a global tree fixed by the initial sample and bounding attachment collisions through a conditional symmetry argument. Querying the complete sampled subsystem in advance also gives an explicit non-adaptive $O(\varepsilon^{-4}\log(1/δ))$ bound. A distance-preserving encoding into directed colored structures provides an additional qualitative proof through hereditary testing. For ordinary testing, we prove an $Ω(\varepsilon^{-1}\log(1/δ))$ query lower bound for $0&lt;\varepsilon,δ\leq1/4$ and sufficiently large $n$. We also analyze the stronger requirement of reconstructing the exact tree on tree-like inputs, obtaining tight bounds up to constants of $Θ(n\log n+\varepsilon^{-1}\log(1/δ))$ adaptively and $Θ(n^3+\varepsilon^{-1}\log(1/δ))$ non-adaptively.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-02T04:38:15Z</published>
     <arxiv:comment>Submitted to a journal for publication</arxiv:comment>
@@ -732,11 +730,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.03819v2</id>
+    <id>http://arxiv.org/abs/2608.03819v3</id>
     <title>From b-Coloring to $b^*$-Coloring: Large Girth and Parameterized Complexity</title>
-    <updated>2026-08-30T19:47:49Z</updated>
-    <link href="https://arxiv.org/abs/2608.03819v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.03819v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-28T17:21:10Z</updated>
+    <link href="https://arxiv.org/abs/2608.03819v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.03819v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>A b-coloring is a proper vertex coloring such that every color class contains a vertex, a so-called b-vertex, which sees all colors in its closed neighborhood. This type of coloring has been intensively studied from both structural and algorithmic point of view. Recently, Zaker [DAM 2025] introduced the notion of a b*-coloring, which is a b-coloring in which there is a vertex that sees a b-vertex of every color in its closed neighborhood. The b*-chromatic number is the maximum integer k such that there is a b*-coloring with k colors.
   We partially answer a question posed by Zaker and prove that graphs of girth at least 7 are b*-monotonic, which means that the b*-chromatic number does not increase by taking an induced subgraph. In addition, we discover a class of d-regular graphs of girth at least 5 with b*-chromatic number d+1, which strengthens a result about b-colorings by Dettlaff, Furmańczyk, Peterin, Roux, and Ziemann [AMC 2024].
   We also study the parameterized complexity of finding b*-colorings, and show that for many structural parameters, the complexity coincides with that of finding b-colorings. In particular, the b*-chromatic number can be computed in polynomial time on any class of bounded clique-width. For most parameters, the translation from b-colorings is straightforward but for the feedback edge number, the FPT algorithm for b*-colorings is actually much simpler than that for b-colorings by Balabán [MFCS 2026].</summary>
@@ -744,7 +742,7 @@
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-04T15:26:29Z</published>
-    <arxiv:comment>29 pages, 3 figures</arxiv:comment>
+    <arxiv:comment>31 pages, 3 figures</arxiv:comment>
     <arxiv:primary_category term="cs.DM"/>
     <author>
       <name>Jakub Balabán</name>
@@ -1450,6 +1448,25 @@
     </author>
   </entry>
   <entry>
+    <id>http://arxiv.org/abs/2612.27467v1</id>
+    <title>Fast generation and analysis of random binary matrices with fixed marginals via bitpacking and GPU acceleration</title>
+    <updated>2026-08-06T17:29:18Z</updated>
+    <link href="https://arxiv.org/abs/2612.27467v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.27467v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generating random binary matrices with prescribed marginal totals is a fundamental task in pattern detection across multiple fields, including ecology, genomics, social sciences, psychology, and economics. Methods dedicated to this goal must sample random matrices uniformly from the universe of matrices with the target marginals, and must do so efficiently, since thousands of matrices are needed to achieve adequate statistical power. Available solutions rely on Markov Chain approaches that apply progressive small changes to an initial matrix, exchanging zeros and ones following simple rules that preserve marginal totals. While these rules introduce no bias, ensuring proper mixing, and hence uniform sampling, requires many elementary changes, constituting a basic optimization bottleneck. State-of-the-art approaches using trades to randomize many cells per step have provided massive speedups over classical checkerboard-swapping algorithms. However, recent incremental gains suggest limited remaining room for optimization. Here we challenge this perception by introducing ``Fireball'', an unbiased algorithm with three innovations: a bitpacked redesign of the Curveball algorithm, representing matrix rows as 64-bit integers to enable hardware-accelerated bitwise operations that reduce sequential operations by tens of times; massive GPU parallelization of trades and matrix processing, which combined with bitpacking yields raw speedups of 3 orders of magnitude (1012x-8665x, median speedup 2867x) over the fastest available tool; and the extension of these advances to metric computation itself, demonstrated with a bitpacked, GPU-parallelized implementation of the nestedness metric NODF. Combined, Fireball and this NODF implementation achieve speedups of four-five orders of magnitude (6269x-224290x, median speedup 79733x), turning analyses that once took days into ones completed in seconds.</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.data-an" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.QM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-06T17:29:18Z</published>
+    <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Giovanni Strona</name>
+    </author>
+    <author>
+      <name>Giulio Virginio Clemente</name>
+    </author>
+  </entry>
+  <entry>
     <id>http://arxiv.org/abs/2608.06337v1</id>
     <title>Optimal Rates for Learning with Monotone Adversaries</title>
     <updated>2026-08-06T17:45:32Z</updated>
@@ -1838,14 +1855,14 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.07674v2</id>
+    <id>http://arxiv.org/abs/2608.07674v3</id>
     <title>Approximation Algorithms for Perfect Fair-Triangle Packing</title>
-    <updated>2026-08-20T20:13:42Z</updated>
-    <link href="https://arxiv.org/abs/2608.07674v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.07674v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-06T02:10:08Z</updated>
+    <link href="https://arxiv.org/abs/2608.07674v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.07674v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this paper, we study the {\em perfect fair-triangle packing} problem (abbreviated as PFTP), which incorporates the fairness criterion from {\em fair clustering} into the {\em maximum-weight triangle packing} problem. Specifically, the input is an edge-weighted complete graph $G = (V, E)$ with $|V| = 3n$, where each vertex is colored red or blue. A {\em fair triangle} is a triangle containing vertices of both colors. PFTP asks for a partition of $V$ into $n$ fair triangles such that the total edge weight is maximized. To the best of our knowledge, this is the first paper to study PFTP.
-  PFTP is NP-hard. Our main contributions are a deterministic $\frac 13$-approximation algorithm running in $O(n^3)$ time and an improved randomized $(\frac {16}{47}-ε)$-approximation algorithm running in $O(n^4)$ time, where $ε&gt; 0$ is a fixed small constant. The deterministic algorithm is matching-based whereas the randomized algorithm employs several additional techniques, including maximum-weight $[1, 2]$-factor, a random cycle-breaking procedure, and maximum-weight matchings.
-  Keywords: Triangle packing; fairness; approximation algorithms; randomized algorithms</summary>
+  PFTP is NP-hard. Our main contributions are an $O(n^3)$-time $\frac 23$-approximation algorithm for metric input graphs, an $O(n^6)$-time $\frac 12$-approximation algorithm for arbitrary input graphs with an arbitrary $r$, and an $O(n^3)$-time $\frac 23$-approximation algorithm for arbitrary input graphs with $r=n$.
+  Keywords: Triangle packing; fairness; approximation algorithms; $[f, g]$-factors</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-07T18:01:30Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -2419,18 +2436,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.18147v1</id>
+    <id>http://arxiv.org/abs/2608.18147v2</id>
     <title>Entropy-Constrained Adaptive Stochastic Quantization</title>
-    <updated>2026-08-10T17:32:40Z</updated>
-    <link href="https://arxiv.org/abs/2608.18147v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.18147v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Adaptive stochastic quantization (ASQ) is a recently introduced quantization approach that optimizes the Mean Squared Error (MSE) for a given input while preserving unbiasedness. It is designed to alleviate the communication and memory bottlenecks of modern data and machine learning workloads, including model, gradient, and KV-cache compression and nearest-neighbor search. Further, practical systems can then compress quantized data with a lossless entropy encoder. However, existing unbiased methods, including ASQ, choose their quantization values without considering this later encoding stage, leaving accuracy on the table.
-  We formulate the Entropy Constrained Adaptive Stochastic Quantization (ECASQ) problem, which jointly selects adaptive quantization values to minimize MSE under an entropy budget and an unbiasedness constraint. We give an optimal dynamic program with $O(sd^2)$ time and $O(d^2)$ space for a length-d vector and at most s quantization values, and a GPU-friendly approximate dynamic program with $O(sd^2)$ time and $O(d)$ space. The approximation guarantees that the solution has an MSE no larger than the optimal solution that uses one fewer bit of entropy per entry. We also provide an iterative refinement procedure for the approximation solution that, in our experiments, yields near-optimal results while retaining a substantial speed advantage over our solver for the optimal solution.</summary>
+    <updated>2026-12-15T12:19:32Z</updated>
+    <link href="https://arxiv.org/abs/2608.18147v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.18147v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Adaptive stochastic quantization (ASQ) is a recently introduced quantization approach that optimizes the Mean Squared Error (MSE) for a given input while preserving unbiasedness. It is designed to alleviate the communication and memory bottlenecks of modern data and machine learning workloads, including model, gradient, and KV-cache compression and nearest-neighbor search. Further, practical systems can then compress quantized data with a lossless entropy encoder. However, existing unbiased methods, including ASQ, choose their quantization values without considering this later encoding stage, leaving accuracy on the table. We formulate the Entropy Constrained Adaptive Stochastic Quantization (ECASQ) problem, which jointly selects adaptive quantization values to minimize MSE under an entropy budget and an unbiasedness constraint. We give an optimal dynamic program for ECASQ's Lagrangian relaxation with $O(sd^2)$ time and $O(d^2)$ space for a length-$d$ vector and at most $s$ quantization values, and a GPU-friendly approximate dynamic program with $O(sd^2)$ time and $O(d)$ space. The approximation guarantees that the solution has an MSE no larger than the optimal solution that uses one fewer bit of entropy per entry. We also provide an iterative refinement procedure for the approximation solution that, in our experiments, yields near-optimal results while retaining a substantial speed advantage over our solver for the optimal solution.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-10T17:32:40Z</published>
+    <arxiv:comment>Accepted to AAAI 2027</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Ran Ben Basat</name>
@@ -3171,6 +3188,7 @@
     <published>2026-08-13T08:21:30Z</published>
     <arxiv:comment>Full version of the paper appearing in DISC 2026</arxiv:comment>
     <arxiv:primary_category term="cs.DC"/>
+    <arxiv:journal_ref>40th International Symposium on Distributed Computing (DISC 2026). Leibniz International Proceedings in Informatics (LIPIcs), Volume 397, pp. 12:1-12:24</arxiv:journal_ref>
     <author>
       <name>Dante Bencivenga</name>
     </author>
@@ -3180,6 +3198,8 @@
     <author>
       <name>Philipp Woelfel</name>
     </author>
+    <arxiv:doi>10.4230/LIPIcs.DISC.2026.12</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.4230/LIPIcs.DISC.2026.12" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2609.26259v1</id>
@@ -3248,16 +3268,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.13126v2</id>
+    <id>http://arxiv.org/abs/2608.13126v3</id>
     <title>Unlocking Fractional Moments in Delphic Set Streams</title>
-    <updated>2026-08-18T05:55:15Z</updated>
-    <link href="https://arxiv.org/abs/2608.13126v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.13126v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We consider estimation of non-integer frequency moments $F_k$ and related Bernstein-type statistics in the Delphic set stream model under a bounded-frequency assumption: every universe element appears at most $τ$ times. The main challenge of this model is to keep space low while also keeping update time low, which is not trivial because the sets can be exponential in size compared to their representations. Our core insight is that by sampling the stream at different rates and observing the resulting distinct-counts, we can 'probe' the frequency distribution and numerically integrate these probes to reconstruct a broad class of statistics. Building on that, we crucially observe that the distinct-count of a randomly sampled substream, viewed as a function of the sampling rate, is a single analytic object whose evaluations determine a broad class of statistics via a complementary Laplace-type integral. Algorithmically we exploit this by: 1. estimating those evaluations using only standard $F_0$ (distinct-count) algorithms on sampled substreams and 2. recovering target statistics by controlled numerical integration on a judiciously chosen grid. For $F_k$ with $k\in (0,1)$ we obtain the first one-pass streaming algorithms for Delphic set streams whose space and per-set update time are $\mathrm{poly}(\log|Ω|,\log m,\varepsilon^{-1},\log(1/δ))$ in the practically relevant regime $τ=\mathrm{polylog}(|Ω|,m)$; in general the bounds are polynomial in $τ$ and $\varepsilon^{-1}$ and logarithmic in $δ^{-1}$.
-  We also give a complexity-theoretic barrier explaining why lower bounds for removing the bounded-frequency assumption appear difficult: ruling out polylogarithmic algorithms for unrestricted Delphic $F_k$ would imply a linear-space threshold-counting separation.</summary>
+    <updated>2026-12-12T05:43:38Z</updated>
+    <link href="https://arxiv.org/abs/2608.13126v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.13126v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study estimation of fractional frequency moments $F_k=\sum_x f_x^k$, for $0&lt;k&lt;1$, in Delphic set streams (streams where each update is a subset of $Ω$ which gives access to size, membership, and uniform sampling queries in $O(\log|Ω|)$ time, where $f_x$ is the number of sets containing $x$. The challenge in this model is to keep both worst case space and update time small: a set can contain exponentially many elements compared with the length of its description, so processing its elements one by one can be prohibitively expensive. We give a one-pass streaming algorithm that returns a $(1\pm\varepsilon)$-approximation of $F_k$ for $k\in (0,1)$ with probability at least $3/4$, using \[\widetilde O\left(\frac{\log^2m\,\log^2|Ω|}{\varepsilon^4}\right)\] bits of space and time per arriving set (uniformly over $k\in (0,1)$), where $m$ is the stream length. We also extend our approach to give an algorithm with the same complexity bounds for the class of statistics called the soft capping span studied by Cohen, which includes statistics such as $\sum_x\ln(1+f_x)$.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-13T11:57:30Z</published>
-    <arxiv:comment>Fixed typos and a couple of localized proof fixes</arxiv:comment>
+    <arxiv:comment>Improved algorithm and rewritten version</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Aranya Kumar Bal</name>
@@ -3417,12 +3436,13 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.13508v1</id>
-    <title>Three trees suffice for a constant stretch in minor-free graphs</title>
-    <updated>2026-08-13T17:32:55Z</updated>
-    <link href="https://arxiv.org/abs/2608.13508v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.13508v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In this short note, we show that $H$-minor-free graphs have a tree cover with $3$ trees and constant stretch for any fixed graph $H$. The number of trees matches the recent lower bound by Chen, Tan, and Xu who showed that a toroidal grid requires at least $3$ trees for constant stretch. Our result is obtained by establishing a connection between tree covers and Assouad--Nagata dimension and then invoking the recent dimension bound for minor-free metrics by Liu.</summary>
+    <id>http://arxiv.org/abs/2608.13508v2</id>
+    <title>Covering planar and minor-free graphs: three trees are both necessary and sufficient for a constant stretch</title>
+    <updated>2026-12-08T18:17:59Z</updated>
+    <link href="https://arxiv.org/abs/2608.13508v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.13508v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this short note, we show that $H$-minor-free graphs have a tree cover with $3$ trees and constant stretch for any fixed graph $H$. The number of trees matches the recent lower bound by Chen, Tan, and Xu [CTX26], who showed that a toroidal grid requires at least $3$ trees for constant stretch.
+  We then give a non-constant stretch lower bound for tree covers of size $2$ in planar graphs. Specifically, for a sufficiently large $n$ there exists a $n$-vertex planar graph such that any tree cover with $2$ trees must incur stretch $Ω(n^{1/5})$. Our results completely determine the number of trees required to cover planar and minor-free graphs with a constant stretch.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-13T17:32:55Z</published>
@@ -3849,15 +3869,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.16109v1</id>
+    <id>http://arxiv.org/abs/2608.16109v2</id>
     <title>Witness-Certified Fair Division with Comparison Queries</title>
-    <updated>2026-08-17T05:02:55Z</updated>
-    <link href="https://arxiv.org/abs/2608.16109v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.16109v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study fair division of indivisible goods when agents' valuations are accessed only through ordinal comparisons between bundles, with arbitrary tie-breaking. In this model, even deciding whether a given allocation is envy-free up to one good (EF1) can be impossible. This suggests explicit fairness certificates as a natural algorithmic object. Our main contribution is a certificate-preserving scaling framework, which recursively contracts goods, solves a smaller instance, and expands the solution while repairing an explicit envy-eliminating witness certificate. For arbitrary identical monotone valuations, this yields a certified EF1 allocation for $n$ agents and $m$ goods using $O(n \log n \log(m/n))$ comparison queries, within an $O(\log n)$ factor of the $Ω(n \log (m/n))$ communication lower bound. For identical additive valuations, we additionally obtain a $1/2$-MMS guarantee within the same query complexity. For non-identical additive valuations, exploiting our EF1+$1/2$-MMS algorithm, we accelerate the existing matching-based PROP1+$1/2$-MMS framework, improving the query complexity from $O(n^4\log m)$ to $O(n^3\log m)$. Finally, we study the structure of such certificates through $k$-witness EF1, a hierarchy between EF1 and EFX.</summary>
+    <updated>2026-12-07T15:38:40Z</updated>
+    <link href="https://arxiv.org/abs/2608.16109v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.16109v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study fair division of indivisible goods when agents' valuations are accessed only through ordinal comparisons between bundles, with arbitrary tie-breaking. In this model, no deterministic algorithm can always decide whether a given allocation is envy-free up to one good (EF1). Our main contribution is a scaling framework that constructs an EF1 allocation together with a certificate: for each nonempty bundle, it identifies one good whose removal eliminates every agent's envy toward that bundle. The framework recursively contracts pairs of goods and repairs these witnesses as it expands the solution. For $n$ agents with identical monotone valuations and $m$ goods, an EF1 allocation is found using $O(n\log n\log(2+m/n))$ comparison queries. For $m\ge 2n$, this is within an $O(\log n)$ factor of the communication lower bound of $Ω(n\log(m/n))$. For identical additive valuations, the same query bound suffices to guarantee EF1 plus at least a $\frac{n}{2n-1}$ fraction of each agent's truncated proportional share, and hence of their maximin share. We also use the identical-valuation algorithms as subroutines when valuations may not be identical. For three agents with monotone valuations, an EF1 allocation is found using $O(\log m)$ comparison queries. For $n$ agents with additive valuations, an allocation satisfying proportionality up to one good (PROP1) is found using $O(n^2+n\log^3 n\log m)$ comparison queries, and an approximately proportional allocation using $O(n^3+n^2\log n\log m)$ comparison queries. For PROP1, the coefficient of $\log m$ is within an $O(\log^3 n)$ factor of the corresponding coefficient in the communication lower bound. Finally, we study $k$-witness EF1, a hierarchy from one-witness EF1 to envy-freeness up to any good.</summary>
     <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-17T05:02:55Z</published>
+    <arxiv:comment>This version adds an $O(\log m)$-query EF1 algorithm for three agents with non-identical monotone valuations and improves the quer bounds for PROP1 algorithms under non-identical additive valuations</arxiv:comment>
     <arxiv:primary_category term="cs.GT"/>
     <author>
       <name>Tatsuhito Yamagata</name>
@@ -3950,17 +3971,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.16339v1</id>
+    <id>http://arxiv.org/abs/2608.16339v2</id>
     <title>A Simple Active-Set Method for PageRank-Based Local Graph Clustering</title>
-    <updated>2026-08-17T09:45:14Z</updated>
-    <link href="https://arxiv.org/abs/2608.16339v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.16339v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-15T06:36:11Z</updated>
+    <link href="https://arxiv.org/abs/2608.16339v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.16339v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Local graph clustering aims to find a well-connected cluster near a given seed node without exploring the entire graph. A key step in the classic local clustering algorithm of Andersen, Chung, and Lang (ACL; Internet Math. 2007) is to approximate the PageRank vector from the seed node. Their local push method computes an ACL $\varepsilon$-approximate PageRank vector with teleportation parameter $α$ in $O\bigl(1/(α\varepsilon)\bigr)$ time.
   We give an algorithm that computes an ACL $\varepsilon$-approximate PageRank vector in $\widetilde{O}\bigl(1 / \varepsilon^2\bigr)$ time with high probability. This bound is independent of the graph size and has only a polylogarithmic dependence on $1 / α$, albeit with a quadratic dependence on $1 / \varepsilon$. As a direct consequence, we obtain a new running-time tradeoff between the target conductance and target volume in local graph clustering. Our method also applies to the optimization problem of $\ell_1$-regularized PageRank and computes an additive approximate minimizer with a polylogarithmic dependence on $1/α$, improving the $1/\sqrtα$ dependence in the previous bound of Martínez-Rubio, Wirth, and Pokutta (COLT 2023).
   Our algorithm is based on an intuitive process that maintains a growing active set of nodes: it performs push operations on the current set until convergence and then expands the set and repeats the process if necessary. We show that for each active set, the corresponding limiting state is the solution to a symmetric diagonally dominant (SDD) linear system on the set. We apply nearly-linear-time SDD solvers to these systems and prove that the approximation preserves the properties of the push process.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-17T09:45:14Z</published>
-    <arxiv:comment>17 pages</arxiv:comment>
+    <arxiv:comment>this paper has been merged into arXiv:2609.12076</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Zhewei Wei</name>
@@ -4775,16 +4796,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.20077v1</id>
+    <id>http://arxiv.org/abs/2608.20077v2</id>
     <title>Parameterized Complexity of Temporal Agony</title>
-    <updated>2026-08-20T14:10:38Z</updated>
-    <link href="https://arxiv.org/abs/2608.20077v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.20077v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-30T14:42:53Z</updated>
+    <link href="https://arxiv.org/abs/2608.20077v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.20077v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Real-world networks are often organized in several layers forming a hierarchy which determines the interaction between the individual components. In order to discover such hierarchies in temporal networks, Tatti [ECML PKDD 2018] introduced the temporal agony problem Seg-Agony. Here, the goal is to assign each vertex a certain rank (from 1 to $k$) such that arcs only point from lower ranks to higher ranks. Backward arcs are penalized depending on the difference between the corresponding ranks. Since arcs may change over time, each vertex is allowed to change its rank $\ell\ge 1$ times in order to minimize the overall penalty $α$ (called temporal agony).
   We study the parameterized complexity of Seg-Agony with a special focus on the number $k$ of possible ranks for which we identify the precise complexity border. We show that the problem is polynomial-time solvable for $k=2$, NP-hard for $k=3$ and $\ell=1$ but polynomial-time solvable for constant $α$, and NP-hard for $k=4$ and $\ell=1$ even for $α=0$. We further show a polynomial-time algorithm for a constant number $n$ of vertices and fixed-parameter tractability for the combined parameter $n+\ell$.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-20T14:10:38Z</published>
-    <arxiv:comment>To appear at ALGOWIN 2026</arxiv:comment>
+    <arxiv:comment>A conference version of this work was published at ALGOWIN 2026</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Tom-Lukas Breitkopf</name>
@@ -6017,16 +6038,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.25273v1</id>
+    <id>http://arxiv.org/abs/2608.25273v2</id>
     <title>A General Framework for Metropolis-Adjusted Dikin Walks: Dimension-Square Mixing on Polytopes and Log-Det Walks on Spectrahedra</title>
-    <updated>2026-08-26T01:18:00Z</updated>
-    <link href="https://arxiv.org/abs/2608.25273v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.25273v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We analyze exact-metric, Metropolis-adjusted Dikin walks by keeping the proposal determinant and reverse quadratic form together. Their leading uncentered terms cancel in the complete logarithmic acceptance ratio, leaving centered fluctuations that can be controlled with second-order tools. For a polytope given by $n$ inequalities and a convex $L$-Lipschitz potential, this yields warm-start mixing in $\widetilde O((d^{2}+dL^{2}R^{2})\log(w/δ))$ steps for the regularized Lee--Sidford walk. For a spectrahedron with $n\times n$ blocks, the log-det walk mixes in $\widetilde O((ψ^\star nd+dL^{2}R^{2})\log(w/δ))$ steps, where $ψ^\star$ measures matrix leverage.
-  The two analyses share an acceptance-to-mixing reduction. A proposal-comparison argument transfers the polytope bound to an appropriately padded $O(1/d)$-accurate metric computed from high-precision Lewis weights. For spectrahedra, given $\widehatψ\geψ^\star$, a direct-or-two-seed TensorSRHT construction gives an exact-arithmetic implementation with $ψ^\star$ replaced by $\widehatψ$ in the mixing bound.</summary>
+    <updated>2026-11-20T03:00:51Z</updated>
+    <link href="https://arxiv.org/abs/2608.25273v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.25273v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Sampling from a log-concave density over a convex body is a fundamental problem. The Metropolis-adjusted Dikin walk draws Gaussian proposals shaped by a local barrier metric, and the main difficulty in its analysis is to control the proposal determinant and the reverse quadratic form at a random endpoint. In this paper, we analyze these walks with exact metrics by keeping the two terms together. In the complete logarithmic acceptance ratio, their leading uncentered terms cancel, and second-order tools control the remaining centered fluctuations. For a polytope given by $n$ inequalities and a convex $L$-Lipschitz potential, we show that the regularized Lee--Sidford walk mixes from a warm start in $\widetilde O((d^{2}+dL^{2}R^{2})\log(w/δ))$ steps. For a spectrahedron with $n\times n$ blocks, we show that the log-det walk scaled by $κ=\widetilde O(ψ^\star)$ mixes in $\widetilde O((ψ^\star nd+dL^{2}R^{2})\log(w/δ))$ steps, where $ψ^\star$ measures matrix leverage. Both analyses share an acceptance-to-mixing reduction. Moreover, we give exact-arithmetic implementations. For polytopes, a proposal-comparison argument transfers the bound to an appropriately padded $O(1/d)$-accurate metric computed from high-precision Lewis weights. For spectrahedra, given $\widehatψ\geψ^\star$, our implementation with the exact or a TensorSRHT-sketched log-det metric obtains the same bound with $ψ^\star$ replaced by $\widehatψ$.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-26T01:18:00Z</published>
+    <arxiv:comment>Improve presentation for clarity</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Zhao Song</name>
@@ -7220,12 +7241,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.30894v1</id>
+    <id>http://arxiv.org/abs/2608.30894v2</id>
     <title>The Cayley Completion of a Graph</title>
-    <updated>2026-08-31T14:47:22Z</updated>
-    <link href="https://arxiv.org/abs/2608.30894v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.30894v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>A finite connected graph is rarely a Cayley graph. We measure how far it is from being one: given $G$ with $n$ vertices and $m$ edges, how few edges must be added, or added and deleted, before the result is a Cayley graph of an abelian group of order $n$ on the same vertex set? This defines two invariants, the completion number $γ^{+}$ (additions only) and the Cayley edit distance $γ_{\triangle}$ (both), each normalized by $m$. We show that deciding the edit version is NP-complete already for a fixed cyclic host, by a reduction from Hamiltonian Cycle in which the edit cost of a labeling is $n+m-2k$ when it realizes a longest path with $k$ edges; the optimal cost is $m-n+2pp(G)$, bounded in polynomial time by the matching number. We prove that irregularity alone forces $γ^{+}(G)\ge nΔ^{*}/(2m)-1$, where $Δ^{*}$ is the least $d\geΔ$ with $nd$ even, computable in linear time from the degree sequence; we characterize equality exactly. It is attained on the star, where $γ^{+}(K_{1,q})=(q-1)/2$ and the star maximizes $γ^{+}$, while $γ_{\triangle}$ stays bounded by an absolute constant. We determine paths and grids exactly, $γ^{+}(P_n)=γ^{+}(P_n\,\square\,P_n)=1/(n-1)$, and show $γ_{\triangle}(K_{1,q})\to 2$, not the $3/2$ suggested by the additive case. We report an exhaustive certified census of all $995$ connected graphs on at most seven vertices. The degree bound is attained on $89.4\%$ and the two invariants separate strictly on $84.7\%$, though both rates vary sharply with order: attainment $100\%,100\%,84.8\%,89.7\%$ and separation $0\%,61.9\%,73.2\%,87.7\%$ for $n=4,5,6,7$, dominated by the $853$ graphs on seven vertices. The star uniquely maximizes both. Edit count and the bi-Lipschitz distortion of the completed host are independent, moving oppositely on stars and paths.Data and certificates at doi:10.5281/zenodo.21852006.</summary>
+    <updated>2026-12-11T10:17:04Z</updated>
+    <link href="https://arxiv.org/abs/2608.30894v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.30894v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For a connected graph $G$, its abelian Cayley completion number is the minimum number of edges that must be added to make $G$ an abelian Cayley graph on its own vertex set, divided by $|E(G)|$. The Cayley edit distance also permits deletions and requires a connected target. Both decision problems are NP-complete even at prime order and at the budget supplied by the additive degree bound. The edit problem with target $C_n$ is also NP-complete, and on non-Hamiltonian graphs its exact cost is expressed by the spanning path partition number. We determine all maximizers of both invariants at each order. The star uniquely maximizes the edit distance, while at odd orders $n\geq 5$ the additive maximum is shared by the star $K_{1,n-1}$ and the tree obtained from $K_{1,n-2}$ by subdividing one edge. We give exact additive values for Cartesian products of paths, a random-graph estimate extending to $p\gg\log n/n$, and an exhaustive census of the 995 connected graphs of orders two through seven.</summary>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>

@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/fKCqeQ6iQn7EYoFtDeEZH6heg/g</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202507010000 TO 202507312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:19:27Z</updated>
+  <updated>2026-12-18T15:09:04Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202507010000+TO+202507312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>237</opensearch:totalResults>
@@ -613,11 +613,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.03687v1</id>
+    <id>http://arxiv.org/abs/2507.03687v2</id>
     <title>On the Approximability of Train Routing and the Min-Max Disjoint Paths Problem</title>
-    <updated>2025-07-04T16:11:52Z</updated>
-    <link href="https://arxiv.org/abs/2507.03687v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.03687v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-04T17:11:33Z</updated>
+    <link href="https://arxiv.org/abs/2507.03687v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.03687v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>In train routing, the headway is the minimum distance that must be maintained between successive trains for safety and robustness. We introduce a model for train routing that requires a fixed headway to be maintained between trains, and study the problem of minimizing the makespan, i.e., the arrival time of the last train, in a single-source single-sink network. For this problem, we first show that there exists an optimal solution where trains move in convoys, that is, the optimal paths for any two trains are either the same or are arc-disjoint. Via this insight, we are able to reduce the approximability of our train routing problem to that of the min-max disjoint paths problem, which asks for a collection of disjoint paths where the maximum length of any path in the collection is as small as possible. While min-max disjoint paths inherits a strong inapproximability result on directed acyclic graphs from the multi-level bottleneck assignment problem, we show that a natural greedy composition approach yields a logarithmic approximation in the number of disjoint paths for series-parallel graphs. We also present an alternative analysis of this approach that yields a guarantee depending on how often the decomposition tree of the series-parallel graph alternates between series and parallel compositions on any root-leaf path.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
@@ -2067,6 +2067,7 @@
     <published>2025-07-14T14:38:31Z</published>
     <arxiv:comment>22 pages, various improvements</arxiv:comment>
     <arxiv:primary_category term="math.PR"/>
+    <arxiv:journal_ref>Combinator. Probab. Comp. 35 (2026) 714-733</arxiv:journal_ref>
     <author>
       <name>Alexander Barvinok</name>
     </author>
@@ -2248,18 +2249,19 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.11031v1</id>
+    <id>http://arxiv.org/abs/2507.11031v2</id>
     <title>Rapid Mixing of Glauber Dynamics for Monotone Systems via Entropic Independence</title>
-    <updated>2025-07-15T06:51:55Z</updated>
-    <link href="https://arxiv.org/abs/2507.11031v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.11031v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study the mixing time of Glauber dynamics on monotone systems. For monotone systems satisfying the entropic independence condition, we prove a new mixing time comparison result for Glauber dynamics. For concrete applications, we obtain $\tilde{O}(n)$ mixing time for the random cluster model induced by the ferromagnetic Ising model with consistently biased external fields, and $\tilde{O}(n^2)$ mixing time for the bipartite hardcore model under the one-sided uniqueness condition, where $n$ is the number of variables in corresponding models, improving the best known results in [Chen and Zhang, SODA'23] and [Chen, Liu, and Yin, FOCS'23], respectively.
+    <updated>2026-11-20T05:01:30Z</updated>
+    <link href="https://arxiv.org/abs/2507.11031v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.11031v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the mixing time of Glauber dynamics on monotone systems. For monotone systems satisfying the entropic independence condition, we prove a new mixing time comparison result for Glauber dynamics. For concrete applications, we obtain mixing time bounds from specified extremal configurations: $\tilde{O}(n)$ for the random cluster model induced by the ferromagnetic Ising model with consistently biased external fields, and $\tilde{O}(n^2)$ for the bipartite hardcore model under the one-sided uniqueness condition, where $n$ is the number of variables in the corresponding models, improving the best known results in [Chen and Zhang, SODA'23] and [Chen, Liu, and Yin, FOCS'23], respectively.
   Our proof combines ideas from the stochastic dominance argument in the classical censoring inequality and the recently developed high-dimensional expanders. The key step in the proof is a novel comparison result between the Glauber dynamics and the field dynamics for monotone systems.</summary>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-07-15T06:51:55Z</published>
+    <arxiv:comment>v2: fixed a gap in the random cluster model proof (dependence on mu_min) and an incorrect reversibility assumption; main results unchanged</arxiv:comment>
     <arxiv:primary_category term="cs.DM"/>
     <author>
       <name>Weiming Feng</name>
@@ -2269,11 +2271,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.11080v3</id>
+    <id>http://arxiv.org/abs/2507.11080v4</id>
     <title>FPT Parameterisations of Fractional and Generalised Hypertree Width</title>
-    <updated>2026-03-13T13:07:37Z</updated>
-    <link href="https://arxiv.org/abs/2507.11080v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.11080v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-03T13:30:29Z</updated>
+    <link href="https://arxiv.org/abs/2507.11080v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.11080v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>We present the first fixed-parameter tractable (FPT) algorithms for exact computation of generalized hypertree width (ghw) and fractional hypertree width (fhw). Our algorithms are parameterized by the target width, the rank, and the maximum degree of the input hypergraph. More generally, we show that testing f-width is in FPT for a broad class of width functions that we call manageable. This class contains the edge cover number $ρ$ and its fractional relaxation $ρ^*$, and thus covers both generalized and fractional hypertree width. We additionally extend our framework to also obtain an fpt algorithm for computing a discretized version of adaptive width. Our approach extends a recent algorithm for treewidth (Bojańcyk &amp; Pilipczuk, LMCS 2022) that utilises monadic second-order transductions. To extend this idea beyond treewidth we develop new combinatorial machinery around elimination forests in hypergraphs, culminating in a structural normal form for optimal witnesses that makes transduction-based optimisation applicable in the much more general context of manageable width functions. This yields the first exact FPT algorithms for these measures under any nontrivial parameterisation and provides structural tools that may enable more direct optimisation algorithms</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
@@ -2565,11 +2567,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.11681v4</id>
+    <id>http://arxiv.org/abs/2507.11681v5</id>
     <title>Finite Pinwheel Scheduling: the k-Visits Problem</title>
-    <updated>2026-07-31T15:57:50Z</updated>
-    <link href="https://arxiv.org/abs/2507.11681v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.11681v4" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-27T15:00:19Z</updated>
+    <link href="https://arxiv.org/abs/2507.11681v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.11681v5" rel="related" type="application/pdf" title="pdf"/>
     <summary>Pinwheel Scheduling is a fundamental scheduling problem, in which each task $i$ is associated with a positive integer $d_i$, and the objective is to schedule one task per time slot, ensuring each task perpetually appears at least once in every $d_i$ time slots. Although conjectured to be PSPACE-complete, the complexity of Pinwheel Scheduling remains open.
   We introduce k-Visits, a finite version of Pinwheel Scheduling, where given n deadlines, the goal is to schedule each task exactly k times. While we observe that the 1-Visit problem is trivial, we prove that 2-Visits is strongly NP-complete through a surprising reduction from Numerical 3-Dimensional Matching (N3DM). As intermediate steps in the reduction, we define NP-complete variants of N3DM which may be of independent interest. We further extend our strong NP-hardness result to a generalization of k-Visits $k\geq 2$ in which the deadline of each task may vary throughout the schedule, as well as to a similar generalization of Pinwheel Scheduling, thus making progress towards settling the complexity of Pinwheel Scheduling.
   Additionally, we prove that 2-Visits can be solved in linear time if all deadlines are distinct, rendering it one of the rare natural problems which exhibit the interesting dichotomy of being in P if their input is a set and NP-complete if the input is a multiset. We achieve this through a Turing reduction from 2-Visits to a variation of N3DM, which we call Position Matching. Based on this reduction, we also show an FPT algorithm for 2-Visits parameterized by a value related to how close the input deadlines are to each other, as well as a linear-time algorithm for instances with up to two distinct deadlines.</summary>
@@ -2641,18 +2643,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.12047v2</id>
+    <id>http://arxiv.org/abs/2507.12047v3</id>
     <title>Pathfinding in Self-Deleting Graphs</title>
-    <updated>2025-09-17T08:05:08Z</updated>
-    <link href="https://arxiv.org/abs/2507.12047v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.12047v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In this paper, we study the problem of pathfinding on traversal-dependent graphs, i.e., graphs whose edges change depending on the previously visited vertices. In particular, we study \emph{self-deleting graphs}, introduced by Carmesin et al. (Sarah Carmesin, David Woller, David Parker, Miroslav Kulich, and Masoumeh Mansouri. The Hamiltonian cycle and travelling salesperson problems with traversal-dependent edge deletion. J. Comput. Sci.), which consist of a graph $G=(V, E)$ and a function $f\colon V\rightarrow 2^E$, where $f(v)$ is the set of edges that will be deleted after visiting the vertex $v$. In the \textsc{(Shortest) Self-Deleting $s$-$t$-path} problem we are given a self-deleting graph and its vertices $s$ and $t$, and we are asked to find a (shortest) path from $s$ to $t$, such that it does not traverse an edge in $f(v)$ after visiting $v$ for any vertex $v$.
-  We prove that \textsc{Self-Deleting $s$-$t$-path} is NP-hard even if the given graph is outerplanar, bipartite, has maximum degree $3$, bandwidth $2$ and $|f(v)|\leq 1$ for each vertex $v$. We show that \textsc{Shortest Self-Deleting $s$-$t$-path} is W[1]-complete parameterized by the length of the sought path and that \textsc{Self-Deleting $s$-$t$-path} is \W{1}-complete parameterized by the vertex cover number, feedback vertex set number and treedepth. We also show that the problem becomes FPT when we parameterize by the maximum size of $f(v)$ and several structural parameters. Lastly, we show that the problem does not admit a polynomial kernel even for parameterization by the vertex cover number and the maximum size of $f(v)$ combined already on 2-outerplanar graphs.</summary>
+    <updated>2026-11-27T19:43:04Z</updated>
+    <link href="https://arxiv.org/abs/2507.12047v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.12047v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the problem of pathfinding on \emph{self-deleting graphs}, introduced by Carmesin et al. (JoCS 2023), which consist of a graph $G=(V, E)$ and a function $f\colon V\rightarrow 2^E$, where $f(v)$ is the set of edges that will be deleted after visiting the vertex $v$. We prove that \textsc{Self-Deleting Path} is NP-hard even if the given graph is outerplanar, bipartite, has maximum degree $3$, bandwidth $2$ and satisfies $|f(v)|\leq 1$ for each vertex $v$. We show that \textsc{Shortest Self-Deleting Path} is W{1}-complete parameterized by the length of the sought path and that both problems are W{1}-complete parameterized by the vertex cover number, feedback vertex set number and treedepth. We parameterize the problem by $μ=\max_v |f(v)|$ -- the maximum size of $f(v)$ and the length of the sought path. By a nontrivial application of the color coding technique, we obtain FPT algorithm with respect to this parameter combination. This result allows us to obtain several FPT algorithms parameterized by a combination of $μ$ and a structural parameter. We show that, unless $NP\subseteq coNP/_{poly}$, \textsc{Shortest Self-Deleting Path} does not admit a polynomial kernel even parameterized by the combination of vertex cover number, length of sought path, and $μ$ already on 2-outerplanar graphs. Lastly, we study the parameterized complexity of \textsc{Shortest Self-Deleting Path} when the size of each $f(v)$ is logarithmic in the number of vertices. While the problem becomes FPT parameterized by the length of the sought path, it becomes {\sf WK}[1]-hard under the same parameterization. From the structural side, the problem becomes FPT parameterized by treedepth, but it becomes W{1}-hard parameterized by neighborhood diversity and cluster vertex deletion number. We provide tight lower bounds based on the Exponential Time Hypothesis (ETH) for most of our algorithmic results.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-07-16T09:07:57Z</published>
-    <arxiv:comment>Full version of paper accepted to ISAAC</arxiv:comment>
+    <arxiv:comment>Version submitted to Algorithmica</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
-    <arxiv:journal_ref>36th International Symposium on Algorithms and Computation (ISAAC 2025). Article No. 19; pp. 19:1--19:15; LIPIcs vol. 359, Dagstuhl Publishing, Germany</arxiv:journal_ref>
     <author>
       <name>Michal Dvořák</name>
     </author>
@@ -2671,8 +2671,6 @@
     <author>
       <name>Krisztina Szilágyi</name>
     </author>
-    <arxiv:doi>10.4230/LIPIcs.ISAAC.2025.19</arxiv:doi>
-    <link rel="related" href="https://doi.org/10.4230/LIPIcs.ISAAC.2025.19" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2507.12130v2</id>
@@ -2856,16 +2854,15 @@
     <link rel="related" href="https://doi.org/10.4230/LIPIcs.DNA.31.10" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.12707v3</id>
+    <id>http://arxiv.org/abs/2507.12707v5</id>
     <title>Splittable Spanning Trees and Balanced Forests in Dense Random Graphs</title>
-    <updated>2026-02-24T18:57:04Z</updated>
-    <link href="https://arxiv.org/abs/2507.12707v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.12707v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We consider the probability that a spanning tree chosen uniformly at random from a graph can be partitioned into a fixed number $k$ of trees of equal size by removing $k-1$ edges. In that case, the spanning tree is called {\em splittable}. Splittable spanning trees are useful in algorithms for sampling {\em balanced forests}, forests whose components are of equal size, and for sampling partitions of a graph into components of equal size, with applications in redistricting, network algorithms, and image decomposition. Cannon et al.~recently showed that spanning trees on grid and grid-like graphs on $n$ vertices are splittable into $k$ equal sized components with probability at least $n^{-2k}$, leading to the first rigorous sampling algorithm for balanced forests in any class of graphs. Focusing on the complementary case of dense random graphs, we show that random spanning trees have inverse polynomial probability of being splittable; specifically, a random spanning tree is splittable with probability at least $n^{(-k/2)}$ for both the $G(n,p)$ and $G(n,m)$ models when $p = Ω(1/\log n)$, giving the first dense class of graphs where partitions of equal size can be sampled efficiently.
-  In addition, we present an infinite family of graphs with properties that have been conjectured to ensure splittability (i.e., Hamiltonian subgraphs of the triangular lattice) and prove that random spanning trees are not splittable with more than exponentially small probability. As a consequence, we show that a family of widely-used Markov chain algorithms for sampling equal-size partitions will fail on this family of graphs if their state spaces are restricted to equal-size partitions. Moreover, we show these algorithms will be inefficient if their state spaces are generalized to include any unbalanced partitions, suggesting barriers for sampling balanced partitions in sparse graphs.</summary>
+    <updated>2026-12-09T01:36:21Z</updated>
+    <link href="https://arxiv.org/abs/2507.12707v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.12707v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the probability that a spanning tree chosen uniformly at random from a graph can be partitioned into $k$ trees of equal size with the removal of $k-1$ edges, for $k$ fixed. Such {\it splittable} spanning trees allow us to sample {\it balanced forests}, or forests whose components are of equal size, with applications in redistricting, network algorithms, and image decomposition. Cannon et al. showed that spanning trees on grid and grid-like graphs on $N$ vertices are splittable with probability at least $N^{-2k}$, leading to the first rigorous sampling algorithm for balanced forests for any class of graphs. Focusing on the complementary case of dense random graphs, we show that random spanning trees also have inverse polynomial probability of being splittable (with probability at least $N^{-k/2}$ for both the $G(N,p)$ and $G(N,m)$ models when $p=Ω(1/\log N))$, giving the first dense class of graphs where partitions of equal size can be sampled efficiently. In addition, we present an infinite family of graphs satisfying several properties that have been conjectured to ensure splittability (e.g., Hamiltonicity) and prove that the probability random spanning trees are splittable is exponentially small. As a consequence, a family of widely-used Markov chain algorithms for sampling equitable partitions will fail on this family of graphs if their state spaces are restricted to partitions of equal or nearly equal size, suggesting barriers for sampling balanced partitions in some classes of sparse graphs.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-07-17T00:57:55Z</published>
-    <arxiv:comment>13 pages, 2 figures</arxiv:comment>
+    <arxiv:comment>13 pages, 2 figures, 1 table</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>David Gillman</name>
@@ -3758,19 +3755,19 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.15511v6</id>
+    <id>http://arxiv.org/abs/2507.15511v7</id>
     <title>Certificate-Sensitive Subset Sum: Realizing Instance Complexity</title>
-    <updated>2025-08-28T17:50:10Z</updated>
-    <link href="https://arxiv.org/abs/2507.15511v6" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.15511v6" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-07T17:55:43Z</updated>
+    <link href="https://arxiv.org/abs/2507.15511v7" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.15511v7" rel="related" type="application/pdf" title="pdf"/>
     <summary>The Subset Sum problem is a classical NP-complete problem with a long-standing $O^*(2^{n/2})$ deterministic bound due to Horowitz and Sahni. We present results at two distinct levels of generality.
-  First (instance-sensitive bound), we introduce, to our knowledge, the first deterministic algorithm whose runtime provably scales with the certificate size $U = |Σ(S)|$, the number of distinct subset sums. Our enumerator constructs all such sums in time $O(U \cdot n^2)$, with a randomized variant achieving expected time $O(U \cdot n)$. This provides a constructive link to Instance Complexity by tying runtime to the size of an information-theoretically minimal certificate.
-  Second (unconditional worst-case bound), by combining this enumerator with a double meet-in-the-middle strategy and a Controlled Aliasing technique that enforces a simple canonical-normal-form (CNF) expansion policy on aliased states, we obtain a deterministic solver running in $O^*(2^{n/2-\varepsilon})$ time with $\varepsilon=\log_2(\frac{4}{3})$ - the first unconditional deterministic improvement over the classical $O^*(2^{n/2})$ bound for all sufficiently large $n$.
-  Finally, we refine fine-grained hardness for Subset Sum by making explicit the structural regime (high collision entropy / near collision-free) implicitly assumed by SETH-based reductions, i.e., instances with near-maximal $U$.</summary>
+  First (instance-sensitive bound), we construct the distinct subset sums $U=|Σ(S)|$ together with witnesses using an enumerator ordered by cardinality. Its work depends on the number of distinct sums at each rank. The support table provides a constructive link to Instance Complexity as an explicit representation for queries on a fixed input.
+  Second (Controlled Aliasing), we combine the enumerator with a double meet-in-the-middle strategy and describe a count-based expansion policy for an aliased pair. The policy expands three of the four pair configurations and publishes the fourth as a terminal witness. Exact matching uses two lookup lanes, so the $3/4$ expansion factor leaves the $O^*(2^{n/2})$ exponent unchanged.
+  Finally, we distinguish the numerical parameters of the known SETH reduction from a promise on the number of distinct subset sums.</summary>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-07-21T11:26:38Z</published>
-    <arxiv:comment>18 pages + appendix. Companion to arXiv:2503.20162 ("Beyond Worst-Case Subset Sum: An Adaptive, Structure-Aware Solver with Sub-2^{n/2} Enumeration"</arxiv:comment>
+    <arxiv:comment>36 pages, including five appendices. Corrects enumeration and Controlled Aliasing proofs and runtime claims; clarifies the scope of the SETH discussion. Companion to arXiv:2503.20162 ("Beyond Worst-Case Subset Sum: An Adaptive, Structure-Aware Solver")</arxiv:comment>
     <arxiv:primary_category term="cs.CC"/>
     <author>
       <name>Jesus Salas</name>
@@ -3852,12 +3849,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.15658v1</id>
-    <title>Asynchronous Collective Tree Exploration: a Distributed Algorithm, and a new Lower Bound</title>
-    <updated>2025-07-21T14:21:13Z</updated>
-    <link href="https://arxiv.org/abs/2507.15658v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.15658v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study the problem of collective tree exploration in which a team of $k$ mobile agents must collectively visit all nodes of an unknown tree in as few moves as possible. The agents all start from the root and discover adjacent edges as they progress in the tree. Communication is distributed in the sense that agents share information by reading and writing on whiteboards located at all nodes. Movements are asynchronous, in the sense that the speeds of all agents are controlled by an adversary at all times. All previous competitive guarantees for collective tree exploration are either distributed but synchronous, or asynchronous but centralized. In contrast, we present a distributed asynchronous algorithm that explores any tree of $n$ nodes and depth $D$ in at most $2n+O(k^2 2^kD)$ moves, i.e., with a regret that is linear in $D$, and a variant algorithm with a guarantee in $O(k/\log k)(n+kD)$, i.e., with a competitive ratio in $O(k/\log k)$. We note that our regret guarantee is asymptotically optimal (i.e., $1$-competitive) from the perspective of average-case complexity. We then present a new general lower bound on the competitive ratio of asynchronous collective tree exploration, in $Ω(\log^2 k)$. This lower bound applies to both the distributed and centralized settings, and improves upon the previous lower bound in $Ω(\log k)$.</summary>
+    <id>http://arxiv.org/abs/2507.15658v2</id>
+    <title>Asynchronous Collective Tree Exploration: Communication Meets Randomness</title>
+    <updated>2026-11-24T16:34:19Z</updated>
+    <link href="https://arxiv.org/abs/2507.15658v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.15658v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study collective tree exploration, where a team of $k$ mobile agents must visit all nodes of an initially unknown tree using as few moves as possible. All agents start at the root and discover adjacent edges as they traverse the tree. Communication is distributed in the sense that agents exchange information only by reading from and writing to whiteboards located at the nodes. Movements are asynchronous in the sense that an adversary controls the agents' speeds at all times. Existing competitive guarantees for collective tree exploration are either distributed but synchronous, or asynchronous but centralized. In contrast, we present a distributed asynchronous algorithm that explores any tree with $n$ nodes and depth $D$ in at most $2n+O(k 2^k D)$ moves, i.e., with regret linear in $D$. We also give a variant algorithm with a guarantee in $O(k/\log k)(n+kD)$, i.e., an $O(k/\log k)$ competitive ratio. We then show a lower bound on the competitive ratio of asynchronous collective tree exploration in $Ω(\log^2 k)$, improving over the previous $Ω(\log k)$ lower bound. Together, our algorithm and lower bound highlight an analogy between the role of communication in collective exploration and the role of randomness in online algorithms.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
@@ -4321,18 +4318,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2507.17878v4</id>
+    <id>http://arxiv.org/abs/2507.17878v5</id>
     <title>Strong Sparsification for 1-in-3-SAT via Polynomial Freiman-Ruzsa</title>
-    <updated>2026-05-14T09:57:37Z</updated>
-    <link href="https://arxiv.org/abs/2507.17878v4" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2507.17878v4" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-13T21:01:00Z</updated>
+    <link href="https://arxiv.org/abs/2507.17878v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.17878v5" rel="related" type="application/pdf" title="pdf"/>
     <summary>We introduce a new notion of sparsification, called \emph{strong sparsification}, in which constraints are not removed but variables can be merged. As our main result, we present a strong sparsification algorithm for 1-in-3-SAT. The correctness of the algorithm relies on establishing a sub-quadratic bound on the size of certain sets of vectors in $\mathbb{F}_2^d$. This result, obtained using the recent \emph{Polynomial Freiman-Ruzsa Theorem} (Gowers, Green, Manners and Tao, Ann. Math. 2025), could be of independent interest. As an application, we improve the state-of-the-art algorithm for approximating linearly-ordered colourings of 3-uniform hypergraphs (Håstad, Martinsson, Nakajima and{Ž}ivn{ý}, APPROX 2024). We also investigate the existence of strong sparsification algorithms for other constraint satisfaction problems.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-07-23T19:11:32Z</published>
-    <arxiv:comment>Full version of a FOCS'25 paper; v2 has more results; v3 proves Conjecture 33 from v2, giving a tight bound on strong sparsifiability of 1-in-k-SAT (in possibly exponential time); v4 improves presentation and makes constants more explicit</arxiv:comment>
+    <arxiv:comment>Full version of a FOCS'25 paper; v2 has more results; v3 proves Conjecture 33 from v2, giving a tight bound on strong sparsifiability of 1-in-k-SAT (in possibly exponential time); v4 improves presentation and makes constants more explicit; v5 improved presentation</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Benjamin Bedert</name>

@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/FQgA/eMOIRUY2zoWLAK9Fg/dR68</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202306010000 TO 202306302359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:44:05Z</updated>
+  <updated>2026-12-18T14:55:02Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202306010000+TO+202306302359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>439</opensearch:totalResults>
@@ -2149,17 +2149,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2306.04560v2</id>
+    <id>http://arxiv.org/abs/2306.04560v3</id>
     <title>The lifted functional approach to mean field games with common noise</title>
-    <updated>2023-10-19T23:34:55Z</updated>
-    <link href="https://arxiv.org/abs/2306.04560v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2306.04560v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-30T00:53:37Z</updated>
+    <link href="https://arxiv.org/abs/2306.04560v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.04560v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We introduce a new path-by-path approach to mean field games with common noise that recovers duality at the pathwise level. We verify this perspective by explicitly solving some difficult examples with linear-quadratic data, including control in the volatility coefficient of the common noise as well as the constraint of partial information. As an application, we establish the celebrated separation principle in the latter context. In pursuing this program, we believe we have made a crucial contribution to clarifying the notion of regular solution in the path dependent PDE literature.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-06-07T16:07:21Z</published>
-    <arxiv:comment>We made various clarifying revisions, especially to Section 8</arxiv:comment>
+    <arxiv:comment>We made revisions to more rigorously state our results in response to reviewer feedback. The paper has been accepted in Probability, Uncertainty, and Quantitative Risk</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Mark Cerenzia</name>

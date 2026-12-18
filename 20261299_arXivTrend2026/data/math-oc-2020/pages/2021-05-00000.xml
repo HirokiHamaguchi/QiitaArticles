@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/hAI6slTgiVYV7NaVXbiHX/pV1RA</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202105010000 TO 202105312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:41:07Z</updated>
+  <updated>2026-12-18T14:52:36Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202105010000+TO+202105312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>419</opensearch:totalResults>
@@ -5437,17 +5437,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2105.09407v2</id>
+    <id>http://arxiv.org/abs/2105.09407v4</id>
     <title>Trilevel and Multilevel Optimization using Monotone Operator Theory</title>
-    <updated>2023-10-19T08:09:58Z</updated>
-    <link href="https://arxiv.org/abs/2105.09407v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2105.09407v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We consider rather a general class of multi-level optimization problems, where a convex objective function is to be minimized subject to constraints of optimality of nested convex optimization problems. As a special case, we consider a trilevel optimization problem, where the objective of the two lower layers consists of a sum of a smooth and a non-smooth term.~Based on fixed-point theory and related arguments, we present a natural first-order algorithm and analyze its convergence and rates of convergence in several regimes of parameters.</summary>
+    <updated>2026-12-08T09:39:10Z</updated>
+    <link href="https://arxiv.org/abs/2105.09407v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2105.09407v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider a rather general class of multi-level optimization problems, where a convex objective function is to be minimized subject to constraints of optimality of nested convex optimization problems. As a special case, we consider a trilevel optimization problem, where the objective of the two lower layers consists of a sum of a smooth and a non-smooth term. Based on fixed-point theory and related arguments, we present a natural first-order algorithm and analyze its convergence and rates of convergence in several regimes of parameters. The limit of the iterates is determined by the ratio of the weights given to the middle and the upper layer: the middle layer is taken into account only if this ratio tends to infinity. In that regime, we establish rates of convergence for problems whose lower layers have no common minimizer: $O(k^{-1/6})$ for the distance to the limit in general, under error bounds, and $O(k^{-1/2})$ when the solution sets of the two lower layers are affine, which is the best rate attainable with step sizes of polynomial type. When the lower layers have a common minimizer, constant weights yield convergence to the solution of the multilevel problem, with $O(1/k)$ rates for every lower layer. This version corrects errors in the published version of the paper.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <published>2021-05-19T21:31:18Z</published>
     <arxiv:primary_category term="math.OC"/>
-    <arxiv:journal_ref>Mathematical Methods of Operations Research, 2024</arxiv:journal_ref>
+    <arxiv:journal_ref>Math. Methods Oper. Res. 99, 77-114, 2024</arxiv:journal_ref>
     <author>
       <name>Allahkaram Shafiei</name>
     </author>

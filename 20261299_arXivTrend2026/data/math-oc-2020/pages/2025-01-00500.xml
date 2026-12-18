@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api//P+U95CZqyHNr89+JM4zjNkKLoU</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202501010000 TO 202501312359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-11-19T22:47:11Z</updated>
+  <updated>2026-12-18T14:57:49Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202501010000+TO+202501312359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>515</opensearch:totalResults>
@@ -118,18 +118,19 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2501.19082v2</id>
+    <id>http://arxiv.org/abs/2501.19082v3</id>
     <title>A Bias-Correction Decentralized Stochastic Gradient Algorithm with Momentum Acceleration</title>
-    <updated>2025-02-13T16:14:34Z</updated>
-    <link href="https://arxiv.org/abs/2501.19082v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2501.19082v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Distributed stochastic optimization algorithms can simultaneously process large-scale datasets, significantly accelerating model training. However, their effectiveness is often hindered by the sparsity of distributed networks and data heterogeneity. In this paper, we propose a momentum-accelerated distributed stochastic gradient algorithm, termed Exact-Diffusion with Momentum (EDM), which mitigates the bias from data heterogeneity and incorporates momentum techniques commonly used in deep learning to enhance convergence rate. Our theoretical analysis demonstrates that the EDM algorithm converges sub-linearly to the neighborhood of the optimal solution, the radius of which is irrespective of data heterogeneity, when applied to non-convex objective functions; under the Polyak-Lojasiewicz condition, which is a weaker assumption than strong convexity, it converges linearly to the target region. Our analysis techniques employed to handle momentum in complex distributed parameter update structures yield a sufficiently tight convergence upper bound, offering a new perspective for the theoretical analysis of other momentum-based distributed algorithms.</summary>
+    <updated>2026-12-15T14:06:52Z</updated>
+    <link href="https://arxiv.org/abs/2501.19082v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.19082v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Decentralized stochastic optimization algorithms can process large-scale data sets in parallel. Unlike centralized stochastic gradient descent (CSGD), the convergence behavior of decentralized algorithms is influenced by the network sparsity, which amplifies the impact of stochastic noise and data heterogeneity, leading to a longer transient time required to achieve linear speedup. In this paper, we propose a momentum-accelerated decentralized stochastic gradient algorithm, termed Exact-Diffusion with Momentum (EDM), which mitigates the bias induced by data heterogeneity and incorporates momentum techniques to enhance convergence performance. We analyze the convergence properties of the algorithm under both general nonconvex objectives and those satisfying the Polyak-Lojasiewicz (PL) condition. Our theoretical results show that the proposed method can eliminate the effects of data heterogeneity and reduce the additional stochastic variance introduced by decentralization. Specifically, our theory not only matches the optimal upper bounds established for the original algorithm but also explains how momentum, in the decentralized setting, mitigates the impact of network sparsity on stochastic-gradient noise. As a consequence, the transient time is reduced from $\mathcal{O}(n^3(1-λ)^{-2})$ to $\mathcal{O}(\max\{n^{5/3}(1-λ)^{-4/3}, n(1-λ)^{-2}\})$ in the nonconvex case, and from $\widetilde{\mathcal{O}}(n(1-λ)^{-1})$ to $\widetilde{\mathcal{O}}(\max\{n^{1/3}(1-λ)^{-2/3}, (1-λ)^{-1}\})$ under the PL condition. We further validate our theoretical findings through simulation.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-01-31T12:15:58Z</published>
     <arxiv:primary_category term="cs.LG"/>
+    <arxiv:journal_ref>Yuchen Hu, Xi Chen, Weidong Liu, and Xiaojun Mao. Journal of Machine Learning Research, 27(252):1-66, 2026</arxiv:journal_ref>
     <author>
       <name>Yuchen Hu</name>
     </author>

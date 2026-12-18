@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/JVXmPJMsHRZrTfKGrQ4+j4hW2D4</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202305010000 TO 202305312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:17:22Z</updated>
+  <updated>2026-12-18T15:06:32Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202305010000+TO+202305312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>210</opensearch:totalResults>
@@ -2961,11 +2961,11 @@
     <link rel="related" href="https://doi.org/10.24963/ijcai.2023/616" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2305.10292v2</id>
+    <id>http://arxiv.org/abs/2305.10292v3</id>
     <title>Linear Query Approximation Algorithms for Non-monotone Submodular Maximization under Knapsack Constraint</title>
-    <updated>2023-07-10T10:40:41Z</updated>
-    <link href="https://arxiv.org/abs/2305.10292v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2305.10292v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-26T15:23:12Z</updated>
+    <link href="https://arxiv.org/abs/2305.10292v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.10292v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>This work, for the first time, introduces two constant factor approximation algorithms with linear query complexity for non-monotone submodular maximization over a ground set of size $n$ subject to a knapsack constraint, $\mathsf{DLA}$ and $\mathsf{RLA}$. $\mathsf{DLA}$ is a deterministic algorithm that provides an approximation factor of $6+ε$ while $\mathsf{RLA}$ is a randomized algorithm with an approximation factor of $4+ε$. Both run in $O(n \log(1/ε)/ε)$ query complexity. The key idea to obtain a constant approximation ratio with linear query lies in: (1) dividing the ground set into two appropriate subsets to find the near-optimal solution over these subsets with linear queries, and (2) combining a threshold greedy with properties of two disjoint sets or a random selection process to improve solution quality. In addition to the theoretical analysis, we have evaluated our proposed solutions with three applications: Revenue Maximization, Image Summarization, and Maximum Weighted Cut, showing that our algorithms not only return comparative results to state-of-the-art algorithms but also require significantly fewer queries.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>

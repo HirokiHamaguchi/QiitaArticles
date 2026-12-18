@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/JKteGoJXnu25fYo3+vd+xlyBfVo</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202112010000 TO 202112312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:16:03Z</updated>
+  <updated>2026-12-18T15:04:42Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202112010000+TO+202112312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>168</opensearch:totalResults>
@@ -1589,18 +1589,19 @@
     <link rel="related" href="https://doi.org/10.1007/978-3-030-86486-6\_27" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2112.06278v1</id>
+    <id>http://arxiv.org/abs/2112.06278v2</id>
     <title>Approximating TSP walks in subcubic graphs</title>
-    <updated>2021-12-12T16:59:46Z</updated>
-    <link href="https://arxiv.org/abs/2112.06278v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2112.06278v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-22T23:06:08Z</updated>
+    <link href="https://arxiv.org/abs/2112.06278v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2112.06278v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We prove that every simple 2-connected subcubic graph on $n$ vertices with $n_2$ vertices of degree 2 has a TSP walk of length at most $\frac{5n+n_2}{4}-1$, confirming a conjecture of Dvořák, Král', and Mohar. This bound is best possible; there are infinitely many subcubic and cubic graphs whose minimum TSP walks have lengths $\frac{5n+n_2}{4}-1$ and $\frac{5n}{4} - 2$ respectively. We characterize the extremal subcubic examples meeting this bound. We also give a quadratic-time combinatorial algorithm for finding such a TSP walk. In particular, we obtain a $\frac{5}{4}$-approximation algorithm for the graphic TSP on simple cubic graphs, improving on the previously best known approximation ratio of $\frac{9}{7}$.</summary>
     <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2021-12-12T16:59:46Z</published>
-    <arxiv:comment>30 pages</arxiv:comment>
+    <arxiv:comment>33 pages. This version corrects an error in the statement of Theorem 2.4 and fixes various minor issues</arxiv:comment>
     <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Journal of Combinatorial Theory, Series B 158 (2023), 70-104</arxiv:journal_ref>
     <author>
       <name>Michael C. Wigal</name>
     </author>
@@ -1610,6 +1611,8 @@
     <author>
       <name>Xingxing Yu</name>
     </author>
+    <arxiv:doi>10.1016/j.jctb.2022.09.002</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jctb.2022.09.002" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2112.06282v1</id>

@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/u3RfeM2Y3RdkGLNGZ0HuMfivhMc</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202502010000 TO 202502282359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:19:03Z</updated>
+  <updated>2026-12-18T15:08:40Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202502010000+TO+202502282359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>209</opensearch:totalResults>
@@ -899,15 +899,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2502.04677v3</id>
+    <id>http://arxiv.org/abs/2502.04677v4</id>
     <title>LLM Query Scheduling with Prefix Reuse and Latency Constraints</title>
-    <updated>2026-01-01T17:26:59Z</updated>
-    <link href="https://arxiv.org/abs/2502.04677v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2502.04677v3" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-21T20:18:23Z</updated>
+    <link href="https://arxiv.org/abs/2502.04677v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.04677v4" rel="related" type="application/pdf" title="pdf"/>
     <summary>The efficient deployment of large language models (LLMs) in online settings requires optimizing inference performance under stringent latency constraints, particularly the time-to-first-token (TTFT) and time-per-output-token (TPOT). This paper focuses on the query scheduling problem for LLM inference with prefix reuse, a technique that leverages shared prefixes across queries to reduce computational overhead. Our work reveals previously unknown limitations of the existing first-come-first-serve (FCFS) and longest-prefix-match (LPM) scheduling strategies with respect to satisfying latency constraints. We present a formal theoretical framework for LLM query scheduling under RadixAttention, a prefix reuse mechanism that stores and reuses intermediate representations in a radix tree structure. Our analysis establishes the NP-hardness of the scheduling problem with prefix reuse under TTFT constraints and proposes a novel scheduling algorithm, $k$-LPM, which generalizes existing methods by balancing prefix reuse and fairness in query processing. Theoretical guarantees demonstrate that $k$-LPM achieves improved TTFT performance under realistic traffic patterns captured by a data generative model. Empirical evaluations in a realistic serving setting validates our findings, showing significant reductions in P99 TTFT compared to baseline methods.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-02-07T05:49:50Z</published>
+    <arxiv:comment>Published in NeurIPS 2025 (main conference)</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
+    <arxiv:journal_ref>Advances in Neural Information Processing Systems 38 (NeurIPS 2025)</arxiv:journal_ref>
     <author>
       <name>Gregory Dexter</name>
     </author>
@@ -926,6 +928,8 @@
     <author>
       <name>Aman Gupta</name>
     </author>
+    <arxiv:doi>10.52202/085713-3156</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.52202/085713-3156" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2502.05019v1</id>
@@ -1528,20 +1532,18 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2502.06564v2</id>
+    <id>http://arxiv.org/abs/2502.06564v3</id>
     <title>Nearly Optimal Robust Covariance and Scatter Matrix Estimation Beyond Gaussians</title>
-    <updated>2025-04-12T07:17:53Z</updated>
-    <link href="https://arxiv.org/abs/2502.06564v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2502.06564v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study the problem of computationally efficient robust estimation of the covariance/scatter matrix of elliptical distributions -- that is, affine transformations of spherically symmetric distributions -- under the strong contamination model in the high-dimensional regime $d \gtrsim 1/\varepsilon^2$, where $d$ is the dimension and $\varepsilon$ is the fraction of adversarial corruptions.
-  We propose an algorithm that, under a very mild assumption on the scatter matrix $Σ$, and given a nearly optimal number of samples $n = \tilde{O}(d^2/\varepsilon^2)$, computes in polynomial time an estimator $\hatΣ$ such that, with high probability, \[ \left\| Σ^{-1/2} \hatΣ Σ^{-1/2} - Id \right\|_{\text F} \le O(\varepsilon \log(1/\varepsilon))\,. \]
-  As an application of our result, we obtain the first efficiently computable, nearly optimal robust covariance estimators that extend beyond the Gaussian case. Specifically, for elliptical distributions satisfying the Hanson--Wright inequality (such as Gaussians and uniform distributions over ellipsoids), our estimator $\hatΣ$ of the covariance $Σ$ achieves the same error guarantee as in the Gaussian case. Moreover, for elliptical distributions with sub-exponential tails (such as the multivariate Laplace distribution), we construct an estimator $\hatΣ$ satisfying the spectral norm bound \[ \left\| Σ^{-1/2} \hatΣ Σ^{-1/2} - Id \right\| \le O(\varepsilon \log(1/\varepsilon))\,. \]
-  Our approach is based on estimating the covariance of the spatial sign of elliptical distributions. The estimation proceeds in several stages, one of which involves a novel spectral covariance filtering algorithm. This algorithm combines covariance filtering techniques with degree-4 sum-of-squares relaxations, and we believe it may be of independent interest for future applications.</summary>
+    <updated>2026-12-07T07:05:27Z</updated>
+    <link href="https://arxiv.org/abs/2502.06564v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.06564v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the problem of computationally efficient robust estimation of the covariance/scatter matrix of elliptical distributions -- that is, affine transformations of spherically symmetric distributions -- under the strong contamination model in the high-dimensional regime $d \gtrsim 1/\varepsilon^2$, where $d$ is the dimension and $\varepsilon$ is the fraction of adversarial corruptions. We propose an algorithm that, under a very mild assumption on the scatter matrix $Σ$, and given a nearly optimal number of samples $n = \tilde{O}(d^2/\varepsilon^2)$, computes in polynomial time an estimator $\hatΣ$ such that, with high probability, \[ \left\| Σ^{-1/2} \hatΣ Σ^{-1/2} - Id \right\|_{\text F} \le O(\varepsilon \log(1/\varepsilon))\,. \] As an application of our result, we obtain the first efficiently computable, nearly optimal robust covariance estimators that extend beyond the Gaussian case. Specifically, for elliptical distributions satisfying the Hanson--Wright inequality (such as Gaussians and uniform distributions over ellipsoids), our estimator $\hatΣ$ of the covariance $Σ$ achieves the same error guarantee as in the Gaussian case. Moreover, for elliptical distributions with sub-exponential tails (such as the multivariate Laplace distribution), we construct an estimator $\hatΣ$ satisfying the spectral norm bound \[ \left\| Σ^{-1/2} \hatΣ Σ^{-1/2} - Id \right\| \le O(\varepsilon \log(1/\varepsilon))\,. \] Our approach is based on estimating the covariance of the spatial sign of elliptical distributions. The estimation proceeds in several stages, one of which involves a novel spectral covariance filtering algorithm. This algorithm combines covariance filtering techniques with degree-4 sum-of-squares relaxations, and we believe it may be of independent interest for future applications.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-02-10T15:31:57Z</published>
+    <arxiv:comment>NeurIPS 2026 Spotlight</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Gleb Novikov</name>
@@ -1614,19 +1616,20 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2502.07135v3</id>
+    <id>http://arxiv.org/abs/2502.07135v4</id>
     <title>One-Shot Learning for k-SAT</title>
-    <updated>2025-11-27T20:21:03Z</updated>
-    <link href="https://arxiv.org/abs/2502.07135v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2502.07135v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Consider a $k$-SAT formula $Φ$ where every variable appears at most $d$ times. Let $σ$ be a satisfying assignment, sampled proportionally to $e^{βm(σ)}$ where $m(σ)$ is the number of true variables and $β$ is a real parameter. Given $Φ$ and $σ$, can we efficiently learn $β$?
-  This problem falls into a recent line of work about single-sample (``one-shot'') learning of Markov random fields. Our $k$-SAT setting was recently studied by Galanis, Kalavasis, Kandiros (SODA24). They showed that single-sample learning is possible when roughly $d\leq 2^{k/6.45}$ and impossible when $d\geq (k+1) 2^{k-1}$. In addition to the gap in~$d$, their impossibility result left open the question of whether the feasibility threshold for one-shot learning is dictated by the satisfiability threshold for bounded-degree $k$-SAT formulas.
-  Our main contribution is to answer this question negatively. We show that one-shot learning for $k$-SAT is infeasible well below the satisfiability threshold; in fact, we obtain impossibility results for degrees $d$ as low as $k^2$ when $β$ is sufficiently large, and bootstrap this to small values of $β$ when $d$ scales exponentially with $k$, via a probabilistic construction. On the positive side, we simplify the analysis of the learning algorithm, obtaining significantly stronger bounds on $d$ in terms of $β$. For the uniform case $β\rightarrow 0$, we show that learning is possible under the condition $d\lesssim 2^{k/2}$. This is (up to constant factors) all the way to the sampling threshold -- it is known that sampling a uniformly-distributed satisfying assignment is NP-hard for $d\gtrsim 2^{k/2}$.</summary>
+    <updated>2026-12-09T14:51:22Z</updated>
+    <link href="https://arxiv.org/abs/2502.07135v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.07135v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Consider a $k$-SAT formula $Φ$ where every variable appears at most $d$ times, and let $σ$ be a satisfying assignment of $Φ$ sampled proportionally to $e^{βm(σ)}$ where $m(σ)$ is the number of variables set to true and $β$ is a real parameter. Given $Φ$ and $σ$, can we learn the value of $β$ efficiently?
+  This problem falls into a recent line of work about single-sample (``one-shot'') learning of Markov random fields. The $k$-SAT setting we consider here was recently studied by Galanis, Kalavasis, and Kandiros (SODA'24), who showed that single-sample learning is possible when roughly $d\leq 2^{k/6.45}$ (as $β\to0$) and impossible when $d\geq (k+1) 2^{k-1}$. Crucially, for their impossibility results they used the existence of unsatisfiable instances which, aside from the gap in $d$, left open the question of whether the feasibility threshold for one-shot learning is dictated by the satisfiability threshold of $k$-SAT formulas of bounded degree.
+  Our main contribution is to show that the picture depends on the value of the parameter $β$. For large $|β|$, we show that one-shot learning for $k$-SAT is infeasible well below the satisfiability threshold. In particular, we obtain impossibility results for degrees $d$ as low as $k^2$ when $|β|\ge k\ln2$, and bootstrap these results to arbitrarily small values of $β$ when $d$ scales exponentially with $k$, via a probabilistic construction. On the positive side, we simplify the analysis of the previous learning algorithm and obtain matching bounds on $d$ in terms of $β$ in the regime $|β|\rightarrow \infty$ (up to subexponential factors). In the near-uniform regime $β\rightarrow0$, our algorithm matches the satisfiability threshold up to subexponential factors in $k$, showing that the satisfiability threshold does play a role in this low-$β$ regime.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-02-10T23:56:08Z</published>
+    <arxiv:comment>Fixed an error in the previous version of Theorem 1.2 and strengthened Theorem 1.1, we revised the text accordingly</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Andreas Galanis</name>
@@ -3020,12 +3023,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2502.12844v3</id>
+    <id>http://arxiv.org/abs/2502.12844v4</id>
     <title>Generalized De Bruijn Words, Invertible Necklaces, and the Burrows-Wheeler Transform</title>
-    <updated>2025-07-29T09:00:14Z</updated>
-    <link href="https://arxiv.org/abs/2502.12844v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2502.12844v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We define generalized de Bruijn words as those words having a Burrows-Wheeler transform that is a concatenation of permutations of the alphabet. We show that generalized de Bruijn words are in 1-to-1 correspondence with Hamiltonian cycles in the generalized de Bruijn graphs introduced in the early '80s in the context of network design. When the size of the alphabet is a prime $p$, we define invertible necklaces as those whose BWT-matrix is non-singular. We show that invertible necklaces of length $n$ correspond to normal bases of the finite field $F_{p^n}$, and that they form an Abelian group isomorphic to the Reutenauer group $RG_p^n$. Using known results in abstract algebra, we can make a bridge between generalized de Bruijn words and invertible necklaces. In particular, we highlight a correspondence between binary de Bruijn words of order $d+1$, binary necklaces of length $2^{d}$ having an odd number of $1$'s, invertible BWT matrices of size $2^{d}\times 2^{d}$, and normal bases of the finite field $F_{2^{2^{d}}}$.</summary>
+    <updated>2026-11-20T16:05:51Z</updated>
+    <link href="https://arxiv.org/abs/2502.12844v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.12844v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We define generalized de Bruijn words as those words having a Burrows--Wheeler transform that is a concatenation of permutations of the alphabet. We show that generalized de Bruijn words are in one-to-one correspondence with Hamiltonian cycles in the generalized de Bruijn graphs, introduced in the early 1980s in the context of network design. We prove that generalized de Bruijn words retain the asymptotically maximal factor complexity of ordinary de Bruijn words over a fixed alphabet. We then use this class to construct an infinite binary family on which the Burrows--Wheeler transform reduces this complexity from asymptotically maximal to the constant $2$. In particular, this shows that the BWT can substantially improve dictionary compressibility. When the size of the alphabet is a prime $p$, we define invertible necklaces as those whose BWT-matrix is nonsingular. We show that invertible necklaces of length $n$ correspond to normal bases of the finite field $\mathbb{F}_{p^n}$, and that they form an abelian group isomorphic to the Reutenauer group $RG_p^n$. Using known results in abstract algebra, we can establish a connection between generalized de Bruijn words and invertible necklaces. In particular, we highlight a correspondence between binary de Bruijn words of order $d+1$, binary necklaces of length $2^{d}$ having an odd number of $1$'s, invertible BWT matrices of size $2^{d}\times 2^{d}$, and normal bases of the finite field $\mathbb{F}_{2^{2^{d}}}$.</summary>
     <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
@@ -3061,15 +3064,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2502.12903v1</id>
+    <id>http://arxiv.org/abs/2502.12903v2</id>
     <title>On the Complexity of Minimising the Moving Distance for Dispersing Objects</title>
-    <updated>2025-02-18T14:45:23Z</updated>
-    <link href="https://arxiv.org/abs/2502.12903v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2502.12903v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study Geometric Graph Edit Distance (GGED), a graph-editing model to compute the minimum edit distance of intersection graphs that uses moving objects as an edit operation. We first show an $O(n\log n)$-time algorithm that minimises the total moving distance to disperse unit intervals. This algorithm is applied to render a given unit interval graph (i) edgeless, (ii) acyclic and (iii) $k$-clique-free. We next show that GGED becomes strongly NP-hard when rendering a weighted interval graph (i) edgeless, (ii) acyclic and (iii) $k$-clique-free. Lastly, we prove that minimising the maximum moving distance for rendering a unit disk graph edgeless is strongly NP-hard over the $L_1$ and $L_2$ distances.</summary>
+    <updated>2026-11-29T12:15:12Z</updated>
+    <link href="https://arxiv.org/abs/2502.12903v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.12903v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Removing overlaps among geometric objects is a central task in scheduling, sensor allocation and map labelling, and can be modelled by enforcing sparsity constraints on geometric intersection graphs. We study Geometric Graph Edit Distance (GGED), where the goal is to minimise the total (weighted) moving distance needed to edit a geometric intersection graph into a given graph class.
+  For unweighted unit circular arcs, we show that GGED for the class of edgeless graphs is solvable in $O(n\log n)$ time, where $n$ is the number of arcs. This also yields an $O(n\log n)$-time algorithm for min-sum Points-Spreading on a circle, which settles an open problem of Ghadiri and Yazdanbod [CCCG 2016] and of Li and Wang [Comput. Geom. Topol. 2025]. For the class of $k$-clique-free graphs, we obtain an $O(n\log n)$-time algorithm when $n$ is divisible by $k-1$. For weighted unit intervals, we show that GGED for the class of edgeless graphs is polynomial-time solvable via a reduction to just-in-time scheduling, and we present combinatorial algorithms for cliques and for intervals with integral centres. On the negative side, we prove that GGED for the class of edgeless graphs is strongly NP-hard on unweighted intervals of arbitrary length, and also on sets of disks and squares under the $L_1$ and $L_2$ distances.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
     <published>2025-02-18T14:45:23Z</published>
-    <arxiv:comment>38 pages, 19 figures</arxiv:comment>
+    <arxiv:comment>This paper combines and extends results presented in preliminary form at WADS 2025 and WALCOM 2026, and corrects some claims of the WALCOM version</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Nicolás Honorato-Droguett</name>
@@ -3082,6 +3087,9 @@
     </author>
     <author>
       <name>Hirotaka Ono</name>
+    </author>
+    <author>
+      <name>Alexander Wolff</name>
     </author>
   </entry>
   <entry>

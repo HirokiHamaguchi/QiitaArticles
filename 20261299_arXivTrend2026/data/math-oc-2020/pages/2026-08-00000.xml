@@ -2,10 +2,10 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/8MkjkspdjB0TjjuPX0w1gv6NgTM</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202608010000 TO 202608312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T23:11:47Z</updated>
+  <updated>2026-12-18T15:01:17Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202608010000+TO+202608312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
-  <opensearch:totalResults>698</opensearch:totalResults>
+  <opensearch:totalResults>705</opensearch:totalResults>
   <opensearch:startIndex>0</opensearch:startIndex>
   <entry>
     <id>http://arxiv.org/abs/2610.30144v1</id>
@@ -272,15 +272,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.01243v2</id>
+    <id>http://arxiv.org/abs/2608.01243v3</id>
     <title>Revisiting Decomposition-Invariant Conditional Gradient Methods for Polytopes</title>
-    <updated>2026-08-04T10:24:57Z</updated>
-    <link href="https://arxiv.org/abs/2608.01243v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.01243v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We revisit Decomposition-Invariant Conditional Gradient methods, originally introduced by Garber and Meshi in 2016, for minimizing a convex and $β$-smooth function over a polytope in $\reals^n$, under an $α$-quadratic growth condition. For 2-level polytopes we design a simple and parameter-free dyadic step-size rule that yields a linear convergence rate which scales with the dimension of the optimal face and not with the ambient dimension as in standard away-step-based conditional gradient methods for polytopes. For general polytopes, under a slightly stronger condition of $α_{\mathrm{F}}$-\textit{facial quadratic growth}, we introduce a method whose number of iterations to reach an $ε$-approximate solution is of the order $n+\frac{βD^2}{αr^{*2}} + \frac{(d^*+1)βD^2}{α_{\mathrm{F}}}\log(1/ε)$, where $d^*$ is the dimension of the optimal face, $r^*$ is a separation parameter between the optimal set and faces that do not contain an optimal solution, and $D$ is the diameter of the polytope. This method is also parameter-free and only relies on standard line-search computations. The second result improves upon previous conditional gradient methods, whose number of iterations to $ε$-approximation scales with $\frac{βD^2n}α\log(1/ε)$, in a meaningful regime $\max\{\fracα{α_{\rm F}}(d^*+1), \frac{1}{r^{*2}}\} \ll n$</summary>
+    <updated>2026-11-30T12:50:10Z</updated>
+    <link href="https://arxiv.org/abs/2608.01243v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.01243v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We revisit Decomposition-Invariant Conditional Gradient methods, originally introduced by Garber and Meshi in 2016, for minimizing a convex and $β$-smooth function over a polytope in $\reals^n$ given by linear equalities and entrywise nonnegativity constraints, under an $α$-quadratic growth condition. For 2-level polytopes we design a simple and parameter-free dyadic step-size rule that yields a linear convergence rate which depends on the optimal-face dimension and has no explicit ambient-dimension factor present in standard away-step-based conditional gradient methods.
+  For general polytopes in the representation above, we introduce a parameter-free method with exact line-search whose total number of linear optimization calls to reach an $ε$-approximate solution is \[ O\left( \max\left\{1,\frac{(d^*+1)βD^2}α\right\} \left[1+\log\max\left\{1,\frac{βD^2}ε\right\}\right] \right), \] where $d^*$ is the dimension of the optimal face and $D$ is the Euclidean diameter of the polytope after normalizing the minimum positive constrained vertex coordinate to one. To the best of our knowledge, this is the first conditional gradient method for general polytopes in our representation that has a linear convergence rate that depends on the optimal-face dimension and has no explicit ambient-dimension factor. The key is a new penalized linear objective which leads to descent directions that compensate for the increase in the dimension of the current face, and thus provides a new mechanism for controlling so-called \textit{bad away steps} in decomposition-invariant conditional gradient methods.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-02T13:52:59Z</published>
+    <arxiv:comment>This is a (very) major revision of the previous one. For general polytopes we present a new method with global linear convergence rate scaling with the dimension of optimal face d^* and without any burn-in phase or explicit dependence on ambient dimension</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Dan Garber</name>
@@ -331,15 +333,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.01351v1</id>
+    <id>http://arxiv.org/abs/2608.01351v2</id>
     <title>A Geometric Inverse Source Problem for Stochastic Parabolic Equations</title>
-    <updated>2026-08-02T16:13:14Z</updated>
-    <link href="https://arxiv.org/abs/2608.01351v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.01351v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-06T00:04:24Z</updated>
+    <link href="https://arxiv.org/abs/2608.01351v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.01351v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>This paper addresses the geometric inverse problem of simultaneously recovering two unknown deterministic source supports in a stochastic parabolic equation, where one source appears in the drift term and the other in the diffusion term. We establish that partial boundary flux measurements alone uniquely determine both supports. Moreover, we prove the existence of minimizers for a perimeter-regularized objective functional. For smooth interfaces, we derive a Hadamard-type boundary representation of the shape derivative. To the best of our knowledge, this is the first such formula for the simultaneous recovery of a drift-source support and a diffusion-source support in an SPDE setting. The derivative exhibits a genuinely stochastic two-channel structure: the adjoint state governs the sensitivity of the drift-source interface, while the martingale component controls the sensitivity of the diffusion-source interface. Based on this formula, we develop a shape-gradient reconstruction method. Numerical experiments demonstrate its effectiveness and its capacity to distinguish between the two source channels under both full and partial boundary observations.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-02T16:13:14Z</published>
+    <arxiv:comment>26 pages. Revised manuscript. This version is available under CC BY 4.0</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Yunzhang Li</name>
@@ -1179,11 +1182,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.03916v1</id>
+    <id>http://arxiv.org/abs/2608.03916v2</id>
     <title>Trajectory inference via Acceleration Matching</title>
-    <updated>2026-08-04T16:42:04Z</updated>
-    <link href="https://arxiv.org/abs/2608.03916v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.03916v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-30T18:03:49Z</updated>
+    <link href="https://arxiv.org/abs/2608.03916v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.03916v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Trajectory inference is a fundamental problem in many scientific domains: given a collection of unpaired snapshots of observations at discrete time points, the goal is to generate smooth trajectories that best resemble and interpolate the data. Existing algorithms exhibit computational challenges: they either rely on preprocessing subroutines to enforce smoothness or on simulation-based training objectives, both of which can be expensive. In order to overcome these limitations, we propose a new algorithm called Acceleration Matching (\texttt{AM}). Our approach consists of lifting the original interpolation problem to phase space and then regressing onto an explicit conditional acceleration field that induces random, smooth trajectories that agree with the prescribed marginals. Importantly, our resulting training algorithm only requires positional data, avoids trajectory simulation during training, and is devoid of expensive preprocessing. We provide ample numerical evidence suggesting that \texttt{AM} is competitive with or superior to existing algorithms on several benchmark problems from the existing literature.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
@@ -1458,11 +1461,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.04465v1</id>
+    <id>http://arxiv.org/abs/2608.04465v2</id>
     <title>Jointly Sparse Blind Deconvolution via Riemannian Optimization</title>
-    <updated>2026-08-05T05:38:54Z</updated>
-    <link href="https://arxiv.org/abs/2608.04465v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.04465v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-08T04:17:13Z</updated>
+    <link href="https://arxiv.org/abs/2608.04465v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.04465v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Blind deconvolution has been widely applied in system identification and signal processing. While joint sparsity commonly arises in practical scenarios, effectively exploiting this structure to enhance recovery performance remains a challenging and largely open problem. In this paper, we propose a joint-sparsity-promoting optimization problem and develop a Riemannian optimization algorithm for its accurate and efficient solution. We further establish theoretical guarantees that characterize the non-asymptotic relationship between the estimation error and the sample complexity, showing that exploiting joint sparsity can significantly reduce the sample complexity required for successful recovery. Numerical experiments are provided that validate the theoretical results and demonstrate the effectiveness of the proposed approach.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
@@ -1583,23 +1586,26 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.04829v1</id>
+    <id>http://arxiv.org/abs/2608.04829v2</id>
     <title>Multi-frequency far-field data enrichment for electromagnetic source reconstruction</title>
-    <updated>2026-08-05T13:30:46Z</updated>
-    <link href="https://arxiv.org/abs/2608.04829v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.04829v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Reconstructing unknown electromagnetic sources from far-field radiation patterns is a fundamental inverse problem with broad applications in biomedical imaging, non-destructive testing, and telecommunications. In practical settings, however, collecting dense multi-frequency far-field measurements at the Nyquist sampling rate is often infeasible. Under-sampled or sparse data introduce non-radiating source components that sever the uniqueness of the solution, creating severe artifacts when standard inversion techniques are applied. To overcome this limitation, we present a two-stage reconstruction strategy exploiting the physical property that compactly supported, geometrically sparse sources exhibit a finite rate of innovations (FRI). In the first stage, we construct an associated wrap-around structured Hankel matrix. By leveraging the low-rank property of the matrix due to FRI of the unknown sources, we enrich the sub-sampled data. To that end, we convert missing multi-frequency far-field data recovery into a constrained matrix completion task solved via Annihilating Filter-based Low-rank Hankel Matrix Completion Approach (ALOHA). In the second stage, a Fourier inversion scheme reconstructs the current source density from the enriched dataset. Extensive numerical evaluations on electromagnetic source models show that our enrichment framework effectively eliminates under-sampling artifacts and resolves non-uniqueness challenges. The method delivers accurate and stable reconstructions under high sub-sampling rates (e.g., with $30$\% to $50$\% available samples) and strong noise conditions ($10$ dB SNR), outperforming standard $\ell_1$-compressed sensing baselines.</summary>
+    <updated>2026-12-09T16:26:30Z</updated>
+    <link href="https://arxiv.org/abs/2608.04829v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.04829v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reconstructing unknown electromagnetic sources from far-field radiation patterns is a fundamental inverse problem with broad applications in biomedical imaging, non-destructive testing, and telecommunications. In practical settings, however, collecting dense multi-frequency far-field measurements at the Nyquist sampling rate is often infeasible. Under-sampled or sparse data leave Fourier modes unobserved and enlarge the effective null space of the source-to-measurement operator, creating severe artifacts in direct reconstruction. To overcome this limitation, we present a two-stage reconstruction strategy using an approximate finite-rate of innovation (FRI) inspired structured-spectral prior for suitable spatially localized geometrically sparse sources. In the first stage, we construct an associate wrap-around structured Hankel matrix. By exploiting an approximately low-rank Hankel structure when the source spectral prior is suitable, we enrich the sub-sampled data. To that end, we convert missing multi-frequency far-field data recovery into a constrained matrix completion task solved via Annihilating Filter-based Low-rank Hankel Matrix Completion Approach (ALOHA). In the second stage, a Fourier inversion scheme reconstructs the current source density from the enriched dataset. Extensive numerical evaluations on electromagnetic source models show that our enrichment framework reduces under-sampling artifacts in the tested synthetic free-space configurations. The method delivers accurate and stable reconstructions under high sub-sampling rates and strong noise conditions ($10$ dB SNR), outperforming the specific scale-normalized complex 3D DCT-$\ell_1$ baseline. Additional comparisons show that joint group-$\ell_1$ can outperform ALOHA at higher sampling rates, while dense and diffuse source configurations expose pronounced limitations.</summary>
     <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-05T13:30:46Z</published>
-    <arxiv:comment>22 pages, 7 figures, 4 tables</arxiv:comment>
+    <arxiv:comment>31 pages, 12 figures, 7 tables</arxiv:comment>
     <arxiv:primary_category term="math-ph"/>
     <author>
       <name>Atyab Khalifa Al-Shaqsi</name>
     </author>
     <author>
       <name>Heba Mohammed Al-Subhi</name>
+    </author>
+    <author>
+      <name>Ahmad Alameldin</name>
     </author>
     <author>
       <name>Xianchao Wang</name>
@@ -1630,12 +1636,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.04884v1</id>
+    <id>http://arxiv.org/abs/2608.04884v3</id>
     <title>A Few Accelerated Algorithms for Convex Optimization under $(H_0,H_1)$-Smoothness</title>
-    <updated>2026-08-05T14:09:13Z</updated>
-    <link href="https://arxiv.org/abs/2608.04884v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.04884v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We develop accelerated algorithms for convex $(H_0,H_1)$-smooth optimization, where $\|\nabla^2 f(x)\|\le H_0+H_1(f(x)-f^*)$. This class generalizes standard smoothness and contains the $(L_0,L_1)$-smooth class. Combining a Nesterov-type accelerated gradient scheme with small-dimensional relaxation and phase restarts, we obtain a full-gradient method with iteration complexity $\widetilde O(\sqrt{H_0\widetilde R^2/\varepsilon}+\sqrt{H_1\widetilde R^2}\log(F_0/\varepsilon))$. We extend the same approach to randomized coordinate optimization, obtaining a coordinate method with uniform sampling whose iteration complexity carries the standard factor $d$, and a coordinate method with non-uniform sampling whose iteration complexity is governed by $S_{1/2}^{(j)}=\sum_i\sqrt{H_{j,i}}$. These results provide, to our knowledge, the first accelerated full-gradient and coordinate guarantees for this convex class. We also provide practical implementation recommendations. Experiments confirm the predicted acceleration, gains from non-uniform sampling, and the viability of inexact relaxation.</summary>
+    <updated>2026-12-02T19:47:04Z</updated>
+    <link href="https://arxiv.org/abs/2608.04884v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.04884v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop accelerated algorithms for convex $(H_0,H_1)$-smooth optimization, where $\|\nabla^2 f(x)\|\le H_0+H_1(f(x)-f^*)$ and $f^*:=\min_x f(x)$. This class generalizes standard smoothness and strictly contains the $(L_0,L_1)$-smooth class. Combining Nesterov acceleration with a two-regime weight schedule and a realized curvature correction, we obtain an asymptotic bound of $O(R\sqrt{H_0/\varepsilon}+R\sqrt{H_1}\log(Δ_0/\varepsilon))$ full-gradient queries, where $R\ge\|x^0-x^*\|$, $Δ_0\ge f(x^0)-f^*$ is a known upper bound, and $\varepsilon$ is the desired accuracy. The approach also yields randomized coordinate methods: curvature-dependent terms carry $d$ under uniform sampling and are governed by $S_{1/2}^{(j)}=\sum_i\sqrt{H_{j,i}}$ under non-uniform sampling. These results provide, to our knowledge, the first accelerated full-gradient and coordinate guarantees for this convex class. Moreover, for full-gradient linear-span and uniformly sampled coordinate methods, lower bounds show that the dependence on $H_1$ is optimal up to logarithmic factors. Experiments on two real-data generalized linear models compare our method and its closest accelerated counterparts in iteration count, oracle cost, and wall-clock performance.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-05T14:09:13Z</published>
     <arxiv:comment>Preprint</arxiv:comment>
@@ -1645,21 +1651,24 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.04973v1</id>
+    <id>http://arxiv.org/abs/2608.04973v2</id>
     <title>Quantum Bayes Correlated Equilibrium and the Comparison of Quantum Information Structures in Games</title>
-    <updated>2026-08-05T15:44:16Z</updated>
-    <link href="https://arxiv.org/abs/2608.04973v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.04973v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Bergemann and Morris (2016) show that one information structure is more informative than another exactly when it induces a smaller set of Bayes correlated equilibrium outcomes in every game. We build the quantum analogue. An information structure becomes a family of density operators indexed by the payoff state, which the mediator observes. We show that obedience is equivalent to a Loewner domination between operators on one player's subsystem. The equilibrium set is then a nonempty compact spectrahedron computable by semidefinite programming, classical structures embed exactly, and under quantum individual sufficiency more information shrinks the equilibrium set in every game.</summary>
+    <updated>2026-12-17T14:04:28Z</updated>
+    <link href="https://arxiv.org/abs/2608.04973v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.04973v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study how quantum information changes which recommendations players follow in games with incomplete information. We characterize quantum Bayes correlated equilibrium by finitely many Loewner inequalities, so equilibrium computation and payoff optimization become semidefinite programs. The framework recovers classical Bayes correlated equilibrium. We give a sufficient condition under which one quantum information structure permits fewer equilibrium outcomes than another in every game. The general converse fails, but an exact characterization holds for pure quantum states, including entangled states. Examples show that retaining quantum information can lower the best attainable average payoff relative to a specified classical measurement.</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="econ.TH" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-05T15:44:16Z</published>
-    <arxiv:comment>24 pages, 1 figure</arxiv:comment>
+    <arxiv:comment>36 pages, 2 figures</arxiv:comment>
     <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Sezer, F. Quantum Bayes correlated equilibrium and the comparison of quantum information structures in games. Quantum Inf Process 25, 407 (2026)</arxiv:journal_ref>
     <author>
       <name>Furkan Sezer</name>
     </author>
+    <arxiv:doi>10.1007/s11128-026-05436-2</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11128-026-05436-2" title="doi"/>
   </entry>
   <entry>
     <id>http://arxiv.org/abs/2608.04978v1</id>
@@ -1707,17 +1716,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.05136v1</id>
+    <id>http://arxiv.org/abs/2608.05136v2</id>
     <title>The Loss Does Not See the Basis, but Adam Does</title>
-    <updated>2026-08-05T17:56:26Z</updated>
-    <link href="https://arxiv.org/abs/2608.05136v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.05136v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Gradient descent on a factored model $W = UV^\top$ is implicitly biased toward low-rank solutions, while Adam, starting from the same small initialization, is not. We trace the difference to the gauge symmetry of the loss, its invariance under $(U, V) \mapsto (UQ, VQ)$. Gradient flow's low-rank mechanism is available to an optimizer only if that optimizer is gauge-equivariant, a condition necessary for the transfer but not sufficient for low-rank recovery. Gradient descent, momentum, "shared-scalar" Adam, Muon, and Shampoo satisfy it. Adam, RMSProp, and the other coordinate-wise methods do not. A structure theorem characterizes the memoryless equivariant rules as exactly the Gram-determined left preconditioners, and a transfer theorem carries gradient flow's pathwise properties to common-scalar flows. We then sort nine update rules on underdetermined matrix sensing by recovery error against the planted ground truth. A one-parameter family from coordinate-wise to shared-scalar preconditioning restores the bias monotonically, isolating anisotropy as the cause. A "spectral schedule" reconciles two opposing reports about Muon: equal-rate updates recover exactly low-rank targets but lose their edge as the spectral tail grows. In transformers, Adam separates two gauge-equivalent initializations at the first step, where the equivariant optimizers stay at float precision, and ends with the per-head invariants $W_Q^\top W_K$ 56% apart in relative Frobenius distance, a gap no per-head rotation can close. On two hyperspectral datasets at matched training loss, gradient descent cuts held-out error by 43-44% at the lowest sampling density, and at lower effective rank. Basis choice is therefore not a tuning detail but a decision about which interpolant the optimizer selects.</summary>
+    <updated>2026-11-23T07:36:57Z</updated>
+    <link href="https://arxiv.org/abs/2608.05136v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.05136v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Different optimization algorithms can find very different solutions to the same problem. Gradient descent (GD) exhibits a low-rank bias in overparameterized problems when initialized near zero, while Adam does not. GD is rotationally equivariant: rotating both factors of a factored model $W = UV^\top$ by an orthogonal matrix leaves the loss unchanged, and GD's solution rotates accordingly. In contrast, Adam is not. We show that any algorithm using only the current gradient and respecting rotational symmetry amounts to a left-preconditioner depending only on the gradient's Gram matrix. This gives a norm-based test, which passes for the spectral norm in Muon and fails for Adam's $\ell_\infty$ norm. Empirically, nine optimizers fall into groups consistent with the test on underdetermined matrix sensing. Sharing Adam's second moment across coordinates gradually recovers a low-rank bias, and its solutions approach GD's as the stepsize decreases. On four hyperspectral scenes, Adam's solutions are hundreds to thousands of times further from GD's than two GD runs with different step sizes are from each other. In transformers and LoRA adapters, Adam separates two rotationally equivalent models from the first iteration, and learns higher-rank attention updates. Overall, recovering particular solutions depends on the optimizer's invisible coordinate basis, as well as how fast it grows small singular values relative to large ones.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-05T17:56:26Z</published>
-    <arxiv:comment>22 pages main text + appendices, 5 figures. Code, seeds, and raw run records: https://github.com/idevender/loss-basis-adam</arxiv:comment>
+    <arxiv:comment>v2: revised and expanded. Code: https://github.com/idevender/loss-basis-adam</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Devender Singh</name>
@@ -1765,15 +1774,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.05406v1</id>
+    <id>http://arxiv.org/abs/2608.05406v2</id>
     <title>An Exact Solution of the Two-Ball Multi-Look Search Game with Three Boxes and Heterogeneous Costs</title>
-    <updated>2026-08-05T20:59:57Z</updated>
-    <link href="https://arxiv.org/abs/2608.05406v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.05406v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>A Hider distributes two identical balls among three boxes whose search costs satisfy $a\ge b\ge c&gt;0$. A Searcher opens boxes adaptively until both balls are found; every opening incurs the corresponding box cost and recovers at most one ball. We give an exact solution of this heterogeneous multi-look search-cost game. The value is the maximum of three explicit rational functions. In the three parameter regimes, an optimal Hider strategy is the product-form distribution restricted respectively to three, five, or all six placements. Every non-wasteful deterministic Searcher policy is payoff-equivalent to one of $72$ elementary decision trees, which induce only $42$ distinct opening-count profiles. An analytic argument settles the first regime. Two exact Searcher mixtures settle the second, and four settle the third. Feasibility of the parameterized mixtures over the full cost region is established by exact rational Bernstein-basis certificates. Independent implementations reproduce the policy set, the zero-sum linear-program values, and all $154$ dyadic nodes examined by the Bernstein verifier.</summary>
+    <updated>2026-11-26T15:03:47Z</updated>
+    <link href="https://arxiv.org/abs/2608.05406v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.05406v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the multi-look search-cost game in which a Hider distributes two identical balls among three boxes with arbitrary positive inspection costs. Each inspection either retrieves one ball or reveals that the box is empty. The Searcher seeks to recover both balls at minimum worst-case expected cost. We express the value as the maximum of three explicit rational functions and construct optimal strategies for both players. Depending on the relative costs, an optimal Hider distribution is obtained by restricting a product-form distribution to three, five, or all six placements. The adaptive search reduces to 72 deterministic trees with 42 distinct opening-count profiles. Matching Searcher strategies are constructed from elementary subgames and explicit rational mixtures. Algebraic identities prove the nonnegativity of all mixing probabilities on their respective parameter regions, including the boundaries. The solution characterizes how the support of an optimal hiding distribution depends on the two cost ratios.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-05T20:59:57Z</published>
-    <arxiv:comment>10 pages, 1 figure; 5-page supplement and verification code in ancillary files</arxiv:comment>
+    <arxiv:comment>22 pages, 1 figure. Revised version with explicit algebraic proofs of optimality, simplified mathematical arguments, improved exposition, and updated references. Includes a mathematical appendix and supplementary verification code</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Igor Kleiner</name>
@@ -2458,18 +2467,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.06560v1</id>
+    <id>http://arxiv.org/abs/2608.06560v2</id>
     <title>Wasserstein Mahalanobis Distances for Recovering Latent Geometry</title>
-    <updated>2026-08-06T20:16:43Z</updated>
-    <link href="https://arxiv.org/abs/2608.06560v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.06560v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The Mahalanobis distance is a fundamental covariance-adapted metric for multivariate data and plays a central role in recovering latent geometry from nonlinear observations. We extend this principle from vector-valued data to probability measures by introducing a Wasserstein Mahalanobis distance. Our construction replaces Euclidean displacement vectors with optimal transport displacement fields and local covariance matrices with covariance operators defined on Wasserstein tangent spaces.
-  We show that this construction inherits the geometry-recovery property underlying nonlinear independent component analysis. In particular, for Gaussian measures with common covariance transformed by a smooth nonlinear pushforward, the proposed Wasserstein Mahalanobis distance approximates the classical Mahalanobis distance between the transformed latent means. The correspondence is exact for affine transformations and holds up to controlled higher-order error terms for general smooth transformations. These results establish a distribution-valued analog of classical Mahalanobis geometry and provide theoretical support for covariance-adapted learning directly in Wasserstein space. Numerical experiments confirm the theoretical predictions and demonstrate accurate recovery of latent geometric structure.</summary>
+    <updated>2026-12-13T19:39:59Z</updated>
+    <link href="https://arxiv.org/abs/2608.06560v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.06560v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Mahalanobis distance is a fundamental covariance-adapted metric for multivariate data and plays a central role in recovering latent geometry from nonlinear observations. We extend this principle from vector-valued data to probability measures by introducing a Wasserstein Mahalanobis distance. Our construction replaces Euclidean displacement vectors with optimal transport displacement fields and local covariance matrices with covariance operators defined on Wasserstein tangent spaces. We show that this construction inherits the geometry-recovery property underlying nonlinear independent component analysis. In particular, for parameterized probability measures whose optimal transport displacements admit a uniform third-order expansion, the proposed Wasserstein Mahalanobis distance approximates the classical Mahalanobis distance between the transformed latent parameters. The correspondence is exact for affine transformations of Gaussians with same covariance and holds up to controlled 4th-order error terms for smooth transformations of general probability measures. These results establish a distribution-valued analog of classical Mahalanobis geometry and provide theoretical support for covariance-adapted learning directly in Wasserstein space. Numerical experiments confirm the theoretical predictions and demonstrate accurate recovery of latent geometric structure.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-06T20:16:43Z</published>
-    <arxiv:comment>62 pages, 10 figures</arxiv:comment>
+    <arxiv:comment>43 pages, 4 figures. Generalized results and improved approximation estimates (Section 4); updated proofs (Appendix A) and numerical experiments (Section 5)</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Chuxiangbo Wang</name>
@@ -3054,17 +3062,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.07837v1</id>
+    <id>http://arxiv.org/abs/2608.07837v2</id>
     <title>Zeroth-Order Langevin Monte Carlo via SPSA under Noisy Function Measurements</title>
-    <updated>2026-08-08T00:44:41Z</updated>
-    <link href="https://arxiv.org/abs/2608.07837v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.07837v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In sampling problems, gradient-based schemes such as Langevin Monte Carlo (LMC) mix faster than non-gradient-based methods, but their applicability is limited by access to the gradient of the target log-density. In practice, gradients are often unavailable and function evaluations are noisy, e.g., stochastic simulators or black-box simulators, so we propose LMC-SPSA with noise, which approximates the gradient of the target log-density using two noisy function evaluations per iteration. We prove, under noisy gradient estimates, that LMC-SPSA converges in distribution by proving the convergence in Wasserstein distance. Furthermore, we construct a diminishing step-size schedule that still drives the Wasserstein error bound to convergence, extending convergence guarantees beyond the constant-step setting. Further, we sharpen the dominant dimension dependence of the Wasserstein error from $O(p^4)$ to $O(p^2)$ (with $p$ denoting the dimension), and support this analysis with numerical results. We show that LMC-SPSA achieves $W_2$-accuracy $\varepsilon$ with total noisy-oracle complexity of $O(p/\varepsilon^2+δ^2p^3/\varepsilon^3)$, where $δ$ is the paired-noise level. This improves the noise-dependent accuracy scaling relative to the ZO-LMC method of Roy et al. We further establish asymptotically vanishing Wasserstein error as the number of iterations $\to\infty$ under diminishing step-size and perturbation sequences and derive an explicit convergence rate for a balanced schedule under noisy zeroth-order feedback. Empirical experiments are conducted to verify the performance of LMC-SPSA with noise. We provide an oracle-budget-matched comparison with the ZO-LMC method, showing smaller empirical sampling errors under the same function-evaluation budget.</summary>
+    <updated>2026-11-27T04:28:22Z</updated>
+    <link href="https://arxiv.org/abs/2608.07837v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.07837v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In sampling problems, gradient-based schemes such as Langevin Monte Carlo (LMC) mix faster than non-gradient-based methods, but their applicability is limited by access to the gradient of the target log-density. In practice, gradients are often unavailable and function evaluations are noisy, e.g., stochastic simulators or black-box simulators, so we propose LMC-SPSA with noise, which approximates the gradient of the target log-density using two noisy function evaluations per iteration. We prove, under noisy gradient estimates, that LMC-SPSA converges in distribution by proving the convergence in Wasserstein distance. We derive a finite-sample bound on the 2-Wasserstein distance ($W_2$) for a fixed stepsize and sharpen the dimension dependence of the bound from $O(p^4)$ to $O(p^2)$, where $p$ is the dimension, and support this analysis with numerical results. We show that LMC-SPSA achieves $W_2$-accuracy $ε$ with total noisy-oracle complexity of $\widetilde{O}(p/ε^2+δ^2p^3/ε^3)$, where $2δ^2$ bounds the conditional mean square of the noise difference and $\widetilde{O}$ suppresses logarithmic factors. This improves the noise-dependent accuracy scaling relative to the ZO-LMC method of Roy et al. We then construct a diminishing schedule for both the stepsize and the perturbation magnitude and prove that the $W_2$ converges to zero at rate $O(k^{-1/3})$ after $k$ iterations. Finally, we compare LMC-SPSA with ZO-LMC under the same function-evaluation budget with noise, and observe smaller empirical sampling errors for LMC-SPSA in our experiments.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
     <category term="stat.CO" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-08T00:44:41Z</published>
-    <arxiv:comment>33 pages, 4 figures</arxiv:comment>
+    <arxiv:comment>35 pages, 4 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Hongbo Li</name>
@@ -3135,12 +3143,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.07977v1</id>
-    <title>A Computable Stochastic Riccati Equations Framework for Mean--Variance Portfolio Selection with Multifactor Stochastic Volatility Model</title>
-    <updated>2026-08-08T07:24:50Z</updated>
-    <link href="https://arxiv.org/abs/2608.07977v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.07977v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We investigate a computable and empirically implementable framework for continuous-time mean--variance optimal portfolio selection with random market coefficients. The market model is built on a tractable multifactor stochastic volatility structure, which captures state-dependent risk premia, stochastic volatility, and dynamic cross-asset dependence. The optimal control is characterized by stochastic Riccati equations. On the computational side, we design an iterative BSDE-based procedure to approximate the stochastic Riccati equation from above and below, where the initial upper and lower bounds are obtained by solving two linear BSDEs. We then apply a logarithmic transformation to remove the singularity in the SRE, and solve the resulting transformed equation using both Deep BSDE and DBDP methods. The linear BSDE bounds also provide effective initial-value estimates, improving the convergence speed and training stability of the Deep BSDE solver. Empirical experiments based on sector ETF data show that the proposed multifactor mean--variance strategy produces smooth target-return wealth dynamics, with improved drawdown control and downside-risk protection relative to benchmark strategies. These results demonstrate the practical potential of combining stochastic Riccati equations, neural BSDE solvers, and multifactor market modeling for dynamic asset allocation.</summary>
+    <id>http://arxiv.org/abs/2608.07977v2</id>
+    <title>A Two-Sided Monotone Iteration for Extended Stochastic Riccati Equations: Convergence and Stability</title>
+    <updated>2026-12-12T08:41:24Z</updated>
+    <link href="https://arxiv.org/abs/2608.07977v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.07977v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the approximation of the two extended stochastic Riccati equations (ESREs) arising from scalar-state stochastic linear-quadratic control problems with cone constraints and random coefficients. The highly nonlinear Hamiltonians make their numerical solution challenging. We develop a two-sided iterative scheme by freezing the Riccati variable in the coefficient of the quadratic control term in the Hamiltonian. Initial upper and lower solutions are constructed through linear backward stochastic differential equations (BSDEs). We establish the well-posedness of the iterative BSDEs and the monotonicity of the upper and lower sequences. By introducing a shifted logarithmic metric equivalent to the distance induced by the uniform norm, we prove that the iteration mapping is a contraction, yielding geometric convergence of the first components. We further establish BMO stability of the martingale integrands and derive quantitative error estimates for inexact iterations, characterizing the propagation of numerical errors. Finally, numerical experiments illustrate the rapid reduction of the gap between the two numerical sequences and the effectiveness of their midpoint in estimating the initial value of the ESRE.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-08T07:24:50Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -3197,15 +3205,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.08028v2</id>
+    <id>http://arxiv.org/abs/2608.08028v3</id>
     <title>A Game-Theoretic Characterization of Feedback Capability for Fully Coupled Vector-Valued Nonparametric Systems</title>
-    <updated>2026-08-16T08:26:15Z</updated>
-    <link href="https://arxiv.org/abs/2608.08028v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.08028v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study feedback stabilization for the discrete-time system $x_{t+1}=f(x_t)+u_t+w_{t+1}$ in $\mathbb{R}^d$ with unknown $f$ and arbitrary bounded disturbances. For scalar plants, the sharp feedback capability threshold under generalized Lipschitz uncertainty is $3/2+\sqrt{2}$. We treat fully coupled vector-valued systems, where scalar order and interval recursion are unavailable and coupling precludes a coordinatewise reduction. We introduce a response-history escape game in which the adversary seeks a finite envelope and an unbounded state radius. Borel determinacy ensures that exactly one player has a winning strategy at each slope. We prove that the same player wins from every finite response history, and slope monotonicity gives an independently defined game value $Γ_d$. We prove that $Γ_d$ is finite and is the strict feedback capability threshold for the plant problem. If $L&lt;Γ_d$, one causal feedback law stabilizes every plant in the uncertainty class against every bounded disturbance sequence. If $L&gt;Γ_d$, for every causal feedback law there exist a plant in the same class and a bounded disturbance sequence such that the closed-loop state sequence is unbounded. The proof uses one controller for all subcritical slopes and a realization in a Hilbert space based on the Kirszbraun--Valentine extension theorem. An explicit nearest-neighbor law gives a lower bound above one in every finite dimension, including $Γ_2\ge 2/\sqrt{3}$. Dimension monotonicity gives $Γ_d\leΓ_1$, and comparison with the scalar theory yields $Γ_1=3/2+\sqrt{2}$.</summary>
+    <updated>2026-11-19T12:15:15Z</updated>
+    <link href="https://arxiv.org/abs/2608.08028v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.08028v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study feedback stabilization for the discrete-time system $x_{t+1}=f(x_t)+u_t+w_{t+1}$ in $\mathbb{R}^d$ with unknown $f$ and arbitrary bounded disturbances. For scalar plants, the sharp feedback capability threshold under generalized Lipschitz uncertainty is $\frac{3}{2}+\sqrt{2}$. We treat fully coupled vector-valued systems, where scalar order and interval recursion are unavailable and coupling precludes a coordinatewise reduction. We introduce a response-history escape game whose adversarial objective requires a finite envelope and an unbounded state radius. Borel determinacy, invariance under a change of finite initial history, and slope monotonicity define a game value $Γ_d$. One causal feedback law stabilizes every plant in the uncertainty class against every bounded disturbance sequence whenever $L&lt;Γ_d$. At every $L\geΓ_d$, each causal feedback law and each initial state admit a globally $Γ_d$-Lipschitz plant whose state norms tend to infinity with zero disturbances. Thus stabilization is possible exactly below the critical value. We also prove $Γ_d=1+(\log d)/(2d)+O((\log\log d)/d)$, with explicit coefficients in bounds on both sides of the remainder. Explicit finite-dimensional bounds give $Γ_d&gt;1$ in every dimension and $Γ_2\ge 7/5$. A nearest-neighbor law achieves the planar guarantee. The values are nonincreasing in dimension, and comparison with the scalar theory yields $Γ_1=\frac{3}{2}+\sqrt{2}$.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-08T09:33:33Z</published>
-    <arxiv:comment>22 pages</arxiv:comment>
+    <arxiv:comment>33 pages</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Zhaobo Liu</name>
@@ -3355,15 +3363,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.08463v1</id>
-    <title>Halpern Iteration Achieves $\tilde{\mathcal{O}}(ε^{-1/p})$ $p$th-Order Oracle Complexity for Monotone Variational Inequalities</title>
-    <updated>2026-08-09T04:13:20Z</updated>
-    <link href="https://arxiv.org/abs/2608.08463v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.08463v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study second- and higher-order methods for solving smooth monotone variational inequalities (MVI). Monteiro and Svaiter (SIAM J. Optim., 2012) showed that a second-order method, NPE, converges at the rate of $\mathcal{O}(T^{-1.5})$. For convex-concave minimax optimization, a subset of MVI problems, Chen, Liu, Luo, and Zhang (COLT 2025) recently improved the complexity to $\tilde{\mathcal{O}}( T^{-1.75})$ . However, it is open whether the conjectured complexity for MVI can be improved. In this paper, by using a large-step inexact Halpern iteration, we propose a novel Halpern-NPE method that achieves an even faster rate of $\tilde{\mathcal{O}}(T^{-2})$ for solving MVIs. We also provide the $p$th-order generalization of our method. We first introduce an Anchored Tensor Method (ATM) that achieves the rate of $\mathcal{O}(T^{-(p-1)})$, and then combine it with the Halpern iteration to achieve a faster convergence rate of $\tilde{\mathcal{O}}(T^{-p})$. This improves all prior results for $p \ge 2$ and matches the classical extragradient method for $p=1$.</summary>
+    <id>http://arxiv.org/abs/2608.08463v2</id>
+    <title>Halpern Iteration Accelerates Solving High-Order Monotone Variational Inequalities</title>
+    <updated>2026-11-20T09:29:24Z</updated>
+    <link href="https://arxiv.org/abs/2608.08463v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.08463v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this short note, we revisit the classical Halpern iteration in 1967 and show its new applications in designing second- and higher-order methods for solving smooth monotone variational inequalities (MVI). By using a large-step inexact Halpern iteration, we propose a novel $p$th-order method Halpern-ATM, that achieves a fast convergence rate of $\tilde{\mathcal{O}}(T^{-p})$. This improves the best-known results for $p \ge 2$ since 2012.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-09T04:13:20Z</published>
+    <arxiv:comment>A short note interpreting a new result by GPT-5.6 Sol</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Lesi Chen</name>
@@ -3984,16 +3993,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.09738v1</id>
+    <id>http://arxiv.org/abs/2608.09738v2</id>
     <title>Stochastic Multistage Constellation Reconfiguration Problem: Stochastic Dual Dynamic Integer Programming Approach</title>
-    <updated>2026-08-10T15:37:01Z</updated>
-    <link href="https://arxiv.org/abs/2608.09738v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.09738v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Observation tasking is critical to satellite operations, enabling observation of planetary phenomena, orbital debris monitoring, and space domain awareness. To improve the effectiveness of satellite operations, orbital maneuverability is introduced as a leading-edge concept of operations within constellation reconfigurability for response to dynamic events. Previous investigations regarding constellation reconfigurability consist of deterministic mission environments, in which the formulations consider a priori knowledge of the environment; however, observation objectives inherently involve uncertainty at any given time. As such, scheduling satellite operations must account for uncertainties to ensure adequate observation tasking. In response, we present a stochastic variant of the Multistage Constellation Reconfiguration Problem (MCRP) which is solved using Stochastic Dual Dynamic Integer Programming (SDDiP). We additionally explore other stochastic problem-solving techniques for solution quality comparison. To demonstrate each solution method, two computational experiments with stochastic target properties are conducted. The first concerns random orbital targets, and the second concerns simulated hurricanes. The results of the experiments demonstrate the effectiveness of the SDDiP solution approach over other stochastic problem-solving methods. Overall, the stochastic MCRP accounts for target stochasticity while obeying visible time windows and maneuver feasibility.</summary>
+    <updated>2026-12-07T13:43:07Z</updated>
+    <link href="https://arxiv.org/abs/2608.09738v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.09738v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Observation tasking is critical to satellite operations, enabling observation of planetary phenomena, orbital debris monitoring, and space domain awareness. To improve the effectiveness of satellite operations, orbital maneuverability is introduced as a leading-edge concept of operations within constellation reconfigurability for response to dynamic events. Previous investigations regarding constellation reconfigurability consist of deterministic mission environments, in which the formulations consider a priori knowledge of the environment; however, observation objectives inherently involve uncertainty at any given time. As such, scheduling satellite operations must account for uncertainties to ensure adequate observation tasking. In response, we present a stochastic variant of the Multistage Constellation Reconfiguration Problem (MCRP), which is solved using Stochastic Dual Dynamic Integer Programming (SDDiP). We additionally explore other stochastic problem-solving techniques for solution quality comparison. To demonstrate each solution method, two computational experiments with stochastic target properties are conducted. The first concerns random orbital targets, and the second concerns simulated hurricanes. The results of the experiments demonstrate the effectiveness of the SDDiP solution approach over other stochastic problem-solving methods. Overall, the stochastic MCRP accounts for target stochasticity while obeying visible time windows and maneuver feasibility.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-10T15:37:01Z</published>
-    <arxiv:comment>34 pages</arxiv:comment>
+    <arxiv:comment>39 pages</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Brycen D. Pearl</name>
@@ -4127,12 +4136,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.09810v2</id>
+    <id>http://arxiv.org/abs/2608.09810v3</id>
     <title>From Barren Plateaus to SPSA Optimization in Variational Quantum Eigensolvers</title>
-    <updated>2026-10-28T18:37:22Z</updated>
-    <link href="https://arxiv.org/abs/2608.09810v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.09810v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The barren plateau (BP) phenomenon poses a fundamental challenge to the trainability of variational quantum eigensolvers (VQEs) by causing exponentially vanishing gradients as the system size increases. While extensive studies have investigated the geometric origins of BP, its impact on the optimization dynamics and complexity of practical algorithms under finite-shot measurements has received comparatively less attention. In this paper, we develop a theoretical framework that characterizes how the BP affects the optimization dynamics of the Simultaneous Perturbation Stochastic Approximation (SPSA) algorithm and quantifies the resulting iteration complexity and measurement budget. We derive non-asymptotic bias and variance bounds for the SPSA gradient estimator, introduce a signal-to-noise ratio (SNR) defined as the ratio of the gradient energy to the mean squared error of the estimator, and establish convergence guarantees for SPSA under finite-shot measurements. Our results show that, under the proposed parameter schedules, the number of iterations sufficient to guarantee a fixed relative first-order stationarity level scales polynomially with the inverse of the intrinsic gradient energy. Consequently, when this energy decays exponentially under BP, the resulting guaranteed iteration complexity and total measurement budget both grow exponentially with the number of qubits.</summary>
+    <updated>2026-12-15T19:48:26Z</updated>
+    <link href="https://arxiv.org/abs/2608.09810v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.09810v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The barren plateau (BP) phenomenon poses a fundamental challenge to the trainability of variational quantum eigensolvers by causing exponentially vanishing gradients as the system size increases. While extensive studies have investigated the geometric origins of BP, its impact on the optimization dynamics and complexity of practical algorithms under finite-shot measurements has received comparatively less attention. In this paper, we develop a theoretical framework that characterizes how the BP affects the optimization dynamics of the Simultaneous Perturbation Stochastic Approximation (SPSA) algorithm and quantifies the resulting iteration complexity and measurement budget. We derive non-asymptotic bias and variance bounds for the SPSA gradient estimator, introduce a signal-to-noise ratio defined as the ratio of the gradient energy to the mean squared error of the estimator, and establish convergence guarantees for SPSA under finite-shot measurements. Our results show that, under the proposed parameter schedules, the number of iterations sufficient to guarantee a fixed relative first-order stationarity level scales polynomially with the inverse of the intrinsic gradient energy. Consequently, when this energy decays exponentially under BP, the resulting guaranteed iteration complexity and total measurement budget both grow exponentially with the number of qubits.</summary>
     <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-10T16:31:32Z</published>
@@ -4511,11 +4520,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.10624v1</id>
+    <id>http://arxiv.org/abs/2608.10624v2</id>
     <title>Randomization and Performance Improvement for Integer Optimal Control with Total Variation Regularization</title>
-    <updated>2026-08-11T08:09:56Z</updated>
-    <link href="https://arxiv.org/abs/2608.10624v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.10624v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-11T09:58:03Z</updated>
+    <link href="https://arxiv.org/abs/2608.10624v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.10624v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Mixed-integer PDE-constrained optimization problems are computationally challenging due to both the combinatorial nature of integer programming as well as evaluation of the model. Many algorithms and subsequent performance improvements have been developed to solve these problems, but they are often limited by problem size. We numerically analyze two such algorithms: SLIP and Patch-SLIP, which solve trust-region subproblems over either the full or partial domain, respectively. We additionally propose and prove convergence of a randomized third algorithm, Randomized-Patch-SLIP, which solves trust-region subproblems over randomly selected patches of the domain. We compare performance of all three algorithms with various improvement techniques found throughout the literature; the purpose of this work is to document the best combinations of these improvements in conjunction with various solvers. We additionally establish benchmark problems in image denoising and cloaking. Computational results are reported on combinations of algorithms and improvements, and code used in the experiments is provided as a package.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-11T08:09:56Z</published>
@@ -5108,24 +5117,21 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.11932v2</id>
-    <title>Structure and Conditioning in Finite-Horizon Continuous-Time Inverse LQR with Unknown Dynamics</title>
-    <updated>2026-10-12T11:26:18Z</updated>
-    <link href="https://arxiv.org/abs/2608.11932v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.11932v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Inverse Optimal Control (IOC) aims to infer the underlying cost functional of an agent from observations of its expert behavior. This paper studies the finite-horizon continuous-time inverse LQR problem from closed-loop state--input trajectories, where both the system matrices and the quadratic cost are unknown. The finite horizon induces a time-varying optimal gain, and this endogenous excitation serves as the structural mechanism that makes joint recovery possible. We quantify this mechanism through three computable conditioning indices, which measure state richness, gain-variation richness, and injectivity of a structured cost operator. Using these indices, we establish joint identifiability conditions for the inverse problem considered here. Crucially, these conditions guarantee recovery of the ground-truth system matrices $(A,B)$ and the true cost weighting matrices, rather than merely a behaviorally equivalent surrogate. We also develop a conditioning-aware sampled-data reconstruction method that reconstructs the gain $K(\cdot)$ and the closed-loop dynamics matrix $A_c(\cdot)$ from noisy measurements, recovers $(A,B)$ in closed form, and identifies the quadratic weights through a convex semidefinite program. We further establish the non-asymptotic perturbation bounds and the consistency of the full reconstruction method under sub-Gaussian observation noise, with explicit dependence on the same conditioning indices. Numerical experiments support the theory and illustrate the diagnostic value of the conditioning indices.</summary>
+    <id>http://arxiv.org/abs/2608.11932v3</id>
+    <title>Structure and Conditioning in Finite-Horizon Continuous-Time Inverse Linear Quadratic Regulation with Unknown Dynamics</title>
+    <updated>2026-12-01T19:15:40Z</updated>
+    <link href="https://arxiv.org/abs/2608.11932v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.11932v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Inverse Optimal Control aims to infer the underlying cost functional of an agent from observations of its expert behavior. This paper studies the finite-horizon continuous-time inverse LQR problem from closed-loop state--input trajectories, where both the system matrices and the quadratic cost are unknown. The finite-horizon terminal condition can generate a time-varying optimal gain. When sufficiently rich, this gain variation provides the information needed to separate the unknown system matrices. We quantify this mechanism through three computable conditioning indices, which measure state richness, gain-variation richness, and injectivity of a structured cost operator. Using these indices, we establish joint identifiability conditions for the inverse problem considered here. Crucially, these conditions guarantee recovery of the ground-truth system matrices $(A,B)$ and the true cost weighting matrices, rather than merely a behaviorally equivalent surrogate. We also develop a conditioning-aware sampled-data reconstruction method that reconstructs the gain $K(\cdot)$ and the closed-loop dynamics matrix $A_c(\cdot)$ from noisy measurements, recovers $(A,B)$ in closed form, and identifies the quadratic weights through a convex semidefinite program. We further establish the non-asymptotic perturbation bounds and the consistency of the full reconstruction method under sub-Gaussian observation noise, with explicit dependence on the same conditioning indices. Numerical experiments evaluate a regularized implementation and illustrate the diagnostic value of conditioning information.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-12T11:18:21Z</published>
-    <arxiv:comment>Updated the title and corrected minor typographical errors</arxiv:comment>
+    <arxiv:comment>Revised the title, abstract, author list, and experimental figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Meiling Yu</name>
     </author>
     <author>
       <name>Yuan-Hua Ni</name>
-    </author>
-    <author>
-      <name>Lei Jiang</name>
     </author>
   </entry>
   <entry>
@@ -6670,15 +6676,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.15035v2</id>
+    <id>http://arxiv.org/abs/2608.15035v3</id>
     <title>Accelerating Stochastic Gradient Method Using Large Stepsize for Smooth Strongly Convex Minimization</title>
-    <updated>2026-11-12T21:00:56Z</updated>
-    <link href="https://arxiv.org/abs/2608.15035v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.15035v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study predetermined stepsize schedules for stochastic gradient methods on m-strongly convex, M-smooth objectives with conditionally unbiased gradient estimates and bounded conditional variance. We derive an exact tight analysis on every schedule with stepsizes in [0,2/(M+1)]. We then characterize the globally optimal one- and two-step schedules over all nonnegative stepsizes. Both optimal schedules depend on the ratio of the initial optimality gap to the noise level and exhibit several distinct regimes. As the influence of stochastic noise diminishes, the optimal stepsizes become larger, reflecting a balance between the benefits of faster iterate convergence and the perturbations induced by stochastic noise. These solutions motivate serial and silver composition rules with explicit performance bounds. For arbitrary horizons, we construct a schedule combining a balanced Silver prefix with constant and decreasing short steps, with the prefix length selected through explicit thresholds. Its certified upper bound never exceeds the exact optimum over all short-step schedules and is strictly smaller whenever a nonempty Silver prefix is selected. Finally, we prove global optimality of the proposed schedule on an explicit sufficient interval of the initial-error-to-variance ratio.</summary>
+    <updated>2026-12-08T14:36:22Z</updated>
+    <link href="https://arxiv.org/abs/2608.15035v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.15035v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study predetermined stepsize schedules for stochastic gradient methods on m-strongly convex, M-smooth objectives with conditionally unbiased gradient estimates and bounded conditional variance. We derive an exact tight analysis on every schedule with stepsizes in [0,2/(M+1)]. We then characterize the globally optimal one- and two-step schedules over all nonnegative stepsizes. Both optimal schedules depend on the ratio of the initial optimality gap to the noise level and exhibit several distinct regimes. As the influence of stochastic noise diminishes, the optimal stepsizes become larger, reflecting a balance between the benefits of faster iterate convergence and the perturbations induced by stochastic noise. These solutions motivate serial and silver composition rules with explicit performance bounds. For arbitrary horizons, we construct a schedule combining a balanced silver prefix with constant and decreasing short steps, with the prefix length selected through explicit thresholds. Its certified upper bound never exceeds the exact optimum over all short-step schedules and is strictly smaller whenever a nonempty silver prefix is selected. Finally, we prove global optimality of the proposed schedule on an explicit sufficient interval of the initial-error-to-variance ratio.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-15T04:39:29Z</published>
-    <arxiv:comment>46 pages, 5 figures</arxiv:comment>
+    <arxiv:comment>40 pages, 5 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Luwei Bai</name>
@@ -7249,17 +7255,21 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.16009v1</id>
-    <title>On the Complexity of BFGS Method for Smooth Convex Optimization</title>
-    <updated>2026-08-17T01:58:26Z</updated>
-    <link href="https://arxiv.org/abs/2608.16009v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.16009v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study the BFGS method with an Armijo-Wolfe line search for minimizing convex functions with Lipschitz-continuous gradients, without assuming strong convexity. We establish a global iteration complexity bound of $\mathcal{O}(k^{-1/2})$ for the smallest gradient norm among the first $k$ iterates. Moreover, when the initial sublevel set is bounded, we show that the function value gap converges at a rate of $\mathcal{O}(k^{-1})$. Our analysis leverages the classical trace-log-determinant potential function and reveals that a key inequality underlying this potential function remains valid without strong convexity.</summary>
+    <id>http://arxiv.org/abs/2608.16009v2</id>
+    <title>On the Complexity of BFGS Method for Smooth Convex Optimization without Strong Convexity</title>
+    <updated>2026-12-01T17:23:35Z</updated>
+    <link href="https://arxiv.org/abs/2608.16009v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.16009v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the BFGS method with an Armijo-Wolfe line search for minimizing convex functions with Lipschitz-continuous gradients that are bounded below, without assuming strong convexity. We establish a global iteration complexity bound of $\mathcal{O}(k^{-1/2})$ for the smallest gradient norm among the first $k$ iterates. When the initial sublevel set is bounded, we show that the function value gap converges at a rate of $\mathcal{O}(k^{-1})$. We also provide a quadratic function example to show that our convergence bound on the gradient norm is sharp. Furthermore, under the global Polyak-Lojasiewicz (PL) condition, we improve the sublinear convergence rate to the non-asymptotic global linear convergence rate. More precisely, these guarantees apply to arbitrary positive definite initial Hessian approximations, with explicit bounds that quantify the dependence on initialization and the Armijo-Wolfe parameters. Our analysis leverages the classical trace-log-determinant potential function. A key observation is that a critical inequality underlying the trace-log-determinant potential function remains valid without strong convexity.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-17T01:58:26Z</published>
+    <arxiv:comment>7 pages</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Lijun Ding</name>
+    </author>
+    <author>
+      <name>Qiujiang Jin</name>
     </author>
     <author>
       <name>Jinwen Yang</name>
@@ -7480,18 +7490,19 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.16335v2</id>
+    <id>http://arxiv.org/abs/2608.16335v3</id>
     <title>Readiness Barrier Functions: Forward-Invariant Control Authority for Overactuated Multirotor Allocation</title>
-    <updated>2026-10-19T22:40:40Z</updated>
-    <link href="https://arxiv.org/abs/2608.16335v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.16335v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Allocation schemes that greedily maximize a readiness metric over the actuator fiber bundle of an overactuated multirotor produce commands that jump between disconnected optimal strata, demanding actuator rates no motor can deliver; effort-minimizing schemes are continuous but cannot guarantee that wrench-rate authority stays above any certified level. We reconcile the two by treating authority as a forward-invariant quantity: a control barrier function on the log-determinant of the drag-aware actuator-authority co-metric, enforced at torque level by a quadratic program in the allocation null space. A single design inequality renders the certified set compact and strictly interior to the actuator box, with the readiness cost of any rotor deactivation given in closed form as $\ln(n/(n{-}m))$ for symmetric designs. An explicit alignment ratio states when tracking can stay exact, otherwise the wrench error is bounded by $\mathcal{O}(ρ^{-1/2})$, and a robust variant handles motor-parameter uncertainty with a closed-form floor shift independent of the airframe matrix. On a hexarotor and a fully-actuated octorotor the closed-form gap matches simulation to machine precision. Over $300$ randomized missions, greedy maximization violates the certified floor in up to $51\%$ of authority-scarce missions, while the proposed filter never leaves the certified set and, in the hardest moment reversal, commits a $79\times$ smaller wrench error. The robust variant holds the floor on all $150$ perturbed plants. A high-fidelity simulation with measured propeller and motor data shows that the floor holds under unmodeled aerodynamics, electrical limits, and delay, and where it stops applying.</summary>
+    <updated>2026-11-20T10:41:31Z</updated>
+    <link href="https://arxiv.org/abs/2608.16335v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.16335v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Allocators that greedily maximize a readiness metric over the actuator fiber bundle of an overactuated multirotor jump between disconnected optimal strata, demanding actuator rates no motor can deliver; effort-minimizing allocators are continuous but cannot keep wrench-rate authority above any certified level. We reconcile the two by treating authority as a forward-invariant quantity: a control barrier function on the log-determinant of the drag-aware authority co-metric, enforced at torque level by a quadratic program in the allocation null space. A single design inequality makes the certified set compact and strictly interior to the actuator box; the readiness cost of a rotor deactivation is $\ln(n/(n{-}m))$ for symmetric designs. An alignment ratio states when tracking stays exact, otherwise the wrench error is $\mathcal{O}(ρ^{-1/2})$, and a robust variant handles motor-parameter uncertainty with a closed-form floor shift independent of the airframe matrix. On a hexarotor and a fully-actuated octorotor the closed-form gap matches simulation to machine precision. Over $300$ randomized missions, greedy maximization violates the certified floor in up to $51\%$ of authority-scarce missions, while the proposed filter never leaves the certified set and, in the hardest moment reversal, commits a $79\times$ smaller wrench error. The robust variant holds the floor on all $150$ perturbed plants. A high-fidelity simulation with measured propeller and motor data shows where the floor holds under unmodeled aerodynamics, electrical limits, and delay, and where it stops applying.</summary>
     <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-17T09:43:42Z</published>
-    <arxiv:comment>This work has been submitted to the IEEE for possible publication</arxiv:comment>
+    <arxiv:comment>Accepted for publication in IEEE Robotics and Automation Letters</arxiv:comment>
     <arxiv:primary_category term="cs.RO"/>
+    <arxiv:journal_ref>IEEE Robotics and Automation Letters, (2027)</arxiv:journal_ref>
     <author>
       <name>Giuseppe Silano</name>
     </author>
@@ -7661,15 +7672,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.16760v1</id>
+    <id>http://arxiv.org/abs/2608.16760v2</id>
     <title>On the Principles Behind Neural Network Optimizers</title>
-    <updated>2026-08-17T16:07:25Z</updated>
-    <link href="https://arxiv.org/abs/2608.16760v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.16760v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-11-29T10:20:37Z</updated>
+    <link href="https://arxiv.org/abs/2608.16760v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.16760v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Reliable optimization is central to neural network (NN) training, yet Adam, the default optimizer for modern LLMs, rests on a fragile foundation. This thesis develops a principled grounding for Adam and motivates new designs. First, we revisit Adam's divergence--convergence debate and show the existence of a problem-dependent phase transition: with properly chosen, batch-size-dependent hyperparameters, Adam converges, whereas under small-$β_2$ regimes it can diverge. Second, we investigate why Adam substantially outperforms SGD on Transformers through Hessian structure. We find that the Hessian evolves toward a near-block-diagonal form along training, accompanied by strong block heterogeneity. We prove that this structure makes Adam's diagonal preconditioner effective. We further show that this special Hessian structure originates from consecutive multiplications of large matrix variables, and we provide a rigorous analysis based on random matrix theory. Finally, these insights motivate Adam-mini, a new optimizer that reduces Adam's memory footprint by 50\% while preserving its performance. Our results also have broader implications beyond Adam: they reveal new local structures in matrix-based nonconvex problems, and also help understand and improve recent NN optimizers, such as Muon.</summary>
     <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-17T16:07:25Z</published>
+    <arxiv:comment>This is a 24-page summary of Y. Zhang's Ph.D. thesis under the same title</arxiv:comment>
     <arxiv:primary_category term="cs.LG"/>
     <author>
       <name>Yushun Zhang</name>
@@ -8689,12 +8701,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.18708v1</id>
+    <id>http://arxiv.org/abs/2608.18708v2</id>
     <title>Modeling Network Congestion under Demand Uncertainty Using Wardrop Principles</title>
-    <updated>2026-08-19T09:07:25Z</updated>
-    <link href="https://arxiv.org/abs/2608.18708v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.18708v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Motivated by the need for reliable traffic management under fluctuating travel demand, we study the problem of determining the worst-case congestion in a multi-commodity traffic network subject to demand uncertainty. To this end, we stress-test a given network by identifying demand realizations and corresponding travelers' route choices that maximize congestion. The users of the traffic network are assumed to act according to one of the two Wardrop principles, the user equilibrium or the system optimum, so that the resulting congestion models can be seen as bilevel problems with a single leader and multiple followers. To address uncertain travel demand, we consider different models such as ellipsoidal or budgeted uncertainty sets and the hose polyhedron. We present single-level mixed-integer nonlinear reformulations of the congestion models that exploit binary variables and big-M constants, prove the existence of optimal solutions, derive valid big-Ms, and propose several enhancement techniques to further strengthen the formulations. An extensive computational study on instances of the Sioux Falls network and instances from the SNDlib demonstrates the computational effectiveness of the proposed techniques and provides insight into the impact of different congestion measures and uncertainty models on the resulting worst-case congestion.</summary>
+    <updated>2026-12-17T09:45:59Z</updated>
+    <link href="https://arxiv.org/abs/2608.18708v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.18708v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Motivated by the need for reliable traffic management under fluctuating travel demand, we study the problem of determining the worst-case congestion in a multi-commodity traffic network under demand uncertainty. To this end, we stress-test a given network by identifying demand realizations and corresponding travelers' route choices that maximize congestion. The users of the traffic network are assumed to act according to one of the two Wardrop principles, the user equilibrium or the system optimum, so that the resulting congestion models can be seen as bilevel problems with a single leader and multiple followers. To address uncertain travel demand, we consider different models, including ellipsoidal and budgeted uncertainty sets and the hose polyhedron. We present single-level mixed-integer nonlinear reformulations of the congestion models that exploit binary variables and big-M constants, prove the existence of optimal solutions, derive valid big-Ms, and propose several enhancement techniques to strengthen the formulations. An extensive computational study on instances of the Sioux Falls network and instances from the SNDlib demonstrates the computational effectiveness of the proposed techniques and provides insight into the impact of different congestion measures and uncertainty models on the resulting worst-case congestion.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-08-19T09:07:25Z</published>
     <arxiv:primary_category term="math.OC"/>
@@ -8823,11 +8835,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2608.19010v1</id>
+    <id>http://arxiv.org/abs/2608.19010v2</id>
     <title>Robust stabilization of discrete-time linear systems requires nonlinear dynamic feedback</title>
-    <updated>2026-08-19T15:10:18Z</updated>
-    <link href="https://arxiv.org/abs/2608.19010v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.19010v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-02T20:04:00Z</updated>
+    <link href="https://arxiv.org/abs/2608.19010v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.19010v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>This paper studies the problem of robust stabilization of linear input-state systems in discrete time. We prove that for any compact set of stabilizable systems, there exists a dynamic state-feedback controller that globally asymptotically stabilizes all systems in the set. In addition, we show that for some compact sets of stabilizable systems, no nonlinear static or linear dynamic state-feedback law can achieve this task. This proves that, in general, robust stabilization requires a feedback law that is both nonlinear and dynamic. We extend our study to robust exponential stabilization with a given rate of decay. Finally, for polytopic sets of systems, we introduce an algorithm for the design of robust feedback laws.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
@@ -9031,6 +9043,22 @@
     </author>
     <author>
       <name>Huyên Pham</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.15504v1</id>
+    <title>Cable-Constraint Fusion for GNSS-Denied Multi-Vessel Towing: Distributed Load-Pose Estimation and the Price of Staleness</title>
+    <updated>2026-08-19T20:36:43Z</updated>
+    <link href="https://arxiv.org/abs/2612.15504v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.15504v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autonomous vessels towing a shared load through a confined harbor cannot measure the load pose: quay walls block satellite positioning, and no vessel sees the load. The towing cables supply that measurement: a taut cable turns a vessel's odometry into the load's motion through a locally computable map, and a distributed filter fuses $τ$-stale packets from neighbors into the estimate. Two results follow. The residual ambiguity is exactly one global $SE(2)$ gauge no fusion rule can remove, so one absolute fix at one vessel corrects the whole fleet through packet exchange alone. More surprising: delayed fusion pays a first-order price for staleness, not the smooth, second-order cost expected, set by the transport mismatch the lag commits between reconstructions---steepest at the lags assumed safe. We derive this exactly, prove the first-order expansion under stated conditions, and confirm it event by event on two numerically independent plants. The remedy, three extra scalars per packet, provably halves the leading coefficient under smooth motion and empirically removes $45$--$71\%$ of the excess on the reduced plant, $15$--$27\%$ on the multibody plant. The coefficients are architecture-specific and simulation-only; the estimator assumes co-located attachments while the multibody plant retains $3.24$--$\SI{4.00}{\meter}$ offsets.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-19T20:36:43Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Hadi Hajieghrary</name>
     </author>
   </entry>
   <entry>
@@ -10052,6 +10080,28 @@
     </author>
   </entry>
   <entry>
+    <id>http://arxiv.org/abs/2612.15507v1</id>
+    <title>Sobolev Weak Solutions for a Class of Hamilton--Jacobi--Bellman Equations with Obstacles</title>
+    <updated>2026-08-22T02:48:36Z</updated>
+    <link href="https://arxiv.org/abs/2612.15507v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.15507v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We establish a Sobolev theory for a class of Hamilton--Jacobi--Bellman (HJB) obstacle equations arising from stochastic recursive control problems with reflection. Assuming that the diffusion coefficient is independent of the control variable, we formulate a Sobolev weak solution as a pair $(W,κ)$, where $W$ is a Sobolev function and $κ$ is a positive Radon measure supported on the contact set. The measure $κ$ encodes the effect of the obstacle in the Sobolev formulation.
+  Two main issues arise in establishing such a Sobolev characterization.The first is to prove the Sobolev regularity of the value function in the presence of both control optimization and eflection. The second is to identify the positive Radon measure appearing in the Sobolev formulation and to provide its probabilistic interpretation. To address the first issue, we develop a two-step approximation scheme combining penalization of the obstacle with smoothing of the penalized control problem, which yields the Sobolev regularity of the value function. We further construct the associated Radon measure as a weak limit of the penalization measures. To address the second issue, we derive a BSDE representation of the value function and its spatial gradient along stochastic flows. Under open-loop controls, the drift becomes a random field, so the stochastic-flow analysis is carried out for SDEs with random coefficients. The reflection component of the increasing process in the resulting BSDE representation provides a probabilistic characterization of $κ$, thereby identifying the correspondence between reflection in the stochastic control problem and the contact measure in the HJB obstacle equation. Finally, we prove that the solution pair $(W,κ)$ is unique within the class of Sobolev weak solutions satisfying the stochastic-flow representation.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-22T02:48:36Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Juan Li</name>
+    </author>
+    <author>
+      <name>Qingmeng Wei</name>
+    </author>
+    <author>
+      <name>Qi Zhang</name>
+    </author>
+  </entry>
+  <entry>
     <id>http://arxiv.org/abs/2608.21862v2</id>
     <title>Centered Weak Discrete Riemannian Gradients: A Unified Framework for Riemannian Optimization</title>
     <updated>2026-10-03T04:12:08Z</updated>
@@ -10536,45 +10586,6 @@
     </author>
     <author>
       <name>Nizar Touzi</name>
-    </author>
-  </entry>
-  <entry>
-    <id>http://arxiv.org/abs/2608.22829v3</id>
-    <title>Sign Propagation of Principal Minors in Fully Semimonotone Matrices and Stone's Conjecture</title>
-    <updated>2026-10-19T20:41:13Z</updated>
-    <link href="https://arxiv.org/abs/2608.22829v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.22829v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Stone conjectured in 1981 that every fully semimonotone $\mathbf{Q}_0$-matrix is a $\mathbf{P}_0$-matrix; Murthy and Parthasarathy (1995) proved this for orders up to $4$ and for several special classes. We study the principal minors of fully semimonotone matrices $A\in\Ezerof$ without using $\Qzero$. Let $\G(A)$ be the graph whose vertices are the index sets $α$ with $\det A_{αα}\neq 0$ (including $α=\emptyset$), two vertices being adjacent when they differ in exactly one index. We prove that the sign of the principal minor is constant on every connected component of $\G(A)$, and positive on the component of $\emptyset$. Consequences: an $\Ezerof$-matrix with no vanishing principal minor is a $\mathbf{P}$-matrix, and any $\Ezerof$-matrix satisfying a simple ``descending'' condition on its nonvanishing minors is a $\mathbf{P}_0$-matrix. We show that a sign change across two steps through vanishing minors forces strictly positive coupling in the corresponding principal pivotal transform, and that a principal submatrix of minimal order with negative determinant is an almost-$\mathbf{P}_0$ matrix whose inverse lies in $\Ezerof\cap\Nzero$ and has zero diagonal. Explicit examples show that the component structure can contain negative components, that $\det A&gt;0$ does not force $A\in\Pzero$ in $\Ezerof$, that $\Ezerof$ is not invariant under $A\mapsto A+\varepsilon I$, and that $\Ezerof\cap\Pzero$ contains matrices with $\det A&gt;0$ outside $\Qzero$. Stone's conjecture itself remains open.</summary>
-    <category term="math.RA" scheme="http://arxiv.org/schemas/atom"/>
-    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
-    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
-    <published>2026-08-24T05:46:18Z</published>
-    <arxiv:primary_category term="math.RA"/>
-    <author>
-      <name>Sajal Ghosh</name>
-    </author>
-  </entry>
-  <entry>
-    <id>http://arxiv.org/abs/2608.22834v2</id>
-    <title>Mirror descent algorithms with logarithmic barriers</title>
-    <updated>2026-10-26T13:43:33Z</updated>
-    <link href="https://arxiv.org/abs/2608.22834v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2608.22834v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We derive convergence guarantees for mirror descent and proximal mirror descent with a logarithmic barrier as the distance-generating function. When the solution lies on the boundary, the Bregman divergence blows up and classical guarantees become vacuous. While existing remedies recover $O(\log k/k)$ rates by adapting classical bounds, we propose a more direct route in which the Bregman distance to the solution never appears, and which achieves the same rate with constant stepsize. We also construct an example showing that this rate cannot be improved in general. Finally, we compare the proposed approach with interior-point methods.</summary>
-    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
-    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
-    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
-    <published>2026-08-24T05:57:06Z</published>
-    <arxiv:comment>18 pages</arxiv:comment>
-    <arxiv:primary_category term="math.OC"/>
-    <author>
-      <name>Alberto De Marchi</name>
-    </author>
-    <author>
-      <name>Yura Malitsky</name>
-    </author>
-    <author>
-      <name>Adrien B. Taylor</name>
     </author>
   </entry>
 </feed>

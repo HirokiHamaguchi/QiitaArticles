@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/t3kCMl0hCi/0UdulGbfS+dLJnBA</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202410010000 TO 202410312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-21T09:18:44Z</updated>
+  <updated>2026-12-18T15:08:20Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202410010000+TO+202410312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>243</opensearch:totalResults>
@@ -438,16 +438,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2410.02589v1</id>
-    <title>Expected Maximin Fairness in Max-Cut and other Combinatorial Optimization Problems</title>
-    <updated>2024-10-03T15:32:04Z</updated>
-    <link href="https://arxiv.org/abs/2410.02589v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2410.02589v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Maximin fairness is the ideal that the worst-off group (or individual) should be treated as well as possible. Literature on maximin fairness in various decision-making settings has grown in recent years, but theoretical results are sparse. In this paper, we explore the challenges inherent to maximin fairness in combinatorial optimization. We begin by showing that (1) optimal maximin-fair solutions are bounded by non-maximin-fair optimal solutions, and (2) stochastic maximin-fair solutions exceed their deterministic counterparts in expectation for a broad class of combinatorial optimization problems. In the remainder of the paper, we use the special case of Max-Cut to demonstrate challenges in defining and implementing maximin fairness.</summary>
+    <id>http://arxiv.org/abs/2410.02589v2</id>
+    <title>Stochastic Advantage in Minimax Group-Fair Combinatorial Optimization</title>
+    <updated>2026-12-14T19:27:05Z</updated>
+    <link href="https://arxiv.org/abs/2410.02589v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.02589v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Maximin objectives can be used to ensure that the utility incurred by the worst-off group (or individual) is as large as possible. In this paper, we explore the challenges inherent to maximin combinatorial optimization problems in which the minimum is taken over groups of stakeholders. We provide general results comparing (1) maximin-optimal and aggregate-optimal solutions, and (2) stochastic maximin-optimal solutions with their deterministic counterparts, and we connect stochastic solutions to temporal notions of performance or fairness. We provide an exact LP-based approach for the general stochastic problem and a deterministic greedy algorithm with approximation guarantees under a submodular assumption. We apply our algorithms and perform analysis for the special cases of facility location and Max-Cut.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2024-10-03T15:32:04Z</published>
+    <arxiv:comment>Comments: 43 pages. v2: title changed (previously "Expected Maximin Fairness in Max-Cut and other Combinatorial Optimization Problems")</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Jad Salem</name>

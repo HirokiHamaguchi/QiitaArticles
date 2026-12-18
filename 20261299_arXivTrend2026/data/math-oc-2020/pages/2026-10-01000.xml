@@ -2,11 +2,338 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/Nqa6JgWTXvrglkiBgdkzvCOQ3mo</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202610010000 TO 202610312359"&amp;id_list=&amp;start=1000&amp;max_results=500</title>
-  <updated>2026-11-19T23:12:38Z</updated>
+  <updated>2026-12-18T15:02:14Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202610010000+TO+202610312359%22&amp;start=1000&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
-  <opensearch:totalResults>1115</opensearch:totalResults>
+  <opensearch:totalResults>1132</opensearch:totalResults>
   <opensearch:startIndex>1000</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2610.39313v2</id>
+    <title>On the Impact of Alternative Settlement Rules for State-of-Charge-Limited Resources in Electricity Markets</title>
+    <updated>2026-11-23T23:31:50Z</updated>
+    <link href="https://arxiv.org/abs/2610.39313v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39313v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Standard two-settlement markets compute a participant's total profit as the sum of its day-ahead (DA) profit and its incremental real-time (RT) profit. This rule was designed for conventional generators, which can always deliver their DA schedules in RT because their capacity is the same in both markets. Energy storage resources, in contrast, are limited by their state of charge (SOC), so their ability to honor a DA award depends on the SOC available at the time of RT dispatch. When this SOC is insufficient, the RT market may impose a buy-back or sell-back that can lead to a monetary loss. This paper formalizes this asymmetry between SOC-unlimited and SOC-limited resources and assesses three alternative settlement rules: a zero-profit floor; a max rule, which pays storage the maximum of its RT-only profit and its standard DA plus incremental RT profit; and a variant of the max rule applied only when the standard profit is negative. Through our analysis and a case study based on a realistic version of the California system, we identify when storage is most exposed to losses, assess how the alternative rules let storage deviate from DA awards to provide flexibility, and quantify their impact on revenue adequacy.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T03:58:51Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Alexandre Moreira</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.39326v1</id>
+    <title>Differential Properties of Objective and Value Functions for Discounted Markov Decision Processes with Finite State and Action Sets</title>
+    <updated>2026-10-29T04:16:18Z</updated>
+    <link href="https://arxiv.org/abs/2610.39326v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39326v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper studies differential properties of objective functions for discrete-time discounted Markov decision processes (MDPs) with finite state and action sets, when differentiation is considered with respect to the discount factor. Given a fixed discount factor for an MDP, we estimate the norms and seminorms of the objective functions, their derivatives, and the value function at a different discount factor. We then use these estimates to prove that objective functions, their derivatives, and value functions are Lipschitz continuous in discount factors. As a result, if an MDP is solved with a fixed discount factor, then we can estimate the value function at a different discount factor without solving it again.\\ %Following these estimations, we also reveal the relations between the seminorms of objective functions, their behavior when the discount factor approaches $1,$ and the discount factors at which the set of optimal policies changes.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T04:16:18Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Eugene A. Feinberg</name>
+    </author>
+    <author>
+      <name>Gaojin He</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.39328v1</id>
+    <title>Symmetric Policy Optimization for Zero-Sum Markov Games</title>
+    <updated>2026-10-29T04:18:13Z</updated>
+    <link href="https://arxiv.org/abs/2610.39328v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39328v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose a simple and symmetric method for policy optimization in discounted zero-sum Markov games. The method, termed symmetric policy iteration, operates by evaluating the joint policy and solving the corresponding regularized matrix game at each iteration. By employing a diminishing sequence of regularization strengths, we establish the global linear convergence of the proposed method to the optimal value function and the saddle point. In particular, the method does not require solving any standalone Markov decision process throughout policy optimization, and is symmetric in the sense that it stays invariant regardless of whether we are solving the min-max or the max-min version of the game. To the best of our knowledge, this appears to be the first simple and symmetric policy-based method attaining global convergence for discounted zero-sum Markov games.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T04:18:13Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Yan Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.39379v1</id>
+    <title>Information-Driven Collaborative Autonomy for Heterogeneous UAV/UGV Teams</title>
+    <updated>2026-10-29T05:12:57Z</updated>
+    <link href="https://arxiv.org/abs/2610.39379v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39379v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper considers coordinating a heterogeneous team of unmanned aerial vehicles (UAVs) and unmanned ground vehicles (UGVs) traversing a domain containing an unknown number of potentially hazardous targets. The UAVs provide aerial sensing using onboard optical cameras, adapting their trajectories to ground routes and target information. We formulate the aerial search problem using ergodic control, which distributes sensing effort according to a spatial information density to balance exploration and target localization. The formulation incorporates dynamic camera field-of-view footprints and pose-dependent probabilistic detection models. Angles-only measurements are processed through Bayesian inference and marginalization over data-association hypotheses to obtain a Poisson multi-Bernoulli (PMB) approximation of the target posterior, representing both detected and undetected targets. This belief directs aerial sensing toward unexplored regions along the ground routes and viewpoints that improve target localization. Ground planning combines chance-constrained target avoidance, enforced through confidence sets, with a void-probability objective that favors routes unlikely to contain threats. We solve each team's optimization problem in a fully decentralized manner using a nested SCvx*--C-ADMM scheme, with outer sequential convex programming iterations and inner distributed consensus optimization, accounting for nonlinearities, nonseparable objectives, and continuous-time inter-agent separation constraints. A closed-loop scheme updates both fleets' trajectories as information becomes available and permits ground motion when the remaining route risk falls below a prescribed threshold. Numerical case studies examine sensing geometry and target uncertainty, compare decentralized and centralized solvers, and demonstrate full closed-loop collaboration between multiple UAVs and UGVs.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T05:12:57Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Joshua Yuriv Pilipovsky</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.39383v1</id>
+    <title>Optimality and Exact Moment-SDP Formulations for Robust Two-Stage Convex Polynomial Multiobjective Optimization</title>
+    <updated>2026-10-29T05:16:17Z</updated>
+    <link href="https://arxiv.org/abs/2610.39383v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39383v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we study Geoffrion properly efficient solutions of affinely adjustable robust two-stage convex polynomial multiobjective optimization problems with spectrahedral uncertainty. For convex polynomial data, we establish sufficient optimality conditions and necessary conditions under a Slater condition. Under SOS-convexity, we obtain an exact SOS characterization of proper efficiency. Using strictly positive weighted-sum scalarization, we develop a finite-dimensional moment-SDP formulation and establish its optimal-value exactness under the strict feasibility condition. We further establish the recovery results connecting Geoffrion properly efficient solutions with moment-SDP optimal solutions.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T05:16:17Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Yongqi Jiang</name>
+    </author>
+    <author>
+      <name>Zhe Hong</name>
+    </author>
+    <author>
+      <name>Chengmiao Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.39409v1</id>
+    <title>Safe Multi-Objective Reinforcement Learning: Zero Constraint Violation and Primal-Averaging Convergence</title>
+    <updated>2026-10-29T05:47:57Z</updated>
+    <link href="https://arxiv.org/abs/2610.39409v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39409v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many applications of multi-objective reinforcement learning (MORL) require policies that balance conflicting objectives while satisfying safety constraints. We study safe MORL with zero constraint violation throughout learning, covering both cumulative and stepwise constraints. A key challenge is to explore sufficiently under unknown dynamics and constraint costs without violating the constraints. For a given preference over objectives, we develop an algorithm to learn a safe Pareto optimal policy by combining optimistic reward estimates with pessimistic cost bounds. With high probability, every policy executed over $T$ episodes incurs zero constraint violation. The algorithm returns a safe Markov policy induced by the averaged occupancy measure and achieves an $\widetilde{O}(1/\sqrt{T})$ suboptimality gap under smooth Tchebycheff scalarization. We further develop a preference-free algorithm that first explores safely without a prespecified preference and then computes a safe policy for any given preference without further interaction. Over $T$ exploration episodes and $K$ planning iterations, it retains the same safety guarantee and achieves an $\widetilde{O}(1/\sqrt{T}+1/\sqrt{K})$ suboptimality gap. Both algorithms require knowledge of a policy that strictly satisfies the constraints and its costs. We then relax these requirements, incurring at most constant cumulative violation. To our knowledge, we provide the first sample-efficient MORL algorithms that guarantee safety for every executed policy.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T05:47:57Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Chenxi Li</name>
+    </author>
+    <author>
+      <name>Yao Shu</name>
+    </author>
+    <author>
+      <name>Siyang Gao</name>
+    </author>
+    <author>
+      <name>Shuang Qiu</name>
+    </author>
+    <author>
+      <name>Guangxin Jiang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.39412v1</id>
+    <title>Dobb: Shard-Local Preconditioning in Block-Diagonal Eigenbases</title>
+    <updated>2026-10-29T05:54:27Z</updated>
+    <link href="https://arxiv.org/abs/2610.39412v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39412v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Training language models whose parameters and optimizer state exceed a single node's memory requires sharding these tensors across devices. Under tensor parallelism (TP) or fully sharded data parallelism (FSDP), matrix-aware optimizers such as Muon introduce communication to perform global matrix operations across shards. We propose Dobb (Distributed Optimizer with Block-diagonal Eigenbases), a matrix-aware optimizer designed to compute updates locally within parameter shards. Dobb approximates the input-activation second moment with diagonal blocks and tracks a complete basis within each block. It projects momentum into these bases, applies sign normalization to the coefficients, and reconstructs the update. When each block lies within one shard under TP or FSDP, Dobb applies its matrix update locally, requiring no communication beyond data-parallel synchronization of the activation second moments. We benchmark Dobb against Dion, a distributed matrix-aware optimizer designed to retain the benefits of orthonormalized updates while reducing communication. On GPT-2 XL (1.56B parameters), Dobb with 16 blocks reaches a validation loss of 2.476, compared with 2.511 for Dion at rank fraction 1/16. Under FSDP on 32 H100 GPUs, Dobb reduces the amortized optimizer-call time from 124.1 ms for Dion to 9.2 ms.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T05:54:27Z</published>
+    <arxiv:comment>33 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Shi-Yuk Fong</name>
+    </author>
+    <author>
+      <name>Shuhua Yu</name>
+    </author>
+    <author>
+      <name>Jiawei Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.39480v2</id>
+    <title>Splitting Compositions of Monotone Operators</title>
+    <updated>2026-11-24T00:14:57Z</updated>
+    <link href="https://arxiv.org/abs/2610.39480v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39480v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Coupled convex optimisation equilibria and nonlinear circuits lead to inclusions of the form $0 \in Hx + A(Bx) - b$, where $A$ and $B$ are maximally monotone but the complete operator need not be monotone. We develop a one-parameter family of triangular warped-resolvent algorithms on product Hilbert spaces to solve such inclusions. Introducing $y \in Bx$ exposes a directed lift, and a composition-adapted kernel organizes each iteration into one evaluation of $H$ and one ordinary resolvent evaluation per factor block.
+  A nonnegative multi-block gain matrix certifies a unique lifted solution, global linear convergence, and residual error bounds. An exact Schur reduction converts the $2n \times 2n$ condition into an equivalent $n \times n$ criterion. For nonpositive extrapolation, this criterion is necessary and sufficient to guarantee a unique fixed point and global linear convergence for all problems satisfying the given gain bounds. Minimum-gain estimates characterize its exact finite-stepsize feasibility boundary. A negative-coupling rotation family exhibits certified convergence when neither the original operator nor its specified lift admits a fixed positive-definite monotonicity metric. For a nonlinear periodic RLC circuit, we establish continuous-time nonmonotonicity and derive a computable convergence certificate. Our algorithm is demonstrated on a periodic circuit simulation problem.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T06:47:45Z</published>
+    <arxiv:comment>23 pages, 4 figures. Revised manuscript with new multiport convergence results, a minimum-gain analysis of stepsize feasibility, and a nonlinear RLC circuit application</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Haoming Qu</name>
+    </author>
+    <author>
+      <name>Yefan Wu</name>
+    </author>
+    <author>
+      <name>Thomas Chaffey</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.39503v1</id>
+    <title>A Dantzig-Wolfe reformulation of the EndoWake model for optimal wind farm layouts</title>
+    <updated>2026-10-29T07:04:05Z</updated>
+    <link href="https://arxiv.org/abs/2610.39503v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39503v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Wind Farm Layout Optimization places turbines to maximize the expected energy under a wind rose, each turbine lowering the wind downwind. In the EndoWake model the wind field is a variable, propagated by linear inequalities, and layouts are certified by branch-and-check. On a ladder of grids it certifies the $10\times10$ grid and leaves the larger grids open after one hour. We tighten the relaxation by a convexification computed rather than derived: every pattern of turbines inside a small tile of the grid is enumerated once with its power and enters the master as a column. The device is valid because the wind field is antitone, and exact, for the cubic power curve, with a Benders cut at integer layouts. Reduced-cost fixing and propagation between overlapping tiles shrink the master before the tree search, and the tree repeats the fixing at every improving incumbent. The incumbent comes from a tile heuristic or an LP dive. On the same computer as the branch-and-check, the $12\times12$ and $14\times14$ grids close in 48 and 395 seconds. The $16\times16$ grid is certified on five seeds from random starts, one job per seed, the heuristic on a GPU, in 1413 seconds under the uniform rose and 6484 seconds under a non-uniform one. Times are medians. A pre-specified test set of 36 unseen instances with forbidden cells confirms the advantage in the axial setting. Certified means closed at the solver's gap of $10^{-4}$: the optimum lies within it plus a residual of at most 0.00042%.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T07:04:05Z</published>
+    <arxiv:comment>25 pages, 1 figure, 8 tables. Submitted to international journal. Replication package: https://doi.org/10.5281/zenodo.23636074</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Martina Fischetti</name>
+    </author>
+    <author>
+      <name>Matteo Fischetti</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.39531v1</id>
+    <title>Conic-Lifting for Learning-rate-free Convex Optimization</title>
+    <updated>2026-10-29T07:29:53Z</updated>
+    <link href="https://arxiv.org/abs/2610.39531v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39531v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A central topic in online and stochastic optimization is to design algorithms that do not require tuning of hyperparameters. Successful strategies in online learning include AdaGrad-style learning rates, Conic Blackwell algorithms, and parameter-free algorithms. However, these classes require different, often difficult, analyses. We develop a unifying family of Online Convex Optimization (OCO) algorithms that require no user-tuned learning rate on convex domains that may be unbounded. The construction lifts the domain to a cone by adding one scalar coordinate, an idea going back to Blackwell (1954). The lifted subgradients are orthogonal to the corresponding lifted decisions, leaving the comparator scale free to optimize in the regret analysis. Applying Follow-the-Regularized-Leader (FTRL) and Online Mirror Descent (OMD) on the cone recovers Conic Blackwell Algorithm (CBA) and Conic Blackwell Algorithm Plus (CBA$^+$) on bounded domains in Hilbert spaces and extends them to finite-dimensional normed spaces with a strongly convex squared norm. For arbitrary nonempty closed convex domains in these spaces, a known gradient bound yields parameter-free regret guarantees. Surprisingly, on an unconstrained Hilbert space, the construction recovers the Krichevsky--Trofimov (KT) coin-betting algorithm exactly. We also give a parameter-free algorithm for unconstrained domains that requires no gradient bound.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T07:29:53Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Julien Grand-Clément</name>
+    </author>
+    <author>
+      <name>Joon Kwon</name>
+    </author>
+    <author>
+      <name>Francesco Orabona</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.39613v1</id>
+    <title>A New Perspective on Optimal Power Flow: From Control Theory to Numerical Optimization</title>
+    <updated>2026-10-29T08:46:08Z</updated>
+    <link href="https://arxiv.org/abs/2610.39613v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39613v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The optimal power flow (OPF) problem is a classical non-convex optimization problem with nonlinear constraints and multiple potential solutions. Existing methods often fail to find the global optimal solution, motivating the development of a method to identify multiple local solutions. This paper applies the optimal control principle to solve the OPF problem, aiming to systematically explore all feasible solutions within a single run. We first handle the constraints in the OPF problem using the penalty method and the Lagrange multiplier, and then reformulate it as an optimal control problem. The connection between the two problems is established by the maximum principle. Moreover, a numerical algorithm is proposed to solve this optimal control problem. The state trajectory of the system can rapidly and stably converge to the solution of the OPF problem. By designing the initial control sequence, the proposed method can successfully find multiple solutions and escape local solutions. Finally, simulations were conducted on several representative test systems to validate the potential of the proposed method in identifying multiple solutions for non-convex problems.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T08:46:08Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Yeming Xu</name>
+    </author>
+    <author>
+      <name>Qi Liu</name>
+    </author>
+    <author>
+      <name>Liping Zhang</name>
+    </author>
+    <author>
+      <name>Huanshui Zhang</name>
+    </author>
+    <author>
+      <name>Minyue Fu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.39645v1</id>
+    <title>Carbon-Aware Electric Vehicle Routing Problem with Decision-Focused Learning</title>
+    <updated>2026-10-29T09:03:20Z</updated>
+    <link href="https://arxiv.org/abs/2610.39645v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39645v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Electric vehicles produce no tailpipe emissions, but charging them produces emissions that depend on the time-varying generation mix of the electricity consumed. We study an Electric Vehicle Routing Problem with a carbon-aware objective that accounts for charging-related emissions alongside conventional routing costs. The problem determines routing, charging, and waiting decisions, allowing charging demand to be shifted toward periods with lower grid carbon intensity. Because these decisions depend on forecasts of future carbon intensity, we propose a decision-focused learning approach so that the training of the model employed for predicting the carbon intensity of the grid over time is solver-aware. In particular, we train a linear predictor using approximate SPO+ directions and employ a time-limited Large Neighborhood Search followed by exact postprocessing as the underlying solver. Experiments on realistic Germany-based instances show that explicitly considering charging-related emissions reduces realized emissions by 28.76% on average relative to carbon-blind optimization, although at the expense of higher non-carbon operating cost. Moreover, decision-focused training reduces realized total cost by 2.30% on average relative to conventional prediction-focused learning and performs better on 75.5% of the test instances, despite substantially lower pointwise predictive accuracy. Finally, we show that its average advantage remains positive across varied solver configurations and carbon-cost weights.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T09:03:20Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Jaume Reixach</name>
+    </author>
+    <author>
+      <name>Wanru Chen</name>
+    </author>
+    <author>
+      <name>Jiaming Wu</name>
+    </author>
+    <author>
+      <name>Balázs Kulcsár</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.39652v1</id>
+    <title>Designing battery swapping and charging networks for electric freight transport under demand uncertainty</title>
+    <updated>2026-10-29T09:08:12Z</updated>
+    <link href="https://arxiv.org/abs/2610.39652v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39652v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Long-haul truck electrification requires rapid energy replenishment near freight demand, although dispersed hubs may lack sufficient grid capacity. We study a "Swap-Locally, Charge-Centrally" architecture embedded in a relay freight network: swapping remains close to freight flows, charging can be shifted to grid-suitable hubs, and co-location is retained where economical. A multi-period, two-stage stochastic location-inventory-fleet model coordinates station deployment, replenishment assignments and grid-bounded charging capacity with scenario-dependent battery stocks, batch sizes and incremental fleet requirements. Corridor electrification competes with temporary diesel operation. Building on submodularity-based constraint generation for location-inventory systems, we give an alternative scalar partial-minimization proof that the battery value function is submodular, show that the fleet recourse is affine in the binary swap-station decisions, and develop a Lovász-cut Benders decomposition with hub-period block cuts and a convex battery oracle with analytic gradients and memoization. On a seven-state southeastern U.S. freight network, the method reaches gaps below 0.01% on all five instances, the largest in about four minutes, whereas a strengthened extensive formulation reaches this tolerance only on the two smallest instances within three hours. Stochastic planning avoids the capacity shortfalls of a mean-value plan, and joint planning avoids the battery and fleet costs that sequential siting shifts downstream. The optimized network uses remote charging selectively, keeps most replenishment local, and expands geographic coverage before intensifying capacity within its committed deployment plan.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T09:08:12Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Yujia Xu</name>
+    </author>
+    <author>
+      <name>Walid Klibi</name>
+    </author>
+    <author>
+      <name>Benoit Montreuil</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.39705v1</id>
+    <title>Optimality of the BCC lattice among 3D lattice quantizers</title>
+    <updated>2026-10-29T09:41:09Z</updated>
+    <link href="https://arxiv.org/abs/2610.39705v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39705v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the problem of the best approximation (w.r.t. the optimal transport metric $W_p$, $p \in [1,\infty)$) of the three-dimensional Lebesgue measure on a domain of volume 1 by a discrete probability measure supported on a Bravais lattice. This problem is known as the quantization problem and it arises in numerical integration, electrical engineering, discrete geometry and materials science. As the lattice size tends to zero and the cardinality of the support of the discrete measure tends to infinity, this reduces to the following geometric optimization problem: Amongst three-dimensional Bravais lattices with determinant $1$, which lattice minimises the $p$-th moment of the lattice Voronoi cell? Barnes and Sloane (1983) proved that the BCC lattice is optimal for the case $p=2$, which is known as the vector quantization problem in the signal compression literature. Bambah (1954) proved that the BCC lattice is optimal for the limiting case $p=\infty$, which is the sphere covering problem. Based on these results, Graf and Luschgy (2000) conjectured that the BCC lattice is optimal for all $p \in [1,\infty)$. Three dimensions is the critical dimension in the sense that in two dimensions the optimal lattice is independent of $p$, whereas in four dimensions it varies with $p$. In this paper we give support in favour of Graf and Luschgy's conjecture by proving that the BCC lattice is a local minimiser for all $p \in [1,\infty)$ and a global minimiser for $p$ near 2. While the conjecture asserts that the global minimiser is independent of $p$, we prove a bifurcation theorem which shows that the set of critical points depends on $p$ and that $p=2$ is a distinguished case. Our proofs combine results from discrete geometry by Barnes and Sloane (1983) and Conway and Sloane (1992) with optimal transport theory, the calculus of variations, bifurcation theory, and some delicate positivity estimates.</summary>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T09:41:09Z</published>
+    <arxiv:primary_category term="math.AP"/>
+    <author>
+      <name>David P. Bourne</name>
+    </author>
+    <author>
+      <name>Filippo Cagnetti</name>
+    </author>
+    <author>
+      <name>Steven M. Roper</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.39716v1</id>
+    <title>Adaptive Federated Optimization Across Smooth and Nonsmooth Regimes</title>
+    <updated>2026-10-29T09:47:50Z</updated>
+    <link href="https://arxiv.org/abs/2610.39716v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39716v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>AdaGrad-style methods can simultaneously adapt to both the order and constants of smoothness in centralized optimization. However, existing extensions to federated optimization with heterogeneous client objectives and multiple local steps require the smoothness order to be specified in advance. We address this limitation with AdaFed, a federated method that adapts across several regimes under a single choice of parameters. In the deterministic setting, AdaFed achieves an $O(1/T)$ convergence rate for both smooth nonconvex and smooth convex objectives, and an $O(1/\sqrt{T})$ rate for Lipschitz nonsmooth convex objectives up to logarithmic factors. Under a light-tailed stochastic-gradient noise assumption, these guarantees extend to the stochastic setting with additional logarithmic factors and noise-dependent terms. Experiments across the three problem classes further support our theoretical findings.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T09:47:50Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Zimeng Wang</name>
+    </author>
+    <author>
+      <name>Ali Dadras</name>
+    </author>
+    <author>
+      <name>Alp Yurtsever</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.39717v1</id>
+    <title>Implicit Bias of (Stochastic) Gradient Descent on Deep Linear Diagonal Networks</title>
+    <updated>2026-10-29T09:49:15Z</updated>
+    <link href="https://arxiv.org/abs/2610.39717v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39717v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern machine learning models are often overparameterized, i.e., have more parameters than training data. This typically implies that the loss function admits multiple minimizers so that training methods (and their hyperparameter choices) have significant influence on the computed solution. We study this so-called implicit bias phenomenon in the context of training deep linear diagonal networks. Previous work has shown that the gradient flow for learning such networks converges to (almost) sparse solutions when initialized small. For an arbitrary number of layers, we extend this analysis to the practically more realistic (stochastic) gradient descent iterations. Our approach identifies (stochastic) gradient descent as a perturbed (stochastic) mirror gradient descent. This allows us to establish convergence and characterize the limiting solution, relating it to weighted $\ell_1$-minimization. Moreover, we provide sufficient conditions on the step sizes and quantify the influence of the step sizes on the implicit bias.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-29T09:49:15Z</published>
+    <arxiv:comment>38 pages, 14 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Wiebke Bartolomaeus</name>
+    </author>
+    <author>
+      <name>Holger Rauhut</name>
+    </author>
+  </entry>
   <entry>
     <id>http://arxiv.org/abs/2610.39724v1</id>
     <title>On the Stability Analysis of Infinite-Dimensional Port-Hamiltonian Systems Within the Variational Framework</title>
@@ -49,15 +376,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.39826v1</id>
+    <id>http://arxiv.org/abs/2610.39826v2</id>
     <title>On convex envelopes of bilinear terms over polygonal domains</title>
-    <updated>2026-10-29T11:08:35Z</updated>
-    <link href="https://arxiv.org/abs/2610.39826v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.39826v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We develop an algorithm for computing the convex envelope of the bilinear function $f(x,y)=xy$ over possibly nonconvex polygonal domains. Building on existing methods for convex polytopes, our approach uses the Karush-Kuhn-Tucker conditions and an analysis of the contact points between affine underestimators and the graph of $f$. Nonconvex domains admit additional contact configurations that prevent several simplifications available in the convex case. We resolve these configurations explicitly and show that the envelope admits a finite polyhedral subdivision with affine, quadratic, or rational expressions on its cells. For orthogonal polygons, whose edges are horizontal or vertical, we establish substantial reductions in the generator sets needed to compute the envelope. We also present methods for constructing such domains as relaxations of two-dimensional projections of nonlinear optimization problems. An illustrative example quantifies the loss in relaxation strength caused by convexifying the domain before computing the envelope. Computational experiments on MINLPLib instances show that cuts derived from orthogonal polygons strengthen root relaxations and reduce branch-and-bound nodes in aggregate.</summary>
+    <updated>2026-12-10T15:13:30Z</updated>
+    <link href="https://arxiv.org/abs/2610.39826v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.39826v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We develop an algorithm for computing the convex envelope of the bilinear function $f(x,y)=xy$ over possibly nonconvex polygonal domains. The algorithm runs in time polynomial in the number of polygon vertices under certain assumptions in a real-arithmetic model. Building on existing methods for convex polytopes, our approach uses the Karush-Kuhn-Tucker conditions and an analysis of the contact points between affine underestimators and the graph of $f$. Nonconvex domains admit additional contact point configurations that can be ruled out in the convex case. We resolve these configurations explicitly and show that the envelope admits a finite polyhedral subdivision with affine, quadratic, or rational expressions on its cells. For orthogonal polygons, whose edges are horizontal or vertical, we show that the convex envelope can be computed using only certain vertices and combinations of those vertices. We also present methods for constructing such domains as relaxations of two-dimensional projections of nonlinear optimization problems. An illustrative example quantifies the gain in relaxation strength from computing the envelope directly over the original polygon rather than over its convex hull. Computational experiments on instances from MINLPLib, a library of mixed-integer and continuous nonlinear programming problems, show that cuts derived from orthogonal polygons strengthen root relaxations and reduce branch-and-bound nodes in aggregate.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-10-29T11:08:35Z</published>
-    <arxiv:comment>32 pages, 13 figures</arxiv:comment>
+    <arxiv:comment>34 pages, 14 figures</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Adrian Göß</name>
@@ -449,15 +776,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2610.40872v1</id>
+    <id>http://arxiv.org/abs/2610.40872v2</id>
     <title>Simple Cuts, Simple Landscape: Dimension-Free Rank Bounds for Burer-Monteiro Factorizations via Rank-Width</title>
-    <updated>2026-10-29T18:52:31Z</updated>
-    <link href="https://arxiv.org/abs/2610.40872v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2610.40872v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-02T17:32:00Z</updated>
+    <link href="https://arxiv.org/abs/2610.40872v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.40872v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>In this work, we study Burer-Monteiro factorizations of semidefinite programs with unit diagonal constraints. For a real symmetric cost matrix whose rank-width over $\mathbb{R}$ is at most $k$, we prove that every non-flat second-order stationary point of the factorized problem is globally optimal whenever the factorization rank is at least $2k$, independently of the matrix size.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-10-29T18:52:31Z</published>
-    <arxiv:comment>17 pages</arxiv:comment>
+    <arxiv:comment>20 pages</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Hongjin Wu</name>
@@ -899,6 +1226,21 @@
     </author>
     <author>
       <name>Jiaming Liang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.02459v1</id>
+    <title>Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement</title>
+    <updated>2026-10-30T05:41:54Z</updated>
+    <link href="https://arxiv.org/abs/2612.02459v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.02459v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Softmax attention costs O(T^2) in sequence length because the exponential kernel has no finite feature map, so linear-time variants approximate it. We observe that Born-rule attention, whose weights are quantum-measurement probabilities |&lt;Q_k,K_j&gt;|^2 over complex queries and keys, is an exact finite kernel with the rank-one density-matrix feature map rho_x = x x^dagger, since |&lt;Q_k,K_j&gt;|^2 = tr(rho_Q rho_K). As the complex degree-two case of polynomial-kernel linear attention, it admits an exact O(T d^2) causal recurrence and constant-state decoding, independent of T, and keeps rotary positions exactly. On an A100, constant-state decoding uses 6.4 MB per layer at 0.12 ms per token at any length, against a 3.2 GB FlashAttention-2 cache at 2.26 ms per token at 1M tokens; a fused prefill overtakes FlashAttention-2 between 16k and 32k tokens (4x at 128k). Whether the operator matches softmax is a separate modeling question, answered here at small scale: bolted into a real-valued GPT it trails softmax by 0.12 nats at 1k context and 0.77 at 16k (attention dilution, which a decay kept exactly in the state repairs), while inside a fully complex residual stream it matches softmax at 1k; gated linear attention beats both. At 128k context on PG-19, Born with a fixed decay is 0.32 nats ahead of softmax and within 0.04 of gated linear attention, which is 1.8x faster. Streamed in constant state over the PG-19 test set in 5M-byte windows, 4M-complex-parameter byte models score 1.66 (Born with decay) and 1.70 (gated) bits per byte, where a 350M-parameter hierarchical model built for that window reports 2.45.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-30T05:41:54Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Marcel Crasmaru</name>
     </author>
   </entry>
   <entry>
@@ -2100,20 +2442,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.00727v2</id>
+    <id>http://arxiv.org/abs/2611.00727v3</id>
     <title>Forgetting matters: when subspace optimization accelerates without the strong convexity parameter</title>
-    <updated>2026-11-16T13:25:48Z</updated>
-    <link href="https://arxiv.org/abs/2611.00727v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.00727v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Sequential subspace optimization (SESOP) minimizes the objective exactly over a few directions built from past iterates. It needs no problem constants, is accelerated on smooth convex functions and in practice behaves like an accelerated method. This led to the conjecture that it is uniformly accelerated on strongly convex functions as well. The conjecture is false. Consider exact subspace methods whose memory is a window of recent gradients and steps plus finitely many fixed cumulative sums. Uniform acceleration then requires either a window whose length grows as the square root of the condition number or a sum that forgets at a rate of at least the order of the inverse square root. For one filter pair with a fixed factor and a bounded window this scale of forgetting is necessary and sufficient up to constants. SESOP remembers too much and the plane form of conjugate gradients too little: neither is uniformly accelerated, even on infinitely differentiable functions that are quadratic near the minimizer. A short window, in contrast, converges locally quadratically over blocks of steps when the Hessian is Lipschitz near the minimizer and equals a multiple of the identity plus a low-rank term there. Pairs of geometric filters created at fixed times give a uniformly accelerated method with logarithmic memory and no problem constants, also with inexact subproblems. A single pair with a smoothly adapted factor needs two vectors and is accelerated up to a prefactor polynomial in the condition number.</summary>
+    <updated>2026-11-24T17:58:16Z</updated>
+    <link href="https://arxiv.org/abs/2611.00727v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.00727v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Sequential subspace optimization (SESOP) needs no problem constants, is accelerated on smooth convex functions and often accelerates in practice. One of our main contributions is to disprove the conjecture that it is uniformly accelerated on strongly convex functions. We develop a taxonomy of memory mechanisms by window length and forgetting rate. We consider exact subspace methods whose memory is a window of recent gradients and steps plus finitely many fixed cumulative sums. For this class, uniform acceleration requires either a window of length at least of order the square root of the condition number or a sum that forgets at a rate at least of order the inverse square root. For one fixed-factor filter pair with a bounded window this forgetting scale is necessary and sufficient up to constants. SESOP remembers too much and the plane form of conjugate gradients too little: neither is uniformly accelerated, even on infinitely differentiable functions quadratic near the minimizer. A short window converges locally quadratically over blocks when the Hessian is Lipschitz near the minimizer and equals a multiple of the identity plus a low-rank term there. Constructive upper bounds reach this forgetting scale without problem constants. Geometric filter pairs created at fixed times give uniform acceleration with logarithmic memory, also with inexact subproblems. A single pair with a smoothly adapted factor uses two vectors and attains an accelerated linear rate up to a prefactor polynomial in the condition number.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-10-31T08:09:10Z</published>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Ilya Kuruzov</name>
-    </author>
-    <author>
-      <name>Alexander Vyguzov</name>
     </author>
     <author>
       <name>Ivan Dorofeev</name>

@@ -2,7 +2,7 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/kF2EhSEMNmp35MkJ4loG/k42D68</id>
   <title>arXiv Query: search_query=cat:math.OC AND submittedDate:"202307010000 TO 202307312359"&amp;id_list=&amp;start=0&amp;max_results=500</title>
-  <updated>2026-11-19T22:44:11Z</updated>
+  <updated>2026-12-18T14:55:08Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:math.OC+AND+submittedDate:%22202307010000+TO+202307312359%22&amp;start=0&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
   <opensearch:totalResults>450</opensearch:totalResults>
@@ -1586,21 +1586,29 @@
     <link rel="related" href="https://doi.org/10.1137/23M1584642" title="doi"/>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2307.02943v3</id>
+    <id>http://arxiv.org/abs/2307.02943v4</id>
     <title>Stochastic Approximation for Expectation Objective and Expectation Inequality-Constrained Nonconvex Optimization</title>
-    <updated>2025-07-28T06:39:52Z</updated>
-    <link href="https://arxiv.org/abs/2307.02943v3" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2307.02943v3" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Stochastic Approximation has been a prominent set of tools for solving problems with noise and uncertainty. Increasingly, it becomes important to solve optimization problems wherein there is noise in both a set of constraints that a practitioner requires the system to adhere to, as well as the objective, which typically involves some empirical loss. We present the first stochastic approximation approach for solving this class of problems using the Ghost framework of incorporating penalty functions for analysis of a sequential convex programming approach together with a Monte Carlo estimator of nonlinear maps. We provide almost sure convergence guarantees and demonstrate the performance of the procedure on some representative examples.</summary>
+    <updated>2026-12-02T14:54:48Z</updated>
+    <link href="https://arxiv.org/abs/2307.02943v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.02943v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study nonconvex optimization with an expectation objective and expectation inequality constraints. Ghost stochastic approximation updates the iterate using an unbiased estimate of the solution of a relaxed, strongly convex quadratic subproblem. A nonsmooth penalty function is used only in the analysis. Under bounded iterates, an extended constraint qualification, Robbins--Monro stepsizes, and conditionally unbiased direction noise with uniformly bounded second moments, we prove almost-sure asymptotic feasibility and a vanishing lower limit of the population direction norm. Under the additional condition that the objective values at feasible stationary points contain no nondegenerate interval, we prove that the entire direction sequence converges to zero and every accumulation point satisfies the Karush--Kuhn--Tucker conditions. The proof controls signed martingale tails before taking the maximum over constraint violations. We also give a randomized multilevel direction estimator and precise sufficient conditions for unbiasedness, finite variance, and finite expected sampling cost. A scalar counterexample shows why these estimator properties do not follow from regularity of the outer quadratic subproblem alone. Numerical examples illustrate the method and distinguish practical sampled variants from the hypotheses of the convergence theory.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2023-07-06T12:19:24Z</published>
-    <arxiv:comment>DISCLAIMER: Unfortunately, this manuscript was originally associated as part of a Horizon project that was later uncovered to exhibit egregious ethical problems. The authors hereby declare that we DO NOT approve of any use of the algorithm therein for use in the activities of the project AutoFair led by Marecek, or related</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Harsh Choudhary</name>
+    </author>
     <author>
       <name>Francisco Facchinei</name>
     </author>
     <author>
       <name>Vyacheslav Kungurtsev</name>
+    </author>
+    <author>
+      <name>Lorenzo Lampariello</name>
+    </author>
+    <author>
+      <name>Gesualdo Scutari</name>
     </author>
   </entry>
   <entry>

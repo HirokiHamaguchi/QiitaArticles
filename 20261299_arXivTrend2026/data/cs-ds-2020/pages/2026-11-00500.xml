@@ -2,11 +2,28 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/2eoYxr6rlUl2zg+d6StBKaEqReM</id>
   <title>arXiv Query: search_query=cat:cs.DS AND submittedDate:"202611010000 TO 202611302359"&amp;id_list=&amp;start=500&amp;max_results=500</title>
-  <updated>2026-12-03T01:33:50Z</updated>
+  <updated>2026-12-18T15:10:34Z</updated>
   <link href="https://arxiv.org/api/query?search_query=cat:cs.DS+AND+submittedDate:%22202611010000+TO+202611302359%22&amp;start=500&amp;max_results=500&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>500</opensearch:itemsPerPage>
-  <opensearch:totalResults>682</opensearch:totalResults>
+  <opensearch:totalResults>684</opensearch:totalResults>
   <opensearch:startIndex>500</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2611.29809v1</id>
+    <title>Improved Approximation Algorithms for Multi-Path TSP and Ordered TSP</title>
+    <updated>2026-11-22T22:28:28Z</updated>
+    <link href="https://arxiv.org/abs/2611.29809v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.29809v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In Multi-Path TSP, given a metric and $k$ pairs of vertices $(s_i,t_i)$, where $k$ is part of the input, we seek $s_i$--$t_i$ paths of minimum total length that together visit all vertices. Ratios below $2$ were known only for graphic metrics and special cases such as multiple depots ($s_i=t_i$); in general metrics, the best ratio was $1+2e^{-1/2}\approx2.213$, by a randomized algorithm of Böhm, Friggstad, Mömke and Spoerhase [SODA 2025]. We give a deterministic algorithm with ratio $\frac{5e-2}{3e-2}&lt;1.8833$ relative to a restriction of their LP relaxation, bounding its integrality gap by the same constant. For Ordered TSP, where a tour must visit $k$ given vertices in a prescribed cyclic order, we compute tours within $1+\frac{e}{2(e-1)}&lt;1.7910$ times the value of the LP relaxation of Armbruster, Mnich and Nägele [APPROX 2024], improving $\frac32+\frac1e\approx1.868$ on both the ratio and the integrality gap. Our algorithms sample a tree for every pair (for Ordered TSP, every two consecutive given vertices) from an LP solution, but keep only the path between the two endpoints. Our main lemma shows that, for arbitrary nonnegative edge weights, a cheapest forest connecting all vertices to these paths has expected weight at most $1/e$ times that of a cheapest forest rooted at the endpoints plus $(1-1/e)$ times the expected weight of the discarded branches. For Multi-Path TSP, we use the weights of a primal--dual growth process that Zhao, Liu and Xiao [arXiv 2026] designed for multiple depots; in these weights, the connecting forest also pays for part of correcting its degree parities.</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-22T22:28:28Z</published>
+    <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Morteza Alimi</name>
+    </author>
+    <author>
+      <name>Michael Ruderer</name>
+    </author>
+  </entry>
   <entry>
     <id>http://arxiv.org/abs/2611.29854v1</id>
     <title>Tight Query Depth of Recursive Randomized Greedy MIS</title>
@@ -151,12 +168,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.30319v1</id>
+    <id>http://arxiv.org/abs/2611.30319v2</id>
     <title>Weighted Flow Time Does Not Admit Constant-Competitive Randomized Algorithms</title>
-    <updated>2026-11-23T09:01:21Z</updated>
-    <link href="https://arxiv.org/abs/2611.30319v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.30319v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We study online preemptive scheduling on a single machine with the objective of minimizing the total weighted flow time. Bansal and Chan (SODA 2009) showed that no deterministic online algorithm is $O(1)$-competitive for this problem. We show that no randomized online algorithm is $O(1)$-competitive against an oblivious adversary either. This settles the remaining case of the long-standing question whether the problem admits an $O(1)$-competitive online algorithm. Quantitatively, every randomized online algorithm has a competitive ratio in $Ω(\min\{\log\log W,\log\log\log\min\{P,D,n\}\})$, where $n$ is the number of jobs and $W$, $P$, and $D$ are the ratios of the largest to the smallest job weight, size, and density (weight divided by size), respectively. The lower bound also holds with high probability, with the same asymptotic dependence on the instance parameters. For every $ρ\ge1$ and every randomized online algorithm, there is an instance on which the cost of the algorithm is at least $ρ$ times the optimal cost with probability at least $1-2^{-2^ρ}$. Both lower bounds hold even if the algorithm knows in advance the size and weight of every job in release order and, for any fixed $\varepsilon&gt;0$, every interarrival time up to a factor of $1+\varepsilon$.</summary>
+    <updated>2026-12-11T15:30:12Z</updated>
+    <link href="https://arxiv.org/abs/2611.30319v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.30319v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study online preemptive scheduling on a single machine with the objective of minimizing the total weighted flow time. Bansal and Chan (SODA 2009) showed that no deterministic online algorithm is $O(1)$-competitive for this problem. We show that no randomized online algorithm is $O(1)$-competitive against an oblivious adversary either. This settles the remaining case of the long-standing question whether the problem admits an $O(1)$-competitive online algorithm. Quantitatively, we show that every randomized online algorithm has a competitive ratio in $Ω(\min\{\log\log W,\log\log\log\min\{P,D,n\}\})$, where $n$ is the number of jobs and $W$, $P$, and $D$ are the ratios of the largest to the smallest job weight, size, and density (weight divided by size), respectively. The lower bound also holds with high probability, with the same asymptotic dependence on the instance parameters. For every $ρ\ge1$ and every randomized online algorithm, there is an instance on which the cost of the algorithm is at least $ρ$ times the optimal cost with probability at least $1-2^{-2^ρ}$. Both lower bounds hold even if the algorithm knows in advance the size and weight of every job in release order and, for any fixed $\varepsilon&gt;0$, every interarrival time up to a factor of $1+\varepsilon$.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-23T09:01:21Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -165,11 +182,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.30332v1</id>
+    <id>http://arxiv.org/abs/2611.30332v3</id>
     <title>First-Order Entropic Sampling of Words with Prescribed Letter Counts in Linear Time</title>
-    <updated>2026-11-23T09:09:12Z</updated>
-    <link href="https://arxiv.org/abs/2611.30332v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.30332v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-14T11:52:39Z</updated>
+    <link href="https://arxiv.org/abs/2611.30332v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.30332v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>We sample, exactly and uniformly, a word of length n over the alphabet {0, . . . , r} in which the letter j occurs a prescribed positive number k j of times, from a source of fair random bits. Every exact sampler reads on average at least H = log 2 (___ n k0,...,kr  )___ bits. We give a sampler that reads on average at most  H fresh bits, whatever r and the counts, and that performs O(n) bit operations on average over every fixed alphabet, in a bit-RAM in which a memory access costs O(1) while arithmetic is charged bit by bit. Both bounds are optimal: the first one to first order, the second one up to a constant factor, since writing the output already costs $Θ$(n). The sampler writes the word as a Huffman tree of independent binary words, and samples each of them in one of two ways. Binary words with few ones are generated by random insertions; the rank of each inserted letter among its copies, which the Fisher-Yates shuffle generates for nothing, is uniform and independent of the word, and is given back to a recycling source of uniform integers, where it pays for the next insertions. Binary words with many ones are generated by MergeShuffle driven by blocks of $Θ$(log n) bits of entropy; a block is decoded by locating only its ones when the minority letter is rare, and otherwise, its number of ones being concentrated, by a precomputed table of the blocks of typical type, of size O( $\sqrt$ n log 4 n), the rare atypical blocks being decoded slowly.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-23T09:09:12Z</published>
@@ -409,17 +426,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.31732v1</id>
-    <title>An Order-Optimal Square-Root Bound for Online Maximin Share Allocation with Known Types</title>
-    <updated>2026-11-24T00:37:38Z</updated>
-    <link href="https://arxiv.org/abs/2611.31732v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.31732v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>An allocator knows the indivisible goods, the number $n$ of agents, and the $k$ possible additive valuations. Each agent reveals their type on arrival and must immediately receive an irrevocable bundle. Kulkarni, Mehta, and Shahkar established a deterministic guarantee of $1/k$ of maximin share (MMS) and an upper bound of $2/(\sqrt{k}-2)$ for $k&gt;4$. We determine the optimal order $Θ(k^{-1/2})$ by constructing a deterministic polynomial-time algorithm, Single-or-Select. On every arrival sequence, it gives each agent a fraction $(1/\sqrt{2}-o(1))/\sqrt{k}$ of their truncated proportional share. This share dominates MMS and is the largest target $y$ for which the item values capped at $y$ sum to at least $ny$. By specializing the construction of Kulkarni et al. to two arrivals and counting its types exactly, we sharpen the upper bound to $(\sqrt{2}+o(1))/\sqrt{k}$ even for binary valuations. For two arrivals with binary valuations and every $k\ge2$, the optimal fraction is $1/p$, where $p$ is the largest integer with $1+\binom{2p}{2}\le k$. In particular, up to six binary types permit full maximin share. For two arbitrary additive types, a different polynomial-time algorithm guarantees $4/7$ of maximin share for any number of agents. This ratio is tight for the algorithm. With three arrivals and two types, the optimal deterministic fraction is exactly $9/10$. For randomized policies with $k$ known additive types, the optimal MMS fraction guaranteed to all agents with probability at least $1-δ$ on every fixed arrival sequence is $Θ(\max\{k^{-1/2},\sqrtδ\})$ for $0\leδ&lt;1$.</summary>
+    <id>http://arxiv.org/abs/2611.31732v2</id>
+    <title>Sharp Asymptotics for Online Maximin Share Allocation with Known Types</title>
+    <updated>2026-12-15T13:13:22Z</updated>
+    <link href="https://arxiv.org/abs/2611.31732v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.31732v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study online fair division of indivisible goods among agents with nonnegative additive valuations. The allocator knows the goods, the number of agents, and the $k$ possible valuation types. Each agent reveals her type on arrival and immediately receives a bundle. For both maximin share (MMS) and truncated proportional share (TPS), the optimal deterministic fraction is asymptotic to $1/\sqrt{k}$ over all horizons and to $\sqrt{n/(n-1)}/\sqrt{k}$ for each fixed number $n\ge2$ of arrivals. A polynomial-time policy guarantees $1/\sqrt{k-1}$ of TPS for $k\ge4097$. For either worst-horizon optimum $a_k$, the correction $ka_k-\sqrt{k}$ has liminf $1/2$ and limsup at least $5/8$. At two arrivals we determine both exact additive guarantees for $k\ge29$. With two known types, the exact MMS guarantee is $9/10$ for both three and four arrivals, and a deterministic policy guarantees $36/53$ for every horizon. The four-arrival proof uses an exact rational certificate. For randomized policies and sequences fixed in advance, the optimal simultaneous guarantee over all horizons is asymptotic to $\max\{k^{-1/2},\sqrtδ\}$ as $k\to\infty$ and the allowed failure probability $δ\to0$. For fixed $n\ge2$ the leading coefficient is again $\sqrt{n/(n-1)}$.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-24T00:37:38Z</published>
-    <arxiv:comment>27 pages. Lean 4 formalization: https://github.com/EsperZhou/online-mms-lean/tree/lean-v1.0.1</arxiv:comment>
+    <arxiv:comment>52 pages. Sharper deterministic and randomized bounds, new exact finite-case results, and verification files. Lean 4 formalization for v1 at https://github.com/EsperZhou/online-mms-lean/tree/lean-v1.0.1</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Zheyu Zhou</name>
@@ -441,16 +458,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.31831v1</id>
+    <id>http://arxiv.org/abs/2611.31831v2</id>
     <title>Breaking the Square-Root Space Barrier for Longest Increasing Subsequence</title>
-    <updated>2026-11-24T02:28:43Z</updated>
-    <link href="https://arxiv.org/abs/2611.31831v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.31831v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>For every fixed constant $\varepsilon&gt;0$, we give deterministic algorithms for computing the length of a longest increasing subsequence (LIS) and for outputting an LIS in input order, both in $O(n^{2+\varepsilon})$ time and $O(\sqrt n/2^{δ\sqrt{\log n}})={\rm o}(\sqrt n)$ bits of working space for some constant $δ&gt;0$. The input is read-only and the output is write-only. This answers an open question of Kiyomi et al. Our construction combines small-pile skipping with recursive blockwise computation of pile tops. Balanced reconstruction uses streaming intersections of forward and backward piles.</summary>
+    <updated>2026-12-04T09:04:10Z</updated>
+    <link href="https://arxiv.org/abs/2611.31831v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.31831v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The longest increasing subsequence (LIS) problem is a classical problem in algorithm design. Although the LIS length can be computed in ${\rm O}(n\log n)$ time, the standard algorithm uses ${\rm O}(n)$ words of working space in the worst case. Kiyomi et al. developed limited-workspace algorithms for LIS and asked whether LIS can be solved in polynomial time using ${\rm o}(\sqrt{n})$ bits of working space. In this paper, we answer this question affirmatively. For every fixed constant $\varepsilon&gt;0$, we give deterministic algorithms for computing the LIS length and for outputting an LIS in input order, both in ${\rm O}(n^{2+\varepsilon})$ time and ${\rm O}(\sqrt{n}/2^{δ\sqrt{\log n}})$ bits of working space for some constant $δ&gt;0$. The input is read-only with random access, and the output is write-only. Our space bound improves upon $\sqrt{n}$ by more than any fixed polylogarithmic factor. Our construction combines small-pile skipping with recursive blockwise computation of pile tops. By enumerating the members of arbitrary piles without storing them in their entirety, we achieve balanced reconstruction through streaming intersections of forward and backward piles.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-24T02:28:43Z</published>
-    <arxiv:comment>12 pages, 3 figures</arxiv:comment>
+    <arxiv:comment>18 pages, 3 figures</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Naohito Matsumoto</name>
@@ -489,13 +506,14 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.32030v2</id>
+    <id>http://arxiv.org/abs/2611.32030v3</id>
     <title>Inverse-Linear and Inverse-Square Gains over Threshold Rounding at Bounded Degree: Reasonable Boolean 2-CSPs and Beyond</title>
-    <updated>2026-11-30T13:57:39Z</updated>
-    <link href="https://arxiv.org/abs/2611.32030v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.32030v2" rel="related" type="application/pdf" title="pdf"/>
-    <summary>When each variable occurs in at most $d$ constraints, local improvements can raise the approximation ratio of semidefinite rounding. For weighted Max-Cut and Max-2-Lin(2), the known gain over the worst-case ratio is $Ω(1/(d\log d))$ (Buhai, Ghoshal, Huang, Kothari, Lee, Makarychev, and Makarychev, 2027). For reasonable SDP solutions of binary Boolean CSPs, earlier work gives $a+Ω(1/(d^4(\log d)^{7/2}))$ (Ghoshal, Huang, Lee, Makarychev, and Makarychev, 2026), where $a$ is the expected fraction of weight satisfied by Gaussian rounding with a fixed bounded threshold function of the SDP bias. For weighted Max 2-SAT, the same work gives a gain of $Ω(1/(d^2\log d))$ over the worst-case ratio $α_{\rm LLZ}\simeq0.94016567$.
-  We give a randomized polynomial-time algorithm that achieves $a+Ω(1/d^2)$ under a geometric condition on the SDP solution and thresholds that strictly extends reasonableness. To improve a baseline approximation ratio, it suffices that the binary constraints near equality satisfy this condition jointly. A separate condition on these constraints gives an inverse-linear gain. It requires bounded rounding thresholds, score correlations bounded away from $\pm1$, and oriented thresholds that have one sign at each variable and stay uniformly away from zero. For weighted Max 2-SAT this gives the approximation ratio $α_{\rm LLZ}+Ω(1/d)$. The same argument gives a gain of $Ω(1/d)$ over the respective worst-case ratios for Max $\{1,2\}$-Horn-SAT and positive binary disjunctions with unit clauses of either sign. All three baseline ratios are sharp under the Unique Games Conjecture (Brakensiek, Huang, and Zwick, 2024).</summary>
+    <updated>2026-12-10T15:19:22Z</updated>
+    <link href="https://arxiv.org/abs/2611.32030v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.32030v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>How much can we improve Gaussian threshold rounding with at most $d$ occurrences per variable? For weighted Max-Cut and Max-2-Lin(2), the known gain over the unrestricted ratio is $Ω(1/(d\log d))$ (Buhai, Ghoshal, Huang, Kothari, Lee, Makarychev, and Makarychev, 2027). Previous gains were $Ω(1/(d^2\log d))$ for weighted Max 2-SAT and $Ω(1/(d^4(\log d)^{7/2}))$ over rounding a reasonable binary SDP solution with a fixed bounded threshold function of the bias (Ghoshal, Huang, Lee, Makarychev, and Makarychev, 2026).
+  For weighted Max 2-SAT, we achieve an expected ratio of $α_{\rm LLZ}+Ω(1/d)$ in randomized polynomial time, where $α_{\rm LLZ}\simeq0.94016567$ is the unrestricted ratio for the rounding of Lewin, Livnat, and Zwick (2002) analyzed by Austrin (2007). The same algorithm gains $Ω(1/d)$ over the sharp ratios for Max $\{1,2\}$-Horn-SAT and Positive-2-SAT (Brakensiek, Huang, and Zwick, 2024). The latter allows positive binary clauses and units of either sign. For some absolute $C&gt;0$ and all sufficiently large fixed $d$, gaining $C(\log d)/d$ for any of the three is Unique Games-hard under randomized polynomial-time reductions.
+  For a Boolean 2-CSP whose binary constraints have regular boundary geometry and total weight $w_{\rm bin}$, the expected gain is $Ω(w_{\rm bin}/d^2)$. For a reasonable binary SDP solution with bounded thresholds, this raises the expected satisfied fraction from $a$ to $a+Ω(1/d^2)$. For a ratio, only near-tight binary constraints need it jointly. The sweep updates variables near threshold using current neighbor labels. A wider window gives the $1/d$ gain when near-tight constraints have bounded rounding thresholds, score correlations separated from $\pm1$, and oriented vote thresholds of one sign per variable, separated from zero.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-24T06:10:29Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -580,12 +598,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.32528v1</id>
+    <id>http://arxiv.org/abs/2611.32528v2</id>
     <title>The Min-Cut Formulation of Ollivier-Ricci Curvature</title>
-    <updated>2026-11-24T12:53:28Z</updated>
-    <link href="https://arxiv.org/abs/2611.32528v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.32528v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>Computing Ollivier-Ricci curvature normally requires a local distance matrix and a linear program per edge, prompting workarounds based on entropic regularization or combinatorial proxies. We show that exact curvature needs neither. For any one-step measures, the Kantorovich dual has an integral three-level optimum, reducing each edge to one minimum s-t cut on a distance-free network linear in the read adjacency lists. This solves instances requiring quadratically many distance queries in linear time, while a converse reduction shows that no exact algorithm can beat bipartite matching. Our solver is a median 6 times (up to 506 times) faster than distance construction plus $\mathtt{POT}$'s C++ simplex, 441 times faster than $\mathtt{GraphRicciCurvature}$, and 23 times faster than graph min-cost flow. Even given the distances, Sinkhorn iterations at $\mathtt{GraphRicciCurvature}$'s regularization are a median 12 times slower, and combinatorial proxies alter edge rankings, missing the bulk of the most negatively curved ones.</summary>
+    <updated>2026-12-02T00:38:57Z</updated>
+    <link href="https://arxiv.org/abs/2611.32528v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.32528v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Computing Ollivier-Ricci curvature normally requires a local distance matrix and a linear program per edge, prompting workarounds based on entropic regularization or combinatorial proxies. We show that exact curvature needs neither. For any one-step measures, the Kantorovich dual has an integral three-level optimum, reducing each edge to one minimum s-t cut on a distance-free network linear in the read adjacency lists. This solves instances requiring quadratically many distance queries in linear time, while a converse reduction shows that no exact algorithm can beat bipartite matching. Our solver is a median 6 times (up to 506 times) faster than distance construction plus $\mathtt{POT}$'s C++ simplex, 441 times faster than $\mathtt{GraphRicciCurvature}$, and 23 times faster than graph min-cost flow. The whole-graph times of $\mathtt{POT}$ are estimated from a degree-stratified sample of edges, with every edge whose local distance matrix would exceed $5\cdot 10^7$ entries counted at zero time, so up to sampling error they are lower bounds. Even given the distances, Sinkhorn iterations at $\mathtt{GraphRicciCurvature}$'s regularization are a median 12 times slower, and combinatorial proxies alter edge rankings, missing the bulk of the most negatively curved ones.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-24T12:53:28Z</published>
@@ -738,17 +756,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.32927v1</id>
+    <id>http://arxiv.org/abs/2611.32927v2</id>
     <title>Algorithms and Complexity of Connectivity Switching in Graphs</title>
-    <updated>2026-11-24T16:37:07Z</updated>
-    <link href="https://arxiv.org/abs/2611.32927v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.32927v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-02T10:11:55Z</updated>
+    <link href="https://arxiv.org/abs/2611.32927v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.32927v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>We study computational problems in switch graphs. A switch graph consists of a vertex set and a set of switches, which are collections of edge sets. The goal is to find a configuration, that is, a selection of one edge set per switch, such that the resulting graph satisfies a desired property. This general framework unifies several switching models from prior work, with applications in solving Boolean equation systems, network routing, and SNP genotyping. We focus on connectivity-related switching problems, such as finding a configuration that yields a connected graph (global connectivity) or that connects a specific pair of vertices (local connectivity), presenting polynomial-time algorithms and establishing NP-completeness results depending on the switch structure. For local connectivity, we obtain a full complexity dichotomy. Furthermore, we introduce a natural weighted variant and analyze its parameterized complexity, proving W[1]-hardness with respect to the solution weight via reductions from restricted variants of the weighted satisfiability problem (WSAT). As a byproduct, we resolve an open question of Kanj and Szeider (TCS 2015) on the parameterized complexity of a specific WSAT variant.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-24T16:37:07Z</published>
-    <arxiv:comment>Full version of a paper appearing in the proceedings of the 17th Latin American Symposium on Theoretical Informatics (LATIN 2026). 23 pages, 8 figures</arxiv:comment>
+    <arxiv:comment>Full version of a paper appearing in the proceedings of the 17th Latin American Symposium on Theoretical Informatics (LATIN 2026). 24 pages, 8 figures. v2: lower bounds now stated via parameter-linear reductions from Partitioned Subgraph Isomorphism instead of ETH</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Christoph Kern</name>
@@ -761,15 +779,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.33067v1</id>
-    <title>Making History-Independence-Preserving LL/SC Writable</title>
-    <updated>2026-11-24T18:06:20Z</updated>
-    <link href="https://arxiv.org/abs/2611.33067v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.33067v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>A randomized implementation of $m$ LL/SC objects for $n$ processes, with at most $k$ outstanding LL() operations each, uses $O(kn + m)$ CAS and FAID objects [Bencivenga, Habashi, and Woelfel, DISC 2026], achieves constant expected step complexity, and preserves quiescent history independence for algorithms such as [Hagit Attiya, Michael A. Bender, Martín Farach-Colton, Rotem Oshman, and Noa Schiller, STOC 2025]. Unlike some other LL/SC algorithms, such as [Anderson and Moir, WDAG 1995; Jayanti and Petrovic, PODC 2003; Jayanti, Jayanti, and Jayanti, DISC 2023; Hagit Attiya, Michael A. Bender, Martín Farach-Colton, Rotem Oshman, and Noa Schiller, PODC 2024], this algorithm does not support an unconditional write operation. We show how to add a (randomized) wait-free write operation without affecting the asymptotic step or space complexity of the implementation.</summary>
+    <id>http://arxiv.org/abs/2611.33067v2</id>
+    <title>Making History-Independence-Preserving LL/SC Swappable</title>
+    <updated>2026-12-03T18:08:30Z</updated>
+    <link href="https://arxiv.org/abs/2611.33067v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.33067v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A randomized implementation of $m$ LL/SC objects for $n$ processes, with at most $k$ outstanding LL() operations each, uses $O(kn + m)$ CAS and FAID objects [Bencivenga, Habashi, and Woelfel, DISC 2026], achieves constant expected step complexity, and preserves quiescent history independence for algorithms such as [Hagit Attiya, Michael A. Bender, Martín Farach-Colton, Rotem Oshman, and Noa Schiller, STOC 2025]. Unlike some other LL/SC algorithms, such as [Anderson and Moir, WDAG 1995; Jayanti and Petrovic, PODC 2003; Jayanti, Jayanti, and Jayanti, DISC 2023; Hagit Attiya, Michael A. Bender, Martín Farach-Colton, Rotem Oshman, and Noa Schiller, PODC 2024], this algorithm does not support an unconditional write operation. We show how to add a (randomized) wait-free swap operation, and therefore also a write operation, without affecting the asymptotic step or space complexity of the implementation.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-24T18:06:20Z</published>
+    <arxiv:comment>Full version of the paper appearing in OPODIS 2026</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Dante Bencivenga</name>
@@ -828,14 +847,13 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.33139v1</id>
+    <id>http://arxiv.org/abs/2611.33139v2</id>
     <title>On Euclidean Diameter in Dynamic Streams</title>
-    <updated>2026-11-24T18:55:53Z</updated>
-    <link href="https://arxiv.org/abs/2611.33139v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.33139v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We give a streaming algorithm for maintaining the diameter of a high-dimensional Euclidean point set under arbitrary insertions and deletions that achieves update time polylogarithmic in the number of points and polynomial in the dimension. For every fixed $c&gt;\sqrt3$, there is an $ε_c &gt; 0$ such that our one-pass algorithm uses $\tilde O(N^{1-ε_c}\poly(d))$ space, has worst-case update time $\poly(d,\log N)$, and maintains a factor-$c$ pair witness.
-  On the hardness side, we prove that every constant-factor approximation requires polynomial memory even on short dynamic streams: a factor-$c$ approximation needs $N^{Ω(1/(c^2\log(c+1)))}$ space on streams of at most $2N-1$ updates.
-  Our upper bound combines a geometric hull, Gaussian hashing through successively smaller caps, and local and global rebuilding schedules. Every update changes only one leaf of the hash hierarchy, while the answer is maintained through small variance certificates. The lower bound is based on a communication complexity argument. Together, these results separate the polynomial memory regime from the time needed to process an update.</summary>
+    <updated>2026-12-07T20:00:23Z</updated>
+    <link href="https://arxiv.org/abs/2611.33139v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.33139v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present improved bounds for maintaining the diameter of a high-dimensional Euclidean point set under arbitrary insertions and deletions. For any constant $c&gt;\sqrt3$, we give a one-pass algorithm that achieves worst-case \emph{polylogarithmic} update time and sublinear space in the number of points, while maintaining a factor-$c$ witness pair. On the hardness side, we prove that every constant-factor approximation requires polynomial memory even on dynamic streams with a linear number of updates.
+  Our algorithm improves the polynomial update time of the dynamic-streaming form of Indyk's algorithm [SODA '03], while retaining sublinear space. Our lower bound extends the results of Khanna, Padaki, Singal, and Waingarten [FOCS '25] and Padaki, Singal, and Waingarten [arXiv '26] by removing the assumptions of unrestricted length and frequency. Together, these results separate the polynomial memory regime from the time needed to process an update.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-24T18:55:53Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -1397,15 +1415,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.34873v1</id>
+    <id>http://arxiv.org/abs/2611.34873v3</id>
     <title>Robust large-scale approximate solutions of the constrained Kemeny aggregation ranking problem</title>
-    <updated>2026-11-25T18:36:13Z</updated>
-    <link href="https://arxiv.org/abs/2611.34873v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.34873v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The Kemeny aggregation ranking problem consists of computing the consensus rankings of an election with respect to the well-known Kemeny-Young voting method. These consensus rankings satisfy many fundamental properties and are the geometric medians of the votes in the election under the Kendall-tau distance which counts the number of pairwise disagreements. While having various applications in computational social choice, machine learning, operations research, and biology, the problem of computing the consensus rankings is NP-hard and encounters a severe bottleneck in practice. In this paper, we consider the more general Kemeny aggregation ranking problem under immutable input pairwise constraints and propose robust and scalable approximate methods with provable guarantees. We thus provide an algorithmic solution to the more general constrained problem of incorporating a posteriori immutable pairwise constraints into past rankings (e.g., historical voter ballots or legacy laboratory assays) without incurring the cost of generating new data. Our base algorithm $Γ$-XCC provides a source of rankings with a bounded constant approximation factor. $Γ$-XCC generalizes the Copeland ranking method and satisfies the constrained Condorcet consistency property, an extension of the Condorcet winner criterion for elections with immutable pairwise constraints. Thereby, our methods provide large-scale solutions that address the reliability and explainability issues. Our algorithms are also applicable to weighted tournaments with input pairwise constraints and satisfy similar properties in this larger context.</summary>
+    <updated>2026-12-04T06:23:30Z</updated>
+    <link href="https://arxiv.org/abs/2611.34873v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.34873v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Kemeny aggregation ranking problem consists of computing the consensus rankings of an election with respect to the well-known Kemeny-Young voting method. These consensus rankings satisfy many fundamental properties and are the geometric medians of the votes in the election under the Kendall-tau distance which counts the number of pairwise disagreements. While having various applications in computational social choice, machine learning, operations research, and biology, the problem of computing the consensus rankings is NP-hard and encounters a severe bottleneck in practice. In this paper, we consider the more general Kemeny aggregation ranking problem under immutable input pairwise constraints and propose robust and scalable approximate methods with provable guarantees. We thus provide an algorithmic solution to problem of incorporating a posteriori immutable pairwise constraints into past rankings (e.g., historical voter ballots or legacy laboratory assays) without incurring the cost of generating new data. Our base algorithms $Γ$-XCC, M-INCR-DEG, LP-M-INCR-DEG, and LP-$Γ$-XCC have polynomial time complexity and provides a source of rankings with bounded constant approximation factors. Notably, $Γ$-XCC has quadratic runtimes, extends the Copeland ranking method, and satisfies the constrained Condorcet consistency property, an extension of the Condorcet winner criterion for elections with immutable pairwise constraints. LP-M-INCR-DEG and LP-$Γ$-XCC provide feasible solutions respecting the input constraints and when combined with the quadratic time M-XCC partitioning, they also verify the constrained Condorcet consistency property. Thereby, our methods address the reliability and explainability issues. Our algorithms are applicable to weighted tournaments with input pairwise constraints and satisfy similar properties in this larger context.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-25T18:36:13Z</published>
+    <arxiv:comment>Improved presentation, new results added</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Xuan Kien Phung</name>
@@ -1415,12 +1434,13 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.34911v1</id>
-    <title>Linear Single-Source Shortest Path, Almost</title>
-    <updated>2026-11-25T18:56:32Z</updated>
-    <link href="https://arxiv.org/abs/2611.34911v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.34911v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We give a comparison-addition algorithm for single-source shortest paths in undirected graphs with nonnegative real edge lengths. For each input with $n$ vertices and $m$ edges, its expected running time is $O(m+n\log\log\log n)$. It terminates almost surely. Every terminating run returns exact distances and a shortest-path tree on the reachable vertices. The bound is independent of the ratio of edge lengths and is linear whenever $m=Ω(n\log\log\log n)$.</summary>
+    <id>http://arxiv.org/abs/2611.34911v4</id>
+    <title>Linear Minimum Cut and Near-Linear Single-Source Shortest Paths</title>
+    <updated>2026-12-14T17:39:40Z</updated>
+    <link href="https://arxiv.org/abs/2611.34911v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.34911v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give a deterministic algorithm for single-source shortest paths in undirected graphs with nonnegative real edge lengths in the comparison-addition model. For a graph with $n$ vertices and $m$ edges it computes exact distances and a shortest-path tree in worst-case time $O(m+n\log^{(k)}n)$ for every positive integer $k$, with a constant factor that grows quadratically in $k$, where $\log^{(k)}$ is the $k$-fold iterated logarithm, and in $O((m+n)(\log^*n)^2)$ time in general. The bounds are independent of the ratio of edge lengths. After a preparation within the same time bound, the distances from any further source, or from any real initial values at the vertices, are computed in a factor $k$ less time.
+  We also give a deterministic comparison-addition algorithm for exact global minimum cut in undirected graphs with arbitrary nonnegative real capacities. Its worst-case running time is $O(m+n)$. It returns a minimum cut with its exact capacity.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-25T18:56:32Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -1429,6 +1449,9 @@
     </author>
     <author>
       <name>MohammadTaghi Hajiaghayi</name>
+    </author>
+    <author>
+      <name>Danny Mittal</name>
     </author>
   </entry>
   <entry>
@@ -1545,12 +1568,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.35563v1</id>
-    <title>Breaking the 3/2 Barrier for Minimum Strongly Connected Spanning Subgraphs</title>
-    <updated>2026-11-26T05:17:19Z</updated>
-    <link href="https://arxiv.org/abs/2611.35563v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.35563v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We give a deterministic polynomial-time $(3/2-\varepsilon_0)$-approximation for the minimum strongly connected spanning subgraph problem in unweighted directed graphs, where $\varepsilon_0&gt;2^{-331}$. This improves the previous ratio $3/2$ [Vetta, SODA'01; Berman, DasGupta, Karpinski, WADS'09]. The same ratio holds for the unweighted minimum equivalent digraph problem.</summary>
+    <id>http://arxiv.org/abs/2611.35563v3</id>
+    <title>Breaking Long-Standing Barriers for Minimum Strongly Connected Spanning Subgraphs</title>
+    <updated>2026-12-16T18:44:01Z</updated>
+    <link href="https://arxiv.org/abs/2611.35563v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.35563v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give a deterministic polynomial-time $(3/2-\varepsilon)$-approximation for the minimum strongly connected spanning subgraph problem in unweighted directed graphs, and $(2 - \varepsilon')$-approximation for the weighted graphs for $\varepsilon = 2^{-300}$, and $\varepsilon' = 2^{-3\cdot 10^{11}}$. Both result improves the previous ratios held over decades [Vetta, SODA'01; Berman, DasGupta, Karpinski, WADS'09; Frederickson, JáJá, 1981].</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-26T05:17:19Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -1608,14 +1631,15 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.35858v1</id>
-    <title>Constant-factor approximation algorithms for $k$-node-connectivity augmentation</title>
-    <updated>2026-11-26T10:16:52Z</updated>
-    <link href="https://arxiv.org/abs/2611.35858v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.35858v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>In the $k$-Connectivity Augmentation ($k$-CA) problem, a $k$-node-connected graph must be made $(k+1)$-node-connected by adding a minimum-cost subset of permitted edges. We give polynomial-time approximation algorithms with ratios $4$ for directed graphs and $6$ for undirected graphs, relative to the standard biset LP. The ratios hold for all $n$ and $k$, resolving the open question of constant-factor approximability over the full parameter range. The previous general bound was $O(\min\{\log(n-k),\log(n/(n-k))\})$. The proof establishes a local packing bound for residual bisets. After a primal--dual initialization, every biset with at most $(n-k)/2$ inner nodes contains at most three residual cores (inclusion-minimal uncovered bisets), independently of their total number. Two covering rounds therefore suffice for these constraints. For $k$-Connected Subgraph, the algorithms imply a uniform LP-relative ratio $O(\log\min\{k,n-k\})$ for both directed and undirected graphs.</summary>
+    <id>http://arxiv.org/abs/2611.35858v2</id>
+    <title>Constant-factor approximation algorithms for minimum-cost $k$-node-connectivity augmentation</title>
+    <updated>2026-12-02T16:59:51Z</updated>
+    <link href="https://arxiv.org/abs/2611.35858v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.35858v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In $k$-Connectivity Augmentation, a $k$-connected graph must be made $(k+1)$-connected by adding a min-cost edge set. The search for a constant approximation for minimum-cost $k$-connected spanning subgraphs dates back three decades. We settle the one-step augmentation case for all $n$ and $k$. The previous best approximation ratio was $O(\min\{\log(n-k),\log(n/(n-k))\})$ even for unit costs on a prescribed set of permitted edges. Our approximation ratios are 13/4 for directed graphs and 17/3 for undirected graphs, relative to the standard biset LP. The two uniform bounds follow from a more general theorem on covering $k$-regular biset families.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-26T10:16:52Z</published>
+    <arxiv:comment>Version 2 improves the approximation ratios from 4 to 13/4 for directed graphs and from 6 to 17/3 for undirected graphs</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Amir Belgi</name>
@@ -1801,14 +1825,14 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.36753v1</id>
+    <id>http://arxiv.org/abs/2611.36753v2</id>
     <title>Cut-Matching with Attenuation: Faster Expander Decompositions and Approximate Max Flow</title>
-    <updated>2026-11-27T00:42:42Z</updated>
-    <link href="https://arxiv.org/abs/2611.36753v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.36753v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>For a weighted graph with $n$ vertices and $m$ positive-capacity edges or arcs, we compute an $(Ω(φ),O(φ\log^2 n))$-expander decomposition for $0&lt;φ\le1/\log n$. Our algorithms are randomized and take $O(n+m\log^4 n+m\log n/φ)$ time in undirected graphs and $O(n+m\log^4 n+m\log n\log\log n/φ)$ in directed graphs, where only backward arcs are charged. For polynomial capacity ratios, a second undirected algorithm takes $O(n+m\log^{13/2} n\log\log n)$ time independent of $φ$.
-  A set with little starting mass can trap walks after other walks mix. Our cut player seeks a vertex score whose value at a walk's endpoint remains predictable from its start, then requests a matching across the weighted median. Before each lazy step we discard a small fraction of mass at vertices with unusually large absolute scores. Half the remaining mass stays in place. The other half follows the matching where possible and is lost where unmatched. For later scores we fill vacancies from the average origin distribution, weakening the trapped set's signal even when few walks escape. After a completed game, trimming flows use the missing endpoint mass to extract a large induced expander.
-  For undirected graphs with polynomial capacity ratios, we also use the cut player to build a congestion approximator. With forest contraction parameter $χ\ge2$, construction takes $O(n+m\log^2 n+\min\{n,m/χ\}\log^7 n\log\log n)$ time and gives quality $Q=O(χ\log^2 n\log\log n)$. The resulting tree gives a $(1+ρ)$-fair cut in $O(n+mQ\log^2 n/ρ)$ time. For arbitrary positive capacities, we route any componentwise balanced demand at congestion at most $1+\varepsilon$ times optimal in $O(n+m\log^5 n\log\log n/\sqrt\varepsilon +m\log^3 n\log\log n/\varepsilon)$ time.</summary>
+    <updated>2026-12-13T21:08:51Z</updated>
+    <link href="https://arxiv.org/abs/2611.36753v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.36753v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give a randomized algorithm for expander decomposition of weighted graphs with $n$ vertices and $m$ positive-capacity edges or arcs. For $0&lt;φ\le1/\log n$, it partitions the graph into induced subgraphs of conductance $Ω(φ)$ in $O(n+m\log^4 n+m\log n/φ)$ time. In undirected graphs an $O(φ\log^2 n)$ fraction of total capacity lies between parts. In directed graphs we order the parts so that the same bound holds for arcs from later to earlier parts. Our cut--matching game stops a small fraction of unmatched walks each round, and in $O(\log n)$ rounds we either find a sparse cut or can trim to a large induced expander. Another undirected variant gives the same guarantees in $O(n+m\log^6 n\log\log n)$ time independent of $φ$.
+  For undirected graphs of polynomial capacity spread and any contraction factor $χ\ge2$, we use the cut player to build a tree congestion approximator of quality $Q=O(χ\log^2 n\log\log n)$ in $O(n+(m\log^2 n+\min\{n,m/χ\}\log^6 n)\log\log n)$ time.
+  The tree estimates the congestion needed to route a partial flow's residual demand. Choosing $χ$ to balance construction and routing, we route any demand summing to zero on each component at congestion at most $(1+\varepsilon)$ times optimal in $O(n+m\log^{9/2}n\log\log n/\sqrt\varepsilon+m\log^3 n\log\log n/\varepsilon)$ total time. Scaling a unit $s$--$t$ routing to capacity gives an approximate maximum flow. Given the tree, we find a $(1+ρ)$-fair cut in $O(n+mQ\log^2 n/ρ)$ time with a feasible $s$--$t$ flow sending at least $c_e/(1+ρ)$ out of the source side on each cut edge of capacity $c_e$. Here $0&lt;\varepsilon,ρ\le1/2$ and the algorithms succeed with high probability.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-27T00:42:42Z</published>
     <arxiv:primary_category term="cs.DS"/>
@@ -2386,6 +2410,22 @@
     </author>
   </entry>
   <entry>
+    <id>http://arxiv.org/abs/2612.10729v1</id>
+    <title>Optimal Non-Adaptive Prophet Inequalities for Laminar Matroids</title>
+    <updated>2026-11-28T16:48:02Z</updated>
+    <link href="https://arxiv.org/abs/2612.10729v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.10729v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We determine the exact competitive ratio of non-adaptive algorithms for laminar matroid prophet inequalities. The optimal ratio is $\approx 2.179$ for truncated partition matroids and approaches a limiting ratio of $\approx 2.317$ as the maximum number of nested constraints increases, closing the previous gap of $[2.217,6.311]$. The tight bounds are obtained by a refined analysis of the same algorithm used in prior work, which is essentially a non-adaptive online contention resolution scheme that sets thresholds in advance, and ensures that every item is accepted with probability exactly equal to the optimal ex-ante solution divided by the competitive ratio.
+  Moreover, while the original algorithm needs to know the arrival order when computing the thresholds, we prove that an order-oblivious non-adaptive algorithm can achieve the same competitive ratio, by simply running the known-order algorithm on a certain worst-case arrival order. Finally, we show that the same algorithm fails to be competitive when applied to graphic matroids or knapsack constraints.</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-28T16:48:02Z</published>
+    <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Tianle Jiang</name>
+    </author>
+  </entry>
+  <entry>
     <id>http://arxiv.org/abs/2611.38982v1</id>
     <title>Closing Open Shop up to constant factors</title>
     <updated>2026-11-28T17:14:35Z</updated>
@@ -2458,16 +2498,16 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.39046v1</id>
+    <id>http://arxiv.org/abs/2611.39046v2</id>
     <title>Lower Bounds for Minimum-Cardinality Infeasible Subsystems in Mixed-Integer Linear Programs</title>
-    <updated>2026-11-28T19:13:01Z</updated>
-    <link href="https://arxiv.org/abs/2611.39046v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.39046v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-04T15:16:26Z</updated>
+    <link href="https://arxiv.org/abs/2611.39046v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.39046v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>Given an infeasible Mixed-Integer Linear Program (MILP), we look for an infeasible subsystem of minimum cardinality. In the setting of the 2027 Land-Doig MIP Competition (MIPcc27), the elements that can be relaxed -- which we call atoms -- are the linear constraints, the variable bounds and the integrality requirements, each at unit cost. The problem has an implicit MILP hitting-set formulation: for every point violating a set of atoms, every infeasible subsystem must keep at least one of them. Our focus is on the lower bound on the minimum cardinality, which tells how far a given subsystem can be from a minimum one. A dominance argument removes all bound atoms of integer variables. The hitting-set MILP is solved by a branch-and-cut scheme using fractional separation followed by a cut-shortening step. We tested the method with Gurobi and SCIP on the 30 public instances of the competition with at most 1,000 atoms; lower and upper bounds match on about half of them. Exact certificates confirm both bounds for one run on 12 of the 16 instances where the lower bound valid in exact arithmetic also reaches the upper bound, and on one instance they show that a subsystem accepted by the checker is feasible in exact arithmetic. An ablation shows the effectiveness of fractional separation and cut shortening.</summary>
     <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-28T19:13:01Z</published>
-    <arxiv:comment>45 pages. Submitted to Mathematical Programming Computation</arxiv:comment>
+    <arxiv:comment>44 pages, including the supplementary material. Submitted to Mathematical Programming Computation</arxiv:comment>
     <arxiv:primary_category term="math.OC"/>
     <author>
       <name>Matteo Fischetti</name>
@@ -3029,12 +3069,12 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.40522v1</id>
+    <id>http://arxiv.org/abs/2611.40522v2</id>
     <title>Lowerbound for Minimum Spanning Tree</title>
-    <updated>2026-11-30T06:03:20Z</updated>
-    <link href="https://arxiv.org/abs/2611.40522v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.40522v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We give the first nontrivial lower bound for the Minimum Spanning Tree problem: every MST algorithm must make 1.641m weight comparisons in the worst case, on a graph with m edges. We also improve the best known upper bound, thereby tightening the gap between the best known lower and upper bounds. For every sufficiently large $m$, some connected simple graph with $m$ edges requires more than $1.641m$ edge-weight comparisons in the deterministic worst case, even with unlimited preprocessing of the topology. Among the hard instances is a family of 3-vertex-connected, 5-regular graphs of unbounded girth. They have fewer than $2^{0.9710m}$ spanning trees. Our proof counts the cut hierarchies recoverable from the output tree and the decision-tree leaves required within each hierarchy. Furthermore, we give a deterministic MST algorithm that uses fewer than $5.824m$ comparisons in the worst case. This improves on the recent results showing MST is computable in deterministic O(m) time, and tightens the gap.</summary>
+    <updated>2026-12-09T06:01:11Z</updated>
+    <link href="https://arxiv.org/abs/2611.40522v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.40522v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give the first nontrivial lower bound for the minimum spanning tree (MST) problem in the comparison model and improve the best known upper bound. Let X be the optimal deterministic worst-case number of edge-weight comparisons needed to find an MST on a connected simple graph with m edges. For every sufficiently large m, we prove \[ 1.641m &lt; X &lt; 5.824m. \] The lower bound holds even with unlimited preprocessing of the graph topology. The hard instances include a family of 3-vertex-connected, 5-regular graphs of unbounded girth. The proof counts both the cut hierarchies recoverable from the output tree and the decision-tree leaves required within each hierarchy. By matroid duality, both bounds carry over to cographic matroids. For every sufficiently large m, some rationally representable matroid on m elements requires more than 1.99m weight comparisons to find a minimum-weight basis.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-30T06:03:20Z</published>
@@ -3228,17 +3268,17 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.40741v1</id>
+    <id>http://arxiv.org/abs/2611.40741v2</id>
     <title>Breaking 0.70 in Prophet Secretary Using Only the Mean: A Simple Two-Stage Running-Max Algorithm and Precommitted Limits</title>
-    <updated>2026-11-30T09:14:28Z</updated>
-    <link href="https://arxiv.org/abs/2611.40741v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.40741v1" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-13T04:38:58Z</updated>
+    <link href="https://arxiv.org/abs/2611.40741v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.40741v2" rel="related" type="application/pdf" title="pdf"/>
     <summary>In the Prophet Secretary problem, $n$ independent nonnegative random variables $X_1, \dots, X_n$ arrive in uniformly random order, and an online algorithm must irrevocably select at most one item to maximize its expected value relative to $μ:= \mathbb{E}[\max_{1 \le i \le n} X_i] \in (0, \infty)$. We study the mean-only model, where the algorithm knows nothing about the distributions except the single scalar $μ$ (normalized to $μ= 1$ by scale invariance).
-  Our main result breaks the $0.70$ competitive-ratio barrier for Prophet Secretary using a simple two-stage adaptive mean-only algorithm with an explicit 6-segment piecewise-linear threshold $θ$ and switch time $t_1 = 21/25 = 0.84$: in Phase 1 ($t &lt; t_1$), an arriving item is accepted iff it exceeds $θ(t)$ and is a strict running maximum (using independent online tie-breakers); in Phase 2 ($t \ge t_1$), the running-maximum gate is lifted and any item exceeding $θ(t)$ is accepted. We prove that for every finite $n \ge 1$ and every independent nonnegative distribution with finite positive $μ$, this algorithm achieves competitive ratio strictly exceeding $0.7005 &gt; 0.70$. Our proof uses only elementary probabilistic tools---sample-path truncation, inductive leave-one-out survival monotonicity, Harris's inequality, and independent-clock Phase-2 elimination---plus a finite count-spatial box cover certified in outward-rounded IEEE-754 interval arithmetic via right-endpoint lower Riemann sums.
-  Complementing this breakthrough, we prove via joint concavity and Jensen's inequality that within the regular precommitted threshold class of Feng, Jin, Wu, and Xiang (arXiv:2610.24711), even arbitrary $n$-dependent randomized regular precommitted thresholds cannot exceed $0.694451$, showing that minimal adaptivity separates our algorithm from regular precommitted mean-only thresholds.</summary>
+  Our main result breaks the $0.70$ competitive-ratio barrier using a minimal two-stage adaptive mean-only algorithm with an explicit 7-segment piecewise-linear threshold $θ$ and switch time $t_1 = 22/25 = 0.88$: in Phase 1 ($t &lt; t_1$), an arriving item is accepted iff it exceeds $θ(t)$ and is a strict running maximum (using independent online tie-breakers); in Phase 2 ($t \ge t_1$), the running-maximum gate is lifted and any item exceeding $θ(t)$ is accepted. For every finite collection of independent nonnegative values with finite positive $μ$, we prove $\mathbb{E}[\mathrm{ALG}] &gt; 0.7000149\,μ$. The proof combines truncation invariance and arrival-time integrals with a direct-independence covariance bound via coordinate resampling and leave-one-out deletion costs, discharged by an exact rational and integer-flow certificate across $16$ stopping-time intervals (with a shifted-binomial extremal reduction on $[0.76, 0.80]$). Conversely, a three-item instance shows that this fixed threshold achieves competitive ratio strictly below $0.700176734$.
+  Complementing this breakthrough, we prove via joint concavity and Jensen's inequality that within the regular precommitted threshold class of Feng, Jin, Wu, and Xiang (arXiv:2610.24711), even arbitrary $n$-dependent randomized regular precommitted thresholds cannot exceed $0.694451$.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-30T09:14:28Z</published>
-    <arxiv:comment>15 pages. Ancillary files contain the exact-rational partition certificate and standalone outward-rounded IEEE-754 interval verifier</arxiv:comment>
+    <arxiv:comment>17 pages. Revised proof replacing the correlation step with a direct-independence analysis and exact rational / integer-flow certificate proving competitive ratio &gt; 0.7000149 (and a three-item upper bound &lt; 0.700176734 for the fixed threshold). Ancillary files contain the complete self-contained replay suite</arxiv:comment>
     <arxiv:primary_category term="cs.DS"/>
     <author>
       <name>Dongchen Li</name>
@@ -3373,11 +3413,11 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.41067v2</id>
+    <id>http://arxiv.org/abs/2611.41067v3</id>
     <title>Approximately Counting Knapsack Solutions in Almost Linear Time</title>
-    <updated>2026-12-01T09:10:51Z</updated>
-    <link href="https://arxiv.org/abs/2611.41067v2" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.41067v2" rel="related" type="application/pdf" title="pdf"/>
+    <updated>2026-12-04T04:17:23Z</updated>
+    <link href="https://arxiv.org/abs/2611.41067v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.41067v3" rel="related" type="application/pdf" title="pdf"/>
     <summary>Given integer weights $w_1,\ldots,w_n\in[1,T]$, we approximate the number $Z$ of subsets whose total weight is at most the capacity $T$. For every fixed $δ&gt;0$ we give a randomized algorithm that estimates $Z$ to relative error $\varepsilon$ with probability at least $2/3$ in $O_δ(n+\varepsilon^{-(1+δ)})$ time on the standard word RAM with words of $Θ(\log(n/\varepsilon)+\log T)$ bits. This improves the time bound $\widetilde{O}(n\varepsilon^{-2})$ by Jin, Park, and Saha.
   Instead of estimating the core threshold probabilities by sampling, we compute them under an exponentially tilted product law by Fourier analysis; this suffices when the total weight is polynomial. For arbitrary weights we use a discrete inverse Littlewood--Offord theorem to show that, after an inward rounding that preserves almost all feasible sets, all but a small power of $n+\varepsilon^{-1}$ of the items selected under the tilted law lie, in expectation, in a progression of bounded rank. We find such a progression by sampling and lattice reduction, count the weights in it with the Fourier machinery, and add back the remaining weights through a degree-truncated inclusion--exclusion whose correction terms are estimated by sampling.</summary>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
@@ -3650,20 +3690,33 @@
     </author>
   </entry>
   <entry>
-    <id>http://arxiv.org/abs/2611.41829v1</id>
-    <title>Complete $0.6477$-EFX Allocations in Strongly Polynomial Time</title>
-    <updated>2026-11-30T18:31:13Z</updated>
-    <link href="https://arxiv.org/abs/2611.41829v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2611.41829v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We show that a complete $α$-EFX allocation always exists for agents with non-negative additive valuations, where $α\approx 0.647799$ is the unique real root of $2x^3-2x^2+2x-1=0$. This improves upon the previously known guarantee of $(\sqrt{5}-1)/2$ for an arbitrary number of agents. Moreover, we give a strongly polynomial-time algorithm for computing such an allocation.
-  Our approach uses a maximum-product matching and an associated rescaling of the valuations. By constructing three-good bundles whose two unmatched goods alone guarantee sufficient utility to their owners, we are able to reassign matched goods and obtain a partial $α$-EFX allocation in which every agent values all but at most one unassigned good at no more than $(1/α-1)$ times the value of their own bundle. We then develop a generalisation of envy-cycle elimination that allows decreases in agents' utilities and the return of previously assigned goods to the unassigned pool, while preserving $α$-EFX and ensuring termination in a polynomial number of steps.
-  The proof was developed using GPT-6.2 Astra in Codex. The existence theorem has been formally verified using Lean~4.24.0. The formalisation is available at https://github.com/severus-tux/alpha_efx_lean .</summary>
+    <id>http://arxiv.org/abs/2611.41829v2</id>
+    <title>$1/\sqrt{2}$-EFX Allocations Exist</title>
+    <updated>2026-12-14T18:21:16Z</updated>
+    <link href="https://arxiv.org/abs/2611.41829v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.41829v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the fair allocation of indivisible goods among agents with additive valuations. An allocation is envy-free up to any good (EFX) if no agent envies another agent's bundle once any single good is removed from it. For $α\le1$, an allocation is $α$-EFX if every agent values her own bundle at least $α$ times her value for any other agent's bundle with any single good removed. For any number of agents with additive valuations, the best previous guarantee was $(\sqrt5-1)/2\approx0.618$. We prove that for any number of agents with nonnegative additive valuations, a complete $1/\sqrt2$-EFX allocation always exists, and that for rational valuations one can be computed in strongly polynomial time.</summary>
     <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
     <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
     <published>2026-11-30T18:31:13Z</published>
     <arxiv:primary_category term="cs.GT"/>
     <author>
+      <name>Mahyar Afshinmehr</name>
+    </author>
+    <author>
+      <name>Georgios Amanatidis</name>
+    </author>
+    <author>
+      <name>Arash Ashuri</name>
+    </author>
+    <author>
       <name>Vishwa Prakash HV</name>
+    </author>
+    <author>
+      <name>Christodoulos Santorinaios</name>
+    </author>
+    <author>
+      <name>Nicholas Teh</name>
     </author>
   </entry>
   <entry>
