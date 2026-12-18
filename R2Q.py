@@ -2,9 +2,15 @@
 
 import json
 import os
+from pathlib import Path
 import re
+from urllib.parse import quote, unquote
 
 import pyperclip  # type: ignore[import]
+
+
+REPO_ROOT = Path(__file__).resolve().parent
+GITHUB_RAW_BASE_URL = "https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/"
 
 
 def get_target_directory(date_str, base_dir):
@@ -193,7 +199,13 @@ def process_lines(lines, links, target_dir):
                     link = next(link for link in links if alt == link["alt"])
                     src = link["src"]
                 else:
-                    raise ValueError(f"Image not found: {alt=}, {url=}")
+                    image_path = (Path(target_dir) / unquote(url)).resolve()
+                    if not image_path.is_file() or not image_path.is_relative_to(REPO_ROOT):
+                        raise ValueError(f"Image not found: {alt=}, {url=}")
+                    # Unregistered local images use this repository's public Raw view.
+                    # https://docs.github.com/en/repositories/working-with-files/using-files/viewing-and-understanding-files
+                    relative_path = image_path.relative_to(REPO_ROOT).as_posix()
+                    src = GITHUB_RAW_BASE_URL + quote(relative_path, safe="/")
                 image_tag = f'<img width=100% src="{src}" alt="{alt}">'
                 line = line[:start_idx] + image_tag + line[end_idx:]
                 search_start = start_idx + len(image_tag)

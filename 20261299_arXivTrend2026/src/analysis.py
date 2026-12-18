@@ -164,6 +164,7 @@ def analyze_category(category):
     overview = output / "overview"
     overview.mkdir(exist_ok=True)
     plot_selected(ranked, windows, overview, category)
+    plot_selected(ranked, windows, overview, category, mobile=True)
     plot_corpus_volume(monthly, overview, category)
     plot_cooccurrence(category, papers, aliases, ranked, windows[0])
     if category == "math.OC":

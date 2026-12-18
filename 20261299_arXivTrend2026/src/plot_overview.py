@@ -26,20 +26,25 @@ def japanese_font():
     raise RuntimeError("日本語フォントが見つかりません。FONT_FAMILIESに既存フォントを指定してください")
 
 
-def plot_selected(rows, windows, output, category):
+def plot_selected(rows, windows, output, category, *, mobile=False):
     import matplotlib
     from matplotlib import pyplot as plt
     from matplotlib.lines import Line2D
     from matplotlib.patches import Patch
 
     family = japanese_font()
-    groups = [rows[start:start + 25] for start in range(0, len(rows), 25)]
+    # Keep the full report and add a narrower, three-row figure for the article.
+    if mobile:
+        rows = rows[:30]
+    terms_per_row = 10 if mobile else 25
+    groups = [rows[start:start + terms_per_row]
+              for start in range(0, len(rows), terms_per_row)]
     # Proportional axes heights preserve the same physical height per paper.
     # Reserve a fixed count margin for the count labels.
     limits = [50 * math.ceil((max(max(r["直近12か月件数"], r["直前12か月件数"])
                                  for r in group) + 50) / 50) for group in groups]
     with matplotlib.rc_context({"font.family": [family], "axes.unicode_minus": False}):
-        figure, axes = plt.subplots(len(groups), 1, figsize=(28, 24), height_ratios=limits,
+        figure, axes = plt.subplots(len(groups), 1, figsize=(10, 21) if mobile else (28, 24), height_ratios=limits,
                                     squeeze=False, layout="constrained")
         try:
             for panel, axis in enumerate(axes[:, 0]):
@@ -68,17 +73,20 @@ def plot_selected(rows, windows, output, category):
                 axis.grid(axis="y", alpha=0.22, zorder=0)
                 axis.spines[["top", "right"]].set_visible(False)
             scope = category + (" (制御系は除外)" if category in CONTROL_CATEGORIES else "")
+            separator = "\n" if mobile else " / "
             figure.suptitle(
                 f"{scope}の2-gram件数 TOP{len(rows)}\n"
-                f"対象期間 {windows[0][0]}〜{windows[0][-1]} / "
+                f"対象期間 {windows[0][0]}〜{windows[0][-1]}{separator}"
                 f"前年同期 {windows[1][0]}〜{windows[1][-1]}",
-                fontsize=35)
+                fontsize=24 if mobile else 35)
             figure.legend(handles=[Patch(facecolor=BASE, label="対象期間の件数"),
                                    Patch(facecolor=INCREASE, label="前年から増えた部分"),
                                    Patch(facecolor="none", edgecolor=DECREASE, hatch="////", label="前年から減った部分"),
                                    Line2D([0], [0], color="#263238", linewidth=1.3, label="前年同期の件数")],
-                          loc="outside lower center", ncol=4, fontsize=35)
-            figure.savefig(output / "selected_changes.png", dpi=180)
+                          loc="outside lower center", ncols=2 if mobile else 4,
+                          fontsize=18 if mobile else 35)
+            filename = "selected_changes_top30.png" if mobile else "selected_changes.png"
+            figure.savefig(output / filename, dpi=180)
         finally:
             plt.close(figure)
 

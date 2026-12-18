@@ -1,32 +1,34 @@
 # arXivの2026年のトレンドを集計する
 
-## 概要
+本記事は、[数理最適化 Advent Calendar 2026](https://qiita.com/advent-calendar/2026/mathematical-optimization) の18日目の記事です。
 
-[arXivの利用規約](https://info.arxiv.org/help/api/tou.html)に則り、
-arXivのAPIを使い、指定分類の論文の件数と共起語句を集計する。
-また、その結果をもとに、共起クラスター図を生成する。
-そして、各クラスターに関して、どのような話題が多かったか、分野としてどのような進展が得られたのかを概観する。
+数理最適化は、数学上の理論としての最適化を主に指し、実用的な道具としても活躍する一方で、基礎的な研究分野としても発展しています。
+2026年、研究分野としての数理最適化では、どのようなことが話題になっていたのでしょうか。
+本記事はそれを調べ、いくつかの話題などを紹介することを目的とします。
 
-なお、集計等に利用したコードは、[本レポジトリ](https://github.com/HirokiHamaguchi/QiitaArticles/tree/main/20261299_arXivTrend2026)に置いてある。
+## 方法
 
-## 対象分類と期間
+研究における話題を調べるには、近年の論文を調べるのが自然です。
+一部の方はご存じかも知れませんが、理系の理論的な論文の殆どは、arXivと呼ばれるサイトにまずはアップロードされます。
+ここではそのarXivにある数理最適化に関する論文の件数と、その概要によく出てくる言葉を集計しました。
+なお、利用したコードは[こちらのレポジトリ](https://github.com/HirokiHamaguchi/QiitaArticles/tree/main/20261299_arXivTrend2026)にあります。
+
+集計方法については、以下の詳細に記してありますので、興味のある方はご覧ください。
+
+大事な点としては、数理最適化は主に
+
+* 連続最適化 (変数が実数などの、連続値を取る最適化問題)
+* 離散最適化 (変数が整数などの、離散値を取る最適化問題)
+
+<details>
+<summary>詳細</summary>
+
+今回はarXiv APIを使い、[利用規約](https://info.arxiv.org/help/api/tou.html)に則り、
 
 対象は**主分類math.OCとcs.DS、2020年1月〜2026年11月**。
-
-各論文の初回投稿日時(UTC)を基準に集計する。
-
 math.OCは最適化と制御、cs.DSはデータ構造とアルゴリズム解析の分類である。
 分類の定義は[arXiv公式の分類表](https://arxiv.org/category_taxonomy)による。
 以下のmath.OCの集計では、指定語句に一致する制御系論文を除いている。
-
-月別件数は以下の通り。
-
-![math.OC 月別件数](results/2026-11-rolling12-math-oc/overview/corpus_volume.png)
-![cs.DS 月別件数](results/2026-11-rolling12-cs-ds/overview/corpus_volume.png)
-
-生成AIの影響か、近年は特に件数が急増している。
-
-## 直近のTOP100の変化
 
 以下の手順で、直近のTOP100の変化を集計した。
 比較する期間は、直近2025年12月〜2026年11月と、直前2024年12月〜2025年11月。
@@ -38,73 +40,791 @@ math.OCは最適化と制御、cs.DSはデータ構造とアルゴリズム解�
 5. `src/analysis_config.py`の一般表現・定型句を除く。
 6. 直近12か月に20件以上ある語句から、件数順に100語句を選ぶ。同数では語句の辞書順とする。
 
-math.OCの対象論文数は前年期間の3,269件から4,412件へ35.0%増、cs.DSは1,498件から2,741件へ83.0%増だった。
-いずれも要旨が空でない論文を数える。
+</details>
 
-結果は以下の通りである。
+## 結果
 
-![math.OC TOP100](results/2026-11-rolling12-math-oc/overview/selected_changes.png)
-![cs.DS TOP100](results/2026-11-rolling12-cs-ds/overview/selected_changes.png)
+### 月別件数
 
-## 共起クラスター図
+![math.OC 月別件数](results/2026-11-rolling12-math-oc/overview/corpus_volume.png)
 
+![cs.DS 月別件数](results/2026-11-rolling12-cs-ds/overview/corpus_volume.png)
 
-### math.OCの話題のまとまり
+<!-- 図と表の再生成: uv run --offline --no-sync --no-python-downloads python 20261299_arXivTrend2026/script/update_overview.py -->
+<!-- trend-overview:begin -->
 
-15群の主な語句と、その語句から読める話題を整理する。群の番号は上の図と対応する。
-語句数は論文数ではなく、各群に入ったTOP100語句の数である。
+## 直近のTOP30の変化
 
-| 群 | 語句数 | 主な語句 | 話題の読み取り |
-| --- | ---: | --- | --- |
-| C1 | 3 | `bilevel optimization`, `lower level`, `optimality condition` | 二段階最適化と下位問題の最適性条件 |
-| C2 | 12 | `mixed integer`, `integer programming`, `linear programming` | 混合整数・線形計画と組合せ最適化 |
-| C3 | 4 | `optimal solution`, `optimal value`, `solution set` | 最適解集合と目的値 |
-| C4 | 1 | `special case` | 特殊な場合 |
-| C5 | 6 | `robust optimization`, `distributionally robust`, `optimal transport` | ロバスト最適化と分布の不確実性 |
-| C6 | 1 | `one dimensional` | 単独の次元に関する表現 |
-| C7 | 3 | `stochastic optimization`, `optimization algorithm`, `optimization model` | 確率的最適化を含む広いモデル・手法の表現 |
-| C8 | 4 | `machine learning`, `neural network`, `gradient based` | 機械学習と勾配に基づく計算 |
-| C9 | 3 | `least square`, `low rank`, `computational cost` | 最小二乗・低ランク構造と計算コスト |
-| C10 | 1 | `closed form` | 閉形式を表す単独語句 |
-| C11 | 37 | `convergence rate`, `lower bound`, `oracle complexity`, `last iterate` | 凸・非凸最適化の収束解析と計算量 |
-| C12 | 3 | `error bound`, `feasible set`, `convex set` | 実行可能集合と誤差評価 |
-| C13 | 7 | `continuous time`, `dynamical system`, `closed loop` | 連続・離散時間の力学系的な記述 |
-| C14 | 5 | `dynamic programming`, `markov decision`, `value function` | 動的計画法と意思決定過程 |
-| C15 | 10 | `variational inequality`, `nash equilibrium`, `proximal point` | 変分不等式・均衡と近接点法など |
+上位30語句を10位ずつ3段に分けて示す。
 
-最も大きいC11には37語句が入り、勾配法の収束率、停留点、オラクル計算量、上下界が同じ群にまとまった。
-この中の`lower bound`を次節で詳しく見る。
+![math.OC TOP30](results/2026-11-rolling12-math-oc/overview/selected_changes_top30.png)
 
-### cs.DSの話題のまとまり
+![cs.DS TOP30](results/2026-11-rolling12-cs-ds/overview/selected_changes_top30.png)
 
-cs.DSは12群に分けた。語句の共起からは、グラフ問題、近似、計算量、データ構造、上下界、オンライン計算などのまとまりが見える。
+### TOP100一覧
 
-| 群 | 語句数 | 主な語句 | 話題の読み取り |
-| --- | ---: | --- | --- |
-| C1 | 4 | `independent set`, `bipartite graph`, `maximum matching` | 独立集合とマッチングなどのグラフ問題 |
-| C2 | 7 | `maximum degree`, `spanning tree`, `connected component` | 次数制約・連結性・全域木 |
-| C3 | 14 | `fixed parameter`, `parameterized complexity`, `fpt algorithm` | パラメータ化計算量とグラフ問題 |
-| C4 | 11 | `polynomial time`, `np hard`, `time hypothesis` | 実行時間と計算困難性 |
-| C5 | 15 | `approximation algorithm`, `approximation ratio`, `submodular function` | 近似保証と組合せ最適化 |
-| C6 | 4 | `exact algorithm`, `linear program`, `logarithmic factor` | 厳密解法や計算量に関する語句 |
-| C7 | 12 | `shortest path`, `matrix multiplication`, `fine grained` | 最短路・行列積と詳細な計算量解析 |
-| C8 | 4 | `linear time`, `dynamic programming`, `time complexity` | 動的計画法と線形時間計算 |
-| C9 | 11 | `data structure`, `query time`, `fully dynamic`, `nearest neighbor` | 動的データ構造・問合せ・近傍探索 |
-| C10 | 2 | `query complexity`, `one sided` | 問合せ計算量と片側性を表す語句 |
-| C11 | 8 | `lower bound`, `upper bound`, `streaming algorithm`, `differential privacy` | ストリーミングやプライバシーに関する上下界 |
-| C12 | 8 | `online algorithm`, `competitive ratio`, `randomized algorithm` | オンライン・ランダム化手法と競合比 |
+各分類の語句を直近12か月の件数順に並べる。
 
-`lower bound`は659件で1位だった。C11には`upper bound`や`matching lower`も入り、
-可能な性能とその限界を比較する語彙がまとまっている。
-C5の近似保証、C9の問合せ・更新時間、C12の競合比は、評価する性能指標の違いとして読める。
+| 順位 | math.OC | cs.DS |
+| ---: | --- | --- |
+| 1 | convergence rate | lower bound |
+| 2 | lower bound | polynomial time |
+| 3 | mixed integer | worst case |
+| 4 | objective function | approximation algorithm |
+| 5 | second order | running time |
+| 6 | large scale | upper bound |
+| 7 | strongly convex | np hard |
+| 8 | worst case | randomized algorithm |
+| 9 | gradient descent | competitive ratio |
+| 10 | convex optimization | data structure |
+| 11 | upper bound | deterministic algorithm |
+| 12 | primal dual | constant factor |
+| 13 | stationary point | linear time |
+| 14 | optimal solution | approximation ratio |
+| 15 | convergence guarantee | directed graph |
+| 16 | step size | undirected graph |
+| 17 | linear convergence | high probability |
+| 18 | real world | special case |
+| 19 | machine learning | shortest path |
+| 20 | stochastic gradient | fixed parameter |
+| 21 | linear programming | real world |
+| 22 | neural network | maximum degree |
+| 23 | convex function | online algorithm |
+| 24 | closed form | independent set |
+| 25 | continuous time | vertex cover |
+| 26 | global convergence | query time |
+| 27 | integer linear | approximation guarantee |
+| 28 | error bound | vertex set |
+| 29 | linear program | bipartite graph |
+| 30 | fixed point | np complete |
+| 31 | mean field | spanning tree |
+| 32 | optimization algorithm | approximation scheme |
+| 33 | differential equation | dynamic programming |
+| 34 | optimal transport | approximation factor |
+| 35 | feasible set | factor approximation |
+| 36 | function value | weighted graph |
+| 37 | nonconvex optimization | near linear |
+| 38 | decision making | planar graph |
+| 39 | line search | parameter tractable |
+| 40 | value function | query complexity |
+| 41 | discrete time | edge weight |
+| 42 | complexity bound | metric space |
+| 43 | optimality condition | update time |
+| 44 | strong convexity | logarithmic factor |
+| 45 | variational inequality | matching lower |
+| 46 | special case | time complexity |
+| 47 | stochastic optimization | exponential time |
+| 48 | convex objective | uniformly random |
+| 49 | data driven | vertex graph |
+| 50 | high dimensional | matrix multiplication |
+| 51 | oracle complexity | competitive algorithm |
+| 52 | convergence analysis | greedy algorithm |
+| 53 | dynamical system | exact algorithm |
+| 54 | least square | parameterized complexity |
+| 55 | smooth convex | streaming algorithm |
+| 56 | constrained optimization | deterministic polynomial |
+| 57 | polynomial time | optimal solution |
+| 58 | iteration complexity | linear programming |
+| 59 | robust optimization | processing time |
+| 60 | finite horizon | unweighted graph |
+| 61 | lipschitz continuous | connected component |
+| 62 | optimal value | random order |
+| 63 | high probability | fine grained |
+| 64 | integer programming | minimum cost |
+| 65 | computational cost | minimum number |
+| 66 | convex set | submodular function |
+| 67 | finite dimensional | fully dynamic |
+| 68 | nash equilibrium | single source |
+| 69 | hilbert space | all pair |
+| 70 | np hard | fpt algorithm |
+| 71 | objective value | maximum weight |
+| 72 | augmented lagrangian | computational complexity |
+| 73 | saddle point | constant time |
+| 74 | real time | linear program |
+| 75 | dynamic programming | free graph |
+| 76 | one dimensional | differential privacy |
+| 77 | decision process | high dimensional |
+| 78 | markov decision | simple graph |
+| 79 | linear quadratic | connected graph |
+| 80 | bilevel optimization | dominating set |
+| 81 | logarithmic factor | local search |
+| 82 | low rank | maximum matching |
+| 83 | optimization model | bounded degree |
+| 84 | optimality gap | completion time |
+| 85 | composite optimization | edge insertion |
+| 86 | finite time | maximum number |
+| 87 | multi objective | polylogarithmic factor |
+| 88 | lipschitz continuity | black box |
+| 89 | time varying | information theoretic |
+| 90 | almost sure | machine learning |
+| 91 | gradient based | minimum spanning |
+| 92 | last iterate | np hardness |
+| 93 | closed loop | one sided |
+| 94 | lower level | time hypothesis |
+| 95 | proximal gradient | additive error |
+| 96 | condition number | fixed number |
+| 97 | forward backward | combinatorial optimization |
+| 98 | proximal point | known approximation |
+| 99 | solution set | minimum weight |
+| 100 | distributionally robust | nearest neighbor |
 
-## lower boundに注目する
+<!-- trend-overview:end -->
 
-math.OCでは、要旨に`lower bound`を含む論文が前年期間の113件から362件へ、約3.2倍に増えた。
-論文全体の増加率(35.0%)を上回り、出現割合も3.5%から8.2%に上昇した。
-直近1年間の要旨の2-gram集計では2位である。
-`lower-bound`や`lower bounds`も同じ語句にまとめ、`lower boundary`は含めていない。
+lower boundに関する論文が増加したことですね。
 
+<!-- Appendixの同期: uv run --offline --no-sync --no-python-downloads python 20261299_arXivTrend2026/script/sync_optimization_words.py -->
+<!-- sourceコメントは「フォルダー | 関連する集計語句」を指定する。複数語句はセミコロンで区切る。順位・件数はtop100.csvから取得し、begin/end間を自動生成する。 -->
+<!-- optimization-words:source AugmentedLagrangianMethod | augmented lagrangian -->
+<!-- optimization-words:source BilevelOptimization | bilevel optimization -->
+<!-- optimization-words:source CompetitiveRatio | competitive ratio -->
+<!-- optimization-words:source CompositeOptimization | composite optimization -->
+<!-- optimization-words:source DifferentialPrivacy | differential privacy -->
+<!-- optimization-words:source ExponentialTimeHypothesis | exponential time; time hypothesis -->
+<!-- optimization-words:source FineGrainedComplexity | fine grained -->
+<!-- optimization-words:source FixedParameterTractability | fixed parameter; parameter tractable; parameterized complexity; fpt algorithm; vertex cover -->
+<!-- optimization-words:source FixedPoint | fixed point -->
+<!-- optimization-words:source HilbertSpace | hilbert space -->
+<!-- optimization-words:source MarkovDecisionProcess | markov decision; decision process -->
+<!-- optimization-words:source NashEquilibriumProblem | nash equilibrium -->
+<!-- optimization-words:source OptimalTransport | optimal transport -->
+<!-- optimization-words:source ProximalGradient | proximal gradient; forward backward -->
+<!-- optimization-words:source ProximalPointAlgorithm | proximal point -->
+<!-- optimization-words:source PTAS | approximation scheme -->
+<!-- optimization-words:source SaddlePointProblem | saddle point -->
+<!-- optimization-words:source StreamingAlgorithm | streaming algorithm -->
+<!-- optimization-words:source SubmodularFunction | submodular function -->
+<!-- optimization-words:source VariationalInequality | variational inequality -->
+<!-- optimization-words:source WassersteinDRO | distributionally robust -->
+<!-- optimization-words:begin -->
+
+## Appendix: 頻出用語の解説
+
+以下は、[最適化関連の個人的用語集](../20260827_OptimizationWords/README.md)のうち、本記事のTOP100語句に関連する項目をまとめたものである。math.OC、cs.DSの順に、各分野の関連語句の最上位順位に沿って並べる。順位と件数は直近12か月の集計による。
+
+### Fixed Point
+
+math.OC第30位の `fixed point` (125件)に関連する。
+
+文献:
+
+https://iiduka.net/intro/researches/fixedpoint
+
+(飯塚先生のHP)
+
+<!-- ![FixedPoint_iiduka](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedPoint/iiduka.png) -->
+
+https://www.ohmsha.co.jp/book/9784274230066.html
+
+(飯塚先生の著書、7章が不動点近似法で詳しい)
+
+https://www.ism.ac.jp/~mirai/sscoke/2021/
+
+(飯塚先生の講義資料)
+
+解説:
+
+上記の「連続最適化アルゴリズム」という書籍の第7章で扱われている、$T \colon C\to C$ の不動点 $x^\ast=T(x^\ast)$ を求める問題に対する、3つの代表的反復法は以下の通りである。
+
+| 手法                             | 更新式                                 |
+| :------------------------------: | :------------------------------------: |
+| Banach の不動点近似法            | $x_{k+1}=T(x_k)$                       |
+| Krasnosel'skiĭ–Mann 不動点近似法 | $x_{k+1}=x_k+\alpha_k (T(x_k)-x_k)$    |
+| Halpern 不動点近似法             | $x_{k+1}=T(x_k)+\alpha_k (x_0-T(x_k))$ |
+
+例として $n=2$ かつ $T$ を30度回転とした場合の、各反復法の挙動を比較する。([実装](https://github.com/HirokiHamaguchi/QiitaArticles/tree/main/20260827_OptimizationWords/FixedPoint/rotation.py))
+
+![FixedPoint_rotation](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedPoint/rotation.png)
+
+### Optimal Transport
+
+math.OC第34位の `optimal transport` (118件)に関連する。
+
+文献:
+
+https://en.wikipedia.org/wiki/Transportation_theory_(mathematics)
+
+https://www.kspub.co.jp/book/detail/5305140.html
+
+(佐藤竜馬さんの『最適輸送の理論とアルゴリズム』、講談社、2023年、機械学習プロフェッショナルシリーズ)
+<br>
+
+https://speakerdeck.com/joisino/ji-jie-xue-xi-nimou-bu-ta-miip-mutameno-zui-shi-shu-song-noli-lun-toarugorizumu
+
+(佐藤竜馬さんのスライド)
+
+解説:
+
+最適輸送。一方の分布を他方へ移すときの輸送費用を最小化する。上記のスライドなどが非常に詳しい。
+
+分布ロバスト最適化（DRO）やMean-field optimizationなどで、最適化により根付いた応用がある。
+
+WassersteinDROの節などを参照のこと。
+
+### Variational Inequality
+
+math.OC第45位の `variational inequality` (102件)に関連する。
+
+文献:
+
+https://en.wikipedia.org/wiki/Variational_inequality
+
+https://www.kurims.kyoto-u.ac.jp/coss/coss2019/hayashi-lecture1.pdf
+
+(林俊介先生のスライド)
+<br>
+
+https://doi.org/10.1007/b97543
+
+(Facchinei, F. and Pang, J.-S., Finite-Dimensional Variational Inequalities and Complementarity Problems, Volume I, Springer, 2003.)
+
+![VariationalInequality_Variational-Inequality-Natural-Map](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/VariationalInequality/Variational-Inequality-Natural-Map.png)
+
+(この画像は、上記の本を輪読した時に作成した図)
+
+解説:
+
+日本語では変分不等式。集合 $K\subseteq\mathbb R^n$ と写像 $F \colon K\to\mathbb R^n$ に対して、
+
+$$
+x^\star\in K,\qquad
+\langle F(x^\star),x-x^\star\rangle\ge0
+\quad\text{for all }x\in K
+$$
+
+を満たす点を探す問題。
+
+$-F$ を力のベクトル場とみなすと、集合の制約の下での釣り合いとして解釈できる。
+$K$ が非空の閉凸集合なら、射影 $\Pi_K$ を使ったnatural map $F_K^{\mathrm{nat}}(x)=x-\Pi_K(x-F(x))$ の零点を探す問題として表せる(上図参照)。
+
+$K$ が凸集合で、$f$ が微分可能な凸関数なら、$F=\nabla f$ とした条件は $K$ 上での $f$ の最小化の最適性条件になる。
+ただし、一般の $F$ が何らかの関数の勾配とは限らないので、変分不等式は最適化より広い問題を扱える。
+
+最適化の教科書の著者としても目にする、福島雅夫先生や山下信雄先生などがこの分野では有名。
+
+### Nash Equilibrium Problem
+
+math.OC第68位の `nash equilibrium` (88件)に関連する。
+
+文献:
+
+https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%83%E3%82%B7%E3%83%A5%E5%9D%87%E8%A1%A1
+
+![NashEquilibriumProblem_Wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/NashEquilibriumProblem/Wiki.png)
+
+出典: [Wikipedia contributors](<https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%83%E3%82%B7%E3%83%A5%E5%9D%87%E8%A1%A1>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf#page=237
+
+(Section 5.2.5: Mixed strategies for matrix gamesあたりなどがやや関連している)
+
+https://palomar.home.ece.ust.hk/papers/2010/ScutariPalomaFacchineiPang_SPMag2010_VI.pdf
+
+(Scutari, G., Palomar, D. P., Facchinei, F. and Pang, J.-S., Convex Optimization, Game Theory, and Variational Inequality Theory, IEEE Signal Processing Magazine, 27(3):35–49, 2010. 以下は「Nash Equilibrium Problems」の定式化からの引用)
+
+![NashEquilibriumProblem_Convex-Optimization,-Game-Theory,-and-Variational-Inequality-Theory-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/NashEquilibriumProblem/Convex-Optimization%2C-Game-Theory%2C-and-Variational-Inequality-Theory-1.png)
+
+![NashEquilibriumProblem_Convex-Optimization,-Game-Theory,-and-Variational-Inequality-Theory-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/NashEquilibriumProblem/Convex-Optimization%2C-Game-Theory%2C-and-Variational-Inequality-Theory-2.png)
+
+解説:
+
+ゲーム理論でなじみ深いナッシュ均衡。
+意外に最適化と関わりがあり、変分不等式や鞍点問題などに密接する。
+上記の定式化では、各プレイヤーが他のプレイヤーの戦略を固定して、自分の目的関数を最小化する。その最適性条件を全プレイヤーについて同時に満たす点が均衡となる。各プレイヤーの実行可能集合が非空の閉凸集合で、目的関数が自分の変数について微分可能かつ凸なら、その最適性条件をまとめて変分不等式として表せる。
+あまり詳しくないので、今後追記予定。
+
+### Hilbert Space
+
+math.OC第69位の `hilbert space` (86件)に関連する。
+
+文献:
+
+https://en.wikipedia.org/wiki/Hilbert_space
+
+https://mathlandscape.com/hilbert/
+
+解説:
+
+ヒルベルト空間は、実または複素内積空間であって、さらに内積によって誘導されるノルム $\|x\|=\sqrt{\langle x,x\rangle}$ に関して完備距離空間をなす(Cauchy列が収束する)ものを指す。
+要は完備内積空間。
+
+|            | ノルム       | 内積           |
+| ---------- | ------------ | -------------- |
+| 完備性なし | ノルム空間   | 内積空間       |
+| 完備性あり | バナッハ空間 | ヒルベルト空間 |
+
+ヒルベルト空間上での最適化も数多く研究されている。
+
+### Augmented Lagrangian Method
+
+math.OC第72位の `augmented lagrangian` (83件)に関連する。
+
+文献:
+
+https://en.wikipedia.org/wiki/Augmented_Lagrangian_method
+
+![AugmentedLagrangianMethod_Wiki-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/AugmentedLagrangianMethod/Wiki-1.png)
+
+出典: [Wikipedia contributors](<https://en.wikipedia.org/wiki/Augmented_Lagrangian_method>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+![AugmentedLagrangianMethod_Wiki-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/AugmentedLagrangianMethod/Wiki-2.png)
+
+出典: [Wikipedia contributors](<https://en.wikipedia.org/wiki/Augmented_Lagrangian_method>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+解説:
+
+拡張ラグランジュ関数法とも。ADMMはこの亜種。
+
+### Saddle-Point Problem
+
+math.OC第73位の `saddle point` (83件)に関連する。
+
+文献:
+
+https://en.wikipedia.org/wiki/Saddle_point
+
+https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf
+
+(Boyd, S. and Vandenberghe, L., Convex Optimization, Cambridge University Press, 2004, Section 5.4.2より、鞍点の定義を引用)
+
+![SaddlePointProblem_Convex-Optimization](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/SaddlePointProblem/Convex-Optimization.png)
+
+解説:
+
+日本語では鞍点問題。鞍点とは要するに以下のような点のこと。
+
+![SaddlePointProblem_Saddle-Point](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/SaddlePointProblem/Saddle-Point.png)
+
+上記にあるConvex Optimizationという教科書の定義を満たす鞍点が存在するとき、
+
+$$
+\sup_{z\in Z}\inf_{w\in W}f(w,z)=\inf_{w\in W}\sup_{z\in Z}f(w,z)
+$$
+
+が成立しており、いかにもmin-max問題っぽい雰囲気を感じられる。
+そして、zero-sum gameのような設定を考えると、互いに相手の戦略に対して最適戦略を選択した結果が鞍点になり、Nash均衡などとの結びつきも理解できる。
+
+### Markov Decision Process
+
+math.OC第77位の `decision process` (78件)、math.OC第78位の `markov decision` (78件)に関連する。
+
+文献:
+
+https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%B3%E3%83%95%E6%B1%BA%E5%AE%9A%E9%81%8E%E7%A8%8B
+
+![MarkovDecisionProcess_wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/MarkovDecisionProcess/wiki.png)
+
+出典: [Wikipedia contributors](<https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%B3%E3%83%95%E6%B1%BA%E5%AE%9A%E9%81%8E%E7%A8%8B>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 画像: [Markov Decision Process.svg](<https://commons.wikimedia.org/wiki/File:Markov_Decision_Process.svg>) / waldoalvarez / [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>)。
+
+解説:
+
+Markov Processの拡張。行動と報酬が追加されている。
+いくつか定義があるようだが、Wikiでは以下の4つ組で定義されている:
+
+- 状態空間S (システムや環境が取り得る状態の全体)
+- 行動空間A (通常の状態遷移ではない。行動 $a \in A$ を取ると、次にどの状態へ遷移するか、という確率が変化する。行動と遷移は100%で結びついている訳ではない)
+- 遷移関数T (状態 $s_t$ で行動 $a_t$ を取った時に状態 $s_{t+1}$ に遷移するのは何%か? を定める)
+- 報酬関数R (いくつか定義があるようだが、状態 $s_t$ で行動 $a_t$ を取った時の期待利得がいくらか。報酬は遷移先ごとに定まる定義もある)
+
+基本的には動的計画法で解くが、線形計画法や混合整数線形計画法で解くこともあるらしく、こちらはより複雑な設定への対処や数学的な理解などが主目的のようである。
+
+### Bilevel Optimization
+
+math.OC第80位の `bilevel optimization` (76件)に関連する。
+
+文献:
+
+https://en.wikipedia.org/wiki/Bilevel_optimization
+
+https://link.springer.com/book/10.1007/978-1-4757-2836-1
+
+(Bard, J. F., Practical Bilevel Optimization: Algorithms and Applications, Springer, 1998. 以下は上位・下位問題の定式化からの引用)
+
+![BilevelOptimization_Practical-Bilevel-Optimization-Algorithms-and-Applications](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/BilevelOptimization/Practical-Bilevel-Optimization-Algorithms-and-Applications.png)
+
+https://qiita.com/wilier/items/02c1d555fb8f0cb49840
+
+(生物学関連の応用例。「細胞成長を目的関数としたときの最適なフラックス分布」を求めているよう。)
+
+解説:
+
+日本語では[2段階最適化](https://aip.riken.jp/uploads/fecafa5af37d3bb3c72bb9f4c133bc89.pdf)や[2段階計画](https://www.ism.ac.jp/~mirai/opta/seminar01.html)、[2レベル計画](https://orsj.org/wp-content/or-archives50/pdf/a_s/1998_156.pdf)と呼ばれているようである。
+
+上記画像のように、上位問題が $x$ を選び、その $x$ に対する下位問題の最適解が $y$ でなければならない。 argminで書かれることもある。
+
+例えばハイパーパラメータ選択では、下位で訓練データに対する損失を最小化するモデルパラメータを選択し、上位で検証データに対する損失を最小化するハイパーパラメータを選択する、などの用例がある。
+
+(一見すると検証データで最適化するなんてダメでは? と思うが、通常のグリッドサーチの代替と考えたり、上位でも正則化を入れたり適切に設計したりして過学習を防げば、自然であろう。)
+
+### Composite Optimization
+
+math.OC第85位の `composite optimization` (74件)に関連する。
+
+文献:
+
+https://doi.org/10.1137/1.9781611974997
+
+(Beck, A., First-Order Methods in Optimization, SIAM, 2017. Section 10.1などが詳しい。)
+<br>
+
+https://en.wikipedia.org/wiki/Proximal_gradient_methods_for_learning
+
+(関連記事。滑らかな項と非滑らかな項の和を最小化する設定を扱う。)
+
+解説:
+
+基本的には以下の加法的複合問題を指し、$f$ の勾配と $g$ の近接作用素を用いて最適化を行う:
+
+$$
+\min_x f(x)+g(x).
+$$
+
+例えばLassoの目的関数は
+
+$$
+\frac12\|Ax-b\|^2+\tau\|x\|_1
+$$
+
+で、典型的な滑らかな $f$ と、非滑らかな正則化項 $g$ で記述出来る。
+
+一方で、必ずしも上記の加法的だけを指すとは限らず、別形式の用例もある。
+
+[convex composite optimization](https://epubs.siam.org/doi/10.1137/140993090):
+
+$$
+\min_x h(F(x)).
+$$
+
+[multi-term composite optimization](https://proceedings.mlr.press/v70/shen17b.html):
+
+$$
+\min_x f(x) + \sum_{i=1}^m g_i(x).
+$$
+
+[multilevel composite optimization](https://epubs.siam.org/doi/10.1137/20M1312952):
+
+$$
+\min_x f_1(x, f_2(x, \dots f_{M-1}(x, f_M(x))\dots)).
+$$
+
+Fully composite optimizationの節も参考のこと。
+
+### Proximal Gradient
+
+math.OC第95位の `proximal gradient` (68件)、math.OC第97位の `forward backward` (67件)に関連する。
+
+文献:
+
+https://en.wikipedia.org/wiki/Proximal_gradient_methods_for_learning
+
+https://doi.org/10.1137/1.9781611974997
+
+(Chapter 10: The Proximal Gradient Method)
+<br>
+
+https://qiita.com/hari64/items/f05fea3f9142826c1031
+
+(私の記事)
+
+解説:
+
+日本語では近接勾配。微分可能な凸関数 $f$ と、非滑らかでもよい閉凸関数 $g$ の和を最小化するとき、ある $\lambda>0$ に対して
+
+$$
+x_{k+1}=\operatorname{prox}_{\lambda g}\bigl(x_k-\lambda\nabla f(x_k)\bigr)
+$$
+
+と更新する。詳しくは[私の記事](https://qiita.com/hari64/items/f05fea3f9142826c1031)などを見て下さい。
+
+### Proximal Point Algorithm
+
+math.OC第98位の `proximal point` (67件)に関連する。
+
+文献:
+
+https://stanford.edu/~boyd/papers/pdf/prox_algs.pdf
+
+https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ProximalGradientMethod.html
+
+解説:
+
+近接点法。凸関数 $f$ の最小化問題を以下の反復で解く:
+
+$$
+x_{k+1}=\mathop{\mathrm{prox}}_{\lambda_k f}(x_k) =\mathop{\mathrm{argmin}}_x
+\left\{f(x)+\frac{1}{2\lambda_k}\|x-x_k\|^2\right\}, \qquad \lambda_k>0.
+$$
+
+$f$ が微分可能な場合、$x_{k+1} = x_k-\lambda_k\nabla f(x_{k+1})$ という陰的な更新になる。
+
+Proximal Gradient Descentは、$f+g$ に対して、
+
+$$
+x_{k+1}=\mathop{\mathrm{prox}}_{\lambda_k g}(x_k-\lambda_k\nabla f(x_k)), \qquad \lambda_k>0.
+$$
+
+としていたので、それと比べると分かりやすい。要は $f=0$ の場合にあたる。
+
+### Wasserstein DRO
+
+math.OC第100位の `distributionally robust` (65件)に関連する。
+
+文献:
+
+https://arxiv.org/pdf/2608.18123
+
+![WassersteinDRO_Learning-the-Center-and-Radius-of-Wasserstein-Ambiguity-Sets-for-Data-Driven-Decision-Making](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Learning-the-Center-and-Radius-of-Wasserstein-Ambiguity-Sets-for-Data-Driven-Decision-Making.png)
+
+https://doi.org/10.1007/s10107-017-1172-1
+
+(上記の Esfahani and Kuhn (2018) にあたる)
+
+Mohajerin Esfahani, P., Kuhn, D. Data-driven distributionally robust optimization using the Wasserstein metric: performance guarantees and tractable reformulations. Math. Program. 171, 115–166 (2018). https://doi.org/10.1007/s10107-017-1172-1
+
+(この論文はOpen Access、[CC BY 4.0](http://creativecommons.org/licenses/by/4.0/))
+
+![WassersteinDRO_Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-1.png)
+
+![WassersteinDRO_Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-2.png)
+
+![WassersteinDRO_Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-3](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-3.png)
+
+解説:
+
+Wasserstein DROは、経験分布などを中心、Wasserstein距離を半径とする分布の曖昧性集合を考え、その中の最悪分布に対して意思決定を最適化する手法。
+頑健性があって偉い。
+
+### Competitive Ratio
+
+cs.DS第9位の `competitive ratio` (175件)に関連する。
+
+文献:
+
+https://en.wikipedia.org/wiki/Competitive_analysis_(online_algorithm)
+
+https://en.wikipedia.org/wiki/Ski_rental_problem
+
+https://www.kurims.kyoto-u.ac.jp/coss/coss2021/kawase-lecture.pdf
+
+(河瀬康志先生の発表資料、以下の説明はこちらに基づく)
+
+解説:
+
+最小化問題について、個別のインスタンスに対する競合比は、入力列 $\sigma$、オンラインアルゴリズム $\mathrm{ALG}$, 最適オフラインアルゴリズム $\mathrm{OPT}$ に対し、出力の目的関数値の比として定義され、一般的な競合比は、そのsupとして定義される:
+
+$$
+\sup_\sigma \frac{\mathrm{obj}(\mathrm{ALG}(\sigma))}{\mathrm{obj}(\mathrm{OPT}(\sigma))}.
+$$
+
+上記のWikipediaにもある、Ski Rental Problemを見ると、その意味が分かりやすい。
+
+スキーに何回行くか分からない状況で、スキー板を買うかレンタルするか、決定したい。
+レンタルすると1回にあたり1万円で、買うと5万円かかる。
+任意の決定的アルゴリズムは、$\ell$ を正の整数または $+\infty$ として、$\ell-1$ 回目までレンタルし、$\ell$ 回目に購入する、という戦略で記述できる($\ell=+\infty$ は購入せずレンタルし続ける戦略)。
+この時、各 $\sigma$ は、スキーに何回行くか? という情報 $k$ を含むインスタンスであり、$1 \leq k < \infty$ とする。
+最適オフラインアルゴリズムでは、$k < 5$ のときに毎回レンタルし、$k \geq 5$ のときに最初から購入すればよく、目的関数値は $\min(k, 5)$ となる。
+$\ell<+\infty$ なら最悪なのは $k=\ell$ の場合なので、競合比とその下界は次のように計算できる($\ell=+\infty$ の場合の競合比は $+\infty$):
+
+$$
+\sup_{k \geq 1} \frac{\mathrm{obj}(\mathrm{ALG}(k))}{\mathrm{obj}(\mathrm{OPT}(k))} = \frac{(\ell-1) + 5}{\min(\ell, 5)} \geq \frac{9}{5} = 1.8.
+$$
+
+実際、4回目までレンタルし、5回目に購入する戦略をとると、競合比は1.8となり、これが最適戦略である。
+
+こういった競合比の考え方は、各種のオンラインアルゴリズムの解析で用いられている。
+
+### Fixed-Parameter Tractability
+
+cs.DS第20位の `fixed parameter` (112件)、cs.DS第25位の `vertex cover` (92件)、cs.DS第39位の `parameter tractable` (71件)、cs.DS第54位の `parameterized complexity` (57件)、cs.DS第70位の `fpt algorithm` (45件)に関連する。
+
+文献:
+
+https://en.wikipedia.org/wiki/Parameterized_complexity
+
+解説:
+
+具体例として、頂点被覆問題を考える。頂点数 $n$ の無向グラフに対し、高々 $k$ 個の頂点を選び、すべての辺の少なくとも一方の端点を選択できるかを判定したい。
+
+この問題はNP完全であり、素朴な全探索では $\binom{n}{k}$ 通りの候補を調べる必要がある。青が選択した $k$ 頂点、オレンジが被覆されていない辺、緑が正解を表す。
+
+![FixedParameterTractability_vertex_cover_exhaustive](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedParameterTractability/vertex_cover_exhaustive.png)
+
+しかし、$k$ が十分小さい場合は効率的に解ける。未被覆の辺に着目すると、その両端の少なくとも一方は必ず選ぶ必要があるので場合分け出来る。下図では黒く太く描画した辺で場合分けをしている。探索木の深さは高々 $k$ なので、計算量は高々 $\mathcal{O}(2^k n^2)$ となる。
+
+![FixedParameterTractability_vertex_cover_branching](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedParameterTractability/vertex_cover_branching.png)
+
+この問題より、単に問題の入力サイズ $n$ だけに着目すると難しいが、その問題が持つパラメータ $k$ が十分小さい固定値だと、効率的に解ける、特に、$n$ の指数が $k$ に依存しないことがあると分かる。
+このようなパラメータに着目する計算量理論をParameterized Complexityと呼ぶ。
+
+特に、[計算可能関数](https://ja.wikipedia.org/wiki/%E8%A8%88%E7%AE%97%E5%8F%AF%E8%83%BD%E9%96%A2%E6%95%B0) $f$ を用いて、$f(k) n^{\mathcal{O}(1)}$ 時間で解けるならFixed Parameter Tractableといい、このようなパラメータ化問題のクラスをFPTと呼ぶ。
+
+### PTAS
+
+cs.DS第32位の `approximation scheme` (83件)に関連する。
+
+文献:
+
+https://en.wikipedia.org/wiki/Polynomial-time_approximation_scheme
+
+https://dl.acm.org/doi/10.1145/290179.290180
+
+(Arora, S., Polynomial Time Approximation Schemes for Euclidean Traveling Salesman and Other Geometric Problems, Journal of the ACM, 45(5):753–782, 1998. 以下はIntroductionのアルゴリズム概要からの引用)
+
+![PTAS_Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/PTAS/Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems.png)
+
+![PTAS_Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/PTAS/Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems-2.png)
+
+解説:
+
+多項式時間近似スキーム(Polynomial-Time Approximation Scheme)。近似アルゴリズムの一種。
+
+Wikiの説明の通りで、任意の $\epsilon > 0$ に対して、近似比 $1 + \epsilon$ の近似解を多項式時間で求めるアルゴリズムが存在することをいう。
+
+ただし、PTASは、問題の大きさ $n$ の多項式時間であることが必須だが、その指数に $\epsilon$ が含まれてもよい。なので、$\mathcal{O}(n^{1/\epsilon})$ などでも許される。
+
+1998年と大分古典的な結果だが、固定次元のユークリッド距離における巡回セールスマン問題は、PTASを持つ。上の引用では、空間を四分木のように分割し、各境界を横切る回数と位置を制限することで、動的計画法で扱う状態数を抑えている。近似誤差と次元を固定すれば、この状態数を抑えた探索が入力サイズの多項式時間で行える。知らない結果すぎる……
+
+### Exponential Time Hypothesis
+
+cs.DS第47位の `exponential time` (63件)、cs.DS第94位の `time hypothesis` (37件)に関連する。
+
+文献:
+
+https://en.wikipedia.org/wiki/Exponential_time_hypothesis
+
+https://doi.org/10.1006/jcss.2000.1727
+
+解説:
+
+指数時間仮説、ETHとも。
+$n$ 変数の3-SATについて、ある定数 $c>0$ が存在し、$O(2^{cn})$ 時間のアルゴリズムが存在しないという仮説。
+したがって、ETHの下では $2^{o(n)}$ 時間の3-SATアルゴリズムも存在しない。
+もしこれが正しければ、$P\ne NP$ が示される。
+
+関連するStrong Exponential Time Hypothesis (SETH) は、任意の $\varepsilon>0$ に対し、ある節幅 $k$ の $k$-SATが $O((2-\varepsilon)^n)$ 時間では解けない、というより強い仮説。
+
+2026年現在、反証が主張されており、3-SATを決定論的な $2^{o(n)}$ 時間で解くアルゴリズムを与えられるとされている。
+正しければSETHも偽になるが、$\mathrm P=\mathrm{NP}$ の解決ではないので注意。
+
+### Streaming Algorithm
+
+cs.DS第55位の `streaming algorithm` (56件)に関連する。
+
+文献:
+
+https://en.wikipedia.org/wiki/Streaming_algorithm
+
+https://en.wikipedia.org/wiki/Boyer%E2%80%93Moore_majority_vote_algorithm
+
+解説:
+
+ストリーミングアルゴリズム。
+順に到着する大量のデータを、全体を保存せず、限られた記憶量で処理する。
+通常は一回、あるいは少数回の走査で、最後に必要な統計量などを出力する。
+
+例えば平均値を求める場合、総和と件数だけを保持すればよい。
+競プロ文脈だと、[Boyer–Moore majority vote algorithm](https://en.wikipedia.org/wiki/Boyer%E2%80%93Moore_majority_vote_algorithm)が有名かも(主観)。
+
+### Fine-Grained Complexity
+
+cs.DS第63位の `fine grained` (48件)に関連する。
+
+文献:
+
+https://en.wikipedia.org/wiki/Fine_grained_complexity
+
+https://doi.org/10.1109/FOCS.2010.67
+
+(Vassilevska Williams, V. and Williams, R., Subcubic Equivalences Between Path, Matrix and Triangle Problems, FOCS, 2010。最短路・行列・三角形問題の間で、真に劣三乗時間への改善が連動することを示した基礎論文)
+
+解説:
+
+日本語では詳細計算量などと呼ばれる。
+多項式時間で解けるかどうかより細かく、例えば $\mathcal{O}(n^2)$ 時間かかる問題が $\mathcal{O}(n^{2-\varepsilon})$ 時間に改善できるのか、などを議論する。
+
+NP困難性が主に「多項式時間で解けるか」を区別するのに対し、こちらは既に多項式時間アルゴリズムがある問題にも有用。
+
+Wikipediaでは、
+
+- Strong Exponential Time Hypothesis (SETH)
+- the Orthogonal Vectors hypothesis (OV)
+- the 3-SUM hypothesis
+- the All-Pairs Shortest Paths (APSP) hypothesis
+
+のいずれかに基づいて議論されることが多いと書かれている。
+ただし、2026年現在、OV仮説以外は反証したとする報告がある。
+
+大まかには、以下のような仮説である。$\varepsilon>0$ を任意の定数とする。
+
+- SETH: ある $k \geq 3$ が存在して、$n$ 変数の $k$-SAT を $\mathcal{O}((2-\varepsilon)^n)$ 時間で解くアルゴリズムは存在しない。
+- OV: $n$ 個の $d=\omega(\log n)$ 次元ブールベクトルから直交するペアを検出する問題は、$\mathcal{O}(n^{2-\varepsilon})$ 時間では解けない。
+- 3SUM: $n$ 個の整数から和がゼロとなる3要素を検出する問題は、$\mathcal{O}(n^{2-\varepsilon})$ 時間では解けない。
+- APSP: $n$ 頂点の重み付きグラフにおける全点対最短経路問題は、$\mathcal{O}(n^{3-\varepsilon})$ 時間では解けない。
+
+### Submodular Function
+
+cs.DS第66位の `submodular function` (47件)に関連する。
+
+文献:
+
+https://ja.wikipedia.org/wiki/%E5%8A%A3%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%A9%E9%96%A2%E6%95%B0
+
+![SubmodularFunction_Wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/SubmodularFunction/Wiki.png)
+
+出典: [Wikipedia contributors](<https://ja.wikipedia.org/wiki/%E5%8A%A3%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%A9%E9%96%A2%E6%95%B0>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+https://tasusu.hatenablog.com/entry/2015/12/01/000608
+
+(プリキュアで学ぶ劣モジュラ関数、ふざけたタイトルだが、めちゃくちゃ有名)
+
+解説:
+
+劣モジュラ関数は、離散版の凸関数とも言われる。
+グラフのカット関数、行列の列の部分集合に対する階数関数、Shannonのエントロピー関数などが具体例。
+なお、通常の利得ゲームの定義では、凸ゲームの特性関数は劣モジュラではなく優モジュラである([参考: Section 2](https://link.springer.com/article/10.1007/s10479-024-06082-6))。
+
+劣モジュラ関数最小化問題も考えられて、最小カット問題が代表例。
+解法としては、楕円体法を用いた多項式時間アルゴリズムや組合せ的解法、切除平面法を用いた解法などが知られている。
+
+以上は、資料へのリンクは存在しないものの、MATCHA第2回研究会における水谷隆平さんの講演資料を参照させて頂いた。
+
+### Differential Privacy
+
+cs.DS第76位の `differential privacy` (41件)に関連する。
+
+文献:
+
+https://en.wikipedia.org/wiki/Differential_privacy
+
+https://en.wikipedia.org/wiki/Local_differential_privacy
+
+https://en.wikipedia.org/wiki/Randomized_response
+
+https://arxiv.org/abs/0903.4510
+
+https://www.cs.ucdavis.edu/~franklin/ecs289/2010/dwork_2008.pdf
+
+(Dwork, C., Differential Privacy: A Survey of Results, TAMC 2008, LNCS 4978:1–19. 以下はDefinition 1より引用)
+
+![DifferentialPrivacy_Differential-Privacy-A-Survey-of-Results](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/DifferentialPrivacy/Differential-Privacy-A-Survey-of-Results.png)
+
+解説:
+
+Differential Privacyというのがあり、これはデータのプライバシーを守りながら統計的処理を行うフレームワークのこと。
+
+Randomized Response (確率的応答法)が代表例。
+正直には答えにくいアンケートを行う。
+回答者は質問者に見えないところで、公平なコインを投げる。
+表なら、正直に答える。裏なら、もう一度公平なコインを投げ、その表裏でYes/Noを選ぶ。
+真の回答と同じ回答をする確率は $3/4$、反対の回答をする確率は $1/4$ となるので、どちらの回答からも真の回答を確定できない。
+この方法は $\varepsilon=\log 3$ の局所差分プライバシーを満たす([Dwork and Roth, The Algorithmic Foundations of Differential Privacy, Section 3.2](https://www.cis.upenn.edu/~aaroth/Papers/privacybook.pdf))。
+
+これに似たような話を、最適化で行う。データに紐づくプライバシーを守りながら、最適化を行う。
+
+<!-- optimization-words:end -->
+
+## Appendix: Lower Boundに関する話題
+
+math.OCでは、要旨に`lower bound`を含む論文が362件に増えた。
 この362件を、要旨に現れる語句から、lower boundへの言及目的で自動分類した。
 各行の判定表現が一つでもあれば1件と数え、分類間の重複を認める。
 表記統一は上の2-gram集計と共通で、論文ごとのラベル修正は行っていない。
@@ -143,8 +863,6 @@ math.OCでは、要旨に`lower bound`を含む論文が前年期間の113件か
 | 体積・反応速度・摂動応答 | 3 | [2606.01754](https://arxiv.org/abs/2606.01754), [2608.12109](https://arxiv.org/abs/2608.12109), [2610.05164](https://arxiv.org/abs/2610.05164) |
 | 混合整数計画の実行不能性 | 1 | [2611.39046](https://arxiv.org/abs/2611.39046) |
 
-[集計コード](src/analysis.py) / [判定規則](src/lower_bound_purposes.py) / [44件の要旨別メモ](#appendix-44件の要旨別メモ)
-
 同じlower boundでも、評価する量や役割は異なる。
 [高階の滑らかさと一様凸性の次数が一致する場合の下界](https://arxiv.org/abs/2611.05527)は、
 決定論的手法の問合せ数について既存の上界に一致する下界を示す。
@@ -152,275 +870,3 @@ math.OCでは、要旨に`lower bound`を含む論文が前年期間の113件か
 線形包条件の下で、条件数と誤差の大きさが加速収束に与える制約を調べる。
 一方、[混合整数線形計画の実行不能部分系に関する下界](https://arxiv.org/abs/2611.39046)は、
 必要な制約などの最小個数を下から評価し、得られた部分系の最小性を検証するためのものである。
-
-## Appendix: 44件の要旨別メモ
-
-math.OCの対象362件のうち、題名にもlower bound(s)がある44件をまとめる。
-各論文の要旨に基づき、下界の役割と主な話題をまとめた。
-
-役割の「導出・改善」は解析的な下界の証明、「一致する上界・手法」は本研究の上界と下界の一致、
-「計算・利用」は具体的な下界値を求めたり解法に使ったりすることを指す。複数の役割がある場合は併記する。
-
-### 下界の導出・改善 / 凸最適化の情報モデル (2607.13335)
-
-- [Closing the Oracle-Complexity Gap in Derivative-Free Convex Optimization: A Near-Quadratic Lower Bound from Exact Function Values](https://arxiv.org/abs/2607.13335)
-
-勾配を使わず、正確な関数値だけで凸Lipschitz関数を最小化する決定論的手法を対象とする。次元に応じた所定の精度では、必要な問合せ数が次元のほぼ二乗になると示し、既知の上界との差を縮める。整数変数を含む場合にも拡張する。
-
-### 下界の導出・改善 / 凸最適化の情報モデル (2607.16558)
-
-- [Near-Optimal Lower Bounds for Randomized Algorithms in Exact Value Zeroth-Order Convex Optimization](https://arxiv.org/abs/2607.16558)
-
-単位球上の凸Lipschitz関数を、正確な関数値だけで最小化する問題を扱う。過去の観測に応じて問合せを選ぶランダム化手法にも適用できる下界を導き、次元と要求精度によって必要な問合せ数がどう変わるかを示す。成功確率を少なくとも半分とする保証を対象とする。
-
-### 下界の導出・改善 / 凸最適化の情報モデル (2610.00345)
-
-- [Lower Bounds For Gradient-Free Convex Optimization And Convex-Concave Saddle-Point Problems](https://arxiv.org/abs/2610.00345)
-
-滑らかな凸関数を正確な関数値だけで最小化するランダム化手法について、次元・滑らかさ・要求精度に依存する下界を示す。問合せ位置を制限しない場合や強凸関数も扱う。さらに双線形ゲームなどの鞍点問題へ広げ、関数値と一部の勾配を併用する場合も調べる。
-
-### 下界の導出・改善 / 凸最適化の情報モデル・正則性 (2611.05527)
-
-- [Tight Lower Bounds under Matched High-Order Hölder Smoothness and Uniform Convexity](https://arxiv.org/abs/2611.05527)
-
-高階微分のHölder連続性と一様凸性の次数が一致する凸最適化を扱う。所定の階数までの微分を使う決定論的手法について、条件数と要求精度に依存する問合せ数の下界を示す。既存の上界と一致し、次数が異なる場合の既知結果に残っていた一致次数の場合を埋める。
-
-### 下界の導出・改善 / 凸最適化の情報モデル・正則性 (2611.38643)
-
-- [Applying Potential Theory to Lower Bounds for Gradient Methods with a Relative Error Oracle](https://arxiv.org/abs/2611.38643)
-
-相対誤差を含む勾配を使う、滑らかな強凸最適化の一次法を扱う。線形包条件の下で、固定されたアフィン摂動を持つ二次関数による下界を示す。行列摂動論とポテンシャル理論を用い、条件数と相対誤差が加速収束率に与える影響を定量化する。
-
-### 下界の導出・改善 / Frank-Wolfeと線形最小化オラクル (2602.04378)
-
-- [Lower Bounds for Frank-Wolfe on Strongly Convex Sets](https://arxiv.org/abs/2602.04378)
-
-目的関数と制約集合がともに滑らかで強凸でも、Frank–Wolfe法に必要な反復数が誤差の平方根の逆数程度になる例を構成する。単位球上の強凸二次関数を用い、既知の一様な上界が改善できないことを示す。最適解の位置によって速くなる場合とは区別している。
-
-### 下界の導出・改善 / Frank-Wolfeと線形最小化オラクル (2602.22608)
-
-- [Lower Bounds for Linear Minimization Oracle Methods Optimizing over Strongly Convex Sets](https://arxiv.org/abs/2602.22608)
-
-制約集合上の線形最小化と目的関数の勾配を利用する、決定論的手法一般を対象とする。目的関数と集合が強凸でも、所定の目的値誤差に達するまで一定数の問合せが必要と示す。特定のFrank–Wolfe更新に限らず、同じ情報を使う手法全体に限界を与える。
-
-### 下界の導出・改善 / Frank-Wolfeと線形最小化オラクル (2605.10595)
-
-- [Curvature-Dependent Lower Bounds for Frank-Wolfe](https://arxiv.org/abs/2605.10595)
-
-制約集合の曲がり方を表す一様凸性の次数と、Frank–Wolfe法の収束速度の関係を調べる。厳密な直線探索または所定の短いステップを使う場合に、既知の収束率と一致する下界を示す。目的関数が誤差境界条件を満たす場合にも拡張する。
-
-### 下界の導出・改善 / Frank-Wolfeと線形最小化オラクル (2610.13590)
-
-- [Lower Bounds for Randomized Linear-Oracle Optimization over Strongly Convex Sets](https://arxiv.org/abs/2610.13590)
-
-強凸な集合上で、勾配と線形最小化を利用するランダム化手法の限界を調べる。問合せ回数を増やしても、目的値誤差にはその二乗の逆数程度の下界が残ると示す。出力が常に実行可能という条件の下で、高確率の保証や停止時刻も扱う。
-
-### 下界の導出・改善 / 勾配法のステップ幅による加速 (2607.02053)
-
-- [Lower Bounds for Anytime Acceleration of Gradient Descent](https://arxiv.org/abs/2607.02053)
-
-停止する反復数を事前に知らずに使える勾配法で、ステップ幅の工夫だけによる加速の限界を調べる。正のステップ幅列を対象に、目的値誤差と勾配ノルムの二乗について下界を与える。特に後者では、反復数の逆数より速い一様な減少率を実現できないと示す。
-
-### 下界の導出・改善 / 勾配法のステップ幅による加速 (2608.10418)
-
-- [A lower bound for stepsize-based acceleration of gradient descent](https://arxiv.org/abs/2608.10418)
-
-滑らかな凸最適化で、モメンタムを使わず、ステップ幅の選択だけで勾配法をどこまで加速できるかを調べる。最後の反復点の目的値誤差に、反復数の約1.93乗の逆数という下界を与える。一般の一次法に対する古典的な下界より強い制約となる。
-
-### 下界の導出・改善 / 勾配法のステップ幅による加速 (2609.02855)
-
-- [Improved Gradient Descent Lower Bounds Beyond Nesterov](https://arxiv.org/abs/2609.02855)
-
-事前に決めたステップ幅列を使う勾配法について、滑らかな凸最適化での加速限界を改善する。反復数を事前に知る場合と知らない場合の両方で、目的値誤差の新しい下界を示す。負のステップ幅も許した広い設定で成立する点が特徴である。
-
-### 下界の導出・改善 / 勾配法のステップ幅による加速 (2609.04032)
-
-- [Stronger Lower Bounds for (Non-)Anytime Acceleration of Gradient Descent](https://arxiv.org/abs/2609.04032)
-
-滑らかな凸最適化で、反復中の観測に応じて変更しない決定論的なステップ幅列を対象とする。一定でないステップ幅による勾配法の加速について、反復数を事前に知る場合と知らない場合の双方で、従来より強い下界を示す。
-
-### 下界の導出・改善・下界に一致する上界・手法 / 非凸最適化の停留点探索 (2512.18713)
-
-- [Tight Lower Bounds and Optimal Algorithms for Stochastic Nonconvex Optimization with Heavy-Tailed Noise](https://arxiv.org/abs/2512.18713)
-
-勾配ノイズの分散が有限とは限らず、より低次のモーメントだけを仮定する非凸最適化を扱う。平均的な滑らかさも緩めた設定で必要サンプル数の下界を導き、分散削減付き手法が期待値で一致することを示す。Hessianノイズや高確率保証も検討する。
-
-### 下界の導出・改善 / 非凸最適化の停留点探索 (2608.09004)
-
-- [A Tight Lower Bound for Smooth Nonconvex Stochastic Optimization with Bounded Gradient Noise](https://arxiv.org/abs/2608.09004)
-
-勾配ノイズが確率1で有界な非凸最適化を扱う。毎回新しいサンプルを使う情報モデルで、任意の適応的ランダム化手法に必要な問合せ数を示す。ノイズの分散だけを制限する場合より強い仮定でも、標準的な計算量の次数は改善できないとする。
-
-### 下界の導出・改善・下界に一致する上界・手法 / 非凸最適化の停留点探索 (2609.28202)
-
-- [Matching Upper and Lower Bounds for Higher-Order Nonconvex Finite-Sum Optimization](https://arxiv.org/abs/2609.28202)
-
-有限個の非凸関数の和について、各成分の関数値から高階微分までを一度に得られるモデルを扱う。勾配が小さい点を見つける問合せ数を、成分数・微分の階数・精度への依存まで特徴付ける。一成分ごとの高階滑らかさを仮定し、上界と下界の一致を示す。
-
-### 下界の導出・改善 / 非凸最適化の停留点探索 (2610.00245)
-
-- [Matching Lower Bounds for Randomized First-Order Methods in Hessian-Lipschitz Nonconvex Optimization](https://arxiv.org/abs/2610.00245)
-
-勾配とHessianがともにLipschitzな非凸関数で、正確な関数値と勾配だけを使う手法を対象とする。高次元の最悪ケースでは、適応的なランダム化を許しても、既存の決定論的手法の精度依存を改善できないことを問合せ数の下界で示す。
-
-### 下界の導出・改善 / 非凸最適化の停留点探索 (2610.00275)
-
-- [Joint Lower Bounds for Zeroth-Order Nonconvex Optimization on Euclidean Balls](https://arxiv.org/abs/2610.00275)
-
-Euclid球内で確率的な関数値だけを観測し、Goldstein停留性を満たす点を探す問題を扱う。球内に停留点が存在すると分かっていても、次元・近傍半径・残差精度に依存する問合せ数が必要と示す。同一サンプルを保持して再問合せできる手法にも適用する。
-
-### 下界の導出・改善 / 非凸最適化の停留点探索 (2610.02791)
-
-- [Finding Stationary Points under Higher-Order Smoothness: Trapping Algorithms and First-Order Lower Bounds](https://arxiv.org/abs/2610.02791)
-
-高階の滑らかさを持つ関数で、関数値だけ、または勾配だけから近似停留点を探す。低次元と一般次元で探索アルゴリズムを示す一方、高次元では勾配だけを使うランダム化手法の下界を証明する。滑らかさの階数と利用情報の強さを区別する研究である。
-
-### 下界の導出・改善 / 非凸最適化の停留点探索 (2610.22208)
-
-- [Gradient-Hessian Query Tradeoffs: Matching Lower Bounds in Logarithmic Dimension](https://arxiv.org/abs/2610.22208)
-
-HessianがLipschitzな非凸関数で、関数値・勾配の問合せと完全Hessianの問合せを別予算として数える。Hessianの利用回数を制限したとき、勾配が小さい点を得るために必要な通常問合せ数を示す。次元が予算規模の対数程度でも成立する下界を与える。
-
-### 下界の導出・改善 / minimax・bilevel・行列ゲーム (2609.14233)
-
-- [Lower Bounds for Nonconvex-Concave Minimax Optimization](https://arxiv.org/abs/2609.14233)
-
-非凸凹minimax問題で、双対変数の領域を有界とし、最大化後の目的関数のMoreau包絡で停留性を測る。共同の滑らかさ、初期目的値差、双対領域の大きさなどを明示し、所定の精度を達成する一次情報の問合せ数を下から抑える。
-
-### 下界の導出・改善 / minimax・bilevel・行列ゲーム (2609.21905)
-
-- [An $Ω(κ_y^8ε^{-6})$ Lower Bound for Stochastic NC-SC Bilevel Optimization with First-order Oracles](https://arxiv.org/abs/2609.21905)
-
-上位が非凸、下位が強凸の二段階最適化で、両段階の不偏な確率的勾配だけを使うモデルを扱う。上位目的関数の近似停留点を求めるために必要な問合せ数を、下位問題の条件数・精度・ノイズ分散に依存する形で示す。
-
-### 下界の導出・改善 / minimax・bilevel・行列ゲーム (2609.35206)
-
-- [Tight Lower Bounds for Stochastic Nonconvex-Strongly-Concave Minimax Optimization](https://arxiv.org/abs/2609.35206)
-
-非凸強凹minimax問題で、最大化後の目的関数の近似停留点を探す。分散有界の場合と、さらに平均的滑らかさを仮定する場合に分け、条件数と要求精度への依存が既知の上界に一致する下界を示す。非凸最小化の困難例をminimax問題へ移す構成を用いる。
-
-### 下界の導出・改善 / minimax・bilevel・行列ゲーム (2610.01662)
-
-- [Lower Bounds for Stochastic First-Order Algorithms with Variance Reduction in Nonconvex--Concave Minimax Optimization](https://arxiv.org/abs/2610.01662)
-
-非凸凹minimaxで、分散削減を許す一方、新しい座標の利用を制約するzero-respecting手法群を対象とする。Moreau包絡で測る停留性について、精度・双対領域半径・ノイズへの依存を下から抑える。非凸強凹の場合にも補完的な下界を与える。
-
-### 下界の導出・改善 / 数値線形代数・線形方程式 (2609.10874)
-
-- [A Simple Complexity Lower Bound for Solving $Ax=b$](https://arxiv.org/abs/2609.10874)
-
-条件数が与えられた線形方程式Ax=bを、行列ベクトル積だけで相対誤差まで解く問題を扱う。次元を制限しない最悪ケースでは、ランダム化しても条件数と精度に依存する回数が必要と示す。強凸二次関数の最小化に対する古典的な下界も帰結する。
-
-### 下界の導出・改善 / 行列ゲーム・鞍点問題 (2610.02095)
-
-- [Randomized Matvec Lower Bounds for Simplex-Based Matrix Games](https://arxiv.org/abs/2610.02095)
-
-球と単体、または二つの単体を戦略領域とする行列ゲームを扱う。行列と任意のベクトルとの積および転置積を得られるモデルで、完全な鞍点ギャップを小さくする問合せ数の下界を示す。任意の適応的ランダム化手法に対し、既存上界と対数因子を除いて一致する。
-
-### 下界の導出・改善 / 確率的最適化・PL条件・漸近速度 (2604.13965)
-
-- [Understanding the Variance Dichotomy in Continuous Simulation Optimization: A Minimax Lower Bound Perspective](https://arxiv.org/abs/2604.13965)
-
-連続シミュレーション最適化で、決定論的な場合とノイズがある場合の収束速度の隔たりを調べる。有限の実験予算では、分散に依存する下界項と依存しない項の大きい方が支配すると示す。小ノイズ・小予算では決定論的な難しさが現れるという説明を与える。
-
-### 下界の導出・改善 / 確率的最適化・PL条件・漸近速度 (2606.28278)
-
-- [Sharp First-Order Lower Bounds under $α$-Polyak-Lojasiewicz Conditions](https://arxiv.org/abs/2606.28278)
-
-勾配の大きさと目的値誤差を結ぶ一般化PL条件を対象とする。指数が2未満では、大域的な滑らかさと大域PL条件が非自明な関数を排除するため、初期部分レベル集合に条件を限定する。この設定で、決定論的・確率的一次法の精度依存が鋭い下界を示す。
-
-### 下界の導出・改善 / 確率的最適化・PL条件・漸近速度 (2609.32729)
-
-- [Revisiting AdaGrad in Stochastic Convex Optimization: Last Iterates, High Probability, and Lower Bounds](https://arxiv.org/abs/2609.32729)
-
-確率的凸最適化におけるAdaGradとAdaGrad-Normを調べる。最終反復点に普遍的な収束率がない場合や、分散有界だけでは高確率保証が得られない場合を示す。平均反復点についても下界を構成し、最終点か平均点か、期待値か高確率かで限界を区別する。
-
-### 下界に一致する上界・手法 / 確率的最適化・PL条件・漸近速度 (2610.11693)
-
-- [Matching the Lower Bounds: Stochastic Contracting Cubic Newton and Its Optimal Acceleration](https://arxiv.org/abs/2610.11693)
-
-勾配とHessianを確率的な推定値でしか得られない凸最適化で、三次モデルを使うNewton法と加速版を提案する。各ノイズの分散と決定論的誤差からなる収束率を導き、加速版が既知の下界の三つの項に一致すると示す。下界は提案手法の最適性の基準として用いる。
-
-### 下界の導出・改善・下界に一致する上界・手法 / 確率的最適化・PL条件・漸近速度 (2609.34303)
-
-- [Asymptotic Lower Bounds for Continuous Optimization](https://arxiv.org/abs/2609.34303)
-
-有限反復数での最悪ケース下界を、Hilbert空間上の漸近的な下界へ変換する方法を提案する。加速勾配法や非凸勾配法について、既知の漸近保証が改善できないことを示す。確率的凸最適化では有限次元の改良手法と、それに一致する一次元の下界も与える。
-
-### 下界の導出・改善 / 幾何と制約付き変分不等式 (2610.12184)
-
-- [Geodesically Convex Optimization in Hyperbolic Space: Matching Lower Bounds](https://arxiv.org/abs/2610.12184)
-
-双曲空間上の大域Lipschitzな測地凸関数を、正確な関数値とRiemannian劣勾配で最小化する。適応的な決定論的手法一般に対し、曲率と要求精度の両方に鋭い問合せ数の下界を示す。過去の下界にあった問合せ位置や出力の制限を取り除く。
-
-### 下界の導出・改善 / 幾何と制約付き変分不等式 (2610.26815)
-
-- [Tight lower bounds for Lipschitz geodesically convex optimization on hyperbolic space](https://arxiv.org/abs/2610.26815)
-
-双曲空間上のLipschitzな測地凸関数を最小化する一次情報の問合せ数を調べる。曲率と解までの距離からなる量、および精度への依存が、既知の劣勾配法の上界と一致する下界を示す。問合せ位置を制約した従来の困難例を、決定論的手法一般へ拡張する。
-
-### 下界の導出・改善・下界に一致する上界・手法 / 幾何と制約付き変分不等式 (2609.32981)
-
-- [Primal Methods for Constrained Variational Inequalities: Optimal Rates, Feasibility Trade-offs, and Lower Bounds](https://arxiv.org/abs/2609.32981)
-
-凸関数で記述された制約付き単調変分不等式を、制約の局所線形近似に基づくprimal手法で解く問題を扱う。ギャップの収束率と実行可能性違反のトレードオフを調べ、制限された手法群の計算量下界を示す。最適な収束率を持つ手法も提案する。
-
-### 下界の導出・改善 / 通信とピボット規則 (2606.12675)
-
-- [A Communication Complexity Lower Bound for Nonuniformly Convex Consensus Optimization](https://arxiv.org/abs/2606.12675)
-
-時間とともに変わる通信ネットワーク上で、各ノードが私有関数を持つ分散凸最適化を扱う。近隣との同期通信だけで合意解を得るために必要なラウンド数を示す。ネットワークと全体目的関数の条件数に依存し、各所で正則性が一様な場合との違いを明らかにする。
-
-### 下界の導出・改善 / 通信とピボット規則 (2512.16684)
-
-- [Lower bounds for ranking-based pivot rules](https://arxiv.org/abs/2512.16684)
-
-単体法、MDPの方策反復、parity gameの戦略改善で、改善候補の順位に基づく規則を対象とする。入力から利用できる情報と記憶の有無で規則群を定義し、それぞれに超多項式・準指数的な反復数の下界を示す。個々の規則ごとの困難例を統一的に扱う。
-
-### 下界の導出・改善 / ランクと組合せ的な構造量 (2602.21570)
-
-- [Narrowing the Gap: SOS Ranks of $4 \times 3$ Biquadratic Forms and a Lower Bound of $8$](https://arxiv.org/abs/2602.21570)
-
-4変数と3変数からなる双二次形式を、平方和として表すのに必要な平方の数を調べる。ちょうど8個必要な具体例を構成し、最大SOSランクの既知下界を改善する。特定の構造を持つ部分クラスについても厳密値や上界を与え、残る探索対象を絞り込む。
-
-### 下界の計算・利用 / ランクと組合せ的な構造量 (2605.14058)
-
-- [Computing Lower Bounds on the Nonnegative Rank via Non-Convex Optimization Solvers](https://arxiv.org/abs/2605.14058)
-
-非負行列の非負ランクについて、fooling set、rectangle covering、hyperplane separation、self-scaledという既知の四種類の下界を計算する。非凸最適化の定式化と実装を与え、従来値のなかった行列の評価や既存計算法との性能比較を行う。
-
-### 下界の計算・利用 / ランクと組合せ的な構造量 (2610.11950)
-
-- [Computing Lower Bounds on the Non-negative Rank via SAT Solvers](https://arxiv.org/abs/2610.11950)
-
-非負ランクを下から評価するrectangle coveringなどを、SATソルバーで計算する定式化を提案する。既知の下界の仕組みを利用して具体的な行列の評価値を改善する。多面体の拡張複雑度との対応を通じ、一部の正多角形の拡張複雑度も決定する。
-
-### 下界の計算・利用 / ランクと組合せ的な構造量 (2608.18769)
-
-- [An Integer Programming Approach to Compute Lower Bounds for Ramsey Numbers Using Circulant Graphs](https://arxiv.org/abs/2608.18769)
-
-Ramsey数の下界を、禁止された単色クリークを含まない具体的な辺彩色の構成によって証明する。探索対象を巡回対称なcirculant graphに制限し、整数計画で扱う変数を削減する。下界はアルゴリズムの限界ではなく、条件を満たす組合せ構造の存在を示す量である。
-
-### 下界の導出・改善 / 体積・反応速度・摂動応答 (2606.01754)
-
-- [An Improved Lower Bound for the Three-Dimensional Blaschke--Lebesgue Problem from Spectral and Dual Perspectives](https://arxiv.org/abs/2606.01754)
-
-3次元の等幅凸体で、幅を固定したときに体積がどこまで小さくなれるかを調べる。支持関数、球面調和関数によるスペクトル評価などから既知の体積下界を改善する。得られた評価はLagrange双対の下界としても解釈され、未解決の最小体積問題を絞り込む。
-
-### 下界の導出・改善 / 体積・反応速度・摂動応答 (2608.12109)
-
-- [On the Convergence Rate Lower Bound of Biochemical Computational Modules](https://arxiv.org/abs/2608.12109)
-
-化学種の濃度が定常状態で計算結果を表す生化学反応ネットワークを扱う。有限時間での計算精度を評価するため、定常状態への収束速度とJacobianの固有値を結び付ける。反応速度定数が収束速度の範囲にどう影響するかを、下界と数値例で示す。
-
-### 下界の導出・改善 / 体積・反応速度・摂動応答 (2610.05164)
-
-- [Chebyshev-Exact Acceleration under Hessian Variation, II: Computer-Assisted Variational Lower Bound](https://arxiv.org/abs/2610.05164)
-
-固定二次関数上でChebyshev最適な終端誤差を持つ二段漸化式でも、各段階のHessian変動への感度は異なる。その一次応答ノルムを下から抑え、特定の漸化式がほぼ最適と示す。下界の対象は通常の問合せ数ではなく摂動への応答で、区間演算による証明書も用いる。
-
-### 下界の計算・利用 / 混合整数計画の実行不能性 (2611.39046)
-
-- [Lower Bounds for Minimum-Cardinality Infeasible Subsystems in Mixed-Integer Linear Programs](https://arxiv.org/abs/2611.39046)
-
-実行不能な混合整数線形計画から、最小個数の制約・変数境界・整数条件で実行不能性を保つ部分系を探す。暗黙のhitting-set定式化を分枝カット法で解き、最小個数の下界を求める。30例の約半数で上下界が一致し、一部では厳密算術の証明書も確認する。

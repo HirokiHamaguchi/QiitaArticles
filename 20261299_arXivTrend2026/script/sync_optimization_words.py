@@ -8,6 +8,8 @@ Edit the optimization-words:source comments to change the selected articles.
 Only the text between the begin/end comments is generated.
 """
 
+import csv
+from dataclasses import dataclass
 from pathlib import Path
 import re
 import sys
@@ -19,20 +21,85 @@ README_PATH = PROJECT_DIR / "README.md"
 BEGIN_MARKER = "<!-- optimization-words:begin -->"
 END_MARKER = "<!-- optimization-words:end -->"
 SOURCE_RE = re.compile(
-    r"^<!-- optimization-words:source ([A-Za-z0-9]+) -->[ \t]*\r?$", re.MULTILINE
+    r"^<!-- optimization-words:source ([A-Za-z0-9]+) \| ([a-z ;]+) -->[ \t]*\r?$",
+    re.MULTILINE,
 )
 
 # Reuse the glossary's heading, image-URL and attribution rules.
 sys.path.insert(0, str(WORDS_DIR))
 from update_readme import github_repository, rewrite_images, shift_headings
 
+sys.path.insert(0, str(PROJECT_DIR))
+from src.analysis_config import CATEGORIES, RESULT_DIRS
+
+
+@dataclass(frozen=True)
+class RankedTerm:
+    category: str
+    term: str
+    rank: int
+    count: int
+
+
+def source_terms(document: str) -> dict[str, tuple[str, ...]]:
+    directives = SOURCE_RE.findall(document)
+    if not directives:
+        raise ValueError("No optimization-words:source comments were found.")
+    if document.count("<!-- optimization-words:source ") != len(directives):
+        raise ValueError("Malformed optimization-words:source comment.")
+    terms = {}
+    for folder, phrases in directives:
+        if folder in terms:
+            raise ValueError("Duplicate optimization-words:source comments.")
+        selected = tuple(phrase.strip() for phrase in phrases.split(";"))
+        if any(not phrase for phrase in selected) or len(set(selected)) != len(
+            selected
+        ):
+            raise ValueError(f"Empty or duplicate terms for {folder}.")
+        terms[folder] = selected
+    return terms
+
+
+def load_rankings(result_dirs: dict[str, Path] = RESULT_DIRS) -> list[RankedTerm]:
+    rankings = []
+    for category in CATEGORIES:
+        path = result_dirs[category] / "top100.csv"
+        with path.open(encoding="utf-8-sig", newline="") as stream:
+            rows = list(csv.DictReader(stream))
+        ranks = [int(row["順位"]) for row in rows]
+        if ranks != list(range(1, len(rows) + 1)):
+            raise ValueError(f"Ranking positions are not consecutive: {path}")
+        if len({row["語句"] for row in rows}) != len(rows):
+            raise ValueError(f"Duplicate ranked terms: {path}")
+        rankings.extend(
+            RankedTerm(
+                category, row["語句"], int(row["順位"]), int(row["直近12か月件数"])
+            )
+            for row in rows
+        )
+    return rankings
+
+
+def rank_key(term: RankedTerm) -> tuple[int, int]:
+    return CATEGORIES.index(term.category), term.rank
+
+
+def match_rankings(
+    terms: dict[str, tuple[str, ...]], rankings: list[RankedTerm]
+) -> dict[str, list[RankedTerm]]:
+    result = {}
+    for folder, phrases in terms.items():
+        for phrase in phrases:
+            if not any(row.term == phrase for row in rankings):
+                raise ValueError(f"No TOP100 entry for {folder}: {phrase}")
+        result[folder] = sorted(
+            (row for row in rankings if row.term in phrases), key=rank_key
+        )
+    return result
+
 
 def selected_sources(document: str, words_dir: Path = WORDS_DIR) -> list[Path]:
-    folders = SOURCE_RE.findall(document)
-    if not folders:
-        raise ValueError("No optimization-words:source comments were found.")
-    if len(set(folders)) != len(folders):
-        raise ValueError("Duplicate optimization-words:source comments.")
+    folders = source_terms(document)
     sources = [words_dir / folder / "README.md" for folder in folders]
     for source in sources:
         if not source.is_file():
@@ -55,18 +122,29 @@ def marker_positions(document: str) -> tuple[int, int]:
     return begin, end
 
 
-def render_appendix(sources: list[Path], repository: str) -> str:
+def render_appendix(
+    sources: list[Path], repository: str, matches: dict[str, list[RankedTerm]]
+) -> str:
     sections = [
         "## Appendix: 頻出用語の解説",
         "以下は、[最適化関連の個人的用語集]"
         "(../20260827_OptimizationWords/README.md)のうち、"
-        "本記事のTOP100語句に対応する項目をまとめたものである。",
+        "本記事のTOP100語句に関連する項目をまとめたものである。"
+        "math.OC、cs.DSの順に、各分野の関連語句の最上位順位に沿って並べる。"
+        "順位と件数は直近12か月の集計による。",
     ]
-    for source in sources:
+    for source in sorted(
+        sources, key=lambda path: rank_key(matches[path.parent.name][0])
+    ):
         text = source.read_text(encoding="utf-8")
         body = shift_headings(text, source)
         body = rewrite_images(body, source, REPO_ROOT, repository, "main")
-        sections.append(normalize_list_markers(body).strip())
+        related = "、".join(
+            f"{row.category}第{row.rank}位の `{row.term}` ({row.count}件)"
+            for row in matches[source.parent.name]
+        )
+        heading, rest = normalize_list_markers(body).strip().split("\n", 1)
+        sections.append(f"{heading}\n\n{related}に関連する。\n\n{rest.lstrip()}")
     return "\n\n".join(sections)
 
 
@@ -95,7 +173,8 @@ def main() -> None:
     original = README_PATH.read_bytes().decode("utf-8")
     marker_positions(original)
     sources = selected_sources(original)
-    generated = render_appendix(sources, github_repository(REPO_ROOT))
+    matches = match_rankings(source_terms(original), load_rankings())
+    generated = render_appendix(sources, github_repository(REPO_ROOT), matches)
     updated = replace_appendix(original, generated)
     if updated == original:
         print(f"Already up to date: {README_PATH} ({len(sources)} articles)")
