@@ -448,7 +448,7 @@ def rewrite_images(
             + match.group("suffix")
         )
         image_path = local_image_path(original_target, source)
-        if image_path is not None and image_path.stem.startswith("Wiki"):
+        if image_path is not None and image_path.stem.casefold().startswith("wiki"):
             wikipedia_source = wikipedia_source_before(text, match.start(), source)
             media_items = image_licenses.get(image_path.name, ())
             rendered += "\n\n" + wikipedia_attribution(wikipedia_source, media_items)

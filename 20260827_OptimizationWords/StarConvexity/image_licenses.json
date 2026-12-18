@@ -1,0 +1,22 @@
+{
+  "images": {
+    "wiki.png": {
+      "embedded_media": [
+        {
+          "title": "Star domain.svg",
+          "author": "Cbuckley",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Star_domain.svg",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "title": "Annulus.svg",
+          "author": "Nandhp",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Annulus.svg",
+          "license": "Public domain (著作者による権利放棄)",
+          "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self"
+        }
+      ]
+    }
+  }
+}
