@@ -6,7 +6,7 @@ https://en.wikipedia.org/wiki/Bilevel_optimization
 
 https://link.springer.com/book/10.1007/978-1-4757-2836-1
 
-(1998年の教科書)
+(Bard, J. F., Practical Bilevel Optimization: Algorithms and Applications, Springer, 1998.)
 
 ![Practical-Bilevel-Optimization-Algorithms-and-Applications](Practical-Bilevel-Optimization-Algorithms-and-Applications.png)
 

@@ -9,5 +9,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from src.metadata import fetch_all
 
 
+# True refetches every month, including months whose paper counts have not changed.
+FORCE_REFRESH = False
+
+
 if __name__ == "__main__":
-    fetch_all()
+    fetch_all(force=FORCE_REFRESH)

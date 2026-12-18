@@ -18,6 +18,12 @@ uv run --offline --no-sync --no-python-downloads python 20261299_arXivTrend2026/
 uv run --offline --no-sync --no-python-downloads python 20261299_arXivTrend2026/script/analyze.py
 ```
 
+保存済みの集計結果から、READMEのTOP100表だけを更新:
+
+```powershell
+uv run --offline --no-sync --no-python-downloads python 20261299_arXivTrend2026/script/update_top100_table.py
+```
+
 TOP100の語句を選び、対象論文のMarkdownリンクをWindowsのクリップボードにコピー:
 
 ```powershell

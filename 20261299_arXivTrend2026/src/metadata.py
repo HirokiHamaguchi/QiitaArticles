@@ -132,12 +132,14 @@ def archive_pages(raw: Path, paths: list[Path]) -> None:
 
 
 def read_month(category: str, raw: Path, month: str, fetch_page: Callable[[dict[str, str | int]], bytes],
-               check_cached_counts: bool) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+               check_cached_counts: bool, *, force: bool = False) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     paths = sorted(raw.glob(f"{month}-[0-9][0-9][0-9][0-9][0-9].xml"))
     expected = None
     count_checked = False
     refreshed = False
-    if paths and check_cached_counts:
+    if force:
+        print(f"{month}: キャッシュを再利用せず強制再取得", flush=True)
+    if paths and check_cached_counts and not force:
         print(f"{month}: APIの総件数を確認", flush=True)
         params = query_parameters(category, month, 0)
         params["max_results"] = 1
@@ -158,7 +160,7 @@ def read_month(category: str, raw: Path, month: str, fetch_page: Callable[[dict[
         path = raw / f"{month}-{offset:05d}.xml"
         page = None
         invalid_cache = False
-        if path.is_file():
+        if path.is_file() and not force:
             try:
                 page = parse_feed(path.read_bytes())
                 invalid_cache = (page.start != offset or len(page.records) > PAGE_SIZE
@@ -195,7 +197,11 @@ def read_month(category: str, raw: Path, month: str, fetch_page: Callable[[dict[
             reused += 1
         else:
             # Do not replace an older response until its replacement passes validation.
-            if invalid_cache:
+            if force and paths:
+                # Archive the entire old month, including trailing pages if totals fell.
+                archive_pages(raw, paths)
+                paths = []
+            elif invalid_cache:
                 archive_pages(raw, [path])
             atomic_write(path, content)
             downloaded += 1
@@ -214,8 +220,8 @@ def read_month(category: str, raw: Path, month: str, fetch_page: Callable[[dict[
 
 def collect_snapshot(category: str, output: Path, start_year: int, end_month: str,
                      fetch_page: Callable[[dict[str, str | int]], bytes],
-                     check_cached_counts: bool = False) -> None:
-    """Resume from raw pages and rebuild JSONL without appending duplicate records."""
+                     check_cached_counts: bool = False, *, force: bool = False) -> None:
+    """Rebuild JSONL from cached pages, or refetch every page when force is True."""
     end = date.fromisoformat(end_month + "-01")
     if not 1 <= start_year <= end.year:
         raise ValueError("Invalid starting year")
@@ -248,7 +254,8 @@ def collect_snapshot(category: str, output: Path, start_year: int, end_month: st
     temporary_source = output / "snapshot.jsonl.part"
     with temporary_source.open("w", encoding="utf-8") as stream:
         for month in months:
-            records, month_audit = read_month(category, raw, month, fetch_page, check_cached_counts)
+            records, month_audit = read_month(category, raw, month, fetch_page,
+                                             check_cached_counts, force=force)
             for record in records:
                 paper_id = record["id"]
                 if paper_id in seen:
@@ -265,6 +272,7 @@ def collect_snapshot(category: str, output: Path, start_year: int, end_month: st
                 "completed_at_utc": datetime.now(timezone.utc).isoformat(),
                 "snapshot_sha256": digest, "monthly_audit": audit,
                 "check_cached_counts": check_cached_counts,
+                "force_refresh": force,
                 "raw_page_time_range_utc": _page_time_range(raw),
                 "requests_version": requests.__version__,
                 "fetch_code_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
@@ -280,7 +288,7 @@ def _page_time_range(raw: Path) -> dict[str, str]:
             "newest": datetime.fromtimestamp(max(times), timezone.utc).isoformat()}
 
 
-def fetch_all() -> None:
+def fetch_all(*, force: bool = False) -> None:
     if not USER_AGENT.strip():
         raise ValueError("Set USER_AGENT to your project name and a real contact address")
     with requests.Session() as session:
@@ -288,4 +296,5 @@ def fetch_all() -> None:
         for category in CATEGORIES:
             print(f"=== {category} ===", flush=True)
             collect_snapshot(category, DATA_DIRS[category], START_YEAR, END_MONTH,
-                             lambda params: request_page(session, params), CHECK_CACHED_COUNTS)
+                             lambda params: request_page(session, params), CHECK_CACHED_COUNTS,
+                             force=force)

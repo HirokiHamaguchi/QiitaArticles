@@ -4,6 +4,8 @@
 
 https://arxiv.org/abs/1910.09529
 
+(Malitsky, Y. and Mishchenko, K., Adaptive Gradient Descent without Descent, arXiv:1910.09529v2, 2020.)
+
 ![AGD-without-Descent](AGD-without-Descent.png)
 
 解説:

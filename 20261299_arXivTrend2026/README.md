@@ -2,43 +2,117 @@
 
 本記事は、[数理最適化 Advent Calendar 2026](https://qiita.com/advent-calendar/2026/mathematical-optimization) の18日目の記事です。
 
+## 導入
+
 数理最適化は、数学上の理論としての最適化を主に指し、実用的な道具としても活躍する一方で、基礎的な研究分野としても発展しています。
 2026年、研究分野としての数理最適化では、どのようなことが話題になっていたのでしょうか。
 本記事はそれを調べ、いくつかの話題などを紹介することを目的とします。
+後半はやや専門的ではありますが、前半は文系の方でも読めることを目指しています。
+面白いと思って頂ければ幸いです。
 
 ## 方法
 
 研究における話題を調べるには、近年の論文を調べるのが自然です。
-一部の方はご存じかも知れませんが、理系の理論的な論文の殆どは、arXivと呼ばれるサイトにまずはアップロードされます。
-ここではそのarXivにある数理最適化に関する論文の件数と、その概要によく出てくる言葉を集計しました。
-なお、利用したコードは[こちらのレポジトリ](https://github.com/HirokiHamaguchi/QiitaArticles/tree/main/20261299_arXivTrend2026)にあります。
+おおまかに、数理最適化は
 
-集計方法については、以下の詳細に記してありますので、興味のある方はご覧ください。
+* 連続最適化 (変数が実数 $\mathbb{R}$ などの、連続値を取る最適化問題)
+* 離散最適化 (変数が整数 $\mathbb{Z}$ などの、離散値を取る最適化問題)
 
-大事な点としては、数理最適化は主に
+に大別されます。
 
-* 連続最適化 (変数が実数などの、連続値を取る最適化問題)
-* 離散最適化 (変数が整数などの、離散値を取る最適化問題)
+一部の方はご存じかも知れませんが、理系の理論的な論文の殆どは、[arXiv](https://arxiv.org/)と呼ばれるサイトにまずはアップロードされます。
+そして、これらの分野はそれぞれ、[arXivの分類](https://arxiv.org/category_taxonomy)で言うと、
+
+* 連続最適化: [math.OC](https://arxiv.org/list/math.OC/recent) (mathematics > Optimization and Control)
+* 離散最適化: [cs.DS](https://arxiv.org/list/cs.DS/recent) (computer science > Data Structures and Algorithms)
+
+に対応します。
+前者については、制御系の論文も含まれ、もちろん制御も非常に重要な分野ですが、本記事では除外させて頂きました。
+後者については、いわゆるデータ構造の論文も含まれますが、数としては少数だったので、今回はそのまま集計しました。
+その上で、まずは月毎の論文本数を調べます。
+
+次に、具体的な語句単位での傾向を見る為に、今回はそれらの分類でアップロードされた、直近1年間の論文のAbstract (要旨)に出てくる単語の組み合わせを集計しました。
+隣接する2単語 (2-gram, 例えば、 "The quick brown fox" という文章では、"The quick", "quick brown", "brown fox" の3つの2-gramがある) を数え、件数順に並べます。
+なお、2-gram解析の詳細などに関しては、以下の詳細をご覧ください。例えば、"of the" や "this paper" など、一般的な表現や意味の薄い語句は手動で取り除いています。
 
 <details>
 <summary>詳細</summary>
 
-今回はarXiv APIを使い、[利用規約](https://info.arxiv.org/help/api/tou.html)に則り、
+今回はarXiv APIを使い、[利用規約](https://info.arxiv.org/help/api/tou.html)に則り解析を行いました。
+なお、利用したコードは[こちらのレポジトリ](https://github.com/HirokiHamaguchi/QiitaArticles/tree/main/20261299_arXivTrend2026)にあります。
 
-対象は**主分類math.OCとcs.DS、2020年1月〜2026年11月**。
-math.OCは最適化と制御、cs.DSはデータ構造とアルゴリズム解析の分類である。
-分類の定義は[arXiv公式の分類表](https://arxiv.org/category_taxonomy)による。
-以下のmath.OCの集計では、指定語句に一致する制御系論文を除いている。
+対象論文は、UTCで2020年1月1日から2026年11月30日までにarXivへ初版が投稿された論文のうち、主分類がmath.OCまたはcs.DSであるものです。
+題名と要旨には初版ではなく、2026年12月18日に取得した版のものを用いました。トレンド分析としては悪手かも知れませんが、誤植修正の可能性を考慮すると、最新版の方が適していると考えたためです。
+語句の比較には直近12か月として2025年12月〜2026年11月を、前年同期として2024年12月〜2025年11月を用いました。
+なので、正確には2026年のトレンドというよりは、直近1年のトレンド、ということになりますが、アドベントカレンダーの性質上ご了承ください。
 
-以下の手順で、直近のTOP100の変化を集計した。
-比較する期間は、直近2025年12月〜2026年11月と、直前2024年12月〜2025年11月。
+先述の通り、math.OCには最適化と制御の両分野が含まれます。
+そのため、以下の語句のいずれかが題名または要旨に含まれる論文を、制御系の論文として集計対象から除外しました。
 
-1. 指定分類が主分類の論文だけを使う。
-2. math.OCでは題名または要旨に`src/analysis_config.py`の制御系語句があれば除外する。
-3. 要旨から数式を除き、NFKC・小文字化、英字間ハイフンの空白化、単複形の統合を行う。
-4. 隣接する2語を数え、同一論文内の反復と異表記はまとめて1件にする。
-5. `src/analysis_config.py`の一般表現・定型句を除く。
-6. 直近12か月に20件以上ある語句から、件数順に100語句を選ぶ。同数では語句の辞書順とする。
+```txt
+optimal control; stochastic control; feedback control; model predictive control; control system; control theory; controller; controllability; observability; stabilization; stabilisation; hamilton jacobi bellman; hjb; linear quadratic regulator;
+```
+
+2-gramのランキングに関しては、その語句が少なくとも1回はその要旨に現れる直近12か月の論文数を、以下の手順で数えたのち、同数の場合は辞書順としてランク付けしました。
+まず、以下のような前処理を行いました。
+
+1. 文字列をUnicodeのNFKCで正規化し、英字の大文字と小文字を区別しない形にそろえる。ダッシュとアポストロフィの表記揺れも統一する。
+2. LaTeX形式のインライン数式と別行立ての数式を除き、残ったLaTeXコマンドも区切りとして扱う。ピリオド、疑問符、感嘆符、セミコロン、コロン、空行でも区切る。
+3. 各区間から、文字または数字が連続する部分を単語として取り出す。単語内部のハイフンとアポストロフィは保持するが、英字間のハイフンは単語の区切りに変換する。例えば `primal-dual` と `primal dual` は同じ形になる。一方で、 `3D` のような英数字を含む表記は保持しました。
+4. 否定の接頭辞 `non-` と、独立した `non` に続く語は結合する。例えば `non-convex` と `non convex` はともに `nonconvex` としました。
+5. いくつかの条件の下、以下の規則で単複形を統合する。尤も、やや不完全かも知れません。
+   * 3文字以下の単語と、次の例外語は変更しない: `adams`、`analysis`、`axes`、`bases`、`basis`、`bias`、`chaos`、`dynamics`、`economics`、`lens`、`mathematics`、`mechanics`、`news`、`physics`、`series`、`species`、`statistics`。
+   * 不規則な形は次のように置換する: `analyses` → `analysis`、`hypotheses` → `hypothesis`、`matrices` → `matrix`、`indices` → `index`、`vertices` → `vertex`。
+   * 5文字以上で末尾が `ies` の語は、その部分を `y` に置き換える。
+   * 末尾が `sses`、`ches`、`shes`、`xes`、`zzes` のいずれかである語は、末尾の `es` を取り除く。
+   * それ以外で末尾が `s` である語は、末尾が `ss`、`us`、`is`、`ics` の場合を除き、最後の `s` を取り除く。
+
+その上で、2語の少なくとも一方が数字や記号だけからなる場合や、次のいずれかの語が現れる場合を2-gramから除きました。
+前者のリストは単に一般的なn-gram解析における[stop words](https://nlp.stanford.edu/IR-book/html/htmledition/dropping-common-terms-stop-words-1.html)で、後者のリストは一部主観的ではありますが、今回の目的とは関係の薄い定型句を手動で選別し定めました。
+
+```txt
+a an and are as at be been by for from in into is it of on or our that the their this to
+using via was we were with
+```
+
+```txt
+allow allowing allows also although another any approach approaches because been being
+between both broad but can cannot certain class classes demonstrate demonstrated
+demonstrates derive derived derives develop developed develops do does each either
+establish established establishes et every existing experiment experiments extensive few
+findings first framework frameworks further furthermore general given has have hence
+here however illustrate illustrated illustrates improve improved improves include
+included includes including introduce introduced introduces investigate investigated
+investigates its itself main many may method methods moreover most much need neither new
+next non not novel numerical only other otherwise over own paper papers particularly
+present presented presents previous previously problem problems propose proposed
+proposes prove proved proves provide provided provides rather recent recently require
+required requires requiring result results retain retaining same several show shown
+shows significant significantly simulations some standard studies study such
+sufficiently suitable than then there therefore these they those through thus together
+two under unlike us various very where whereas whether which while whose will without
+would yet
+```
+
+さらに、以下も手動で例外扱いにしています、学問的な意味が薄い表現だと考えたためです。
+とはいえ、どこまでを線引きするかは難しく、やや恣意的な判断であった可能性を否めないことは、ここに記させて頂きます……。
+ここは;で区切りを示しています。
+
+```txt
+across all; algorithm achieve; algorithm achieving; algorithm based; algorithm must;
+algorithm parameterized; algorithm run; algorithm running; algorithm use; all vertex;
+based algorithm; based optimization; best known; best possible; bound hold; bound
+showing; bound up; case time; computational efficiency; convergence properties;
+efficient algorithm; et al; even if; even when; extensively studied; finite number;
+finitely many; hard even; hard when; high quality; hold even; improving upon;
+independent interest; input graph; known algorithm; known bound; known lower; known
+upper; least one; long standing; mild assumption; more generally; near optimal; no
+polynomial; o n; open question; optimal up; order oracle; per iteration; prior work;
+programming algorithm; remained open; rule out; sequence generated; sufficient
+condition; technical contribution; time algorithm; time approximation; time bound; time
+per; time when; total number; trade off; uniformly bounded; uniformly over; well known;
+well studied; when parameterized; wide range; widely used
+```
 
 </details>
 
@@ -50,10 +124,12 @@ math.OCは最適化と制御、cs.DSはデータ構造とアルゴリズム解�
 
 ![cs.DS 月別件数](results/2026-11-rolling12-cs-ds/overview/corpus_volume.png)
 
-<!-- 図と表の再生成: uv run --offline --no-sync --no-python-downloads python 20261299_arXivTrend2026/script/update_overview.py -->
-<!-- trend-overview:begin -->
-
 ## 直近のTOP30の変化
+
+前年からの変化は、同じ語句について、直近12か月の件数から前年同期の件数を引いた差で表した。
+図にはTOP100のうち上位30語句を10位ずつ示し、表には100位までの語句を示す。
+図中の数値は直近12か月の件数、黒い横線は前年同期の件数を表す。
+青色の部分は前年同期からの増加分、オレンジ色の斜線部分は減少分を表す。
 
 上位30語句を10位ずつ3段に分けて示す。
 
@@ -64,6 +140,9 @@ math.OCは最適化と制御、cs.DSはデータ構造とアルゴリズム解�
 ### TOP100一覧
 
 各分類の語句を直近12か月の件数順に並べる。
+
+<!-- 表の更新: uv run --offline --no-sync --no-python-downloads python 20261299_arXivTrend2026/script/update_top100_table.py -->
+<!-- top100-table:begin -->
 
 | 順位 | math.OC | cs.DS |
 | ---: | --- | --- |
@@ -168,7 +247,7 @@ math.OCは最適化と制御、cs.DSはデータ構造とアルゴリズム解�
 | 99 | solution set | minimum weight |
 | 100 | distributionally robust | nearest neighbor |
 
-<!-- trend-overview:end -->
+<!-- top100-table:end -->
 
 lower boundに関する論文が増加したことですね。
 
