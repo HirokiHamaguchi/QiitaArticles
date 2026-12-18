@@ -8,6 +8,8 @@ https://mathworld.wolfram.com/Landau-KolmogorovConstants.html
 
 https://onlinelibrary.wiley.com/doi/10.1002/mana.202300567
 
+(Rainer, A. and Schindl, G., Interpolation of derivatives and ultradifferentiable regularity, Mathematische Nachrichten, 298(2):617–635, 2025.)
+
 ![Interpolation-of-derivatives-and-ultradifferentiable-regularity](Interpolation-of-derivatives-and-ultradifferentiable-regularity.png)
 
 解説:
@@ -35,7 +37,9 @@ $$
 g_{x,y,v}^{(k-1)}(t) = \frac{\bigl(D^kf(x+tv)-D^kf(y+tv)\bigr)[v,\ldots,v]}{\|x-y\|_2}
 $$
 
-for all $k=1,\ldots,r$. Thus, we have
+for all $k=1,\ldots,r$.
+In the following, we use the Banach's theorem (See https://arxiv.org/html/1810.09373v1#S1, for example.)
+Then, we have
 
 $$
 \begin{aligned}

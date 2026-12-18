@@ -6,6 +6,8 @@ https://en.wikipedia.org/wiki/Saddle_point
 
 https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf
 
+(Boyd, S. and Vandenberghe, L., Convex Optimization, Cambridge University Press, 2004.)
+
 ![Convex-Optimization](Convex-Optimization.png)
 
 解説:
@@ -14,7 +16,7 @@ https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf
 
 ![Saddle-Point](Saddle-Point.png)
 
-上記にあるConvex Optimizationという教科書の設定の下で、
+上記教科書の定義を満たす鞍点が存在するとき、
 
 $$
 \sup_{z\in Z}\inf_{w\in W}f(w,z)=\inf_{w\in W}\sup_{z\in Z}f(w,z)

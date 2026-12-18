@@ -1,0 +1,15 @@
+{
+  "images": {
+    "wiki.png": {
+      "embedded_media": [
+        {
+          "title": "Markov Decision Process.svg",
+          "author": "waldoalvarez",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Markov_Decision_Process.svg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    }
+  }
+}

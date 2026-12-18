@@ -4,13 +4,13 @@
 
 https://www.jmlr.org/papers/v19/16-465.html
 
-(weak quasi-convexityの提案論文)
+(Hardt, M., Ma, T. and Recht, B., Gradient Descent Learns Linear Dynamical Systems, JMLR, 19(29):1–44, 2018. Definition 2.1より引用。© 2018 Moritz Hardt, Tengyu Ma, and Benjamin Recht, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).)
 
 ![Gradient-Descent-Learns-Linear-Dynamical-Systems](Gradient-Descent-Learns-Linear-Dynamical-Systems.png)
 
 https://proceedings.mlr.press/v125/hinder20a.html
 
-(quasar-convexityの提案論文)
+(Hinder, O., Sidford, A. and Sohoni, N., Near-Optimal Methods for Minimizing Star-Convex Functions and Beyond, PMLR, 125:1894–1938, 2020.)
 
 ![Near-Optimal-Methods-for-Minimizing-Star-Convex-Functions-and-Beyond](Near-Optimal-Methods-for-Minimizing-Star-Convex-Functions-and-Beyond.png)
 
