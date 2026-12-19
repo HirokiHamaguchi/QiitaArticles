@@ -6,6 +6,9 @@ uv run --offline --no-sync --no-python-downloads python \
 
 Edit the optimization-words:source comments to change the selected articles.
 Only the text between the begin/end comments is generated.
+Keep the appendix heading and manually curated references before the begin comment.
+Use optimization-words:extra Folder | Anchor to insert an unranked supplement
+immediately after a selected glossary entry.
 """
 
 import csv
@@ -20,8 +23,13 @@ WORDS_DIR = REPO_ROOT / "20260827_OptimizationWords"
 README_PATH = PROJECT_DIR / "README.md"
 BEGIN_MARKER = "<!-- optimization-words:begin -->"
 END_MARKER = "<!-- optimization-words:end -->"
+# Unicode letters are needed for glossary names such as ŁojasiewiczInequality.
 SOURCE_RE = re.compile(
-    r"^<!-- optimization-words:source ([A-Za-z0-9]+) \| ([a-z ;]+) -->[ \t]*\r?$",
+    r"^<!-- optimization-words:source ([^\W_]+) \| ([a-z ;]+) -->[ \t]*\r?$",
+    re.MULTILINE,
+)
+EXTRA_RE = re.compile(
+    r"^<!-- optimization-words:extra ([^\W_]+) \| ([^\W_]+) -->[ \t]*\r?$",
     re.MULTILINE,
 )
 
@@ -107,6 +115,26 @@ def selected_sources(document: str, words_dir: Path = WORDS_DIR) -> list[Path]:
     return sources
 
 
+def extra_sources(document: str, words_dir: Path = WORDS_DIR) -> list[tuple[Path, str]]:
+    directives = EXTRA_RE.findall(document)
+    if document.count("<!-- optimization-words:extra ") != len(directives):
+        raise ValueError("Malformed optimization-words:extra comment.")
+    selected = set(source_terms(document))
+    seen = set(selected)
+    extras = []
+    for folder, anchor in directives:
+        if folder in seen:
+            raise ValueError(f"Duplicate glossary entry: {folder}")
+        if anchor not in selected:
+            raise ValueError(f"Supplement anchor is not selected: {anchor}")
+        source = words_dir / folder / "README.md"
+        if not source.is_file():
+            raise ValueError(f"Glossary source does not exist: {source}")
+        seen.add(folder)
+        extras.append((source, anchor))
+    return extras
+
+
 def marker_positions(document: str) -> tuple[int, int]:
     for marker in (BEGIN_MARKER, END_MARKER):
         if document.count(marker) != 1:
@@ -117,34 +145,40 @@ def marker_positions(document: str) -> tuple[int, int]:
     end = document.index(END_MARKER)
     if begin >= end:
         raise ValueError("Appendix markers are in the wrong order.")
-    if SOURCE_RE.search(document[begin:end]):
+    if SOURCE_RE.search(document[begin:end]) or EXTRA_RE.search(document[begin:end]):
         raise ValueError("Source comments must be outside the generated appendix.")
     return begin, end
 
 
 def render_appendix(
-    sources: list[Path], repository: str, matches: dict[str, list[RankedTerm]]
+    sources: list[Path], repository: str, matches: dict[str, list[RankedTerm]],
+    extras: list[tuple[Path, str]] | None = None,
 ) -> str:
-    sections = [
-        "## Appendix: 頻出用語の解説",
-        "以下は、[最適化関連の個人的用語集]"
-        "(../20260827_OptimizationWords/README.md)のうち、"
-        "本記事のTOP100語句に関連する項目をまとめたものである。"
-        "math.OC、cs.DSの順に、各分野の関連語句の最上位順位に沿って並べる。"
-        "順位と件数は直近12か月の集計による。",
-    ]
-    for source in sorted(
-        sources, key=lambda path: rank_key(matches[path.parent.name][0])
-    ):
+    sections = []
+
+    def render_entry(source: Path, related: str, ending: str = "に関連する。") -> str:
         text = source.read_text(encoding="utf-8")
         body = shift_headings(text, source)
         body = rewrite_images(body, source, REPO_ROOT, repository, "main")
+        body = normalize_list_markers(body).strip()
+        heading, rest = body.split("\n", 1)
+        # Keep the ranking visible while folding the full source, including images.
+        return (
+            f"{heading}\n\n{related}{ending}\n\n"
+            f"<details>\n<summary>文献と解説</summary>\n\n{rest.lstrip()}\n\n</details>"
+        )
+
+    for source in sorted(
+        sources, key=lambda path: rank_key(matches[path.parent.name][0])
+    ):
         related = "、".join(
             f"{row.category}第{row.rank}位の `{row.term}` ({row.count}件)"
             for row in matches[source.parent.name]
         )
-        heading, rest = normalize_list_markers(body).strip().split("\n", 1)
-        sections.append(f"{heading}\n\n{related}に関連する。\n\n{rest.lstrip()}")
+        sections.append(render_entry(source, related))
+        for extra, anchor in extras or []:
+            if anchor == source.parent.name:
+                sections.append(render_entry(extra, related, "に関連して。"))
     return "\n\n".join(sections)
 
 
@@ -173,14 +207,15 @@ def main() -> None:
     original = README_PATH.read_bytes().decode("utf-8")
     marker_positions(original)
     sources = selected_sources(original)
+    extras = extra_sources(original)
     matches = match_rankings(source_terms(original), load_rankings())
-    generated = render_appendix(sources, github_repository(REPO_ROOT), matches)
+    generated = render_appendix(sources, github_repository(REPO_ROOT), matches, extras)
     updated = replace_appendix(original, generated)
     if updated == original:
-        print(f"Already up to date: {README_PATH} ({len(sources)} articles)")
+        print(f"Already up to date: {README_PATH} ({len(sources) + len(extras)} articles)")
         return
     README_PATH.write_bytes(updated.encode("utf-8"))
-    print(f"Updated: {README_PATH} ({len(sources)} articles)")
+    print(f"Updated: {README_PATH} ({len(sources) + len(extras)} articles)")
 
 
 if __name__ == "__main__":

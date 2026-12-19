@@ -1410,7 +1410,7 @@
 2111.02834,2021-11,stochastic control,Optimal Pairs Trading with Time-Varying Volatility
 2111.03009,2021-11,control system,Computation of Input Disturbance Sets for Constrained Output Reachability
 2111.03093,2021-11,optimal control; control system; control theory,Model-free based control of a HIV/AIDS prevention model
-2111.04406,2021-11,controllability; observability,Null controllability for stochastic fourth order parabolic equations
+2111.04406,2021-11,controllability; observability,Null Controllability for Fourth Order Stochastic Parabolic Equations
 2111.04796,2021-11,optimal control,The bang-bang property in some parabolic bilinear optimal control problems \emph{via} two-scale asymptotic expansions
 2111.04811,2021-11,optimal control; model predictive control,A Multirate Variational Approach to Nonlinear MPC
 2111.04941,2021-11,optimal control,Solving PDE-constrained Control Problems Using Operator Learning
@@ -3215,6 +3215,7 @@
 2402.03717,2024-02,controller,Retrospective Cost-based Extremum Seeking Control with Vanishing Perturbation for Online Output Minimization
 2402.04289,2024-02,stabilization,Multivariable simultaneous stabilization: A modified Riccati approach
 2402.04537,2024-02,optimal control; controller,LQ Optimal Control of First-Order Hyperbolic PDE Systems with Final State Constraints
+2402.04895,2024-02,hjb,Dynamic Coalition Portfolio Selection with Recursive Utility
 2402.04985,2024-02,control theory,Hovering Flight in Flapping Insects and Hummingbirds: A Natural Real-Time and Stable Extremum Seeking Feedback System
 2402.05688,2024-02,controller,On derivative-free sample-and-hold control with prescribed performance
 2402.05923,2024-02,optimal control,Mean field control of droplet dynamics with high order finite element computations
@@ -3262,7 +3263,7 @@
 2402.17539,2024-02,controller; stabilization,The optimizing mode classification stabilization of sampled stochastic jump systems via an improved hill-climbing algorithm based on Q-learning
 2402.17694,2024-02,optimal control,Optimal Control Barrier Functions: Maximizing the Action Space Subject to Control Bounds
 2402.17894,2024-02,controllability; stabilization,Exact Controllability and Stabilization of the Wave Equation
-2402.17900,2024-02,optimal control; hamilton jacobi bellman; hjb,Pathwise Relaxed Optimal Control of Rough Differential Equations
+2402.17900,2024-02,optimal control,Pathwise Relaxed Optimal Control of Rough Differential Equations
 2402.18067,2024-02,control theory,A gradient flow method for smooth splines versus least-squares fitting on Riemannian manifolds
 2402.18269,2024-02,control system,Control sets of linear control systems on $\R^2$. The real case
 2402.18415,2024-02,controller,ECCBO: An Inherently Safe Bayesian Optimization with Embedded Constraint Control for Real-Time Optimization
@@ -3470,7 +3471,7 @@
 2405.02253,2024-05,controller,Moment matching based reduced closed-loop design to achieve asymptotic performance
 2405.02497,2024-05,stabilisation,Prediction techniques for dynamic imaging with online primal-dual methods
 2405.02753,2024-05,optimal control; control theory,Unscented Trajectory Optimization
-2405.03257,2024-05,controllability; observability,Null controllability for stochastic fourth order semi-discrete parabolic equations
+2405.03257,2024-05,controllability; observability,The $φ$-null controllability for stochastic fourth order semi-discrete parabolic equations
 2405.04204,2024-05,optimal control,Control in the coefficients of an elliptic differential operator: topological derivatives and Pontryagin maximum principle
 2405.04331,2024-05,optimal control; control theory,Packings of Smoothed Polygons
 2405.04808,2024-05,optimal control,A Parallel-in-Time Multigrid Preconditioner for Optimal Control
@@ -4038,7 +4039,7 @@
 2412.19673,2024-12,control theory; stabilization,Port-Hamiltonian nonlinear systems
 2412.19678,2024-12,linear quadratic regulator,An optimal uniqueness result for Riccati equations arising in abstract parabolic control problems
 2412.19705,2024-12,controller; linear quadratic regulator,Noise Sensitivity of the Semidefinite Programs for Direct Data-Driven LQR
-2412.19892,2024-12,controllability,Asymptotic behavior of Carleman weight functions and application to controllability
+2412.19892,2024-12,controllability; observability,Asymptotic behavior of Carleman weight functions and application to controllability
 2412.20023,2024-12,optimal control,Global Search of Optimal Spacecraft Trajectories using Amortization and Deep Generative Models
 2412.20310,2024-12,optimal control,Differentiability of the value function in control-constrained parabolic problems
 2412.20362,2024-12,control system,Slow and fast dynamics in measure functional differential equations with state-dependent delays through averaging principles and applications to extremum seeking
@@ -4148,7 +4149,6 @@
 2502.08400,2025-02,model predictive control,Predictive Control Barrier Functions: Bridging model predictive control and control barrier functions
 2502.08559,2025-02,optimal control,Separable Approximations of Optimal Value Functions and Their Representation by Neural Networks
 2502.08607,2025-02,optimal control,An Initial Condition-Dependent Neural Network Approach for Optimal Control Problems
-2502.08852,2025-02,optimal control; feedback control; control theory,Controlling Klein-Gordon Chains and Lattices
 2502.08935,2025-02,optimal control; control system,Ergodicity and turnpike properties of linear-quadratic mean field control problems
 2502.09005,2025-02,optimal control,Second-Order Necessary Optimality Conditions for Multi-Objective Optimal Control Problems on Riemannian Manifolds
 2502.09310,2025-02,stabilization,Global Stabilization of Chemostats with Nonzero Mortality and Substrate Dynamics
@@ -4216,7 +4216,7 @@
 2503.05594,2025-03,stochastic control,Multi-asset optimal trade execution with stochastic cross-effects: An Obizhaeva-Wang-type framework
 2503.05606,2025-03,controller; controllability,Control analysis and synthesis for general control-affine systems
 2503.05912,2025-03,optimal control,"Nonlocal Stochastic Optimal Control for Diffusion Processes: Existence, Maximum Principle and Financial Applications"
-2503.06440,2025-03,controllability,Null controllability for semi-discrete stochastic semilinear parabolic equations
+2503.06440,2025-03,controllability,The $φ$-null controllability for semi-discrete stochastic semilinear parabolic equations
 2503.06804,2025-03,optimal control,Stochastic Optimal Control of an Epidemic Under Partial Information
 2503.07030,2025-03,optimal control; controller,Sensitivity of Online Feedback Optimization to time-varying parameters
 2503.07034,2025-03,optimal control,The Optimal Control Problem of Fully Coupled FBSDEs Driven by Sub-diffusion with Applications
@@ -4275,9 +4275,9 @@
 2503.15093,2025-03,feedback control,Proximal Gradient Dynamics and Feedback Control for Equality-Constrained Composite Optimization
 2503.15125,2025-03,optimal control,A Spectral Approach to Optimal Control of the Fokker-Planck Equation
 2503.15154,2025-03,optimal control,Bang-Bang Optimal Control of Vaccination in Metapopulation Epidemics with Linear Cost Structures
-2503.15269,2025-03,optimal control,Polynomial and Parallelizable Preconditioning for Block Tridiagonal Positive Definite Matrices
+2503.15269,2025-03,optimal control,Polynomial and Parallelizable Preconditioning for Block Tridiagonal Positive Definite Matrices in Optimal Control
 2503.15271,2025-03,optimal control; model predictive control,Brunovsky Riccati Recursion for Linear Model Predictive Control
-2503.15362,2025-03,optimal control,Nonlinear Optimal Guidance for Impact Time Control with Field-of-View Constraint
+2503.15362,2025-03,optimal control; feedback control,Nonlinear Optimal Guidance for Impact Time Control with Field-of-View Constraints
 2503.15372,2025-03,optimal control,Blocked Cholesky factorization updates of the Riccati recursion using hyperbolic Householder transformations
 2503.15444,2025-03,optimal control,On the optimal control of viscous Cahn-Hilliard systems with hyperbolic relaxation of the chemical potential
 2503.15794,2025-03,optimal control; control theory,Finite-Horizon Discrete-Time Optimal Control for Nonlinear Systems under State and Control Constraints
@@ -4663,7 +4663,7 @@
 2508.09918,2025-08,control system; controllability; observability,Detectability via observability in a nonuniform framework: dual relationship with controllability and stabilizability
 2508.10150,2025-08,optimal control; controller,Distributional Robustness in Output Feedback Regret-Optimal Control
 2508.10439,2025-08,optimal control,Onboard Dual Quaternion Guidance for Rocket Landing
-2508.10658,2025-08,stochastic control,Sensitivity of Filter Kernels and Robustness Bounds to Transition and Measurement Kernel Perturbations in Partially Observable Stochastic Control
+2508.10658,2025-08,stochastic control; controller,Sensitivity to Information Channel and Model Perturbations in Partially Observable Stochastic Control
 2508.10692,2025-08,optimal control,A trust-region method for optimal control of ODEs with continuous-or-off controls and TV regularization
 2508.11858,2025-08,optimal control,Optimality of Linear Policies in Distributionally Robust Linear Quadratic Control
 2508.12010,2025-08,model predictive control,Active Fault Identification and Robust Control for Unknown Bounded Faults via Volume-Based Costs
@@ -4689,7 +4689,7 @@
 2508.19417,2025-08,optimal control,Optimal Control of ODE Car-Following Models: Applications to Mixed-Autonomy Platoon Control via Coupled Autonomous Vehicles
 2508.19599,2025-08,controller,Discounted LQR: stabilizing (near-)optimal state-feedback laws
 2508.20204,2025-08,stochastic control; control system,Characterization of Safety in Stochastic Difference Inclusions using Barrier Functions
-2508.20748,2025-08,feedback control; controller; controllability; linear quadratic regulator,An Efficient Data-Driven Framework for Linear Quadratic Output Feedback Control
+2508.20748,2025-08,optimal control; feedback control; controller; linear quadratic regulator,An Efficient Data-Driven Framework for Linear Quadratic Output Feedback Control
 2508.21367,2025-08,optimal control,Incremental Policy Iteration for Unknown Nonlinear Systems with Stability and Performance Guarantees
 2508.21428,2025-08,controller,A Passivity Analysis for Nonlinear Consensus on Digraphs
 2508.21674,2025-08,optimal control,PDE-constrained optimal control of a leader-follower opinion formation model
@@ -4988,7 +4988,7 @@
 2512.06109,2025-12,optimal control,Unifying Entropy Regularization in Optimal Control: From and Back to Classical Objectives via Iterated Soft Policies and Path Integral Solutions
 2512.06195,2025-12,controller,A geometric view of formation control with application to directed sensing
 2512.15735,2025-12,controller,Deep Reinforcement Learning Optimization for Uncertain Nonlinear Systems via Event-Triggered Robust Adaptive Dynamic Programming
-2512.06349,2025-12,optimal control; stochastic control; control system; controller; stabilization,Stabilizing Rate of Stochastic Control Systems
+2512.06349,2025-12,optimal control; controller; stabilization,Stabilizing Rate of Stochastic Linear Systems with Multiplicative Noise
 2512.06561,2025-12,controllability,Switched Linear Ensemble Systems and Structural Controllability
 2512.06871,2025-12,stochastic control,Inverse problems for infinite-dimensional transport PDEs on Wasserstein space
 2512.07043,2025-12,optimal control,"Set-based Optimal, Robust, and Resilient Control with Applications to Autonomous Precision Landing"
@@ -5273,7 +5273,7 @@
 2603.17843,2026-03,model predictive control; controller,Certainty-equivalent adaptive MPC for uncertain nonlinear systems
 2603.17933,2026-03,controllability,Minimum-Energy Control For Control-Affine Systems
 2603.17981,2026-03,optimal control,A Convex Formulation of the Multi-Commodity Dynamic Traffic Assignment
-2603.18367,2026-03,feedback control; controller; stabilization,Stabilization of highly nonlinear hybrid stochastic differential delay equations by periodically intermittent feedback controls based on discrete-time observations with asynchronous switching
+2603.18367,2026-03,feedback control; stabilization,Stabilization of highly nonlinear hybrid stochastic differential delay equations by periodically intermittent feedback controls based on discrete time observations with asynchronous switching
 2603.18454,2026-03,controller,Fundamental Limits for Sensor-Based Control via the Gibbs Variational Principle
 2603.18503,2026-03,optimal control; controller,Computationally Efficient Density-Driven Optimal Control via Analytical KKT Reduction and Contractive MPC
 2603.18628,2026-03,stochastic control,Robust mean-field games under entropy-based uncertainty
@@ -5301,6 +5301,7 @@
 2603.24459,2026-03,controller,Optimal local interventions in the two-dimensional Abelian sandpile model
 2603.24507,2026-03,optimal control,Optimal control of infinite-dimensional dissipative systems
 2603.24795,2026-03,control theory,"Structure, Analysis, and Synthesis of First-Order Algorithms"
+2603.24974,2026-03,controller,The Value of Information in Resource-Constrained Pricing
 2603.25114,2026-03,controllability,Task-Dependent Weighted Average Energy Controllability Score for Network Intervention
 2603.25401,2026-03,stabilization,High-Resolution Inertial Dynamics with Time-Rescaled Gradients for Nonsmooth Convex Optimization
 2603.25486,2026-03,optimal control; stochastic control,Stochastic maximum principle for time-changed forward-backward stochastic control problem with Lévy noise
@@ -5320,6 +5321,7 @@
 2603.29586,2026-03,model predictive control; controller,Stochastic Model Predictive Control based on Mixed Random Variables for Economic Energy Management
 2603.29783,2026-03,controller,Noncooperative Game in Multi-controller System under Delayed and Asymmetric Information
 2606.14705,2026-03,control theory; observability,The Regional Boundary Reconstruction Problem of the Initial State for Fractional Semilinear Systems
+2604.00278,2026-03,optimal control; controller,Gradient Sampling for Noisy Nonsmooth Nonconvex Optimization
 2604.01070,2026-04,feedback control; controller,"Stability, Contraction, and Controllers for Affine Systems"
 2604.01149,2026-04,controllability; observability,Spectral Decomposition of Discrete-Time Controllability Gramian and Its Inverse via System Eigenvalues
 2604.01300,2026-04,stochastic control; feedback control,On explicit solutions to a class of quadratic BSDEJs driven by affine Volterra processes with jumps and applications
@@ -5628,7 +5630,7 @@
 2606.17208,2026-06,linear quadratic regulator,On the Strong Duality in Continuous-time and Discrete-time Linear Quadratic Regulators
 2606.17640,2026-06,optimal control,A Projection-Free Algorithm for Variational Inequalities in Hilbert Spaces with Strong Convergence
 2606.17643,2026-06,hamilton jacobi bellman,Robust Bayesian Portfolio Optimization with Discrepancy-based Posterior Ambiguity
-2606.17766,2026-06,controller; stabilization,Operator Learning for PDE Backstepping Control of Parabolic Equations on Time-Varying Domains
+2606.17766,2026-06,stabilization,Operator Learning for Backstepping Control of Parabolic Equations on Time-Varying Domains
 2606.17814,2026-06,controllability; observability,Kalman structure and observability for transport systems
 2606.18818,2026-06,optimal control,Suboptimal control by primal-dual gradient dynamics
 2606.18935,2026-06,stochastic control,Optimal Consumption and Retirement Time under Shortfall Risk Measure
@@ -5654,7 +5656,7 @@
 2606.25684,2026-06,model predictive control,Robust Multi-step Model Predictive Control with Guaranteed Stability
 2606.25731,2026-06,optimal control; hamilton jacobi bellman; linear quadratic regulator,"Pontryagin-Based Solver with Smoothed Hamiltonian, Adaptive $Δt$, and PA-Bundle Refinement"
 2606.26498,2026-06,hjb,Mean-Field PhiBE: Continuous-Time Mean-Field Reinforcement Learning from Discrete-Time Data
-2606.26648,2026-06,controller,Emission-aware operation of residential PV-battery systems: the role of information structure
+2606.26648,2026-06,model predictive control,Emissions and electricity costs of residential PV-battery systems under self-consumption and predictive control
 2606.27181,2026-06,feedback control,Numerical Approximation for Path-Dependent McKean-Vlasov Control with Non-Asymptotic Error Estimates
 2606.27312,2026-06,optimal control,A Verification Theorem for an Optimal Control Problem Governed by the Convective Brinkman--Forchheimer Equations
 2606.27722,2026-06,feedback control; hamilton jacobi bellman,A Backstepping Framework for Unconstrained Accelerated Optimization Algorithms
@@ -5742,7 +5744,7 @@
 2607.17119,2026-07,stochastic control; hjb,Dynamic Pricing for a Two-Sided Data Market Platform
 2607.17557,2026-07,hjb,Consumption and Investment in Incomplete Markets with Epstein-Zin Preferences in Infinite Horizon
 2607.17892,2026-07,model predictive control,Thermal management optimization of Battery Electric Vehicles via hierarchical NMPC with CMO-trained Neural Models
-2607.17904,2026-07,optimal control,Reflected Schrodinger Bridge Problem over Sub-Riemannian Manifold
+2607.17904,2026-07,optimal control,Reflected Schrödinger Bridge Problem over Noncharacteristic Sub-Riemannian Manifolds
 2607.18000,2026-07,optimal control,Long-time behavior and turnpike properties of linear-quadratic graphon mean field control problems
 2607.18128,2026-07,stochastic control,Feedback Cycles in Exploratory Equilibria
 2607.18192,2026-07,stochastic control,Risk-sensitive exit-time control for stochastic differential equations with path-dependent coefficients
@@ -5774,7 +5776,7 @@
 2607.25658,2026-07,model predictive control; control system; stabilization,Bilinear Koopman-Based Robust Model Predictive Control for Unknown Nonlinear Systems via Contraction Metrics
 2607.26456,2026-07,optimal control; controller,Model-Free Q-Learning for Infinite-Horizon Stochastic Linear Quadratic Problems with Regime Switching
 2607.26482,2026-07,optimal control,A Receding Horizon Control For General Assembly Line Balancing Problems
-2607.26585,2026-07,optimal control,Optimal control problems for quasi-linear parabolic equations and their linear approximations
+2607.26585,2026-07,optimal control,Quantitative Analysis of Linear-Quadratic Approximations to Optimal Control Problems for Quasi-linear Parabolic Equations
 2609.20265,2026-07,control theory,Optimal Design of Distributed Inexact Gradient Tracking: Exact Worst-case Convergence Rate and Explicit Parameters
 2607.26808,2026-07,stochastic control,On Mean-field Singular Stochastic Control Problems
 2607.26816,2026-07,controller,Minimax adaptive control for finite sets of positive linear systems
@@ -5806,8 +5808,7 @@
 2608.07252,2026-08,optimal control,Inverse reinforcement learning for indefinite mean-field social optimization with multiplicative noise
 2608.07265,2026-08,control theory,Finite-Sample Metric Non-Collapse for Geometrically Supervised Latent World Models in Control
 2608.07908,2026-08,control system,Computing the Maximal Controlled Invariant Set for Neural Network Control Systems
-2608.07977,2026-08,optimal control,A Computable Stochastic Riccati Equations Framework for Mean--Variance Portfolio Selection with Multifactor Stochastic Volatility Model
-2608.08028,2026-08,controller; stabilization,A Game-Theoretic Characterization of Feedback Capability for Fully Coupled Vector-Valued Nonparametric Systems
+2608.08028,2026-08,stabilization,A Game-Theoretic Characterization of Feedback Capability for Fully Coupled Vector-Valued Nonparametric Systems
 2608.08956,2026-08,optimal control,Regional factors determine the feasibility of an elimination strategy
 2608.09407,2026-08,observability,On the Hautus test for exact observability of normal semigroups
 2608.09794,2026-08,stochastic control; hjb,A Singular Control Problem for Data Center Electricity Cost Minimization
@@ -5822,7 +5823,7 @@
 2608.11141,2026-08,controller,Certificate-based Synthesis of Coordinated Droop Control for Heterogeneous Radial Distribution Networks
 2609.11962,2026-08,controller,Exact ReLU realization of binary affine refinement iterates via reflection folding and cone switching
 2608.11808,2026-08,optimal control; feedback control; control system; hamilton jacobi bellman; hjb,Data-Driven optimal control via Koopman operators and Hamilton-Jacobi-Bellman equations
-2608.11932,2026-08,optimal control,Structure and Conditioning in Finite-Horizon Continuous-Time Inverse LQR with Unknown Dynamics
+2608.11932,2026-08,optimal control,Structure and Conditioning in Finite-Horizon Continuous-Time Inverse Linear Quadratic Regulation with Unknown Dynamics
 2608.12520,2026-08,model predictive control,"Weight Certificates for Convex Multi-Objective MPC: Geometric Characterization, $\ell^1$ Construction, and $\ell^2$ Foreclosure"
 2608.12702,2026-08,feedback control; control theory,"An Algebraic Method for Optimizing the State, Control, and Terminal State Weight Matrices for Optimal Feedback Control"
 2608.12754,2026-08,controllability; observability,Shape Design for Degenerate Hyperbolic Equation with Degenerate Boundary and Its Application to Observability
@@ -5867,12 +5868,14 @@
 2608.20094,2026-08,controllability,"Nonlinear Controllability and the Propagation of Local Information: From the Kalman Family to Lie Brackets, Rotation Groups, and Reachable Subgroups"
 2608.20179,2026-08,optimal control; stochastic control,Dynamic Portfolio Optimization under CVaR Constraints
 2608.20207,2026-08,controller,Direct vs. Indirect Data-Driven Control: Case-study of Switching Systems Stability
+2612.15507,2026-08,stochastic control; hamilton jacobi bellman; hjb,Sobolev Weak Solutions for a Class of Hamilton--Jacobi--Bellman Equations with Obstacles
 2608.21933,2026-08,controllability,Hautus criteria for exact controllability and stabilizability of discrete-time backward-structured stochastic linear systems
 2608.22107,2026-08,optimal control,Virtual element approximations for distributed or Neumann boundary optimal control problems governed by poroelasticity equation
 2608.22382,2026-08,model predictive control,Distributed model predictive control via finite-step control Lyapunov functions
 2608.22589,2026-08,optimal control,On the Optimality of Markovian Policies for Chance-Constrained Covariance Steering
 2608.22612,2026-08,stabilization,"Dry-Friction Inertial Dynamics with Implicit Hessian-Driven Damping: Finite-Time Stabilization, Shadowing, and Proximal Discretization"
 2608.22818,2026-08,stochastic control; hjb,Backward SDE characterization of the finite horizon Principal-Agent problem
+2612.15520,2026-08,model predictive control,Dynamics-Shaped Ellipsoidal Tubes for Chance-Constrained MPC: Error Prediction and the Region of Attraction
 2608.24417,2026-08,optimal control,Mean field game model for human capital accumulation under budget constraints
 2608.24709,2026-08,optimal control,Bounded Linear Programs for Data-Driven Optimal Control via Moment-Matching
 2608.25266,2026-08,optimal control,Optimal Control in Hilbert Complex Spaces with Finite Element Exterior Calculus
@@ -5888,7 +5891,6 @@
 2608.30885,2026-08,stabilization,"Comment on ""Event-Triggered Stabilization of Linear Time-Delay Systems via Halanay-Type Inequality"""
 2608.30982,2026-08,optimal control; control theory,Efficiency of cooperation incentives in evolutionary population games under payoff-observation errors
 2608.31131,2026-08,control system; controllability,Controllability of time-varying lumped semilinear systems
-2609.00471,2026-08,stabilization,Operational Regimes in Non-Convex Optimization: A Multiplier-Based Taxonomy
 2609.00484,2026-08,feedback control,Extremum Seeking Control: Three Revolutions and the Road Ahead
 2609.00529,2026-09,stochastic control; hamilton jacobi bellman; hjb,Variable-Coefficient Parabolic Equations and Finite-Horizon Hamilton--Jacobi--Bellman Equations in Augmented Spectral Barron Spaces
 2609.00861,2026-09,optimal control,Low-Thrust Trajectory Optimization with Quantum Computing and Sequential Convex Programming
@@ -5955,9 +5957,11 @@
 2609.14920,2026-09,controller,"Verifying performance, stability, and feasibility of inexact non-linear model predictive controllers"
 2609.15581,2026-09,hjb,Classical Solutions for a Finite-Horizon Exit-Time Problem with Degenerate Diffusion Control
 2610.00161,2026-09,controllability,Reachability and exact controllability of linear Stieltjes differential systems
+2612.17380,2026-09,optimal control; stochastic control,Local-Global Convergence and Optimal Control on Graphings
 2609.16449,2026-09,optimal control; feedback control; controller; hamilton jacobi bellman; hjb,Beyond Phase Reduction: Amplitude Collapse in Optimal Control of Coupled Oscillators
 2609.16829,2026-09,optimal control,Penalty-Uniform Localization for State-Constrained Policy Iteration
 2609.16886,2026-09,stabilization,Static output-feedback stabilization is NP-hard
+2612.17385,2026-09,stabilization,Stabilization of linear finite-dimensional systems using continuous neural networks
 2609.17197,2026-09,optimal control,Pontryagin maximum principle for non-smooth state-constrained control problems over Wasserstein spaces
 2609.17717,2026-09,optimal control; stochastic control,Optimal Resource Extraction under Distribution Learning and Infinite-Horizon Stochastic Hamilton--Jacobi Equations
 2609.17986,2026-09,hamilton jacobi bellman,Prediction with Five Experts and Geometric Stopping: A Probabilistic Construction and Analytic Verification
@@ -5981,13 +5985,14 @@
 2609.23072,2026-09,controllability,Exact Controllability of Backward-Structured Mean-Field SDEs: Hautus Criteria and Initial-Time Dichotomy
 2609.23878,2026-09,controller,Modeling and Control of a Unicycle Robot on Manifolds
 2609.24185,2026-09,optimal control,General Leader-Follower Linear-Quadratic Stochastic Graphon Games with Indefinite Control Weights
-2609.24192,2026-09,stabilization,Global Exponential Stabilization of a 3D Nonholonomic Vehicle in Spherical Coordinates
+2609.24192,2026-09,stabilization,Global Exponential and Inverse Optimal Stabilization of a 3D Nonholonomic Vehicle in Spherical Coordinates
 2609.24225,2026-09,hamilton jacobi bellman; hjb,The Price of Covertness: Dual-Control Navigation in Uncertain Flows under Adversarial Sensing
 2609.24421,2026-09,controller; controllability,Benign Geometry and Distributional Robustness of $\mathcal{H}_2$ Synthesis
 2609.24448,2026-09,optimal control,Numerical approximation of distributed optimal control problems governed by linear thermo-poroelasticity
 2609.25372,2026-09,optimal control,Optimal Control of Traveler Testing in Epidemic Models
 2609.25460,2026-09,optimal control,Transformer-Informed Trajectory Optimization for Relative Motion in Cislunar Orbits
 2609.25747,2026-09,optimal control,On the optimal control of entry-exit phenomena in planar fast-slow dynamical systems
+2612.17431,2026-09,optimal control,Continuous Two-sided Paradiag Convergence for Parabolic Optimal Control
 2609.26572,2026-09,optimal control,Optimal nodal control and the exponential turnpike property for the flow in gas networks
 2609.26783,2026-09,observability,A Decentralized Partially Observable Team Decision Methodology with Delayed Information Sharing
 2609.27229,2026-09,controller,Data-Assimilation-Assisted Reinforcement Learning for Power Grid Control under Load Uncertainty
@@ -6010,6 +6015,7 @@
 2609.31086,2026-09,feedback control; controller,SPPID: Saddle-Point PID for Constrained Optimization
 2609.31230,2026-09,observability,Excitation and Identifiability in the 2D Navier-Stokes equations
 2609.31380,2026-09,stabilization,Optimization with Region-Reduced ReLU Neural Networks
+2612.17445,2026-09,hamilton jacobi bellman,Long-Time Behavior of Mean Field Games on $\mathbb{R}^d$ with Common White Noise and Quadratic Growth
 2609.32075,2026-09,optimal control; linear quadratic regulator,An Efficient iLQR Algorithm for Optimal Control with Bounded States and Inputs: Application to Spacecraft Maneuvers
 2609.32686,2026-09,stochastic control; hamilton jacobi bellman,Optimal Reinsurance-Dividend Strategy with Fixed Transaction Costs in a Regime-Switching Brownian Risk Model: A Viscosity Solution to the Impulse Control Problem
 2609.32875,2026-09,controller,No Spurious Local Minima in Full-Order Linear Quadratic Gaussian Control
@@ -6114,6 +6120,7 @@
 2610.18015,2026-10,optimal control; hamilton jacobi bellman; hjb,Optimal Control of Mean-field FBSDEs and Classical Solutions of the Related Generalized HJB Equations
 2610.18156,2026-10,controller,UQ-ACE: Stability-Aware Counterfactual Controller Tuning via Bayesian SINDy
 2610.18231,2026-10,stabilization,Composite and Stochastic Smoothed Decentralized Bregman Proximal-Gradient Methods
+2612.25172,2026-10,control system,Extending geometric integrators to control systems -- an example study
 2610.18376,2026-10,stochastic control; hjb,Quantitative Convergence of Markov Equilibria for Time-Inconsistent Controlled Diffusions
 2610.18398,2026-10,feedback control,Optimal Transport for Continuous-Time Mean-Variance Portfolio Selection
 2610.18437,2026-10,optimal control,Connection between MP and DPP for Mean-Field Stochastic Optimal Control Problems
@@ -6121,25 +6128,26 @@
 2610.18675,2026-10,controller,Optimal Decay Matrix Control Barrier Functions: Soundness and Completeness for Matrix Safety Constraints
 2610.19181,2026-10,stabilization,Aggregated Column Generation for Two-Stage Stochastic Mixed-Integer Programs
 2610.19858,2026-10,control system,ANOVA approximation for high-dimensional control systems
-2610.20032,2026-10,controller,A particle swarm optimization with a reduced-subspace trust-region safeguard for contact-rich controller tuning
+2610.20032,2026-10,controller,A local-first hybrid trust-region and particle-swarm method with adaptive subspace modeling for articulated robotic controller tuning
+2612.25192,2026-10,optimal control,Optimal Dirichlet Boundary Control for 2D Stochastic Navier--Stokes Flows
 2610.21355,2026-10,controller,Dual Representations and Proxy Characterization of $H_2$ Norm for Partial Integral Equations
 2610.21377,2026-10,observability,Observability as a constraint qualification for a nonsmooth bilevel PDE-constrained problem
 2610.21384,2026-10,optimal control; control theory,Optimization of a Perturbed Implicit Sweeping Process by Constrained Discontinuous Controls
 2610.22153,2026-10,controller,Event-Triggered Funnel Control for Output Reference Tracking of Unknown Nonlinear Systems
 2610.22550,2026-10,controllability,Local Projected Controllability of Nonlocal Continuity Equations
-2610.23095,2026-10,optimal control,Time-optimal vaccination in state-dependent SIR models: a single switch criterion and numerical examples outside its regime
+2610.23095,2026-10,optimal control,Vaccination in minimum time with rates depending on the state: a criterion for a single switch
 2610.24883,2026-10,stabilization; hamilton jacobi bellman,Entropy-Regularized Finite-State Mean Field Control: Regularity and Stability
 2610.25327,2026-10,observability,Observability of wave equations with time- and space-dependent potentials: a counterexample under GCC and a positive criterion on the disk
 2610.25504,2026-10,stabilization,TIGER: Tunable-Geometry Accelerated Gradient Sliding with Adaptive Safeguards under Similarity
 2610.25529,2026-10,stabilization,Stability and Stabilization of Kronecker-Sum-Coupled Multilinear Systems
 2610.26205,2026-10,control system,Flux-Based Time Bounds for Harmonically Degenerate Quantum Systems
-2610.26665,2026-10,stabilization,Critical Growth for Stochastic Adaptive Stabilization with an Unknown Input Gain
+2610.26665,2026-10,stabilization,A Polynomial Criterion for Adaptive Stabilization of Discrete-Time Stochastic Nonlinear Systems with an Unknown Input Gain
 2610.26743,2026-10,optimal control,FOMTools: Development and AI-Assisted Code Generation for First-Order Methods
 2610.26832,2026-10,control system; controllability,Controllability of polynomial systems is undecidable and not recursively enumerable
 2610.27138,2026-10,controllability; observability,BIBO stability in infinite dimensions: extensions and limitations of finite-dimensional theory
 2610.27185,2026-10,controller,Euler Time-Discretization of Funnel-Controlled Dynamics
 2610.27579,2026-10,optimal control,A Unified Theory of Solvability for Stochastic Linear-Quadratic Control Problems I: The Homogeneous Case
-2610.27658,2026-10,controllability,Global exact controllability for Schrödinger equations with Lipschitz and logarithmic nonlinearities
+2610.27658,2026-10,controllability; observability,Global exact controllability for Schrödinger equations with Lipschitz and logarithmic nonlinearities
 2610.28205,2026-10,controllability,Controllability Allocation Scores for Linear Infinite-Dimensional Systems
 2610.28377,2026-10,stochastic control,Near Optimal Finite Model POMDP Approximation of Controlled Diffusion with Partial Information
 2610.29368,2026-10,feedback control; hamilton jacobi bellman; hjb,Adaptive Grid Refinement for Optimal Feedback Control
@@ -6185,7 +6193,7 @@
 2610.37853,2026-10,optimal control,Optimality of Threshold Policies for Heat Storage Optimization and a Policy Gradient Algorithm
 2610.38029,2026-10,control system,Trajectory-Planning Attitude Control System for Satellites with Magnetic Attitude Control and One Reaction Wheel
 2610.38079,2026-10,model predictive control,Neural Compression of Long ADMM Trajectory for Multiparametric Quadratic Program
-2610.38417,2026-10,controllability; observability; stabilization,Using delays for prescribed-time static output feedback stabilization of LTI controllable and observable systems
+2610.38417,2026-10,controller; controllability; observability; stabilization,Using delays for prescribed-time static output feedback stabilization of LTI controllable and observable systems
 2610.38465,2026-10,controller,Stable Dynamical Mass Transportation via port-Hamiltonian Structure
 2610.39613,2026-10,optimal control; control theory,A New Perspective on Optimal Power Flow: From Control Theory to Numerical Optimization
 2610.40461,2026-10,optimal control; controllability,"Numerical Investigation of Soft-to-Hard Convergence: Discretization, Admissibility, and Spectral Regularity"
@@ -6204,7 +6212,6 @@
 2611.01628,2026-11,optimal control; model predictive control,OCP-Based Nonlinear Model Predictive Control for Quadrotor Trajectory Tracking
 2611.01665,2026-11,observability,"Multirate Data-Driven Predictive Control: Rank Obstructions, Identifiability, and Noise Conditioning"
 2611.01727,2026-11,optimal control,Singular Tracking of Fractional Brownian Motion under Proportional Costs
-2611.01739,2026-11,optimal control,Expected Minimax Regret Rates for Adaptive LQG Control on Fixed Parameter Sets
 2611.02293,2026-11,control theory; controllability,Small-time controllability of affine systems and quadratic Lie brackets
 2611.02322,2026-11,optimal control,Fast Fuel-Optimal Constrained Impulsive Control with Application to Distributed Spacecraft
 2611.02553,2026-11,controller,Convex Reformulation of Minkowski-Sum Outer Approximation for Matrix Ellipsoids in Data-Driven Control
@@ -6244,7 +6251,7 @@
 2611.13047,2026-11,optimal control,State-constrained optimal control with the theory of functional connections: squared slacks and junction exponents
 2611.12562,2026-11,controllability,Differential Flatness of Nonlinear Consensus Networks: A Graph-Theoretic Perspective
 2611.12601,2026-11,control system,Converse Lyapunov theorem for input-to-state stability of infinite-dimensional systems
-2611.12766,2026-11,optimal control,Riemannian Real-Time Optimization for Robotics: Active Set SQP Parametric Pathfollowing
+2611.12766,2026-11,model predictive control,Riemannian Real-Time Optimization for Robotics: Active Set SQP Parametric Pathfollowing
 2611.13449,2026-11,feedback control; controller; linear quadratic regulator,Complete Decentralization of Wave Equation Control on a Compact Domain
 2611.13645,2026-11,controllability,Robustness of controllability scores for stable linear network systems
 2611.13916,2026-11,optimal control,Dual-Space Preconditioning for Variational Inequalities and Root-Finding Problems
@@ -6326,7 +6333,6 @@
 2611.36038,2026-11,hjb,A Regularized BSDE Method for Constrained Mean-Variance Portfolio Selection
 2611.36397,2026-11,controller; observability,Finite-Time Analysis of Supervisory Switching Control via Graph-Structured Model Evaluation
 2611.36641,2026-11,optimal control,Optimal Control of Nonmonotone Semilinear Elliptic Equations with Possibly Singular Linearizations
-2611.36707,2026-11,controller,Robust Output Regulation with Ellipsoidal State and Input Constraints
 2611.36720,2026-11,optimal control,Value function approximations for risk-averse linear-quadratic optimal control
 2611.36755,2026-11,model predictive control; controller,Stability-Certified Imitation Learning for Boundary Control of Reaction--Diffusion PDEs
 2611.36979,2026-11,optimal control,Solution to an infinite horizon McKean-Vlasov forward-backward stochastic difference equation and related LQ control problems with law-delay

@@ -35,6 +35,9 @@ def test_replacement_preserves_manual_text_and_is_idempotent(newline):
         sync.BEGIN_MARKER
         + "\n<!-- optimization-words:source Foo | foo bar -->\n"
         + sync.END_MARKER,
+        sync.BEGIN_MARKER
+        + "\n<!-- optimization-words:extra Foo | Bar -->\n"
+        + sync.END_MARKER,
     ],
 )
 def test_ambiguous_generation_boundaries_fail(document):
@@ -50,6 +53,15 @@ def test_source_selection_rejects_missing_files_and_duplicates(tmp_path):
         sync.selected_sources(comment + "\n" + comment, tmp_path)
 
 
+def test_source_selection_supports_unicode_glossary_names(tmp_path):
+    source = tmp_path / "ŁojasiewiczInequality" / "README.md"
+    source.parent.mkdir()
+    source.write_text("# Łojasiewicz Inequality\n", encoding="utf-8")
+    comment = "<!-- optimization-words:source ŁojasiewiczInequality | error bound -->"
+    assert sync.selected_sources(comment, tmp_path) == [source]
+    assert sync.source_terms(comment) == {"ŁojasiewiczInequality": ("error bound",)}
+
+
 def test_render_preserves_body_and_rewrites_images(tmp_path, monkeypatch):
     monkeypatch.setattr(sync, "REPO_ROOT", tmp_path)
     source = tmp_path / "Glossary" / "README.md"
@@ -63,6 +75,11 @@ def test_render_preserves_body_and_rewrites_images(tmp_path, monkeypatch):
     assert "### 用語" in result
     assert "元の説明 $x^2$。" in result
     assert "math.OC第7位の `example term` (42件)に関連する。" in result
+    visible, folded = result.split("<details>", 1)
+    assert "math.OC第7位" in visible
+    assert "元の説明" not in visible
+    assert "<summary>文献と解説</summary>\n\n元の説明 $x^2$。" in folded
+    assert "![Glossary_plot]" in folded and folded.endswith("</details>")
     assert (
         "https://raw.githubusercontent.com/owner/repository/main/Glossary/plot.png"
         in result
@@ -151,3 +168,48 @@ def test_rankings_are_read_from_csv(tmp_path):
 def test_malformed_source_directives_fail(comment):
     with pytest.raises(ValueError):
         sync.source_terms(comment)
+
+
+def test_extra_source_selection_validates_anchors_and_duplicates(tmp_path):
+    for folder in ("Anchor", "Extra"):
+        source = tmp_path / folder / "README.md"
+        source.parent.mkdir()
+        source.write_text(f"# {folder}\n\n本文\n", encoding="utf-8")
+    base = "<!-- optimization-words:source Anchor | anchor term -->\n"
+    extra = "<!-- optimization-words:extra Extra | Anchor -->"
+    assert sync.extra_sources(base + extra, tmp_path) == [
+        (tmp_path / "Extra" / "README.md", "Anchor")
+    ]
+    with pytest.raises(ValueError, match="not selected"):
+        sync.extra_sources(base + extra.replace("| Anchor", "| Missing"), tmp_path)
+    with pytest.raises(ValueError, match="Duplicate"):
+        sync.extra_sources(base + extra + "\n" + extra, tmp_path)
+    with pytest.raises(ValueError, match="does not exist"):
+        sync.extra_sources(base + extra.replace("extra Extra", "extra Missing"), tmp_path)
+    with pytest.raises(ValueError, match="Malformed"):
+        sync.extra_sources(base + "<!-- optimization-words:extra Extra -->", tmp_path)
+
+
+def test_unranked_supplement_follows_anchor_without_fabricated_rank(tmp_path):
+    sources = {}
+    for folder in ("Anchor", "Other", "Extra"):
+        source = tmp_path / folder / "README.md"
+        source.parent.mkdir()
+        source.write_text(f"# {folder}\n\n{folder}の本文。\n", encoding="utf-8")
+        sources[folder] = source
+    matches = {
+        "Anchor": [sync.RankedTerm("math.OC", "anchor term", 5, 50)],
+        "Other": [sync.RankedTerm("cs.DS", "other term", 1, 100)],
+    }
+    result = sync.render_appendix(
+        [sources["Other"], sources["Anchor"]], "owner/repository", matches,
+        [(sources["Extra"], "Anchor")],
+    )
+    assert result.index("### Anchor") < result.index("### Extra") < result.index("### Other")
+    assert "Extraの本文。" in result
+    extra_section = result.split("### Extra", 1)[1].split("### Other", 1)[0]
+    assert "math.OC第5位の `anchor term` (50件)に関連して。" in extra_section
+    visible, folded = extra_section.split("<details>", 1)
+    assert "に関連して。" in visible and "Extraの本文。" in folded
+    assert result.count("<details>") == result.count("</details>") == 3
+    assert result.count("に関連する。") == 2
