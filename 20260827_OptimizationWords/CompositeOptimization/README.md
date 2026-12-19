@@ -27,7 +27,7 @@ $$
 
 で、典型的な滑らかな $f$ と、非滑らかな正則化項 $g$ で記述出来る。
 
-一方で、必ずしも上記の加法的だけを指すとは限らず、別形式の用例もある。
+一方で、必ずしも上記の加法的な形式だけを指すとは限らず、別形式の用例もある。
 
 [convex composite optimization](https://epubs.siam.org/doi/10.1137/140993090):
 
@@ -47,4 +47,4 @@ $$
 \min_x f_1(x, f_2(x, \dots f_{M-1}(x, f_M(x))\dots)).
 $$
 
-Fully composite optimizationの節も参考のこと。
+Fully composite optimizationの節も参照のこと。

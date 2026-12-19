@@ -23,6 +23,18 @@ WORDS_DIR = REPO_ROOT / "20260827_OptimizationWords"
 README_PATH = PROJECT_DIR / "README.md"
 BEGIN_MARKER = "<!-- optimization-words:begin -->"
 END_MARKER = "<!-- optimization-words:end -->"
+GLOSSARY_URL = "https://qiita.com/hari64/items/7c9e56817b0e1bcf45c7"
+# These two referenced sections remain in the glossary but are omitted here.
+GLOSSARY_REFERENCE_REPLACEMENTS = {
+    "ŁojasiewiczInequality": (
+        "PL不等式も参照のこと。",
+        f"[PL不等式]({GLOSSARY_URL}#polyak-inequality)も参照のこと。",
+    ),
+    "CompositeOptimization": (
+        "Fully composite optimizationの節も参照のこと。",
+        f"[Fully composite optimization]({GLOSSARY_URL}#fully-composite)の節も参照のこと。",
+    ),
+}
 # Unicode letters are needed for glossary names such as ŁojasiewiczInequality.
 SOURCE_RE = re.compile(
     r"^<!-- optimization-words:source ([^\W_]+) \| ([a-z ;]+) -->[ \t]*\r?$",
@@ -160,6 +172,9 @@ def render_appendix(
         text = source.read_text(encoding="utf-8")
         body = shift_headings(text, source)
         body = rewrite_images(body, source, REPO_ROOT, repository, "main")
+        if replacement := GLOSSARY_REFERENCE_REPLACEMENTS.get(source.parent.name):
+            original_reference, linked_reference = replacement
+            body = body.replace(original_reference, linked_reference)
         body = normalize_list_markers(body).strip()
         heading, rest = body.split("\n", 1)
         # Keep the ranking visible while folding the full source, including images.

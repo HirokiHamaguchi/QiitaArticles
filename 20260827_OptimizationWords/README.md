@@ -536,10 +536,10 @@ $$
 上記のWikipediaにもある、Ski Rental Problemを見ると、その意味が分かりやすい。
 
 スキーに何回行くか分からない状況で、スキー板を買うかレンタルするか、決定したい。
-レンタルすると1回にあたり1万円で、買うと5万円かかる。
+レンタルすると1回あたり1万円で、買うと5万円かかる。
 任意の決定的アルゴリズムは、$\ell$ を正の整数または $+\infty$ として、$\ell-1$ 回目までレンタルし、$\ell$ 回目に購入する、という戦略で記述できる。
 この時、各 $\sigma$ は、スキーに何回行くか? という情報 $k$ を含むインスタンスであり、$1 \leq k < \infty$ とする。
-最適オフラインアルゴリズムでは、$k < 5$ のときに毎回レンタルし、$k \geq 5$ のときに最初から購入すればよく、目的関数値は $\min(k, 5)$ となる。
+最適オフラインアルゴリズムでは、$k < 5$ のときに毎回レンタルし、$k \geq 5$ のときに最初から購入すればよく、目的関数値は、$\min(k, 5)$ (万円)となる。
 $\ell<+\infty$ なら最悪なのは $k=\ell$ の場合なので、競合比とその下界は次のように計算できる($\ell=+\infty$ の場合の競合比は $+\infty$):
 
 $$
@@ -579,7 +579,7 @@ $$
 
 で、典型的な滑らかな $f$ と、非滑らかな正則化項 $g$ で記述出来る。
 
-一方で、必ずしも上記の加法的だけを指すとは限らず、別形式の用例もある。
+一方で、必ずしも上記の加法的な形式だけを指すとは限らず、別形式の用例もある。
 
 [convex composite optimization](https://epubs.siam.org/doi/10.1137/140993090):
 
@@ -599,7 +599,7 @@ $$
 \min_x f_1(x, f_2(x, \dots f_{M-1}(x, f_M(x))\dots)).
 $$
 
-Fully composite optimizationの節も参考のこと。
+Fully composite optimizationの節も参照のこと。
 
 ### Copositive Matrix
 
@@ -1002,7 +1002,7 @@ https://en.wikipedia.org/wiki/Parameterized_complexity
 
 ![FixedParameterTractability_vertex_cover_branching](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedParameterTractability/vertex_cover_branching.png)
 
-この問題より、単に問題の入力サイズ $n$ だけに着目すると難しいが、その問題が持つパラメータ $k$ が十分小さい固定値だと、効率的に解ける、特に、$n$ の指数が $k$ に依存しないことがあると分かる。
+この例から、単に問題の入力サイズ $n$ だけに着目すると難しいが、その問題が持つパラメータ $k$ が十分小さい固定値だと、効率的に解ける、特に、$n$ の指数が $k$ に依存しないことがあると分かる。
 このようなパラメータに着目する計算量理論をParameterized Complexityと呼ぶ。
 
 特に、[計算可能関数](https://ja.wikipedia.org/wiki/%E8%A8%88%E7%AE%97%E5%8F%AF%E8%83%BD%E9%96%A2%E6%95%B0) $f$ を用いて、$f(k) n^{\mathcal{O}(1)}$ 時間で解けるならFixed Parameter Tractableといい、このようなパラメータ化問題のクラスをFPTと呼ぶ。
@@ -1290,10 +1290,10 @@ https://mathlandscape.com/hilbert/
 ヒルベルト空間は、実または複素内積空間であって、さらに内積によって誘導されるノルム $\|x\|=\sqrt{\langle x,x\rangle}$ に関して完備距離空間をなす(Cauchy列が収束する)ものを指す。
 要は完備内積空間。
 
-|            | ノルム       | 内積           |
-| ---------- | ------------ | -------------- |
-| 完備性なし | ノルム空間   | 内積空間       |
-| 完備性あり | バナッハ空間 | ヒルベルト空間 |
+|                  | ノルム       | 内積           |
+| ---------------- | ------------ | -------------- |
+| 完備性を課さない | ノルム空間   | 内積空間       |
+| 完備性を課す     | バナッハ空間 | ヒルベルト空間 |
 
 ヒルベルト空間上での最適化も数多く研究されている。
 
@@ -1610,7 +1610,7 @@ Markov Processの拡張。行動と報酬が追加されている。
 いくつか定義があるようだが、Wikiでは以下の4つ組で定義されている:
 
 - 状態空間S (システムや環境が取り得る状態の全体)
-- 行動空間A (通常の状態遷移ではない。行動 $a \in A$ を取ると、次にどの状態へ遷移するか、という確率が変化する。行動と遷移は100%で結びついている訳ではない)
+- 行動空間A (通常の状態遷移ではない。行動 $a \in A$ を取ると、次にどの状態へ遷移するか、という確率が変化する。行動と遷移は100%結びついている訳ではない)
 - 遷移関数T (状態 $s_t$ で行動 $a_t$ を取った時に状態 $s_{t+1}$ に遷移するのは何%か? を定める)
 - 報酬関数R (いくつか定義があるようだが、状態 $s_t$ で行動 $a_t$ を取った時の期待利得がいくらか。報酬は遷移先ごとに定まる定義もある)
 
@@ -1857,7 +1857,7 @@ https://palomar.home.ece.ust.hk/papers/2010/ScutariPalomaFacchineiPang_SPMag2010
 解説:
 
 ゲーム理論でなじみ深いナッシュ均衡。
-意外に最適化と関わりがあり、変分不等式や鞍点問題などに密接する。
+意外に最適化と関わりがあり、変分不等式や鞍点問題などと密接に関係する。
 上記の定式化では、各プレイヤーが他のプレイヤーの戦略を固定して、自分の目的関数を最小化する。
 その最適性条件を全プレイヤーについて同時に満たす点が均衡となる。
 適切な条件下で、その最適性条件をまとめて変分不等式として表せる。
@@ -1917,7 +1917,7 @@ https://speakerdeck.com/joisino/ji-jie-xue-xi-nimou-bu-ta-miip-mutameno-zui-shi-
 
 最適輸送。一方の分布を他方へ移すときの輸送費用を最小化する。上記のスライドなどが非常に詳しい。
 
-分布ロバスト最適化（DRO）やMean-field optimizationなどで、最適化により根付いた応用がある。
+分布ロバスト最適化(DRO)やMean-field optimizationなどで、最適化との関わりが深い応用がある。
 
 [WassersteinDROの解説](https://github.com/HirokiHamaguchi/QiitaArticles/tree/main/20260827_OptimizationWords/WassersteinDRO)などを参照のこと。
 
@@ -2026,7 +2026,7 @@ $$
 x_{k+1}=\mathop{\mathrm{prox}}_{\lambda_k g}(x_k-\lambda_k\nabla f(x_k)), \qquad \lambda_k>0.
 $$
 
-としていたので、それと比べると分かりやすい。要は $f=0$ の場合にあたる。
+としていたので、それと比べると分かりやすい。近接勾配法で滑らかな項を0にした場合にあたる。
 
 ### Prune and Search
 
@@ -2590,7 +2590,7 @@ https://en.wikipedia.org/wiki/%C5%81ojasiewicz_inequality
 前者は零点集合からの距離と関数値の関係であり、後者は関数値と勾配の関係となっている。
 式の形をざっくりと見れば、不等号、絶対値、べき乗、定数などと要素は似ているが、仮定や指数の置き方などに複数の流儀があることには注意が必要。
 
-なお、[Stanisław Łojasiewicz](https://en.wikipedia.org/wiki/Stanis%C5%82aw_%C5%81ojasiewicz)はポーランド人で、Łは[ポーランド語](https://ja.wikipedia.org/wiki/%C5%81)のようである。
+なお、[Stanisław Łojasiewicz](https://en.wikipedia.org/wiki/Stanis%C5%82aw_%C5%81ojasiewicz)はポーランド人で、Łは[ポーランド語で使われる文字](https://ja.wikipedia.org/wiki/%C5%81)である。
 
 PL不等式も参照のこと。
 

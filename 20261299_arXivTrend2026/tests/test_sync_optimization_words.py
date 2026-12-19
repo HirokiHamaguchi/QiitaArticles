@@ -100,6 +100,32 @@ def test_missing_image_fails_before_export(tmp_path):
         )
 
 
+@pytest.mark.parametrize(
+    "folder,reference,label,anchor",
+    [
+        ("ŁojasiewiczInequality", "PL不等式も参照のこと。", "PL不等式", "polyak-inequality"),
+        (
+            "CompositeOptimization",
+            "Fully composite optimizationの節も参照のこと。",
+            "Fully composite optimization",
+            "fully-composite",
+        ),
+    ],
+)
+def test_omitted_glossary_references_are_linked_only_in_export(
+    tmp_path, folder, reference, label, anchor
+):
+    source = tmp_path / folder / "README.md"
+    source.parent.mkdir()
+    original = f"# 用語\n\n{reference}\n"
+    source.write_text(original, encoding="utf-8")
+    matches = {folder: [sync.RankedTerm("math.OC", "example term", 1, 5)]}
+    result = sync.render_appendix([source], "owner/repository", matches)
+    link = f"[{label}](https://qiita.com/hari64/items/7c9e56817b0e1bcf45c7#{anchor})"
+    assert link in result
+    assert source.read_text(encoding="utf-8") == original
+
+
 def test_list_formatting_preserves_fenced_code():
     text = "* 説明\n\n```text\n* code\n```\n\n* 続き\n"
     expected = "- 説明\n\n```text\n* code\n```\n\n- 続き\n"

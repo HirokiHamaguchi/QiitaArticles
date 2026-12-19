@@ -17,6 +17,6 @@ https://speakerdeck.com/joisino/ji-jie-xue-xi-nimou-bu-ta-miip-mutameno-zui-shi-
 
 最適輸送。一方の分布を他方へ移すときの輸送費用を最小化する。上記のスライドなどが非常に詳しい。
 
-分布ロバスト最適化（DRO）やMean-field optimizationなどで、最適化により根付いた応用がある。
+分布ロバスト最適化(DRO)やMean-field optimizationなどで、最適化との関わりが深い応用がある。
 
 WassersteinDROの節などを参照のこと。
