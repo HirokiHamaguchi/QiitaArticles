@@ -124,17 +124,17 @@ uniformly over; well known; well studied; when parameterized; wide range; widely
 
 まず、月別の論文件数を以下に示します。特に今年の9月あたりから急激に投稿数が増え始めていることが顕著に分かりますね。
 
-![math.OC 月別件数](results/2026-11-rolling12-math-oc/overview/corpus_volume.png)
+![math.OC 月別件数](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20261299_arXivTrend2026/results/2026-11-rolling12-math-oc/overview/corpus_volume.png?v=1)
 
-![cs.DS 月別件数](results/2026-11-rolling12-cs-ds/overview/corpus_volume.png)
+![cs.DS 月別件数](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20261299_arXivTrend2026/results/2026-11-rolling12-cs-ds/overview/corpus_volume.png?v=1)
 
 ### 直近のTOP30の変化
 
 次に、隣接2単語(2-gram)に関する件数ランキングのTOP30と、前年同期との変化を示します。
 
-![math.OC TOP30](results/2026-11-rolling12-math-oc/overview/selected_changes_top30.png)
+![math.OC TOP30](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20261299_arXivTrend2026/results/2026-11-rolling12-math-oc/overview/selected_changes_top30.png?v=1)
 
-![cs.DS TOP30](results/2026-11-rolling12-cs-ds/overview/selected_changes_top30.png)
+![cs.DS TOP30](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20261299_arXivTrend2026/results/2026-11-rolling12-cs-ds/overview/selected_changes_top30.png?v=1)
 
 という訳で、連続最適化では `convergence rate` が、離散最適化では `lower bound` が1位でした。`lower bound`は連続最適化でも2位ですし、合計すると今回の調査では `lower bound` が最も多く出現したキーワードということになります。
 
@@ -278,7 +278,7 @@ A. あくまで論文本数で言えば、1位は`lower bound`
 
 この時、そのアルゴリズムを走らせるのに必要な、理論的な計算回数にまつわる指標として $\omega$ というのを考えます。(厳密には、[こちら](https://en.wikipedia.org/wiki/Computational_complexity_of_matrix_multiplication)を参照)
 
-素朴には $\omega \leq 3$、改良したアルゴリズムによって、[1969年](https://doi.org/10.1007/BF02165411)には $\omega \leq 2.8074$、[2024年](https://arxiv.org/abs/2404.16349v1)には $\omega < 2.371339$、2026年には未査読ながら $\omega \leq 2.25$ と激しく研究の更新が行われてきました。段々と理論的には速くなっていきます。
+素朴には $\omega \leq 3$、改良したアルゴリズムによって、[1969年](https://doi.org/10.1007/BF02165411)には $\omega < 2.8074$、[2024年](https://arxiv.org/abs/2404.16349v1)には $\omega < 2.371339$、2026年には未査読ながら $\omega \leq 2.25$ と激しく研究の更新が行われてきました。段々と理論的には速くなっていきます。
 
 これらのアルゴリズムなどは、その問題を解くのに必要な計算量に対して、一つの「上限」「上界」を具体的に与えていることになり、これがmath.OC 10位、cs.DS 6位の`upper bound`にあたります。
 
@@ -298,7 +298,7 @@ A. あくまで論文本数で言えば、1位は`lower bound`
 
 #### lower bound自体の研究
 
-無論、lower boundそのものに関する研究も多数行われています。このlower boundの議論は、近年になって急に生まれたわけでもなく、1983年の[Nemirovsky, A. S., & Yudin, D. B. (1983). Problem Complexity and Method Efficiency in Optimization. John Wiley & Sons.](https://www2.isye.gatech.edu/~nemirovs/Nemirovskii_Yudin_1983.pdf)などから続く、古典的な研究テーマの一つです。
+無論、lower boundそのものに関する研究も多数行われています。私の専門が連続最適化なので、そちらのみ書きますが、lower boundの議論は近年になって急に生まれたわけでもなく、1983年の[Nemirovsky, A. S., & Yudin, D. B. (1983). Problem Complexity and Method Efficiency in Optimization. John Wiley & Sons.](https://www2.isye.gatech.edu/~nemirovs/Nemirovskii_Yudin_1983.pdf)などから続く、古典的な研究テーマの一つです。
 
 実は私は、連続最適化のlower boundの研究を最近しているのですが、lower bound、本当にめちゃくちゃ面白いんですよね。というのも、lower boundがやりたいことは、本質的には最適化アルゴリズムの最適性の証明だからです。最適化が大好きな人間にとって、最適化アルゴリズムの最適性なんて、面白いに決まっていますでしょう? 実際めちゃくちゃ楽しいです。
 
@@ -308,7 +308,7 @@ A. あくまで論文本数で言えば、1位は`lower bound`
 
 ### 重要な用語
 
-続いて、その他のTOP100に関して、重要な用語をいくつかピックアップして記述します。math.OC、cs.DSの順に並べています。気になったものは展開して読んでみて下さい。
+続いて、その他のTOP100に関して、重要な用語をいくつかピックアップして記述します。math.OC、cs.DSの順に並べています。ここからはかなり専門的にはなりますが、気になった用語だけでも読んでみて下さい。
 
 <!-- Appendixの同期: uv run --offline --no-sync --no-python-downloads python 20261299_arXivTrend2026/script/sync_optimization_words.py -->
 <!-- sourceコメントは「フォルダー | 関連する集計語句」を指定する。複数語句はセミコロンで区切る。順位・件数はtop100.csvから取得し、begin/end間を自動生成する。 -->
@@ -342,9 +342,6 @@ A. あくまで論文本数で言えば、1位は`lower bound`
 
 math.OC第3位の `mixed integer` (292件)に関連する。
 
-<details>
-<summary>文献と解説</summary>
-
 文献:
 
 https://en.wikipedia.org/wiki/Integer_programming
@@ -355,20 +352,15 @@ https://en.wikipedia.org/wiki/Integer_programming
 目的関数と制約がともに線形なら、混合整数線形計画 (mixed integer linear programming, MILP) と呼ぶ。
 代表的な解法には、整数条件を連続緩和した問題の解を用いて、効率的に整数値に関する場合分けを行う分枝限定法などがある。
 
-</details>
-
 #### Łojasiewicz Inequality
 
 math.OC第28位の `error bound` (132件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
 https://en.wikipedia.org/wiki/%C5%81ojasiewicz_inequality
 
-![ŁojasiewiczInequality_Wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/%C5%81ojasiewiczInequality/Wiki.png)
+![ŁojasiewiczInequality_Wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/%C5%81ojasiewiczInequality/Wiki.png?v=1)
 
 出典: [Wikipedia contributors](<https://en.wikipedia.org/wiki/%C5%81ojasiewicz_inequality>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -382,14 +374,9 @@ https://en.wikipedia.org/wiki/%C5%81ojasiewicz_inequality
 
 [PL不等式](https://qiita.com/hari64/items/7c9e56817b0e1bcf45c7#polyak-inequality)も参照のこと。
 
-</details>
-
 #### Fixed Point
 
 math.OC第29位の `fixed point` (129件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
@@ -419,16 +406,11 @@ https://www.ism.ac.jp/~mirai/sscoke/2021/
 
 例として $n=2$ かつ $T$ を30度回転とした場合の、各反復法の挙動を比較する。([実装](https://github.com/HirokiHamaguchi/QiitaArticles/tree/main/20260827_OptimizationWords/FixedPoint/rotation.py))
 
-![FixedPoint_rotation](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedPoint/rotation.png)
-
-</details>
+![FixedPoint_rotation](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedPoint/rotation.png?v=1)
 
 #### Optimal Transport
 
 math.OC第34位の `optimal transport` (118件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
@@ -451,20 +433,15 @@ https://speakerdeck.com/joisino/ji-jie-xue-xi-nimou-bu-ta-miip-mutameno-zui-shi-
 
 WassersteinDROの節などを参照のこと。
 
-</details>
-
 #### Wasserstein DRO
 
 math.OC第34位の `optimal transport` (118件)に関連して。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
 https://arxiv.org/pdf/2608.18123
 
-![WassersteinDRO_Learning-the-Center-and-Radius-of-Wasserstein-Ambiguity-Sets-for-Data-Driven-Decision-Making](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Learning-the-Center-and-Radius-of-Wasserstein-Ambiguity-Sets-for-Data-Driven-Decision-Making.png)
+![WassersteinDRO_Learning-the-Center-and-Radius-of-Wasserstein-Ambiguity-Sets-for-Data-Driven-Decision-Making](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Learning-the-Center-and-Radius-of-Wasserstein-Ambiguity-Sets-for-Data-Driven-Decision-Making.png?v=1)
 
 https://doi.org/10.1007/s10107-017-1172-1
 
@@ -474,25 +451,20 @@ Mohajerin Esfahani, P., Kuhn, D. Data-driven distributionally robust optimizatio
 
 (この論文はOpen Access、[CC BY 4.0](http://creativecommons.org/licenses/by/4.0/))
 
-![WassersteinDRO_Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-1.png)
+![WassersteinDRO_Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-1.png?v=1)
 
-![WassersteinDRO_Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-2.png)
+![WassersteinDRO_Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-2.png?v=1)
 
-![WassersteinDRO_Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-3](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-3.png)
+![WassersteinDRO_Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-3](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-3.png?v=1)
 
 解説:
 
 Wasserstein DROは、経験分布などを中心、Wasserstein距離を半径とする分布の曖昧性集合を考え、その中の最悪分布に対して意思決定を最適化する手法。
 頑健性があって偉い。
 
-</details>
-
 #### Variational Inequality
 
 math.OC第46位の `variational inequality` (102件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
@@ -507,7 +479,7 @@ https://doi.org/10.1007/b97543
 
 (Facchinei, F. and Pang, J.-S., Finite-Dimensional Variational Inequalities and Complementarity Problems, Volume I, Springer, 2003.)
 
-![VariationalInequality_Variational-Inequality-Natural-Map](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/VariationalInequality/Variational-Inequality-Natural-Map.png)
+![VariationalInequality_Variational-Inequality-Natural-Map](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/VariationalInequality/Variational-Inequality-Natural-Map.png?v=1)
 
 (この画像は、上記の本を輪読した時に作成した図)
 
@@ -531,20 +503,15 @@ $K$ が凸集合で、$f$ が微分可能な凸関数なら、$F=\nabla f$ と�
 
 最適化の教科書の著者としても目にする、福島雅夫先生や山下信雄先生などがこの分野では有名。
 
-</details>
-
 #### Nash Equilibrium Problem
 
 math.OC第66位の `nash equilibrium` (89件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
 https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%83%E3%82%B7%E3%83%A5%E5%9D%87%E8%A1%A1
 
-![NashEquilibriumProblem_Wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/NashEquilibriumProblem/Wiki.png)
+![NashEquilibriumProblem_Wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/NashEquilibriumProblem/Wiki.png?v=1)
 
 出典: [Wikipedia contributors](<https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%83%E3%82%B7%E3%83%A5%E5%9D%87%E8%A1%A1>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -556,9 +523,9 @@ https://palomar.home.ece.ust.hk/papers/2010/ScutariPalomaFacchineiPang_SPMag2010
 
 (Scutari, G., Palomar, D. P., Facchinei, F. and Pang, J.-S., Convex Optimization, Game Theory, and Variational Inequality Theory, IEEE Signal Processing Magazine, 27(3):35–49, 2010.)
 
-![NashEquilibriumProblem_Convex-Optimization,-Game-Theory,-and-Variational-Inequality-Theory-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/NashEquilibriumProblem/Convex-Optimization%2C-Game-Theory%2C-and-Variational-Inequality-Theory-1.png)
+![NashEquilibriumProblem_Convex-Optimization,-Game-Theory,-and-Variational-Inequality-Theory-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/NashEquilibriumProblem/Convex-Optimization%2C-Game-Theory%2C-and-Variational-Inequality-Theory-1.png?v=1)
 
-![NashEquilibriumProblem_Convex-Optimization,-Game-Theory,-and-Variational-Inequality-Theory-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/NashEquilibriumProblem/Convex-Optimization%2C-Game-Theory%2C-and-Variational-Inequality-Theory-2.png)
+![NashEquilibriumProblem_Convex-Optimization,-Game-Theory,-and-Variational-Inequality-Theory-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/NashEquilibriumProblem/Convex-Optimization%2C-Game-Theory%2C-and-Variational-Inequality-Theory-2.png?v=1)
 
 解説:
 
@@ -568,14 +535,9 @@ https://palomar.home.ece.ust.hk/papers/2010/ScutariPalomaFacchineiPang_SPMag2010
 その最適性条件を全プレイヤーについて同時に満たす点が均衡となる。
 適切な条件下で、その最適性条件をまとめて変分不等式として表せる。
 
-</details>
-
 #### Hilbert Space
 
 math.OC第69位の `hilbert space` (87件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
@@ -595,24 +557,19 @@ https://mathlandscape.com/hilbert/
 
 ヒルベルト空間上での最適化も数多く研究されている。
 
-</details>
-
 #### Augmented Lagrangian Method
 
 math.OC第72位の `augmented lagrangian` (84件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
 https://en.wikipedia.org/wiki/Augmented_Lagrangian_method
 
-![AugmentedLagrangianMethod_Wiki-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/AugmentedLagrangianMethod/Wiki-1.png)
+![AugmentedLagrangianMethod_Wiki-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/AugmentedLagrangianMethod/Wiki-1.png?v=1)
 
 出典: [Wikipedia contributors](<https://en.wikipedia.org/wiki/Augmented_Lagrangian_method>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-![AugmentedLagrangianMethod_Wiki-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/AugmentedLagrangianMethod/Wiki-2.png)
+![AugmentedLagrangianMethod_Wiki-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/AugmentedLagrangianMethod/Wiki-2.png?v=1)
 
 出典: [Wikipedia contributors](<https://en.wikipedia.org/wiki/Augmented_Lagrangian_method>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -620,14 +577,9 @@ https://en.wikipedia.org/wiki/Augmented_Lagrangian_method
 
 拡張ラグランジュ関数法とも。ADMMはこの亜種。
 
-</details>
-
 #### Saddle-Point Problem
 
 math.OC第74位の `saddle point` (82件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
@@ -637,13 +589,13 @@ https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf
 
 (Boyd, S. and Vandenberghe, L., Convex Optimization, Cambridge University Press, 2004.)
 
-![SaddlePointProblem_Convex-Optimization](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/SaddlePointProblem/Convex-Optimization.png)
+![SaddlePointProblem_Convex-Optimization](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/SaddlePointProblem/Convex-Optimization.png?v=1)
 
 解説:
 
 日本語では鞍点問題。鞍点とは要するに以下のような点のこと。
 
-![SaddlePointProblem_Saddle-Point](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/SaddlePointProblem/Saddle-Point.png)
+![SaddlePointProblem_Saddle-Point](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/SaddlePointProblem/Saddle-Point.png?v=1)
 
 上記教科書の定義を満たす鞍点が存在するとき、
 
@@ -654,20 +606,15 @@ $$
 が成立しており、いかにもmin-max問題っぽい雰囲気を感じられる。
 そして、zero-sum gameのような設定を考えると、互いに相手の戦略に対して最適戦略を選択した結果が鞍点になり、Nash均衡などとの結びつきも理解できる。
 
-</details>
-
 #### Markov Decision Process
 
 math.OC第77位の `decision process` (79件)、math.OC第79位の `markov decision` (79件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
 https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%B3%E3%83%95%E6%B1%BA%E5%AE%9A%E9%81%8E%E7%A8%8B
 
-![MarkovDecisionProcess_wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/MarkovDecisionProcess/wiki.png)
+![MarkovDecisionProcess_wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/MarkovDecisionProcess/wiki.png?v=1)
 
 出典: [Wikipedia contributors](<https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%B3%E3%83%95%E6%B1%BA%E5%AE%9A%E9%81%8E%E7%A8%8B>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 画像: [Markov Decision Process.svg](<https://commons.wikimedia.org/wiki/File:Markov_Decision_Process.svg>) / waldoalvarez / [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>)。
 
@@ -683,14 +630,9 @@ Markov Processの拡張。行動と報酬が追加されている。
 
 基本的には動的計画法で解くが、線形計画法や混合整数線形計画法で解くこともあるらしく、こちらはより複雑な設定への対処や数学的な理解などが主目的のようである。
 
-</details>
-
 #### Bilevel Optimization
 
 math.OC第83位の `bilevel optimization` (76件)、math.OC第92位の `lower level` (70件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
@@ -700,7 +642,7 @@ https://link.springer.com/book/10.1007/978-1-4757-2836-1
 
 (Bard, J. F., Practical Bilevel Optimization: Algorithms and Applications, Springer, 1998.)
 
-![BilevelOptimization_Practical-Bilevel-Optimization-Algorithms-and-Applications](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/BilevelOptimization/Practical-Bilevel-Optimization-Algorithms-and-Applications.png)
+![BilevelOptimization_Practical-Bilevel-Optimization-Algorithms-and-Applications](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/BilevelOptimization/Practical-Bilevel-Optimization-Algorithms-and-Applications.png?v=1)
 
 https://qiita.com/wilier/items/02c1d555fb8f0cb49840
 
@@ -716,14 +658,9 @@ https://qiita.com/wilier/items/02c1d555fb8f0cb49840
 
 (一見すると検証データで最適化するなんてダメでは? と思うが、通常のグリッドサーチの代替と考えたり、上位でも正則化を入れたり適切に設計したりして過学習を防げば、自然であろう。)
 
-</details>
-
 #### Composite Optimization
 
 math.OC第87位の `composite optimization` (74件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
@@ -774,14 +711,9 @@ $$
 
 [Fully composite optimization](https://qiita.com/hari64/items/7c9e56817b0e1bcf45c7#fully-composite)の節も参照のこと。
 
-</details>
-
 #### Proximal Gradient
 
 math.OC第95位の `forward backward` (68件)、math.OC第96位の `proximal gradient` (68件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
@@ -806,14 +738,9 @@ $$
 
 と更新する。詳しくは[私の記事](https://qiita.com/hari64/items/f05fea3f9142826c1031)などを見て下さい。
 
-</details>
-
 #### Proximal Point Algorithm
 
 math.OC第99位の `proximal point` (67件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
@@ -840,14 +767,9 @@ $$
 
 としていたので、それと比べると分かりやすい。近接勾配法で滑らかな項を0にした場合にあたる。
 
-</details>
-
 #### Competitive Ratio
 
 cs.DS第9位の `competitive ratio` (175件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
@@ -884,14 +806,9 @@ $$
 
 こういった競合比の考え方は、各種のオンラインアルゴリズムの解析で用いられている。
 
-</details>
-
 #### Fixed-Parameter Tractability
 
 cs.DS第20位の `fixed parameter` (113件)、cs.DS第40位の `parameter tractable` (71件)、cs.DS第55位の `parameterized complexity` (56件)、cs.DS第72位の `fpt algorithm` (45件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
@@ -903,25 +820,20 @@ https://en.wikipedia.org/wiki/Parameterized_complexity
 
 この問題はNP完全であり、素朴な全探索では $\binom{n}{k}$ 通りの候補を調べる必要がある。青が選択した $k$ 頂点、オレンジが被覆されていない辺、緑が正解を表す。
 
-![FixedParameterTractability_vertex_cover_exhaustive](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedParameterTractability/vertex_cover_exhaustive.png)
+![FixedParameterTractability_vertex_cover_exhaustive](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedParameterTractability/vertex_cover_exhaustive.png?v=1)
 
 しかし、$k$ が十分小さい場合は効率的に解ける。未被覆の辺に着目すると、その両端の少なくとも一方は必ず選ぶ必要があるので場合分け出来る。下図では黒く太く描画した辺で場合分けをしている。探索木の深さは高々 $k$ なので、計算量は高々 $\mathcal{O}(2^k n^2)$ となる。
 
-![FixedParameterTractability_vertex_cover_branching](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedParameterTractability/vertex_cover_branching.png)
+![FixedParameterTractability_vertex_cover_branching](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedParameterTractability/vertex_cover_branching.png?v=1)
 
 この例から、単に問題の入力サイズ $n$ だけに着目すると難しいが、その問題が持つパラメータ $k$ が十分小さい固定値だと、効率的に解ける、特に、$n$ の指数が $k$ に依存しないことがあると分かる。
 このようなパラメータに着目する計算量理論をParameterized Complexityと呼ぶ。
 
 特に、[計算可能関数](https://ja.wikipedia.org/wiki/%E8%A8%88%E7%AE%97%E5%8F%AF%E8%83%BD%E9%96%A2%E6%95%B0) $f$ を用いて、$f(k) n^{\mathcal{O}(1)}$ 時間で解けるならFixed Parameter Tractableといい、このようなパラメータ化問題のクラスをFPTと呼ぶ。
 
-</details>
-
 #### PTAS
 
 cs.DS第27位の `approximation scheme` (86件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
@@ -931,9 +843,9 @@ https://dl.acm.org/doi/10.1145/290179.290180
 
 (Arora, S., Polynomial Time Approximation Schemes for Euclidean Traveling Salesman and Other Geometric Problems, Journal of the ACM, 45(5):753–782, 1998.)
 
-![PTAS_Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/PTAS/Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems.png)
+![PTAS_Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/PTAS/Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems.png?v=1)
 
-![PTAS_Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/PTAS/Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems-2.png)
+![PTAS_Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/PTAS/Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems-2.png?v=1)
 
 解説:
 
@@ -945,14 +857,9 @@ Wikiの説明の通りで、任意の $\epsilon > 0$ に対して、近似比 $1
 
 1998年と大分古典的な結果だが、固定次元のユークリッド距離における巡回セールスマン問題は、PTASを持つ。上の引用では、空間を四分木のように分割し、各境界を横切る回数と位置を制限することで、動的計画法で扱う状態数を抑えている。近似誤差と次元を固定すれば、この状態数を抑えた探索が入力サイズの多項式時間で行える。
 
-</details>
-
 #### Exponential Time Hypothesis
 
 cs.DS第49位の `exponential time` (62件)、cs.DS第98位の `time hypothesis` (36件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
@@ -972,14 +879,9 @@ $n$ 変数の3-SATについて、ある定数 $c>0$ が存在し、$O(2^{cn})$ �
 2026年現在、反証が主張されており、3-SATを決定論的な $2^{o(n)}$ 時間で解くアルゴリズムを与えられるとされている。
 正しければSETHも偽になるが、$\mathrm P=\mathrm{NP}$ の解決ではないので注意。
 
-</details>
-
 #### Streaming Algorithm
 
 cs.DS第56位の `streaming algorithm` (55件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
@@ -996,14 +898,9 @@ https://en.wikipedia.org/wiki/Boyer%E2%80%93Moore_majority_vote_algorithm
 例えば平均値を求める場合、総和と件数だけを保持すればよい。
 競プロ文脈だと、[Boyer–Moore majority vote algorithm](https://en.wikipedia.org/wiki/Boyer%E2%80%93Moore_majority_vote_algorithm)が有名かも(主観)。
 
-</details>
-
 #### Fine-Grained Complexity
 
 cs.DS第65位の `fine grained` (48件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
@@ -1011,7 +908,7 @@ https://en.wikipedia.org/wiki/Fine_grained_complexity
 
 https://doi.org/10.1109/FOCS.2010.67
 
-(Vassilevska Williams, V. and Williams, R., Subcubic Equivalences Between Path, Matrix and Triangle Problems, FOCS, 2010。最短路・行列・三角形問題の間で、真に劣三乗時間への改善が連動することを示した基礎論文)
+(Vassilevska Williams, V. and Williams, R., Subcubic Equivalences Between Path, Matrix and Triangle Problems, FOCS, 2010.)
 
 解説:
 
@@ -1037,20 +934,15 @@ Wikipediaでは、
 - 3SUM: $n$ 個の整数から和がゼロとなる3要素を検出する問題は、$\mathcal{O}(n^{2-\varepsilon})$ 時間では解けない。
 - APSP: $n$ 頂点の重み付きグラフにおける全点対最短経路問題は、$\mathcal{O}(n^{3-\varepsilon})$ 時間では解けない。
 
-</details>
-
 #### Submodular Function
 
 cs.DS第67位の `submodular function` (48件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
 https://ja.wikipedia.org/wiki/%E5%8A%A3%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%A9%E9%96%A2%E6%95%B0
 
-![SubmodularFunction_Wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/SubmodularFunction/Wiki.png)
+![SubmodularFunction_Wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/SubmodularFunction/Wiki.png?v=1)
 
 出典: [Wikipedia contributors](<https://ja.wikipedia.org/wiki/%E5%8A%A3%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%A9%E9%96%A2%E6%95%B0>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -1068,14 +960,9 @@ https://tasusu.hatenablog.com/entry/2015/12/01/000608
 
 以上は、資料へのリンクは存在しないものの、MATCHA第2回研究会における水谷隆平さんの講演資料を参照させて頂いた。
 
-</details>
-
 #### Differential Privacy
 
 cs.DS第77位の `differential privacy` (41件)に関連する。
-
-<details>
-<summary>文献と解説</summary>
 
 文献:
 
@@ -1091,7 +978,7 @@ https://www.cs.ucdavis.edu/~franklin/ecs289/2010/dwork_2008.pdf
 
 (Dwork, C., Differential Privacy: A Survey of Results, TAMC 2008, LNCS 4978:1–19.)
 
-![DifferentialPrivacy_Differential-Privacy-A-Survey-of-Results](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/DifferentialPrivacy/Differential-Privacy-A-Survey-of-Results.png)
+![DifferentialPrivacy_Differential-Privacy-A-Survey-of-Results](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/DifferentialPrivacy/Differential-Privacy-A-Survey-of-Results.png?v=1)
 
 解説:
 
@@ -1115,8 +1002,6 @@ $$
 したがって、上記の不等式を満たす最小の $\varepsilon$ は $e^\varepsilon=3$ より $\varepsilon=\log 3$ なので、この方法は $\varepsilon=\log 3$ の局所差分プライバシーを満たす。
 
 これらに基づいた話を、最適化で行う。データに紐づくプライバシーを守りながら、最適化を行う。
-
-</details>
 
 <!-- optimization-words:end -->
 
@@ -1144,7 +1029,7 @@ https://qiita.com/hari64/items/7c9e56817b0e1bcf45c7
 
 別に私自身が言われた訳では全くないですが「最近はAIで何でも解けるんでしょ? 理論研究者なんて無価値じゃん」みたいに言われたと考えると、「まあ、そうかも知れないですね……」と特に最近は若干なります。lower boundというAIとの親和性が高いテーマを研究していることも背景ですが、しかしリーマン予想も解ける時代です。
 
-周りの博士課程の学生にも諦めの雰囲気を感じる人はいますし、何より個人的には罪悪感を覚えるなぁというタイミングが多々あります。私は現在博士課程1年目ですが、日本学術振興会の特別研究員として、月に22万円ほどの支援を受けています。そしてこれは、この記事の読者の過半数であろう非研究者の方々の税金です。なので、あくまで個人の感想ですが、「いやー、それだけのお金に見合うだけの価値を研究で生み出せているのだろうか……」とも思います。(この辺は色々な考え方があるので、あくまで個人の感想ですということを繰り返し強調しておきます)
+周りの博士課程の学生にも諦めの雰囲気を感じる人はいますし、何より個人的には罪悪感を覚えるなぁというタイミングが多々あります。私は現在博士課程1年目ですが、この記事の読者の過半数であろう非研究者の方々の税金で賄われる、日本学術振興会からの月々22万円ほどの支援を頂いて生活しています。なので、あくまで個人の感想ですが、「いやー、それだけのお金に見合うだけの価値を私は研究で生み出せているのだろうか……」ともよく思います。(この辺は色々な考え方があるので、あくまで個人の感想ですということを繰り返し強調しておきます)
 
 今はまだ、自分が深く考え、細部まで納得し、言葉に落とし、数式を書き換え、共著者の先生方と議論する過程において、なにかしらの付加価値が生まれていると信じたいですが、この先どうなるかは分かりません。もはや人類の限界と言えばそうかも知れませんが、AIの後塵を拝するだけの研究に、価値は生まれるのでしょうか。
 

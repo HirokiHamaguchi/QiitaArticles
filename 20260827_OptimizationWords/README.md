@@ -926,7 +926,7 @@ https://en.wikipedia.org/wiki/Fine_grained_complexity
 
 https://doi.org/10.1109/FOCS.2010.67
 
-(Vassilevska Williams, V. and Williams, R., Subcubic Equivalences Between Path, Matrix and Triangle Problems, FOCS, 2010。最短路・行列・三角形問題の間で、真に劣三乗時間への改善が連動することを示した基礎論文)
+(Vassilevska Williams, V. and Williams, R., Subcubic Equivalences Between Path, Matrix and Triangle Problems, FOCS, 2010.)
 
 解説:
 
@@ -1743,16 +1743,13 @@ https://link.springer.com/book/10.1007/978-3-642-02431-3
 
 文献:
 
-[Gurobi: Mixed-Integer Programming (MIP/MILP) – A Primer on the Basics](https://www.gurobi.com/resources/mixed-integer-programming-mip-a-primer-on-the-basics/)
+https://en.wikipedia.org/wiki/Integer_programming
 
 解説:
 
-混合整数計画。変数の一部に整数値を取るという制約を課し、残りの変数には連続値を許す最適化問題。
-例えば、設備を設置するか否かを0または1の整数変数で、設置した設備の稼働量を連続変数で表せる。
-
+混合整数計画。変数の一部に整数値を取るという制約を課し、残りの変数には連続値を許す最適化問題。非線形な目的関数を扱う場合もある。
 目的関数と制約がともに線形なら、混合整数線形計画 (mixed integer linear programming, MILP) と呼ぶ。
-混合整数計画には非線形なものも含まれるが、ソルバーや文献によってはMIPという略称で主にMILPを指すこともある。
-代表的な解法には、整数条件を緩めた問題の解と、整数変数の値に応じた場合分けを組み合わせる分枝限定法がある。
+代表的な解法には、整数条件を連続緩和した問題の解を用いて、効率的に整数値に関する場合分けを行う分枝限定法などがある。
 
 ### Morse Theory
 
@@ -1919,7 +1916,7 @@ https://speakerdeck.com/joisino/ji-jie-xue-xi-nimou-bu-ta-miip-mutameno-zui-shi-
 
 分布ロバスト最適化(DRO)やMean-field optimizationなどで、最適化との関わりが深い応用がある。
 
-[WassersteinDROの解説](https://github.com/HirokiHamaguchi/QiitaArticles/tree/main/20260827_OptimizationWords/WassersteinDRO)などを参照のこと。
+WassersteinDROの節などを参照のこと。
 
 ### Ordinal Regression
 

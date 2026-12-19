@@ -6,7 +6,7 @@ https://en.wikipedia.org/wiki/Fine_grained_complexity
 
 https://doi.org/10.1109/FOCS.2010.67
 
-(Vassilevska Williams, V. and Williams, R., Subcubic Equivalences Between Path, Matrix and Triangle Problems, FOCS, 2010。最短路・行列・三角形問題の間で、真に劣三乗時間への改善が連動することを示した基礎論文)
+(Vassilevska Williams, V. and Williams, R., Subcubic Equivalences Between Path, Matrix and Triangle Problems, FOCS, 2010.)
 
 解説:
 
