@@ -134,7 +134,7 @@ uniformly over; well known; well studied; when parameterized; wide range; widely
 
 ## 直近のTOP30の変化
 
-次に、2-gramに関する件数ランキングのTOP30の変化を、前年同期と比較して示します。
+次に、隣接2単語(2-gram)に関する件数ランキングのTOP30と、前年同期との変化を示します。
 
 ![math.OC TOP30](results/2026-11-rolling12-math-oc/overview/selected_changes_top30.png)
 
@@ -278,55 +278,57 @@ A. あくまで論文本数で言えば、実質的1位は`lower bound`
 
 ### lower bound
 
-まず、lower boundについて。lower boundが持つ意味は非常に様々ですが、ここではメインの意味だけざっくり紹介させて頂きます。
+まず、lower boundについて。lower boundが持つ意味は非常に様々ですが、ここでは「計算量に関するlower bound」の意味だけざっくり紹介させて頂きます。
 
-普通の研究では、まず何かしらの問題があって、「この問題はどれだけ速く解けるのか?」ということを考えて、新しいアルゴリズムの提案などをします。
+#### 計算量に関するlower bound
 
-例えば、行列積計算を考えてみます。行列を知らなければ、パソコン上でよくやる掛け算をどれだけ高速に解けるか知りたい、というお話と思って下さい。
+普通の研究では、まず何かしらの問題があって、「この問題はどれだけ速く解けるのか?」ということを考え、新しいアルゴリズムの提案をします。
 
-この時、ある数を $n$ として、19..年には、$\mathcal{O}(n^3)$、20..年には、$\mathcal{O}(n^{2.81})$、.........と激しく研究の更新が行われてきました。段々とアルゴリズムが速くなっていきます。
+例えば、離散最適化における例として、行列積計算を考えてみます。行列を知らなければ、パソコン上でよくやる掛け算をどれだけ高速に解けるか知りたい、というお話と思って下さい。
 
-これらの$\mathcal{O}(n^3)$のアルゴリズムなどは、その問題を解くのに必要な計算量に対して、一つの「上限」「上界」を具体的に与えていることになり、これがmath.OC10位、cs.DS6位のupper boundにあたります。
+この時、そのアルゴリズムを走らせるのに必要な、理論的な計算回数にまつわる指標として $\omega$ というのを考えます。(厳密には、[こちら](https://en.wikipedia.org/wiki/Computational_complexity_of_matrix_multiplication)を参照)
+
+素朴には $\omega \leq 3$、改良したアルゴリズムによって、[1969年](https://doi.org/10.1007/BF02165411)には $\omega \leq 2.8074$、[2012年](https://dl.acm.org/doi/10.1145/2213977.2214056)には $\omega < 2.3727$、[2024年](https://arxiv.org/abs/2404.16349v1)には $\omega < 2.371339$、2026年には未査読ながら $\omega \leq 2.25$ と激しく研究の更新が行われてきました。
+段々と理論的には速くなっていきます。
+
+これらのアルゴリズムなどは、その問題を解くのに必要な計算量に対して、一つの「上限」「上界」を具体的に与えていることになり、これがmath.OC10位、cs.DS6位のupper boundにあたります。
 
 そうすると、ここで気になってくるのは、ではどこまで速くなるの? という疑問です。
 
-「アルゴリズムはどれだけ速く問題を解けるのか?」という問いに対して、「どんなアルゴリズムでも、この問題に対しては、これ以上速く解くことは決してできない」という、計算量の「下限」「下界」を示すのが、まさに今回1位になったlower boundです。
+「アルゴリズムはどれだけ速く問題を解けるのか?」という問いに対して、「どんなアルゴリズムでも、この問題に対しては、これ以上速く解くことは決してできない」という、計算量の「下限」「下界」を示すのが、まさに今回論文件数で1位になったlower boundです。
 
-実際、2026年において、この問題の計算量は、$\mathcal{O}(n^{2.5})$がlower boundと分かり、具体的にその計算量を達成できるアルゴリズムが構築されたことから、$\mathcal{O}(n^{2.5})$が最適な計算量であることが分かった、という出来毎が起こりました。
+実際、2026年において $\omega \geq 2.25$ とlower boundが未査読ながら(とはいえ正しいと信じるに足るだけの根拠を持ちつつ)示され、$\omega=2.25$ が最適な値であることが分かり、この論争に一応の終止符が打たれた、という出来毎が起こりました。
 
 連続最適化の方でも、少し事情が異なりますが、やりたいことは似ています。
-少し詳しい方は、連続最適化のlower boundなんて、なんか難しい問題(hard instanceと呼ばれます)を適当に作ってその性質示して終わりでしょ、と思われるかも知れません。
-まぁ実際そう、みたいなところはあります。
+連続最適化のlower boundでは、ある種の難しい問題(hard instanceと呼ばれます)を適当に作り、その問題が、どんなアルゴリズムを用いても速くは解けない、ということを証明します。
 
-ただ、実は私は連続最適化のlower boundの研究を最近しているのですが、lower bound、本当にめちゃくちゃ面白いんですよね。
-というのも、lower boundがやりたいことは、最適化アルゴリズムの最適性の証明だからです。
-最適化が大好きな人間にとって、最適化アルゴリズムの最適性なんて、面白いに決まっているでしょう?
+#### なぜlower boundが1位なのか?
+
+ところで、このlower boundが、なぜ論文件数で1位になったのでしょうか。
+理由の一つは、lower boundというのが幅広い言葉で、単に計算量のlower boundだけでなく、様々な他の指標に関してもlower boundが存在するので、言及数がさらに増えている、というのが、妥当な解釈でしょうか。
+
+また、単にそれ自体が研究対象なだけでなく、例えば自分が何か新しいアルゴリズムを提案した時に、「このアルゴリズムはlower boundに一致しているから、最も速いアルゴリズムだと言えます」みたいな主張が出来る訳なので、要旨においても言及が増えているものと考えられます。
+cs.DSの47位にある`matching lower (bound)`も、まさにそのような言及です。
+
+#### lower bound自体の研究
+
+無論、lower boundそのものに関する研究も多数行われています。
+このlower boundの議論は、近年になって急に生まれたわけでもなく、1983年の[Nemirovsky, A. S., & Yudin, D. B. (1983). Problem Complexity and Method Efficiency in Optimization. John Wiley & Sons.](https://www2.isye.gatech.edu/~nemirovs/Nemirovskii_Yudin_1983.pdf)などから続く、古典的な研究テーマの一つです。
+
+実は私は、連続最適化のlower boundの研究を最近しているのですが、lower bound、本当にめちゃくちゃ面白いんですよね。
+というのも、lower boundがやりたいことは、本質的には最適化アルゴリズムの最適性の証明だからです。
+最適化が大好きな人間にとって、最適化アルゴリズムの最適性なんて、面白いに決まっていますでしょう?
 実際めちゃくちゃ楽しいです。
 
-特に、私の研究の証明においては、具体的に難しい問題を作ってそれが任意のアルゴリズムでも解けない、ということを示す訳なので、「そもそも問題とは何か」「そもそもアルゴリズムとは何か」「そもそも最適化とは何をすることなのか」ということを非常にシビアに問われますし、「最適化の本質」みたいなことを最近は結構真面目に考えています。面白いです。
+特に、私の研究の証明においては、「そもそも問題とは何か」「そもそもアルゴリズムとは何か」「そもそも最適化とはどういう操作を指すか」ということを非常にシビアに問われますし、最適化の本質に触れている感じもしてめちゃくちゃ面白いです。
 
 そんな私の論文ですが、12/19にarXivにアップロードしました。
 この12/18用のアドベントカレンダーが一日遅れだったのはそういった事情です、すみません……。
 arXivにて公開されたら、こちらにリンクを貼らせてください。
 
-### メジャー寄りの頻出語句
+### 重要な用語
 
-続いて、その他のメジャー寄りの頻出語句について。
-手前味噌ですが、私は連続最適化が専攻の為、関連する記事も書いているのですが、メジャーなものは結構な割合で登場しています。
-もしご興味があれば。
-
-https://qiita.com/hari64/items/24d054b3a2632205c149
-
-https://qiita.com/hari64/items/9e3140184973e5f6a78e
-
-https://qiita.com/hari64/items/2cb676862149802add11
-
-https://qiita.com/hari64/items/e66fd2a281ab76a58af3
-
-### マイナー寄りの頻出用語
-
-続いて、その他のマイナー寄りの頻出用語について。
-TOP100に関連する項目の内、重要なものをいくつかピックアップして記述しています。
+続いて、その他のTOP100に関して、重要な用語をいくつかピックアップして記述します。
 math.OC、cs.DSの順に並べています。気になったものは展開して読んでみて下さい。
 
 <!-- Appendixの同期: uv run --offline --no-sync --no-python-downloads python 20261299_arXivTrend2026/script/sync_optimization_words.py -->
@@ -357,7 +359,7 @@ math.OC、cs.DSの順に並べています。気になったものは展開し�
 
 <!-- optimization-words:begin -->
 
-### Mixed Integer Programming
+#### Mixed Integer Programming
 
 math.OC第3位の `mixed integer` (292件)に関連する。
 
@@ -366,20 +368,17 @@ math.OC第3位の `mixed integer` (292件)に関連する。
 
 文献:
 
-[Gurobi: Mixed-Integer Programming (MIP/MILP) – A Primer on the Basics](https://www.gurobi.com/resources/mixed-integer-programming-mip-a-primer-on-the-basics/)
+https://en.wikipedia.org/wiki/Integer_programming
 
 解説:
 
-混合整数計画。変数の一部に整数値を取るという制約を課し、残りの変数には連続値を許す最適化問題。
-例えば、設備を設置するか否かを0または1の整数変数で、設置した設備の稼働量を連続変数で表せる。
-
+混合整数計画。変数の一部に整数値を取るという制約を課し、残りの変数には連続値を許す最適化問題。非線形な目的関数を扱う場合もある。
 目的関数と制約がともに線形なら、混合整数線形計画 (mixed integer linear programming, MILP) と呼ぶ。
-混合整数計画には非線形なものも含まれるが、ソルバーや文献によってはMIPという略称で主にMILPを指すこともある。
-代表的な解法には、整数条件を緩めた問題の解と、整数変数の値に応じた場合分けを組み合わせる分枝限定法がある。
+代表的な解法には、整数条件を連続緩和した問題の解を用いて、効率的に整数値に関する場合分けを行う分枝限定法などがある。
 
 </details>
 
-### Łojasiewicz Inequality
+#### Łojasiewicz Inequality
 
 math.OC第28位の `error bound` (132件)に関連する。
 
@@ -406,7 +405,7 @@ PL不等式も参照のこと。
 
 </details>
 
-### Fixed Point
+#### Fixed Point
 
 math.OC第29位の `fixed point` (129件)に関連する。
 
@@ -445,7 +444,7 @@ https://www.ism.ac.jp/~mirai/sscoke/2021/
 
 </details>
 
-### Optimal Transport
+#### Optimal Transport
 
 math.OC第34位の `optimal transport` (118件)に関連する。
 
@@ -471,11 +470,11 @@ https://speakerdeck.com/joisino/ji-jie-xue-xi-nimou-bu-ta-miip-mutameno-zui-shi-
 
 分布ロバスト最適化（DRO）やMean-field optimizationなどで、最適化により根付いた応用がある。
 
-[WassersteinDROの解説](https://github.com/HirokiHamaguchi/QiitaArticles/tree/main/20260827_OptimizationWords/WassersteinDRO)などを参照のこと。
+WassersteinDROの節などを参照のこと。
 
 </details>
 
-### Wasserstein DRO
+#### Wasserstein DRO
 
 math.OC第34位の `optimal transport` (118件)に関連して。
 
@@ -509,7 +508,7 @@ Wasserstein DROは、経験分布などを中心、Wasserstein距離を半径と
 
 </details>
 
-### Variational Inequality
+#### Variational Inequality
 
 math.OC第46位の `variational inequality` (102件)に関連する。
 
@@ -555,7 +554,7 @@ $K$ が凸集合で、$f$ が微分可能な凸関数なら、$F=\nabla f$ と�
 
 </details>
 
-### Nash Equilibrium Problem
+#### Nash Equilibrium Problem
 
 math.OC第66位の `nash equilibrium` (89件)に関連する。
 
@@ -592,7 +591,7 @@ https://palomar.home.ece.ust.hk/papers/2010/ScutariPalomaFacchineiPang_SPMag2010
 
 </details>
 
-### Hilbert Space
+#### Hilbert Space
 
 math.OC第69位の `hilbert space` (87件)に関連する。
 
@@ -619,7 +618,7 @@ https://mathlandscape.com/hilbert/
 
 </details>
 
-### Augmented Lagrangian Method
+#### Augmented Lagrangian Method
 
 math.OC第72位の `augmented lagrangian` (84件)に関連する。
 
@@ -644,7 +643,7 @@ https://en.wikipedia.org/wiki/Augmented_Lagrangian_method
 
 </details>
 
-### Saddle-Point Problem
+#### Saddle-Point Problem
 
 math.OC第74位の `saddle point` (82件)に関連する。
 
@@ -678,7 +677,7 @@ $$
 
 </details>
 
-### Markov Decision Process
+#### Markov Decision Process
 
 math.OC第77位の `decision process` (79件)、math.OC第79位の `markov decision` (79件)に関連する。
 
@@ -707,7 +706,7 @@ Markov Processの拡張。行動と報酬が追加されている。
 
 </details>
 
-### Bilevel Optimization
+#### Bilevel Optimization
 
 math.OC第83位の `bilevel optimization` (76件)、math.OC第92位の `lower level` (70件)に関連する。
 
@@ -740,7 +739,7 @@ https://qiita.com/wilier/items/02c1d555fb8f0cb49840
 
 </details>
 
-### Composite Optimization
+#### Composite Optimization
 
 math.OC第87位の `composite optimization` (74件)に関連する。
 
@@ -798,7 +797,7 @@ Fully composite optimizationの節も参考のこと。
 
 </details>
 
-### Proximal Gradient
+#### Proximal Gradient
 
 math.OC第95位の `forward backward` (68件)、math.OC第96位の `proximal gradient` (68件)に関連する。
 
@@ -830,7 +829,7 @@ $$
 
 </details>
 
-### Proximal Point Algorithm
+#### Proximal Point Algorithm
 
 math.OC第99位の `proximal point` (67件)に関連する。
 
@@ -864,7 +863,7 @@ $$
 
 </details>
 
-### Competitive Ratio
+#### Competitive Ratio
 
 cs.DS第9位の `competitive ratio` (175件)に関連する。
 
@@ -908,7 +907,7 @@ $$
 
 </details>
 
-### Fixed-Parameter Tractability
+#### Fixed-Parameter Tractability
 
 cs.DS第20位の `fixed parameter` (113件)、cs.DS第40位の `parameter tractable` (71件)、cs.DS第55位の `parameterized complexity` (56件)、cs.DS第72位の `fpt algorithm` (45件)に関連する。
 
@@ -938,7 +937,7 @@ https://en.wikipedia.org/wiki/Parameterized_complexity
 
 </details>
 
-### PTAS
+#### PTAS
 
 cs.DS第27位の `approximation scheme` (86件)に関連する。
 
@@ -969,7 +968,7 @@ Wikiの説明の通りで、任意の $\epsilon > 0$ に対して、近似比 $1
 
 </details>
 
-### Exponential Time Hypothesis
+#### Exponential Time Hypothesis
 
 cs.DS第49位の `exponential time` (62件)、cs.DS第98位の `time hypothesis` (36件)に関連する。
 
@@ -996,7 +995,7 @@ $n$ 変数の3-SATについて、ある定数 $c>0$ が存在し、$O(2^{cn})$ �
 
 </details>
 
-### Streaming Algorithm
+#### Streaming Algorithm
 
 cs.DS第56位の `streaming algorithm` (55件)に関連する。
 
@@ -1020,7 +1019,7 @@ https://en.wikipedia.org/wiki/Boyer%E2%80%93Moore_majority_vote_algorithm
 
 </details>
 
-### Fine-Grained Complexity
+#### Fine-Grained Complexity
 
 cs.DS第65位の `fine grained` (48件)に関連する。
 
@@ -1061,7 +1060,7 @@ Wikipediaでは、
 
 </details>
 
-### Submodular Function
+#### Submodular Function
 
 cs.DS第67位の `submodular function` (48件)に関連する。
 
@@ -1092,7 +1091,7 @@ https://tasusu.hatenablog.com/entry/2015/12/01/000608
 
 </details>
 
-### Differential Privacy
+#### Differential Privacy
 
 cs.DS第77位の `differential privacy` (41件)に関連する。
 
@@ -1142,42 +1141,46 @@ $$
 
 <!-- optimization-words:end -->
 
-なお、上記は[最適化関連の個人的用語集](https://qiita.com/hari64/items/7c9e56817b0e1bcf45c7)という私が書いている別記事にも記載しています。
+### その他の用語について
+
+上記にあげた用語毎の解説は[最適化関連の個人的用語集](https://qiita.com/hari64/items/7c9e56817b0e1bcf45c7)という私が書いている別記事にも記載しています。8割方は今回新たに書き起こし、残り2割ほどは元々書いていた結果です。こちらも今年は力を入れて書いていたので、もし興味があれば。
 
 https://qiita.com/hari64/items/7c9e56817b0e1bcf45c7
-
-8割方は今回新たに書き起こし、残り2割ほどは元々書いていた結果です。こちらも今年は力を入れて書いていたので、もし興味があれば。
 
 ## 議論
 
 最後に、少しだけ生成AIに関する議論をします。AIが云々という話は個人的にあまり好きでないのですが。
 
+### 生成AIの影響
+
 まず、本記事冒頭で見せた論文数のグラフで、9月頃から論文数が急増していたかと思います。
 そして、これは理論研究におけるブレイクスルーとも呼ばれるChatGPT 5.6 SolやChatGPT 6.1 Astraのリリースとほぼ同タイミングです。
 少なくとも連続最適化において、とある研究チームが生成AIの出力をそのまま論文として大量にarXivへ投稿し、その新規性や論文の扱いについて議論になりましたし、lower boundは一種の反例を作るという性質上、生成AIと親和性が高いです。
 
-今回の記事ではlower boundが1位ですとなっていますが、これがそのまま今の研究者の関心の高さを示しているとは全く思いません。
+今回の記事ではlower boundが1位となっていますが、これがそのまま今の研究者の関心の高さを示しているとは全く思いません。
 生成AI製なのが色濃く出すぎだろ、という論文もいくつかあります。
 
 一方で、lower boundが分野にとっても重要で、かつ面白いというのは私にとってゆるぎない事実ですし、たとえ今日における生成AIの進展がなくても、私は変わらずlower boundの研究に興味を持っていたことは間違いないと思います。
 それ故に、ちょっと今の状況は微妙に思う気持ちも実はあります……。
 lower boundの研究が健全に発展してほしいと強く願います。
 
+### 理論研究者の端くれとして
+
 そして、せっかく非研究者の方が多く読まれるであろう記事なので、少しだけ持論などを。
 
-別に私自身が言われた訳では全くないですが「最近はAIで何でも解けるんでしょ? 理論研究者なんて無価値じゃん」みたいに言われたときに、私は「まあ、そうかも知れないですね……」と特に最近は若干なります。リーマン予想も解ける時代です。
-周りに諦めの雰囲気を感じる人はいますし、何より個人的には罪悪感を覚えるなぁというタイミングが多々あります。
-私はこの1年ほど、日本学術振興会の特別研究員として、月に21万円ほどの支援を受けています。
-そしてその税金はこの記事の読者の過半数であろう非研究者の方々の税金でもあります。
-なので、あくまで個人の感想ですが、いやー、それだけ高いお金に見合うだけの価値を研究で生み出せているのかな……とも思います(この辺は色々な考え方があるので、あくまで個人の感想ですということを繰り返し強調しておきます)。
+別に私自身が言われた訳では全くないですが「最近はAIで何でも解けるんでしょ? 理論研究者なんて無価値じゃん」みたいに言われたときに、私は「まあ、そうかも知れないですね……」と特に最近は若干なります。lower boundというAIとの親和性が高いテーマを研究していることも背景ですが、しかしリーマン予想も解ける時代です。
+
+周りの博士課程の学生にも諦めの雰囲気を感じる人はいますし、何より個人的には罪悪感を覚えるなぁというタイミングが多々あります。
+私は現在博士課程1年目ですが、日本学術振興会の特別研究員として、月に21万円ほどの支援を受けています。
+そしてこれは、この記事の読者の過半数であろう非研究者の方々の税金です。
+なので、あくまで個人の感想ですが、「いやー、それだけのお金に見合うだけの価値を研究で生み出せているのだろうか……」とも思います。
+(この辺は色々な考え方があるので、あくまで個人の感想ですということを繰り返し強調しておきます)
 
 今はまだ、自分が深く考え、細部まで納得し、言葉に落とし、数式を書き換え、共著者の先生方と議論する過程において、なにかしらの付加価値が生まれていると信じたいですが、この先どうなるかは分かりません。
 もはや人類の限界と言えばそうかも知れませんが、AIの後塵を拝するだけの研究に、価値は生まれるのでしょうか。
 
-ただ、そこで諦めたら、それこそ本当に何の価値も生まれなくなってしまうので、この先も自分の頭で考えていたいと思いますし、今も、これからも、何かしらの価値を返せるだけの研究と活動をしていたいと思っています。
+ただ、そこで諦めたら、それこそ本当に何の価値も生まれなくなってしまうので、この先も自分の頭で出来るだけ多くの事を考えていたいと思いますし、今も、これからも、何かしらの価値を返せるだけの研究と活動をしていたいと思っています。
 
 非研究者の皆様方には、本当にいつもありがとうございますという謝意と、これからも精進してまいりますという決意を伝えて、本記事を結ぼうかと思います。
 
-## 終わりに
-
-以上です。ありがとうございました。
+以上です。ありがとうございました。よいクリスマスを!

@@ -76,6 +76,7 @@
     - [Minimax Theorem](#minimax-theorem)
     - [Minkowski Functional](#minkowski-functional)
     - [Minkowski–Weyl Theorem](#minkowskiweyl-theorem)
+    - [Mixed Integer Programming](#mixed-integer-programming)
     - [Morse Theory](#morse-theory)
     - [Motzkin's Transposition Theorem](#motzkins-transposition-theorem)
     - [Motzkin–Straus Formulation](#motzkinstraus-formulation)
@@ -102,7 +103,7 @@
     - [Satisfiability Modulo Theories](#satisfiability-modulo-theories)
     - [Semismooth Newton Method](#semismooth-newton-method)
     - [Set-Valued Function](#set-valued-function)
-    - [Shinkhorn–Knopp Algorithm](#shinkhornknopp-algorithm)
+    - [Sinkhorn–Knopp Algorithm](#sinkhornknopp-algorithm)
     - [Star Convexity](#star-convexity)
     - [Streaming Algorithm](#streaming-algorithm)
     - [Sturm's Theorem](#sturms-theorem)
@@ -174,6 +175,8 @@ Additive SmoothingはLaplace Smoothingとも呼ばれている。少しだけ値
 文献:
 
 https://arxiv.org/abs/1910.09529
+
+(Malitsky, Y. and Mishchenko, K., Adaptive Gradient Descent without Descent, arXiv:1910.09529v2, 2020.)
 
 ![AGDWithoutDescent_AGD-without-Descent](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/AGDWithoutDescent/AGD-without-Descent.png)
 
@@ -316,7 +319,7 @@ https://en.wikipedia.org/wiki/Bilevel_optimization
 
 https://link.springer.com/book/10.1007/978-1-4757-2836-1
 
-(1998年の教科書)
+(Bard, J. F., Practical Bilevel Optimization: Algorithms and Applications, Springer, 1998.)
 
 ![BilevelOptimization_Practical-Bilevel-Optimization-Algorithms-and-Applications](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/BilevelOptimization/Practical-Bilevel-Optimization-Algorithms-and-Applications.png)
 
@@ -524,7 +527,7 @@ https://www.kurims.kyoto-u.ac.jp/coss/coss2021/kawase-lecture.pdf
 
 解説:
 
-個別のインスタンスに対する競合比は、入力列 $\sigma$、オンラインアルゴリズム $\mathrm{ALG}$, 最適オフラインアルゴリズム $\mathrm{OPT}$ に対し、出力の目的関数値の比として定義され、一般的な競合比は、そのsupとして定義される:
+最小化問題について、個別のインスタンスに対する競合比は、入力列 $\sigma$、オンラインアルゴリズム $\mathrm{ALG}$, 最適オフラインアルゴリズム $\mathrm{OPT}$ に対し、出力の目的関数値の比として定義され、一般的な競合比は、そのsupとして定義される:
 
 $$
 \sup_\sigma \frac{\mathrm{obj}(\mathrm{ALG}(\sigma))}{\mathrm{obj}(\mathrm{OPT}(\sigma))}.
@@ -534,13 +537,13 @@ $$
 
 スキーに何回行くか分からない状況で、スキー板を買うかレンタルするか、決定したい。
 レンタルすると1回にあたり1万円で、買うと5万円かかる。
-任意の決定的アルゴリズムは、$\ell$ を正の整数として、$\ell-1$ 回目までレンタルし、$\ell$ 回目に購入する、という戦略で記述できる。
+任意の決定的アルゴリズムは、$\ell$ を正の整数または $+\infty$ として、$\ell-1$ 回目までレンタルし、$\ell$ 回目に購入する、という戦略で記述できる。
 この時、各 $\sigma$ は、スキーに何回行くか? という情報 $k$ を含むインスタンスであり、$1 \leq k < \infty$ とする。
 最適オフラインアルゴリズムでは、$k < 5$ のときに毎回レンタルし、$k \geq 5$ のときに最初から購入すればよく、目的関数値は $\min(k, 5)$ となる。
-よって、競合比とその下界は、次のように計算できる:
+$\ell<+\infty$ なら最悪なのは $k=\ell$ の場合なので、競合比とその下界は次のように計算できる($\ell=+\infty$ の場合の競合比は $+\infty$):
 
 $$
-\sup_{k \geq 1} \frac{\mathrm{obj}(\mathrm{ALG}(k))}{\mathrm{obj}(\mathrm{OPT}(k))} = \sup_{k \geq 1} \frac{(\ell-1) + 5}{\min(k, 5)} \geq \frac{9}{5} = 1.8.
+\sup_{k \geq 1} \frac{\mathrm{obj}(\mathrm{ALG}(k))}{\mathrm{obj}(\mathrm{OPT}(k))} = \frac{(\ell-1) + 5}{\min(\ell, 5)} \geq \frac{9}{5} = 1.8.
 $$
 
 実際、4回目までレンタルし、5回目に購入する戦略をとると、競合比は1.8となり、これが最適戦略である。
@@ -732,6 +735,8 @@ https://arxiv.org/abs/0903.4510
 
 https://www.cs.ucdavis.edu/~franklin/ecs289/2010/dwork_2008.pdf
 
+(Dwork, C., Differential Privacy: A Survey of Results, TAMC 2008, LNCS 4978:1–19.)
+
 ![DifferentialPrivacy_Differential-Privacy-A-Survey-of-Results](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/DifferentialPrivacy/Differential-Privacy-A-Survey-of-Results.png)
 
 解説:
@@ -741,11 +746,21 @@ Differential Privacyというのがあり、これはデータのプライバシ
 Randomized Response (確率的応答法)が代表例。
 正直には答えにくいアンケートを行う。
 回答者は質問者に見えないところで、公平なコインを投げる。
-裏なら、常にYesと答える。表なら、正直に答える。
-Yesと答えられても、質問者は裏だったのか本当にYesだったのか分からず、プライバシーが守られる。
+表なら、正直に答える。裏なら、もう一度公平なコインを投げ、その表裏でYes/Noを選ぶ。
 
-これに似たような話を、最適化で行う。データに紐づくプライバシーを守りながら、最適化を行う。
-離散最適化の方で主に発展しているようである。
+局所差分プライバシーの定義では、任意の真の回答 $x,x'$ と観測される回答 $y$ に対して、
+
+$$
+\Pr[M(x)=y]\leq e^\varepsilon\Pr[M(x')=y]
+$$
+
+が成立することを要求する。ここで、$M$ は上記のようなアルゴリズムを指す。
+
+例えば、Yes が観測される確率は、真の回答が Yes の場合は $3/4$、No の場合は $1/4$ である。No が観測される場合も同様。
+よって、真の回答の違いによる同一の回答の出力確率の比は最大で $3$ となる。
+したがって、上記の不等式を満たす最小の $\varepsilon$ は $e^\varepsilon=3$ より $\varepsilon=\log 3$ なので、この方法は $\varepsilon=\log 3$ の局所差分プライバシーを満たす。
+
+これらに基づいた話を、最適化で行う。データに紐づくプライバシーを守りながら、最適化を行う。
 
 ### Dini Derivative
 
@@ -897,7 +912,7 @@ https://link.springer.com/article/10.1007/s12532-023-00234-8
 
 上記提案論文のAbstractからの要約:
 
-Feasibility Jumpは、混合整数線形計画問題 (MIP) の実行可能解を高速に見つけるためのヒューリスティック。
+Feasibility Jump(FJ)は、混合整数線形計画問題 (MIP) の実行可能解を高速に見つけるためのヒューリスティック。
 
 実行可能解が存在しても必ず発見できるとは限らず、得られた解の最適性は一般に保証されず、実行不可能性も判定できないが、LPを使わないMIPヒューリスティックを競うMIP 2022 Computational CompetitionでFJに基づく解法が1位を獲得した。
 
@@ -922,20 +937,20 @@ NP困難性が主に「多項式時間で解けるか」を区別するのに対
 
 Wikipediaでは、
 
-* Strong Exponential Time Hypothesis (SETH)
-* the Orthogonal Vectors hypothesis (OV)
-* the 3-SUM hypothesis
-* the All-Pairs Shortest Paths (APSP) hypothesis
+- Strong Exponential Time Hypothesis (SETH)
+- the Orthogonal Vectors hypothesis (OV)
+- the 3-SUM hypothesis
+- the All-Pairs Shortest Paths (APSP) hypothesis
 
 のいずれかに基づいて議論されることが多いと書かれている。
 ただし、2026年現在、OV仮説以外は反証したとする報告がある。
 
 大まかには、以下のような仮説である。$\varepsilon>0$ を任意の定数とする。
 
-* SETH: $k \geq 3$ について、$n$ 変数の $k$-SAT を $\mathcal{O}((2-\varepsilon)^n)$ 時間で解くアルゴリズムは存在しない。
-* OV: $n$ 個の $d=\omega(\log n)$ 次元ブールベクトルから直交するペアを検出する問題は、$\mathcal{O}(n^{2-\varepsilon})$ 時間では解けない。
-* 3SUM: $n$ 個の整数から和がゼロとなる3要素を検出する問題は、$\mathcal{O}(n^{2-\varepsilon})$ 時間では解けない。
-* APSP: $n$ 頂点の重み付きグラフにおける全点対最短経路問題は、$\mathcal{O}(n^{3-\varepsilon})$ 時間では解けない。
+- SETH: ある $k \geq 3$ が存在して、$n$ 変数の $k$-SAT を $\mathcal{O}((2-\varepsilon)^n)$ 時間で解くアルゴリズムは存在しない。
+- OV: $n$ 個の $d=\omega(\log n)$ 次元ブールベクトルから直交するペアを検出する問題は、$\mathcal{O}(n^{2-\varepsilon})$ 時間では解けない。
+- 3SUM: $n$ 個の整数から和がゼロとなる3要素を検出する問題は、$\mathcal{O}(n^{2-\varepsilon})$ 時間では解けない。
+- APSP: $n$ 頂点の重み付きグラフにおける全点対最短経路問題は、$\mathcal{O}(n^{3-\varepsilon})$ 時間では解けない。
 
 ### Fixed Point
 
@@ -987,7 +1002,7 @@ https://en.wikipedia.org/wiki/Parameterized_complexity
 
 ![FixedParameterTractability_vertex_cover_branching](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedParameterTractability/vertex_cover_branching.png)
 
-この問題より、単に問題の入力サイズ $n$ だけに着目すると難しいが、その問題が持つパラメータ $k$ が十分小さい固定値だと、効率的に解ける、特に、$n$ の指数に $k$ が依存しないことがあると分かる。
+この問題より、単に問題の入力サイズ $n$ だけに着目すると難しいが、その問題が持つパラメータ $k$ が十分小さい固定値だと、効率的に解ける、特に、$n$ の指数が $k$ に依存しないことがあると分かる。
 このようなパラメータに着目する計算量理論をParameterized Complexityと呼ぶ。
 
 特に、[計算可能関数](https://ja.wikipedia.org/wiki/%E8%A8%88%E7%AE%97%E5%8F%AF%E8%83%BD%E9%96%A2%E6%95%B0) $f$ を用いて、$f(k) n^{\mathcal{O}(1)}$ 時間で解けるならFixed Parameter Tractableといい、このようなパラメータ化問題のクラスをFPTと呼ぶ。
@@ -1491,6 +1506,8 @@ https://mathworld.wolfram.com/Landau-KolmogorovConstants.html
 
 https://onlinelibrary.wiley.com/doi/10.1002/mana.202300567
 
+(Rainer, A. and Schindl, G., Interpolation of derivatives and ultradifferentiable regularity, Mathematische Nachrichten, 298(2):617–635, 2025.)
+
 ![LandauKolmogorovInequality_Interpolation-of-derivatives-and-ultradifferentiable-regularity](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/LandauKolmogorovInequality/Interpolation-of-derivatives-and-ultradifferentiable-regularity.png)
 
 解説:
@@ -1518,7 +1535,9 @@ $$
 g_{x,y,v}^{(k-1)}(t) = \frac{\bigl(D^kf(x+tv)-D^kf(y+tv)\bigr)[v,\ldots,v]}{\|x-y\|_2}
 $$
 
-for all $k=1,\ldots,r$. Thus, we have
+for all $k=1,\ldots,r$.
+In the following, we use the Banach's theorem (See https://arxiv.org/html/1810.09373v1#S1, for example.)
+Then, we have
 
 $$
 \begin{aligned}
@@ -1583,15 +1602,17 @@ https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%B3%E3%83%95%E6%B1%BA%E5%A
 
 ![MarkovDecisionProcess_wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/MarkovDecisionProcess/wiki.png)
 
+出典: [Wikipedia contributors](<https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%B3%E3%83%95%E6%B1%BA%E5%AE%9A%E9%81%8E%E7%A8%8B>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 画像: [Markov Decision Process.svg](<https://commons.wikimedia.org/wiki/File:Markov_Decision_Process.svg>) / waldoalvarez / [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>)。
+
 解説:
 
 Markov Processの拡張。行動と報酬が追加されている。
 いくつか定義があるようだが、Wikiでは以下の4つ組で定義されている:
 
-* 状態空間S (システムや環境が取り得る状態の全体)
-* 行動空間A (通常の状態遷移ではない。行動 $a \in A$ を取ると、次にどの状態へ遷移するか、という確率が変化する。行動と遷移は100%で結びついている訳ではない)
-* 遷移関数T (状態 $s_t$ で行動 $a_t$ を取った時に状態 $s_{t+1}$ に遷移するのは何%か? を定める)
-* 報酬関数R (いくつか定義があるようだが、状態 $s_t$ で行動 $a_t$ を取った時に取った時に期待利得がいくらか。報酬は遷移先ごとに定まっている)
+- 状態空間S (システムや環境が取り得る状態の全体)
+- 行動空間A (通常の状態遷移ではない。行動 $a \in A$ を取ると、次にどの状態へ遷移するか、という確率が変化する。行動と遷移は100%で結びついている訳ではない)
+- 遷移関数T (状態 $s_t$ で行動 $a_t$ を取った時に状態 $s_{t+1}$ に遷移するのは何%か? を定める)
+- 報酬関数R (いくつか定義があるようだが、状態 $s_t$ で行動 $a_t$ を取った時の期待利得がいくらか。報酬は遷移先ごとに定まる定義もある)
 
 基本的には動的計画法で解くが、線形計画法や混合整数線形計画法で解くこともあるらしく、こちらはより複雑な設定への対処や数学的な理解などが主目的のようである。
 
@@ -1718,6 +1739,21 @@ https://link.springer.com/book/10.1007/978-3-642-02431-3
 
 [Stack Exchange](https://math.stackexchange.com/questions/1335176/what-is-the-weyl-minkowski-theorem)でも言及されている。
 
+### Mixed Integer Programming
+
+文献:
+
+[Gurobi: Mixed-Integer Programming (MIP/MILP) – A Primer on the Basics](https://www.gurobi.com/resources/mixed-integer-programming-mip-a-primer-on-the-basics/)
+
+解説:
+
+混合整数計画。変数の一部に整数値を取るという制約を課し、残りの変数には連続値を許す最適化問題。
+例えば、設備を設置するか否かを0または1の整数変数で、設置した設備の稼働量を連続変数で表せる。
+
+目的関数と制約がともに線形なら、混合整数線形計画 (mixed integer linear programming, MILP) と呼ぶ。
+混合整数計画には非線形なものも含まれるが、ソルバーや文献によってはMIPという略称で主にMILPを指すこともある。
+代表的な解法には、整数条件を緩めた問題の解と、整数変数の値に応じた場合分けを組み合わせる分枝限定法がある。
+
 ### Morse Theory
 
 文献:
@@ -1800,17 +1836,19 @@ https://epubs.siam.org/doi/abs/10.1137/090763317
 
 文献:
 
-https://en.wikipedia.org/wiki/Nash_equilibrium
+https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%83%E3%82%B7%E3%83%A5%E5%9D%87%E8%A1%A1
 
 ![NashEquilibriumProblem_Wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/NashEquilibriumProblem/Wiki.png)
 
-出典: [Wikipedia contributors](<https://en.wikipedia.org/wiki/Nash_equilibrium>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+出典: [Wikipedia contributors](<https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%83%E3%82%B7%E3%83%A5%E5%9D%87%E8%A1%A1>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf#page=237
 
 (Section 5.2.5: Mixed strategies for matrix gamesあたりなどがやや関連している)
 
 https://palomar.home.ece.ust.hk/papers/2010/ScutariPalomaFacchineiPang_SPMag2010_VI.pdf
+
+(Scutari, G., Palomar, D. P., Facchinei, F. and Pang, J.-S., Convex Optimization, Game Theory, and Variational Inequality Theory, IEEE Signal Processing Magazine, 27(3):35–49, 2010.)
 
 ![NashEquilibriumProblem_Convex-Optimization,-Game-Theory,-and-Variational-Inequality-Theory-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/NashEquilibriumProblem/Convex-Optimization%2C-Game-Theory%2C-and-Variational-Inequality-Theory-1.png)
 
@@ -1820,8 +1858,9 @@ https://palomar.home.ece.ust.hk/papers/2010/ScutariPalomaFacchineiPang_SPMag2010
 
 ゲーム理論でなじみ深いナッシュ均衡。
 意外に最適化と関わりがあり、変分不等式や鞍点問題などに密接する。
-上記の最適化っぽい定式化を見ると、確かに変分問題っぽく見えてくる。
-あまり詳しくないので、今後追記予定。
+上記の定式化では、各プレイヤーが他のプレイヤーの戦略を固定して、自分の目的関数を最小化する。
+その最適性条件を全プレイヤーについて同時に満たす点が均衡となる。
+適切な条件下で、その最適性条件をまとめて変分不等式として表せる。
 
 ### Newton–Schulz
 
@@ -1880,7 +1919,7 @@ https://speakerdeck.com/joisino/ji-jie-xue-xi-nimou-bu-ta-miip-mutameno-zui-shi-
 
 分布ロバスト最適化（DRO）やMean-field optimizationなどで、最適化により根付いた応用がある。
 
-WassersteinDROの節などを参照のこと。
+[WassersteinDROの解説](https://github.com/HirokiHamaguchi/QiitaArticles/tree/main/20260827_OptimizationWords/WassersteinDRO)などを参照のこと。
 
 ### Ordinal Regression
 
@@ -2015,6 +2054,8 @@ https://en.wikipedia.org/wiki/Polynomial-time_approximation_scheme
 
 https://dl.acm.org/doi/10.1145/290179.290180
 
+(Arora, S., Polynomial Time Approximation Schemes for Euclidean Traveling Salesman and Other Geometric Problems, Journal of the ACM, 45(5):753–782, 1998.)
+
 ![PTAS_Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/PTAS/Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems.png)
 
 ![PTAS_Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/PTAS/Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems-2.png)
@@ -2027,7 +2068,7 @@ Wikiの説明の通りで、任意の $\epsilon > 0$ に対して、近似比 $1
 
 ただし、PTASは、問題の大きさ $n$ の多項式時間であることが必須だが、その指数に $\epsilon$ が含まれてもよい。なので、$\mathcal{O}(n^{1/\epsilon})$ などでも許される。
 
-1998年と大分古典的な結果だが、ユークリッド距離における巡回セールスマン問題は、PTASらしい。四分木っぽい分割と動的計画法で解けるらしい、知らない結果すぎる……
+1998年と大分古典的な結果だが、固定次元のユークリッド距離における巡回セールスマン問題は、PTASを持つ。上の引用では、空間を四分木のように分割し、各境界を横切る回数と位置を制限することで、動的計画法で扱う状態数を抑えている。近似誤差と次元を固定すれば、この状態数を抑えた探索が入力サイズの多項式時間で行える。
 
 ### Quasar Convexity
 
@@ -2035,13 +2076,13 @@ Wikiの説明の通りで、任意の $\epsilon > 0$ に対して、近似比 $1
 
 https://www.jmlr.org/papers/v19/16-465.html
 
-(weak quasi-convexityの提案論文)
+(Hardt, M., Ma, T. and Recht, B., Gradient Descent Learns Linear Dynamical Systems, JMLR, 19(29):1–44, 2018. Definition 2.1より引用。© 2018 Moritz Hardt, Tengyu Ma, and Benjamin Recht, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).)
 
 ![QuasarConvexity_Gradient-Descent-Learns-Linear-Dynamical-Systems](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/QuasarConvexity/Gradient-Descent-Learns-Linear-Dynamical-Systems.png)
 
 https://proceedings.mlr.press/v125/hinder20a.html
 
-(quasar-convexityの提案論文)
+(Hinder, O., Sidford, A. and Sohoni, N., Near-Optimal Methods for Minimizing Star-Convex Functions and Beyond, PMLR, 125:1894–1938, 2020.)
 
 ![QuasarConvexity_Near-Optimal-Methods-for-Minimizing-Star-Convex-Functions-and-Beyond](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/QuasarConvexity/Near-Optimal-Methods-for-Minimizing-Star-Convex-Functions-and-Beyond.png)
 
@@ -2207,6 +2248,8 @@ https://en.wikipedia.org/wiki/Saddle_point
 
 https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf
 
+(Boyd, S. and Vandenberghe, L., Convex Optimization, Cambridge University Press, 2004.)
+
 ![SaddlePointProblem_Convex-Optimization](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/SaddlePointProblem/Convex-Optimization.png)
 
 解説:
@@ -2215,7 +2258,7 @@ https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf
 
 ![SaddlePointProblem_Saddle-Point](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/SaddlePointProblem/Saddle-Point.png)
 
-上記にあるConvex Optimizationという教科書の設定の下で、
+上記教科書の定義を満たす鞍点が存在するとき、
 
 $$
 \sup_{z\in Z}\inf_{w\in W}f(w,z)=\inf_{w\in W}\sup_{z\in Z}f(w,z)
@@ -2287,7 +2330,7 @@ Set-valued functionはcorrespondenceとも呼ばれる。
 
 ここでは誤りを避けるために、これ以上の議論には踏み込まない。
 
-### Shinkhorn–Knopp Algorithm
+### Sinkhorn–Knopp Algorithm
 
 文献:
 
@@ -2297,7 +2340,7 @@ https://epubs.siam.org/doi/10.1137/060659624
 
 解説:
 
-正の成分を持つ非負行列に対し、行の正規化と列の正規化を交互に繰り返すことで、二重確率行列(すべての行和と列和が1)へと収束させる反復アルゴリズム。
+全成分が正の正方行列に対し、行の正規化と列の正規化を交互に繰り返すことで、二重確率行列(すべての行和と列和が1)へと収束させる反復アルゴリズム。ゼロ成分を許す一般の非負行列には、追加の条件が必要となる。
 
 preconditionerなどとの関連がある? (todo) <!-- 12/14のleoの発表 -->
 
@@ -2315,6 +2358,8 @@ https://en.wikipedia.org/wiki/Star_domain
 
 ![StarConvexity_wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/StarConvexity/wiki.png)
 
+出典: [Wikipedia contributors](<https://en.wikipedia.org/wiki/Star_domain>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 画像: [Star domain.svg](<https://commons.wikimedia.org/wiki/File:Star_domain.svg>) / Cbuckley / [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>)。 画像: [Annulus.svg](<https://commons.wikimedia.org/wiki/File:Annulus.svg>) / Nandhp / [Public domain (著作者による権利放棄)](<https://commons.wikimedia.org/wiki/Template:PD-self>)。
+
 解説:
 
 大域最適解の集合 $X^\star$ が非空で、任意の $x^\star \in X^\star$ と任意の $x \in X$ について、それらを結んだ線分上で凸性が成立する、つまり、
@@ -2325,7 +2370,7 @@ $$
 
 となる。
 
-関数として星型凸性は、そのepigraphに関する領域としての星型凸性と同値。
+関数としての星型凸性は、任意の大域最小点 $x^\star$ について、そのepigraphが $(x^\star,f(x^\star))$ を中心として星型になることと同値。epigraphがどこかの点を中心として星型になる、という条件だけでは不十分である。
 
 ただし、劣位集合についての星型凸性とは同値ではないので、注意が必要。$\sqrt{\lvert x \rvert}$ などが具体例。
 
@@ -2377,11 +2422,11 @@ Newton法などに応用がある。
 
 文献:
 
-https://en.wikipedia.org/wiki/Submodular_set_function
+https://ja.wikipedia.org/wiki/%E5%8A%A3%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%A9%E9%96%A2%E6%95%B0
 
 ![SubmodularFunction_Wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/SubmodularFunction/Wiki.png)
 
-出典: [Wikipedia contributors](<https://en.wikipedia.org/wiki/Submodular_set_function>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+出典: [Wikipedia contributors](<https://ja.wikipedia.org/wiki/%E5%8A%A3%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%A9%E9%96%A2%E6%95%B0>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 https://tasusu.hatenablog.com/entry/2015/12/01/000608
 
@@ -2390,7 +2435,7 @@ https://tasusu.hatenablog.com/entry/2015/12/01/000608
 解説:
 
 劣モジュラ関数は、離散版の凸関数とも言われる。
-グラフのカット関数、行列の階数関数、Shannnonのエントロピー関数、凸ゲームの特性関数などが具体例。
+グラフのカット関数、行列の列の部分集合に対する階数関数、Shannonのエントロピー関数などが具体例。
 
 劣モジュラ関数最小化問題も考えられて、最小カット問題が代表例。
 解法としては、楕円体法を用いた多項式時間アルゴリズムや組合せ的解法、切除平面法を用いた解法などが知られている。
@@ -2440,7 +2485,7 @@ $$
 を満たす点を探す問題。
 
 $-F$ を力のベクトル場とみなすと、集合の制約の下での釣り合いとして解釈できる。
-Natural map(上図参照)を用いると、停留点を探す問題になる。
+$K$ が非空の閉凸集合なら、射影 $\Pi_K$ を使ったnatural map $F_K^{\mathrm{nat}}(x)=x-\Pi_K(x-F(x))$ の零点を探す問題として表せる(上図参照)。
 
 $K$ が凸集合で、$f$ が微分可能な凸関数なら、$F=\nabla f$ とした条件は $K$ 上での $f$ の最小化の最適性条件になる。
 ただし、一般の $F$ が何らかの関数の勾配とは限らないので、変分不等式は最適化より広い問題を扱える。

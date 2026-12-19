@@ -72,11 +72,11 @@ def plot_selected(rows, windows, output, category, *, mobile=False):
                 axis.set_ylabel("言及論文数(件)", fontsize=20)
                 axis.grid(axis="y", alpha=0.22, zorder=0)
                 axis.spines[["top", "right"]].set_visible(False)
-            scope = category + (" (制御系は除外)" if category in CONTROL_CATEGORIES else "")
-            separator = "\n" if mobile else " / "
+            scope = {"math.OC": "連続最適化(math.OC)", "cs.DS": "離散最適化(cs.DS)"}[category]
+            scope += " (制御系は除外)" if category in CONTROL_CATEGORIES else ""
             figure.suptitle(
                 f"{scope}の2-gram件数 TOP{len(rows)}\n"
-                f"対象期間 {windows[0][0]}〜{windows[0][-1]}{separator}"
+                f"対象期間 {windows[0][0]}〜{windows[0][-1]} / "
                 f"前年同期 {windows[1][0]}〜{windows[1][-1]}",
                 fontsize=24 if mobile else 35)
             figure.legend(handles=[Patch(facecolor=BASE, label="対象期間の件数"),
@@ -104,8 +104,14 @@ def plot_corpus_volume(counts, output, category):
             axis.set_xticks(range(0, len(months), 6), months[::6], rotation=45)
             axis.grid(axis="y", alpha=0.2)
             axis.set_xlabel("初回投稿月")
-            scope = category + (", 制御系は除外" if category in CONTROL_CATEGORIES else "")
+            scope = {"math.OC": "連続最適化(math.OC)", "cs.DS": "離散最適化(cs.DS)"}[category]
+            scope += ", 制御系は除外" if category in CONTROL_CATEGORIES else ""
             axis.set_title(f"投稿論文数の推移 ({scope})")
+            axis.title.set_fontsize(axis.title.get_fontsize() * 2)
+            # Scale labels and tick text from their existing sizes together.
+            for label in [axis.xaxis.label, axis.yaxis.label,
+                          *axis.get_xticklabels(), *axis.get_yticklabels()]:
+                label.set_fontsize(label.get_fontsize() * 1.5)
             figure.savefig(output / "corpus_volume.png", dpi=180)
         finally:
             plt.close(figure)

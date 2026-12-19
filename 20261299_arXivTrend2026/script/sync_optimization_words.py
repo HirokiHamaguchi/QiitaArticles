@@ -164,7 +164,7 @@ def render_appendix(
         heading, rest = body.split("\n", 1)
         # Keep the ranking visible while folding the full source, including images.
         return (
-            f"{heading}\n\n{related}{ending}\n\n"
+            f"#{heading}\n\n{related}{ending}\n\n"
             f"<details>\n<summary>文献と解説</summary>\n\n{rest.lstrip()}\n\n</details>"
         )
 

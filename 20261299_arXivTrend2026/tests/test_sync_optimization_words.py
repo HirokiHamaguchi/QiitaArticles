@@ -72,7 +72,7 @@ def test_render_preserves_body_and_rewrites_images(tmp_path, monkeypatch):
     source.with_name("plot.png").write_bytes(b"image existence check")
     matches = {"Glossary": [sync.RankedTerm("math.OC", "example term", 7, 42)]}
     result = sync.render_appendix([source], "owner/repository", matches)
-    assert "### 用語" in result
+    assert result.startswith("#### 用語\n")
     assert "元の説明 $x^2$。" in result
     assert "math.OC第7位の `example term` (42件)に関連する。" in result
     visible, folded = result.split("<details>", 1)
@@ -139,7 +139,7 @@ def test_render_sorts_by_category_and_best_related_rank(tmp_path):
             key=sync.rank_key,
         )
     result = sync.render_appendix(sources, "owner/repository", matches)
-    assert result.index("### C") < result.index("### B") < result.index("### A")
+    assert result.index("#### C") < result.index("#### B") < result.index("#### A")
 
 
 def test_rankings_are_read_from_csv(tmp_path):
@@ -205,9 +205,9 @@ def test_unranked_supplement_follows_anchor_without_fabricated_rank(tmp_path):
         [sources["Other"], sources["Anchor"]], "owner/repository", matches,
         [(sources["Extra"], "Anchor")],
     )
-    assert result.index("### Anchor") < result.index("### Extra") < result.index("### Other")
+    assert result.index("#### Anchor") < result.index("#### Extra") < result.index("#### Other")
     assert "Extraの本文。" in result
-    extra_section = result.split("### Extra", 1)[1].split("### Other", 1)[0]
+    extra_section = result.split("#### Extra", 1)[1].split("#### Other", 1)[0]
     assert "math.OC第5位の `anchor term` (50件)に関連して。" in extra_section
     visible, folded = extra_section.split("<details>", 1)
     assert "に関連して。" in visible and "Extraの本文。" in folded
