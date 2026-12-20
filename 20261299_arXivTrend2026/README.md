@@ -10,14 +10,16 @@
 
 ## 方法
 
-最適化研究における話題を調べる為、近年の論文を収集し、その要旨を分析しました。おおまかに、数理最適化は
+最適化研究における話題を調べる為、近年の論文を収集し、その要旨を分析しました。
+
+おおまかに、数理最適化は
 
 - 連続最適化 (変数が実数 $\mathbb{R}$ など、連続値を取る最適化問題)
 - 離散最適化 (変数が整数 $\mathbb{Z}$ など、離散値を取る最適化問題)
 
 に大別されます。
 
-一部の方はご存じかも知れませんが、理系の理論的な論文の殆どは、[arXiv](https://arxiv.org/)と呼ばれるサイトにまずはアップロードされます。そして、これらの分野は[arXivの分類](https://arxiv.org/category_taxonomy)で言うと、
+理系の理論的な論文の殆どは、[arXiv](https://arxiv.org/)と呼ばれるサイトにまずはアップロードされます。そして、これらの分野は[arXivの分類](https://arxiv.org/category_taxonomy)で言うと、
 
 - 連続最適化: [math.OC](https://arxiv.org/list/math.OC/recent) (mathematics > Optimization and Control)
 - 離散最適化: [cs.DS](https://arxiv.org/list/cs.DS/recent) (computer science > Data Structures and Algorithms)
@@ -33,17 +35,11 @@
 <details>
 <summary>詳細</summary>
 
-今回はarXiv APIを使い、[利用規約](https://info.arxiv.org/help/api/tou.html)に則り解析を行いました。
-なお、利用したコードは[こちらのレポジトリ](https://github.com/HirokiHamaguchi/QiitaArticles/tree/main/20261299_arXivTrend2026)にあります。
+今回はarXiv APIを使い、[利用規約](https://info.arxiv.org/help/api/tou.html)に則り解析を行いました。なお、利用したコードは[こちらのレポジトリ](https://github.com/HirokiHamaguchi/QiitaArticles/tree/main/20261299_arXivTrend2026)にあります。
 
-対象論文は、UTCで2020年1月1日から2026年11月30日までにarXivへ初版が投稿された論文のうち、主分類がmath.OCまたはcs.DSなものです。
-題名と要旨には初版ではなく、2026年12月18日に取得した版のものを用いました。トレンド分析としては悪手かも知れませんが、誤植修正の可能性を考慮すると、最新版の方が適していると考えたためです。
-語句の比較には直近12か月として2025年12月〜2026年11月を、前年同期として2024年12月〜2025年11月を用いました。
-なので、正確には2026年のトレンドというより、直近1年のトレンド、ということになりますが、アドベントカレンダーの性質上ご了承ください。
+対象論文は、UTCで2020年1月1日から2026年11月30日までにarXivへ初版が投稿された論文のうち、主分類がmath.OCまたはcs.DSなものです。題名と要旨には初版ではなく、2026年12月18日に取得した版のものを用いました。トレンド分析としては悪手かも知れませんが、誤植修正の可能性を考慮すると、最新版の方が適していると考えたためです。語句の比較には直近12か月として2025年12月〜2026年11月を、前年同期として2024年12月〜2025年11月を用いました。なので、正確には2026年のトレンドというより、直近1年のトレンド、ということになりますが、アドベントカレンダーの性質上ご了承ください。
 
-先述の通り、math.OCには最適化と制御の両分野が含まれます。
-そのため、以下の語句のいずれかが題名または要旨に含まれる論文を、制御の論文として集計対象から除外しました。
-ここでは;で区切りを示しています。
+先述の通り、math.OCには最適化と制御の両分野が含まれます。そのため、以下の語句のいずれかが題名または要旨に含まれる論文を、制御の論文として集計対象から除外しました。ここでは;で区切りを示しています。
 
 ```txt
 optimal control; stochastic control; feedback control; model predictive control;
@@ -51,22 +47,20 @@ control system; control theory; controller; controllability; observability;
 stabilization; stabilisation; hamilton jacobi bellman; hjb; linear quadratic regulator;
 ```
 
-2-gramのランキングに関しては、その語句が少なくとも1回はその要旨に現れる直近12か月の論文数を、以下の手順で数えたのち、同数の場合は辞書順としてランク付けしました。
-まず、以下のような前処理を行いました。
+2-gramのランキングに関しては、その語句が少なくとも1回はその要旨に現れる直近12か月の論文数を、以下の手順で数えたのち、同数の場合は辞書順でランク付けしました。まず、前処理は以下の通りです。
 
 1. 文字列をUnicodeの[NFKC](https://ja.wikipedia.org/wiki/Unicode%E6%AD%A3%E8%A6%8F%E5%8C%96)で正規化し、英字の大文字と小文字を区別しない形にそろえる。ダッシュとアポストロフィの表記揺れも統一する。
 2. LaTeX形式のインライン数式と別行立ての数式を除き、残ったLaTeXコマンドも区切りとして扱う。ピリオド、疑問符、感嘆符、セミコロン、コロン、空行でも区切る。
 3. 各区間から、文字または数字が連続する部分を単語として取り出す。単語内部のハイフンとアポストロフィは保持するが、英字間のハイフンは単語の区切りに変換する。例えば `primal-dual` と `primal dual` は同じ形になる。
 4. 否定の接頭辞 `non-` と、独立した `non` に続く語は結合する。例えば `non-convex` と `non convex` はともに `nonconvex` とする。
 5. いくつかの条件の下、以下の規則で単複形を統合する。
-   - 3文字以下の単語と、次の例外語は変更しない: `adams`、`analysis`、`axes`、`bases`、`basis`、`bias`、`chaos`、`dynamics`、`economics`、`lens`、`mathematics`、`mechanics`、`news`、`physics`、`series`、`species`、`statistics`。
-   - 不規則な形は次のように置換する: `analyses` → `analysis`、`hypotheses` → `hypothesis`、`matrices` → `matrix`、`indices` → `index`、`vertices` → `vertex`。
+   - 3文字以下の単語と、次の例外語は変更しない: `adams`、`analysis`、`axes`、`bases`、`basis`、`bias`、`chaos`、`dynamics`、`economics`、`lens`、`mathematics`、`mechanics`、`news`、`physics`、`series`、`species`、`statistics`
+   - 不規則な形は次のように置換する: `analyses` → `analysis`、`hypotheses` → `hypothesis`、`matrices` → `matrix`、`indices` → `index`、`vertices` → `vertex`
    - 5文字以上で末尾が `ies` の語は、その部分を `y` に置き換える。
-   - 末尾が `sses`、`ches`、`shes`、`xes`、`zzes` のいずれかである語は、末尾の `es` を取り除く。
-   - それ以外で末尾が `s` である語は、末尾が `ss`、`us`、`is`、`ics` の場合を除き、最後の `s` を取り除く。
+   - 末尾が `sses`、`ches`、`shes`、`xes`、`zzes` のいずれかである語は、末尾の `es` を取り除く
+   - それ以外で末尾が `s` である語は、末尾が `ss`、`us`、`is`、`ics` の場合を除き、最後の `s` を取り除く
 
-その上で、2語の少なくとも一方が数字や記号だけからなる場合や、次のいずれかの語が現れる場合を2-gramから除きました。
-前者のリストは単に一般的なn-gram解析における[stop words](https://nlp.stanford.edu/IR-book/html/htmledition/dropping-common-terms-stop-words-1.html)で、後者のリストは一部主観的ではありますが、今回の目的とは関係の薄い定型句を手動で選別し定めました。
+その上で、2語の少なくとも一方が数字や記号だけからなる場合や、次のいずれかの語が現れる場合を2-gramから除きました。前者のリストは単に一般的なn-gram解析における[stop words](https://en.wikipedia.org/wiki/Stop_word)で、後者のリストは一部主観的ではありますが、今回の目的とは関係の薄い定型句を手動で選別し定めました。
 
 ```txt
 a an and are as at be been by for from in into is it of on or our that the their this to
@@ -92,9 +86,7 @@ two under unlike us various very where whereas whether which while whose will wi
 would yet
 ```
 
-さらに、以下も手動で例外扱いにしています。学問的な意味が薄い表現だと考えたためです。
-とはいえ、どこで線引きするかは難しく、やや恣意的な判断であった可能性を否めないことは、ここに記させて頂きます……。
-ここでも;で区切りを示しています。
+さらに、以下も手動で例外扱いにしています。学問的な意味が薄い表現だと考えたためです。とはいえ、どこで線引きするかは難しく、やや恣意的な判断であった可能性を否めないことは、ここに記させて頂きます……。ここでも;で区切りを示しています。
 
 ```txt
 across all; algorithm achieve; algorithm achieving; algorithm based; algorithm must;
@@ -152,69 +144,69 @@ A. あくまで論文本数で言えば、1位は`lower bound`
 
 皆さんの予想したキーワードは含まれていましたでしょうか?含まれていたとしたら、第何位だったでしょう。
 
-この表には、[数理最適化用語集](https://www.msi.co.jp/solution/nuopt/docs/glossary/index.html)か、[Wikipedia](https://ja.wikipedia.org/wiki)へのリンクを付与しています。迷うものも多かったですが、適切だと思うものを一つ選びました。いくつかの用語は後述でも解説しています。
+この表には、[数理最適化用語集](https://www.msi.co.jp/solution/nuopt/docs/glossary/index.html)か、[Wikipedia](https://ja.wikipedia.org/wiki)か、記事内にある解説へのリンクを付与しています。迷うものも多かったですが、適切だと思うものを一つ選びました。
 
 <!-- 表の更新: uv run --offline --no-sync --no-python-downloads python 20261299_arXivTrend2026/script/update_top100_table.py -->
 <!-- top100-table:begin -->
 
 | 順位 | math.OC | cs.DS |
 | ---: | --- | --- |
-| 1 | [convergence rate](https://en.wikipedia.org/wiki/Rate_of_convergence) | [lower bound](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/LowerBound.html) |
-| 2 | [lower bound](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/LowerBound.html) | [polynomial time](https://ja.wikipedia.org/wiki/多項式時間) |
-| 3 | [mixed integer](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/MixedIntegerProgrammingProblem.html) | [worst case](https://en.wikipedia.org/wiki/Best,_worst_and_average_case) |
+| 1 | [convergence rate](https://en.wikipedia.org/wiki/Rate_of_convergence) | [lower bound](#lower-bound) |
+| 2 | [lower bound](#lower-bound) | [polynomial time](https://ja.wikipedia.org/wiki/多項式時間) |
+| 3 | [mixed integer](#mixed-integer-programming) | [worst case](https://en.wikipedia.org/wiki/Best,_worst_and_average_case#Worst-case_versus_amortized_versus_average-case_performance) |
 | 4 | [objective function](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ObjectiveFunction.html) | [approximation algorithm](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ApproximateMethods.html) |
 | 5 | [second order](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/NewtonsMethod.html) | [running time](https://en.wikipedia.org/wiki/Time_complexity) |
-| 6 | [large scale](https://ja.wikipedia.org/wiki/スケーラビリティ) | [upper bound](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/UpperBound.html) |
+| 6 | [large scale](https://ja.wikipedia.org/wiki/スケーラビリティ) | [upper bound](#lower-bound) |
 | 7 | [strongly convex](https://ja.wikipedia.org/wiki/凸関数#強凸関数) | [np hard](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/NP-hardness.html) |
-| 8 | [worst case](https://en.wikipedia.org/wiki/Best,_worst_and_average_case) | [randomized algorithm](https://ja.wikipedia.org/wiki/乱択アルゴリズム) |
-| 9 | [gradient descent](https://ja.wikipedia.org/wiki/最急降下法) | [competitive ratio](https://en.wikipedia.org/wiki/Competitive_analysis_%28online_algorithm%29) |
-| 10 | [upper bound](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/UpperBound.html) | [data structure](https://ja.wikipedia.org/wiki/データ構造) |
+| 8 | [worst case](https://en.wikipedia.org/wiki/Best,_worst_and_average_case#Worst-case_versus_amortized_versus_average-case_performance) | [randomized algorithm](https://ja.wikipedia.org/wiki/乱択アルゴリズム) |
+| 9 | [gradient descent](https://ja.wikipedia.org/wiki/最急降下法) | [competitive ratio](#competitive-ratio) |
+| 10 | [upper bound](#lower-bound) | [data structure](https://ja.wikipedia.org/wiki/データ構造) |
 | 11 | [convex optimization](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ConvexProgrammingProblem.html) | [deterministic algorithm](https://en.wikipedia.org/wiki/Deterministic_algorithm) |
 | 12 | [primal dual](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/Primal-DualInteriorPointMethod.html) | [constant factor](https://en.wikipedia.org/wiki/Time_complexity) |
-| 13 | [stationary point](https://en.wikipedia.org/wiki/Stationary_point) | [linear time](https://en.wikipedia.org/wiki/Time_complexity) |
-| 14 | [optimal solution](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/OptimalSolution.html) | [approximation ratio](https://en.wikipedia.org/wiki/Approximation_algorithm) |
-| 15 | [convergence guarantee](https://en.wikipedia.org/wiki/Rate_of_convergence) | [directed graph](https://ja.wikipedia.org/wiki/グラフ理論) |
-| 16 | [step size](https://en.wikipedia.org/wiki/Learning_rate) | [undirected graph](https://ja.wikipedia.org/wiki/グラフ理論) |
+| 13 | [stationary point](https://en.wikipedia.org/wiki/Stationary_point) | [linear time](https://en.wikipedia.org/wiki/Time_complexity#Linear_time) |
+| 14 | [optimal solution](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/OptimalSolution.html) | [approximation ratio](https://en.wikipedia.org/wiki/Approximation_algorithm#Structure_of_approximation_algorithms) |
+| 15 | [convergence guarantee](https://en.wikipedia.org/wiki/Rate_of_convergence) | [directed graph](https://ja.wikipedia.org/wiki/グラフ理論#有向グラフ) |
+| 16 | [step size](https://en.wikipedia.org/wiki/Learning_rate) | [undirected graph](https://ja.wikipedia.org/wiki/グラフ理論#無向グラフ) |
 | 17 | [real world](https://ja.wikipedia.org/wiki/応用数学) | [high probability](https://en.wikipedia.org/wiki/With_high_probability) |
-| 18 | [linear convergence](https://en.wikipedia.org/wiki/Rate_of_convergence) | [special case](https://en.wikipedia.org/wiki/Special_case) |
+| 18 | [linear convergence](https://en.wikipedia.org/wiki/Rate_of_convergence#Q-convergence) | [special case](https://en.wikipedia.org/wiki/Special_case) |
 | 19 | [machine learning](https://ja.wikipedia.org/wiki/機械学習) | [shortest path](https://ja.wikipedia.org/wiki/最短経路問題) |
-| 20 | [stochastic gradient](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/StochasticGradientDescent.html) | [fixed parameter](https://en.wikipedia.org/wiki/Parameterized_complexity) |
+| 20 | [stochastic gradient](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/StochasticGradientDescent.html) | [fixed parameter](#fixed-parameter-tractability) |
 | 21 | [convex function](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ConvexFunction.html) | [real world](https://ja.wikipedia.org/wiki/応用数学) |
 | 22 | [linear programming](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/LinearProgrammingProblem.html) | [online algorithm](https://ja.wikipedia.org/wiki/オンラインアルゴリズム) |
 | 23 | [neural network](https://ja.wikipedia.org/wiki/ニューラルネットワーク#機械学習) | [maximum degree](https://ja.wikipedia.org/wiki/次数_%28グラフ理論%29) |
 | 24 | [closed form](https://ja.wikipedia.org/wiki/閉形式) | [independent set](https://ja.wikipedia.org/wiki/独立集合) |
 | 25 | [continuous time](https://en.wikipedia.org/wiki/Discrete_time_and_continuous_time) | [vertex cover](https://ja.wikipedia.org/wiki/頂点被覆) |
 | 26 | [global convergence](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/GlobalConvergence.html) | [query time](https://en.wikipedia.org/wiki/Dynamic_problem_%28algorithms%29) |
-| 27 | [integer linear](https://en.wikipedia.org/wiki/Integer_programming) | [approximation scheme](https://ja.wikipedia.org/wiki/多項式時間近似スキーム) |
-| 28 | [error bound](https://en.wikipedia.org/wiki/Łojasiewicz_inequality) | [approximation guarantee](https://en.wikipedia.org/wiki/Approximation_algorithm) |
-| 29 | [fixed point](https://ja.wikipedia.org/wiki/不動点) | [bipartite graph](https://ja.wikipedia.org/wiki/2部グラフ) |
+| 27 | [integer linear](https://en.wikipedia.org/wiki/Integer_programming) | [approximation scheme](#ptas) |
+| 28 | [error bound](#łojasiewicz-inequality) | [approximation guarantee](https://en.wikipedia.org/wiki/Approximation_algorithm#Performance_guarantees) |
+| 29 | [fixed point](#fixed-point) | [bipartite graph](https://ja.wikipedia.org/wiki/2部グラフ) |
 | 30 | [linear program](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/LinearProgrammingProblem.html) | [np complete](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/NP-completeness.html) |
-| 31 | [mean field](https://ja.wikipedia.org/wiki/平均場ゲーム理論) | [vertex set](https://ja.wikipedia.org/wiki/グラフ理論) |
+| 31 | [mean field](https://ja.wikipedia.org/wiki/平均場ゲーム理論) | [vertex set](https://ja.wikipedia.org/wiki/グラフ理論#頂点と辺) |
 | 32 | [optimization algorithm](https://ja.wikipedia.org/wiki/数理最適化) | [spanning tree](https://ja.wikipedia.org/wiki/全域木) |
 | 33 | [differential equation](https://ja.wikipedia.org/wiki/微分方程式) | [dynamic programming](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/DynamicProgramming.html) |
-| 34 | [optimal transport](https://en.wikipedia.org/wiki/Optimal_transport) | [near optimal](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ApproximateMethods.html) |
-| 35 | [feasible set](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/FeasibleRegion.html) | [factor approximation](https://en.wikipedia.org/wiki/Approximation_algorithm) |
-| 36 | [function value](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ObjectiveFunction.html) | [approximation factor](https://en.wikipedia.org/wiki/Approximation_algorithm) |
-| 37 | [nonconvex optimization](https://en.wikipedia.org/wiki/Global_optimization) | [planar graph](https://ja.wikipedia.org/wiki/平面グラフ) |
-| 38 | [value function](https://en.wikipedia.org/wiki/Value_function) | [weighted graph](https://ja.wikipedia.org/wiki/グラフ理論) |
-| 39 | [decision making](https://ja.wikipedia.org/wiki/意思決定) | [near linear](https://en.wikipedia.org/wiki/Time_complexity) |
-| 40 | [discrete time](https://en.wikipedia.org/wiki/Discrete_time_and_continuous_time) | [parameter tractable](https://en.wikipedia.org/wiki/Parameterized_complexity) |
+| 34 | [optimal transport](#optimal-transport) | [near optimal](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ApproximateMethods.html) |
+| 35 | [feasible set](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/FeasibleRegion.html) | [factor approximation](https://en.wikipedia.org/wiki/Approximation_algorithm#Structure_of_approximation_algorithms) |
+| 36 | [function value](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ObjectiveFunction.html) | [approximation factor](https://en.wikipedia.org/wiki/Approximation_algorithm#Structure_of_approximation_algorithms) |
+| 37 | [nonconvex optimization](https://en.wikipedia.org/wiki/Mathematical_optimization#Optimization_problems) | [planar graph](https://ja.wikipedia.org/wiki/平面グラフ) |
+| 38 | [value function](https://en.wikipedia.org/wiki/Value_function) | [weighted graph](https://ja.wikipedia.org/wiki/グラフ理論#重み付きグラフ) |
+| 39 | [decision making](https://ja.wikipedia.org/wiki/意思決定) | [near linear](https://en.wikipedia.org/wiki/Time_complexity#Quasilinear_time) |
+| 40 | [discrete time](https://en.wikipedia.org/wiki/Discrete_time_and_continuous_time) | [parameter tractable](#fixed-parameter-tractability) |
 | 41 | [line search](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/LineSearchMethod.html) | [query complexity](https://en.wikipedia.org/wiki/Query_complexity) |
 | 42 | [strong convexity](https://ja.wikipedia.org/wiki/凸関数#強凸関数) | [metric space](https://ja.wikipedia.org/wiki/距離空間) |
 | 43 | [complexity bound](https://ja.wikipedia.org/wiki/計算複雑性理論) | [time complexity](https://en.wikipedia.org/wiki/Time_complexity) |
-| 44 | [special case](https://en.wikipedia.org/wiki/Special_case) | [edge weight](https://ja.wikipedia.org/wiki/グラフ理論) |
+| 44 | [special case](https://en.wikipedia.org/wiki/Special_case) | [edge weight](https://ja.wikipedia.org/wiki/グラフ理論#重み付きグラフ) |
 | 45 | [optimality condition](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/Karush-Kuhn-TuckerCondition.html) | [update time](https://en.wikipedia.org/wiki/Dynamic_problem_%28algorithms%29) |
-| 46 | [variational inequality](https://en.wikipedia.org/wiki/Variational_inequality) | [logarithmic factor](https://en.wikipedia.org/wiki/Time_complexity) |
-| 47 | [oracle complexity](https://en.wikipedia.org/wiki/Information-based_complexity) | [matching lower](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/LowerBound.html) |
-| 48 | [convex objective](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ConvexFunction.html) | [vertex graph](https://ja.wikipedia.org/wiki/グラフ理論) |
-| 49 | [smooth convex](https://ja.wikipedia.org/wiki/凸関数) | [exponential time](https://en.wikipedia.org/wiki/Time_complexity) |
+| 46 | [variational inequality](#variational-inequality) | [logarithmic factor](https://en.wikipedia.org/wiki/Time_complexity) |
+| 47 | [oracle complexity](https://en.wikipedia.org/wiki/Information-based_complexity) | [matching lower](#lower-bound) |
+| 48 | [convex objective](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ConvexFunction.html) | [vertex graph](https://ja.wikipedia.org/wiki/グラフ理論#頂点と辺) |
+| 49 | [smooth convex](https://ja.wikipedia.org/wiki/凸関数) | [exponential time](#exponential-time-hypothesis) |
 | 50 | [stochastic optimization](https://en.wikipedia.org/wiki/Stochastic_optimization) | [uniformly random](https://ja.wikipedia.org/wiki/一様分布) |
-| 51 | [convergence analysis](https://en.wikipedia.org/wiki/Rate_of_convergence) | [competitive algorithm](https://en.wikipedia.org/wiki/Competitive_analysis_%28online_algorithm%29) |
+| 51 | [convergence analysis](https://en.wikipedia.org/wiki/Rate_of_convergence) | [competitive algorithm](#competitive-ratio) |
 | 52 | [high dimensional](https://ja.wikipedia.org/wiki/次元) | [matrix multiplication](https://ja.wikipedia.org/wiki/行列の乗法) |
 | 53 | [least square](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/LeastSquaresMethod.html) | [greedy algorithm](https://ja.wikipedia.org/wiki/貪欲法) |
 | 54 | [dynamical system](https://ja.wikipedia.org/wiki/力学系) | [exact algorithm](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ExactSolutionMethod.html) |
-| 55 | [polynomial time](https://ja.wikipedia.org/wiki/多項式時間) | [parameterized complexity](https://en.wikipedia.org/wiki/Parameterized_complexity) |
-| 56 | [finite horizon](https://en.wikipedia.org/wiki/Optimal_control) | [streaming algorithm](https://en.wikipedia.org/wiki/Streaming_algorithm) |
+| 55 | [polynomial time](https://ja.wikipedia.org/wiki/多項式時間) | [parameterized complexity](#fixed-parameter-tractability) |
+| 56 | [finite horizon](https://en.wikipedia.org/wiki/Optimal_control) | [streaming algorithm](#streaming-algorithm) |
 | 57 | [constrained optimization](https://en.wikipedia.org/wiki/Constrained_optimization) | [optimal solution](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/OptimalSolution.html) |
 | 58 | [data driven](https://en.wikipedia.org/wiki/Data-driven_model) | [processing time](https://en.wikipedia.org/wiki/Single-machine_scheduling) |
 | 59 | [high probability](https://en.wikipedia.org/wiki/With_high_probability) | [linear programming](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/LinearProgrammingProblem.html) |
@@ -223,41 +215,41 @@ A. あくまで論文本数で言えば、1位は`lower bound`
 | 62 | [robust optimization](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/RobustOptimization.html) | [connected component](https://ja.wikipedia.org/wiki/連結グラフ) |
 | 63 | [iteration complexity](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/IterationCount.html) | [minimum number](https://ja.wikipedia.org/wiki/頂点被覆) |
 | 64 | [computational cost](https://ja.wikipedia.org/wiki/計算複雑性理論) | [random order](https://en.wikipedia.org/wiki/Random_permutation) |
-| 65 | [convex set](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ConvexSet.html) | [fine grained](https://en.wikipedia.org/wiki/Fine-grained_reduction) |
-| 66 | [nash equilibrium](https://ja.wikipedia.org/wiki/ナッシュ均衡) | [minimum cost](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/MinimumCostFlowProblem.html) |
-| 67 | [finite dimensional](https://ja.wikipedia.org/wiki/次元) | [submodular function](https://ja.wikipedia.org/wiki/劣モジュラ関数) |
+| 65 | [convex set](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ConvexSet.html) | [fine grained](#fine-grained-complexity) |
+| 66 | [nash equilibrium](#nash-equilibrium-problem) | [minimum cost](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/MinimumCostFlowProblem.html) |
+| 67 | [finite dimensional](https://ja.wikipedia.org/wiki/次元) | [submodular function](#submodular-function) |
 | 68 | [integer programming](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/IntegerProgrammingProblem.html) | [maximum weight](https://en.wikipedia.org/wiki/Maximum_weight_matching) |
-| 69 | [hilbert space](https://ja.wikipedia.org/wiki/ヒルベルト空間) | [fully dynamic](https://en.wikipedia.org/wiki/Dynamic_problem_%28algorithms%29#Special_cases) |
-| 70 | [np hard](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/NP-hardness.html) | [single source](https://ja.wikipedia.org/wiki/最短経路問題) |
+| 69 | [hilbert space](#hilbert-space) | [fully dynamic](https://en.wikipedia.org/wiki/Dynamic_problem_%28algorithms%29#Special_cases) |
+| 70 | [np hard](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/NP-hardness.html) | [single source](https://ja.wikipedia.org/wiki/最短経路問題#単一始点最短経路問題) |
 | 71 | [objective value](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ObjectiveFunction.html) | [all pair](https://ja.wikipedia.org/wiki/最短経路問題) |
-| 72 | [augmented lagrangian](https://ja.wikipedia.org/wiki/拡張ラグランジュ関数法) | [fpt algorithm](https://en.wikipedia.org/wiki/Parameterized_complexity) |
+| 72 | [augmented lagrangian](#augmented-lagrangian-method) | [fpt algorithm](#fixed-parameter-tractability) |
 | 73 | [real time](https://ja.wikipedia.org/wiki/リアルタイムシステム) | [linear program](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/LinearProgrammingProblem.html) |
-| 74 | [saddle point](https://ja.wikipedia.org/wiki/鞍点) | [computational complexity](https://ja.wikipedia.org/wiki/計算複雑性理論) |
+| 74 | [saddle point](#saddle-point-problem) | [computational complexity](https://ja.wikipedia.org/wiki/計算複雑性理論) |
 | 75 | [logarithmic factor](https://en.wikipedia.org/wiki/Time_complexity) | [constant time](https://en.wikipedia.org/wiki/Time_complexity) |
 | 76 | [one dimensional](https://ja.wikipedia.org/wiki/次元) | [free graph](https://en.wikipedia.org/wiki/Forbidden_graph_characterization) |
-| 77 | [decision process](https://ja.wikipedia.org/wiki/マルコフ決定過程) | [differential privacy](https://en.wikipedia.org/wiki/Differential_privacy) |
+| 77 | [decision process](#markov-decision-process) | [differential privacy](#differential-privacy) |
 | 78 | [linear quadratic](https://en.wikipedia.org/wiki/Linear–quadratic_regulator) | [high dimensional](https://ja.wikipedia.org/wiki/次元) |
-| 79 | [markov decision](https://ja.wikipedia.org/wiki/マルコフ決定過程) | [simple graph](https://ja.wikipedia.org/wiki/グラフ理論) |
+| 79 | [markov decision](#markov-decision-process) | [simple graph](https://ja.wikipedia.org/wiki/グラフ理論#ループと多重グラフ) |
 | 80 | [dynamic programming](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/DynamicProgramming.html) | [connected graph](https://ja.wikipedia.org/wiki/連結グラフ) |
 | 81 | [low rank](https://ja.wikipedia.org/wiki/行列の階数) | [maximum number](https://en.wikipedia.org/wiki/Maximum_cardinality_matching) |
 | 82 | [optimization model](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/Modeling.html) | [dominating set](https://en.wikipedia.org/wiki/Dominating_set) |
-| 83 | [bilevel optimization](https://en.wikipedia.org/wiki/Bilevel_optimization) | [local search](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/LocalSearch.html) |
+| 83 | [bilevel optimization](#bilevel-optimization) | [local search](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/LocalSearch.html) |
 | 84 | [multi objective](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/MultiobjectiveOptimization.html) | [maximum matching](https://ja.wikipedia.org/wiki/マッチング_%28グラフ理論%29) |
 | 85 | [near optimal](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ApproximateMethods.html) | [polylogarithmic factor](https://en.wikipedia.org/wiki/Time_complexity) |
 | 86 | [optimality gap](https://en.wikipedia.org/wiki/Integer_programming) | [bounded degree](https://ja.wikipedia.org/wiki/次数_%28グラフ理論%29) |
-| 87 | [composite optimization](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ProximalGradientMethod.html) | [completion time](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/SchedulingProblem.html) |
+| 87 | [composite optimization](#composite-optimization) | [completion time](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/SchedulingProblem.html) |
 | 88 | [finite time](https://en.wikipedia.org/wiki/Optimal_control#Finite_time) | [edge insertion](https://en.wikipedia.org/wiki/Dynamic_problem_%28algorithms%29#Graphs) |
 | 89 | [time varying](https://en.wikipedia.org/wiki/Time-variant_system) | [information theoretic](https://ja.wikipedia.org/wiki/情報理論) |
 | 90 | [gradient based](https://ja.wikipedia.org/wiki/最急降下法) | [black box](https://ja.wikipedia.org/wiki/ブラックボックス) |
 | 91 | [lipschitz continuity](https://ja.wikipedia.org/wiki/リプシッツ連続) | [fixed number](https://en.wikipedia.org/wiki/Parameterized_complexity) |
-| 92 | [lower level](https://en.wikipedia.org/wiki/Bilevel_optimization) | [minimum spanning](https://ja.wikipedia.org/wiki/全域木#最小全域木) |
+| 92 | [lower level](#bilevel-optimization) | [minimum spanning](https://ja.wikipedia.org/wiki/全域木#最小全域木) |
 | 93 | [closed loop](https://ja.wikipedia.org/wiki/閉ループ制御) | [total weight](https://en.wikipedia.org/wiki/Maximum_weight_matching) |
 | 94 | [condition number](https://ja.wikipedia.org/wiki/条件数) | [additive error](https://en.wikipedia.org/wiki/Approximation_algorithm) |
-| 95 | [forward backward](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ProximalGradientMethod.html) | [machine learning](https://ja.wikipedia.org/wiki/機械学習) |
-| 96 | [proximal gradient](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ProximalGradientMethod.html) | [minimum weight](https://ja.wikipedia.org/wiki/全域木#最小全域木) |
+| 95 | [forward backward](#proximal-gradient) | [machine learning](https://ja.wikipedia.org/wiki/機械学習) |
+| 96 | [proximal gradient](#proximal-gradient) | [minimum weight](https://ja.wikipedia.org/wiki/全域木#最小全域木) |
 | 97 | [solution set](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/OptimalSolution.html) | [np hardness](https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/NP-hardness.html) |
-| 98 | [critical point](https://ja.wikipedia.org/wiki/臨界点_%28数学%29) | [time hypothesis](https://ja.wikipedia.org/wiki/指数時間仮説) |
-| 99 | [proximal point](https://en.wikipedia.org/wiki/Proximal_operator) | [nearest neighbor](https://ja.wikipedia.org/wiki/最近傍探索) |
+| 98 | [critical point](https://ja.wikipedia.org/wiki/臨界点_%28数学%29) | [time hypothesis](#exponential-time-hypothesis) |
+| 99 | [proximal point](#proximal-point-algorithm) | [nearest neighbor](https://ja.wikipedia.org/wiki/最近傍探索) |
 | 100 | [state space](https://ja.wikipedia.org/wiki/状態空間_%28制御理論%29) | [positive integer](https://ja.wikipedia.org/wiki/自然数) |
 
 <!-- top100-table:end -->
@@ -314,7 +306,7 @@ A. あくまで論文本数で言えば、1位は`lower bound`
 <!-- sourceコメントは「フォルダー | 関連する集計語句」を指定する。複数語句はセミコロンで区切る。順位・件数はtop100.csvから取得し、begin/end間を自動生成する。 -->
 <!-- optimization-words:source AugmentedLagrangianMethod | augmented lagrangian -->
 <!-- optimization-words:source BilevelOptimization | bilevel optimization; lower level -->
-<!-- optimization-words:source CompetitiveRatio | competitive ratio -->
+<!-- optimization-words:source CompetitiveRatio | competitive ratio; competitive algorithm -->
 <!-- optimization-words:source CompositeOptimization | composite optimization -->
 <!-- optimization-words:source DifferentialPrivacy | differential privacy -->
 <!-- optimization-words:source ExponentialTimeHypothesis | exponential time; time hypothesis -->
@@ -360,7 +352,7 @@ math.OC第28位の `error bound` (132件)に関連する。
 
 https://en.wikipedia.org/wiki/%C5%81ojasiewicz_inequality
 
-![ŁojasiewiczInequality_Wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/%C5%81ojasiewiczInequality/Wiki.png?v=1)
+![ŁojasiewiczInequality_Wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/%C5%81ojasiewiczInequality/Wiki.png)
 
 出典: [Wikipedia contributors](<https://en.wikipedia.org/wiki/%C5%81ojasiewicz_inequality>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -406,7 +398,7 @@ https://www.ism.ac.jp/~mirai/sscoke/2021/
 
 例として $n=2$ かつ $T$ を30度回転とした場合の、各反復法の挙動を比較する。([実装](https://github.com/HirokiHamaguchi/QiitaArticles/tree/main/20260827_OptimizationWords/FixedPoint/rotation.py))
 
-![FixedPoint_rotation](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedPoint/rotation.png?v=1)
+![FixedPoint_rotation](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedPoint/rotation.png)
 
 #### Optimal Transport
 
@@ -441,7 +433,7 @@ math.OC第34位の `optimal transport` (118件)に関連して。
 
 https://arxiv.org/pdf/2608.18123
 
-![WassersteinDRO_Learning-the-Center-and-Radius-of-Wasserstein-Ambiguity-Sets-for-Data-Driven-Decision-Making](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Learning-the-Center-and-Radius-of-Wasserstein-Ambiguity-Sets-for-Data-Driven-Decision-Making.png?v=1)
+![WassersteinDRO_Learning-the-Center-and-Radius-of-Wasserstein-Ambiguity-Sets-for-Data-Driven-Decision-Making](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Learning-the-Center-and-Radius-of-Wasserstein-Ambiguity-Sets-for-Data-Driven-Decision-Making.png)
 
 https://doi.org/10.1007/s10107-017-1172-1
 
@@ -451,11 +443,11 @@ Mohajerin Esfahani, P., Kuhn, D. Data-driven distributionally robust optimizatio
 
 (この論文はOpen Access、[CC BY 4.0](http://creativecommons.org/licenses/by/4.0/))
 
-![WassersteinDRO_Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-1.png?v=1)
+![WassersteinDRO_Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-1.png)
 
-![WassersteinDRO_Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-2.png?v=1)
+![WassersteinDRO_Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-2.png)
 
-![WassersteinDRO_Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-3](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-3.png?v=1)
+![WassersteinDRO_Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-3](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-3.png)
 
 解説:
 
@@ -479,7 +471,7 @@ https://doi.org/10.1007/b97543
 
 (Facchinei, F. and Pang, J.-S., Finite-Dimensional Variational Inequalities and Complementarity Problems, Volume I, Springer, 2003.)
 
-![VariationalInequality_Variational-Inequality-Natural-Map](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/VariationalInequality/Variational-Inequality-Natural-Map.png?v=1)
+![VariationalInequality_Variational-Inequality-Natural-Map](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/VariationalInequality/Variational-Inequality-Natural-Map.png)
 
 (この画像は、上記の本を輪読した時に作成した図)
 
@@ -511,7 +503,7 @@ math.OC第66位の `nash equilibrium` (89件)に関連する。
 
 https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%83%E3%82%B7%E3%83%A5%E5%9D%87%E8%A1%A1
 
-![NashEquilibriumProblem_Wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/NashEquilibriumProblem/Wiki.png?v=1)
+![NashEquilibriumProblem_Wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/NashEquilibriumProblem/Wiki.png)
 
 出典: [Wikipedia contributors](<https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%83%E3%82%B7%E3%83%A5%E5%9D%87%E8%A1%A1>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -523,9 +515,9 @@ https://palomar.home.ece.ust.hk/papers/2010/ScutariPalomaFacchineiPang_SPMag2010
 
 (Scutari, G., Palomar, D. P., Facchinei, F. and Pang, J.-S., Convex Optimization, Game Theory, and Variational Inequality Theory, IEEE Signal Processing Magazine, 27(3):35–49, 2010.)
 
-![NashEquilibriumProblem_Convex-Optimization,-Game-Theory,-and-Variational-Inequality-Theory-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/NashEquilibriumProblem/Convex-Optimization%2C-Game-Theory%2C-and-Variational-Inequality-Theory-1.png?v=1)
+![NashEquilibriumProblem_Convex-Optimization,-Game-Theory,-and-Variational-Inequality-Theory-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/NashEquilibriumProblem/Convex-Optimization%2C-Game-Theory%2C-and-Variational-Inequality-Theory-1.png)
 
-![NashEquilibriumProblem_Convex-Optimization,-Game-Theory,-and-Variational-Inequality-Theory-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/NashEquilibriumProblem/Convex-Optimization%2C-Game-Theory%2C-and-Variational-Inequality-Theory-2.png?v=1)
+![NashEquilibriumProblem_Convex-Optimization,-Game-Theory,-and-Variational-Inequality-Theory-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/NashEquilibriumProblem/Convex-Optimization%2C-Game-Theory%2C-and-Variational-Inequality-Theory-2.png)
 
 解説:
 
@@ -565,11 +557,11 @@ math.OC第72位の `augmented lagrangian` (84件)に関連する。
 
 https://en.wikipedia.org/wiki/Augmented_Lagrangian_method
 
-![AugmentedLagrangianMethod_Wiki-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/AugmentedLagrangianMethod/Wiki-1.png?v=1)
+![AugmentedLagrangianMethod_Wiki-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/AugmentedLagrangianMethod/Wiki-1.png)
 
 出典: [Wikipedia contributors](<https://en.wikipedia.org/wiki/Augmented_Lagrangian_method>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-![AugmentedLagrangianMethod_Wiki-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/AugmentedLagrangianMethod/Wiki-2.png?v=1)
+![AugmentedLagrangianMethod_Wiki-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/AugmentedLagrangianMethod/Wiki-2.png)
 
 出典: [Wikipedia contributors](<https://en.wikipedia.org/wiki/Augmented_Lagrangian_method>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -589,13 +581,13 @@ https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf
 
 (Boyd, S. and Vandenberghe, L., Convex Optimization, Cambridge University Press, 2004.)
 
-![SaddlePointProblem_Convex-Optimization](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/SaddlePointProblem/Convex-Optimization.png?v=1)
+![SaddlePointProblem_Convex-Optimization](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/SaddlePointProblem/Convex-Optimization.png)
 
 解説:
 
 日本語では鞍点問題。鞍点とは要するに以下のような点のこと。
 
-![SaddlePointProblem_Saddle-Point](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/SaddlePointProblem/Saddle-Point.png?v=1)
+![SaddlePointProblem_Saddle-Point](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/SaddlePointProblem/Saddle-Point.png)
 
 上記教科書の定義を満たす鞍点が存在するとき、
 
@@ -614,7 +606,7 @@ math.OC第77位の `decision process` (79件)、math.OC第79位の `markov decis
 
 https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%B3%E3%83%95%E6%B1%BA%E5%AE%9A%E9%81%8E%E7%A8%8B
 
-![MarkovDecisionProcess_wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/MarkovDecisionProcess/wiki.png?v=1)
+![MarkovDecisionProcess_wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/MarkovDecisionProcess/wiki.png)
 
 出典: [Wikipedia contributors](<https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%B3%E3%83%95%E6%B1%BA%E5%AE%9A%E9%81%8E%E7%A8%8B>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 画像: [Markov Decision Process.svg](<https://commons.wikimedia.org/wiki/File:Markov_Decision_Process.svg>) / waldoalvarez / [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>)。
 
@@ -642,7 +634,7 @@ https://link.springer.com/book/10.1007/978-1-4757-2836-1
 
 (Bard, J. F., Practical Bilevel Optimization: Algorithms and Applications, Springer, 1998.)
 
-![BilevelOptimization_Practical-Bilevel-Optimization-Algorithms-and-Applications](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/BilevelOptimization/Practical-Bilevel-Optimization-Algorithms-and-Applications.png?v=1)
+![BilevelOptimization_Practical-Bilevel-Optimization-Algorithms-and-Applications](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/BilevelOptimization/Practical-Bilevel-Optimization-Algorithms-and-Applications.png)
 
 https://qiita.com/wilier/items/02c1d555fb8f0cb49840
 
@@ -769,7 +761,7 @@ $$
 
 #### Competitive Ratio
 
-cs.DS第9位の `competitive ratio` (175件)に関連する。
+cs.DS第9位の `competitive ratio` (175件)、cs.DS第51位の `competitive algorithm` (61件)に関連する。
 
 文献:
 
@@ -820,11 +812,11 @@ https://en.wikipedia.org/wiki/Parameterized_complexity
 
 この問題はNP完全であり、素朴な全探索では $\binom{n}{k}$ 通りの候補を調べる必要がある。青が選択した $k$ 頂点、オレンジが被覆されていない辺、緑が正解を表す。
 
-![FixedParameterTractability_vertex_cover_exhaustive](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedParameterTractability/vertex_cover_exhaustive.png?v=1)
+![FixedParameterTractability_vertex_cover_exhaustive](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedParameterTractability/vertex_cover_exhaustive.png)
 
 しかし、$k$ が十分小さい場合は効率的に解ける。未被覆の辺に着目すると、その両端の少なくとも一方は必ず選ぶ必要があるので場合分け出来る。下図では黒く太く描画した辺で場合分けをしている。探索木の深さは高々 $k$ なので、計算量は高々 $\mathcal{O}(2^k n^2)$ となる。
 
-![FixedParameterTractability_vertex_cover_branching](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedParameterTractability/vertex_cover_branching.png?v=1)
+![FixedParameterTractability_vertex_cover_branching](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedParameterTractability/vertex_cover_branching.png)
 
 この例から、単に問題の入力サイズ $n$ だけに着目すると難しいが、その問題が持つパラメータ $k$ が十分小さい固定値だと、効率的に解ける、特に、$n$ の指数が $k$ に依存しないことがあると分かる。
 このようなパラメータに着目する計算量理論をParameterized Complexityと呼ぶ。
@@ -843,9 +835,9 @@ https://dl.acm.org/doi/10.1145/290179.290180
 
 (Arora, S., Polynomial Time Approximation Schemes for Euclidean Traveling Salesman and Other Geometric Problems, Journal of the ACM, 45(5):753–782, 1998.)
 
-![PTAS_Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/PTAS/Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems.png?v=1)
+![PTAS_Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/PTAS/Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems.png)
 
-![PTAS_Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/PTAS/Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems-2.png?v=1)
+![PTAS_Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/PTAS/Polynomial-Time-Approximation-Schemes-for-Euclidean-Traveling-Salesman-and-Other-Geometric-Problems-2.png)
 
 解説:
 
@@ -942,7 +934,7 @@ cs.DS第67位の `submodular function` (48件)に関連する。
 
 https://ja.wikipedia.org/wiki/%E5%8A%A3%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%A9%E9%96%A2%E6%95%B0
 
-![SubmodularFunction_Wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/SubmodularFunction/Wiki.png?v=1)
+![SubmodularFunction_Wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/SubmodularFunction/Wiki.png)
 
 出典: [Wikipedia contributors](<https://ja.wikipedia.org/wiki/%E5%8A%A3%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%A9%E9%96%A2%E6%95%B0>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -978,7 +970,7 @@ https://www.cs.ucdavis.edu/~franklin/ecs289/2010/dwork_2008.pdf
 
 (Dwork, C., Differential Privacy: A Survey of Results, TAMC 2008, LNCS 4978:1–19.)
 
-![DifferentialPrivacy_Differential-Privacy-A-Survey-of-Results](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/DifferentialPrivacy/Differential-Privacy-A-Survey-of-Results.png?v=1)
+![DifferentialPrivacy_Differential-Privacy-A-Survey-of-Results](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/DifferentialPrivacy/Differential-Privacy-A-Survey-of-Results.png)
 
 解説:
 
