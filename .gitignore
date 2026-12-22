@@ -1,6 +1,7 @@
 __pycache__
 node_modules
 .env
+.mypy_cache
 
 *.synctex.gz
 *.blend
