@@ -7,7 +7,7 @@ import sys
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-sync = importlib.import_module("20261299_arXivTrend2026.script.sync_optimization_words")
+sync = importlib.import_module("20261219_arXivTrend2026.script.sync_optimization_words")
 
 
 @pytest.mark.parametrize("newline", ["\n", "\r\n"])

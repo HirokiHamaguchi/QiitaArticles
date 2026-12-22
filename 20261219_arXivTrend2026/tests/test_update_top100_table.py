@@ -8,7 +8,7 @@ import sys
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-table = importlib.import_module("20261299_arXivTrend2026.script.update_top100_table")
+table = importlib.import_module("20261219_arXivTrend2026.script.update_top100_table")
 
 
 @pytest.mark.parametrize("newline", ["\n", "\r\n"])

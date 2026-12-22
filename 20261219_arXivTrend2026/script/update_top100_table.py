@@ -2,7 +2,7 @@
 
 Run from the repository root with:
 uv run --offline --no-sync --no-python-downloads python \
-    20261299_arXivTrend2026/script/update_top100_table.py
+    20261219_arXivTrend2026/script/update_top100_table.py
 """
 
 import csv

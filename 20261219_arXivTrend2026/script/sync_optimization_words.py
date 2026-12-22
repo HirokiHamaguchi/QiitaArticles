@@ -2,7 +2,7 @@
 
 Run from the repository root with:
 uv run --offline --no-sync --no-python-downloads python \
-    20261299_arXivTrend2026/script/sync_optimization_words.py
+    20261219_arXivTrend2026/script/sync_optimization_words.py
 
 Edit the optimization-words:source comments to change the selected articles.
 Only the text between the begin/end comments is generated.

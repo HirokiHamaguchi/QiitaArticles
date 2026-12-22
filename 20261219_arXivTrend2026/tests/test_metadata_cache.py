@@ -6,7 +6,7 @@ import json
 import pytest
 
 
-metadata = importlib.import_module("20261299_arXivTrend2026.src.metadata")
+metadata = importlib.import_module("20261219_arXivTrend2026.src.metadata")
 
 
 @pytest.fixture(autouse=True)

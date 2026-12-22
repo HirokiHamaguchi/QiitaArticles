@@ -9,8 +9,8 @@ import pytest
 
 
 sys.path.insert(0, str(Path(__file__).parents[2]))
-summary = importlib.import_module("20261299_arXivTrend2026.src.lower_bound_purposes")
-Paper = importlib.import_module("20261299_arXivTrend2026.src.analysis").Paper
+summary = importlib.import_module("20261219_arXivTrend2026.src.lower_bound_purposes")
+Paper = importlib.import_module("20261219_arXivTrend2026.src.analysis").Paper
 
 
 @pytest.mark.parametrize("abstract, expected", [

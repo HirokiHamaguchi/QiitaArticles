@@ -35,7 +35,7 @@
 <details>
 <summary>詳細</summary>
 
-今回はarXiv APIを使い、[利用規約](https://info.arxiv.org/help/api/tou.html)に則り解析を行いました。なお、利用したコードは[こちらのレポジトリ](https://github.com/HirokiHamaguchi/QiitaArticles/tree/main/20261299_arXivTrend2026)にあります。
+今回はarXiv APIを使い、[利用規約](https://info.arxiv.org/help/api/tou.html)に則り解析を行いました。なお、利用したコードは[こちらのレポジトリ](https://github.com/HirokiHamaguchi/QiitaArticles/tree/main/20261219_arXivTrend2026)にあります。
 
 対象論文は、UTCで2020年1月1日から2026年11月30日までにarXivへ初版が投稿された論文のうち、主分類がmath.OCまたはcs.DSなものです。題名と要旨には初版ではなく、2026年12月18日に取得した版のものを用いました。トレンド分析としては悪手かも知れませんが、誤植修正の可能性を考慮すると、最新版の方が適していると考えたためです。語句の比較には直近12か月として2025年12月〜2026年11月を、前年同期として2024年12月〜2025年11月を用いました。なので、正確には2026年のトレンドというより、直近1年のトレンド、ということになりますが、アドベントカレンダーの性質上ご了承ください。
 
@@ -116,17 +116,17 @@ uniformly over; well known; well studied; when parameterized; wide range; widely
 
 まず、月別の論文件数を以下に示します。特に今年の9月あたりから急激に投稿数が増え始めていることが顕著に分かりますね。
 
-![math.OC 月別件数](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20261299_arXivTrend2026/results/2026-11-rolling12-math-oc/overview/corpus_volume.png?v=1)
+![math.OC 月別件数](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20261219_arXivTrend2026/results/2026-11-rolling12-math-oc/overview/corpus_volume.png?v=1)
 
-![cs.DS 月別件数](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20261299_arXivTrend2026/results/2026-11-rolling12-cs-ds/overview/corpus_volume.png?v=1)
+![cs.DS 月別件数](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20261219_arXivTrend2026/results/2026-11-rolling12-cs-ds/overview/corpus_volume.png?v=1)
 
 ### 直近のTOP30の変化
 
 次に、隣接2単語(2-gram)に関する件数ランキングのTOP30と、前年同期との変化を示します。
 
-![math.OC TOP30](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20261299_arXivTrend2026/results/2026-11-rolling12-math-oc/overview/selected_changes_top30.png?v=1)
+![math.OC TOP30](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20261219_arXivTrend2026/results/2026-11-rolling12-math-oc/overview/selected_changes_top30.png?v=1)
 
-![cs.DS TOP30](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20261299_arXivTrend2026/results/2026-11-rolling12-cs-ds/overview/selected_changes_top30.png?v=1)
+![cs.DS TOP30](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20261219_arXivTrend2026/results/2026-11-rolling12-cs-ds/overview/selected_changes_top30.png?v=1)
 
 という訳で、連続最適化では `convergence rate` が、離散最適化では `lower bound` が1位でした。`lower bound`は連続最適化でも2位ですし、合計すると今回の調査では `lower bound` が最も多く出現したキーワードということになります。
 
@@ -146,7 +146,7 @@ A. あくまで論文本数で言えば、1位は`lower bound`
 
 この表には、[数理最適化用語集](https://www.msi.co.jp/solution/nuopt/docs/glossary/index.html)か、[Wikipedia](https://ja.wikipedia.org/wiki)か、記事内にある解説へのリンクを付与しています。迷うものも多かったですが、適切だと思うものを一つ選びました。
 
-<!-- 表の更新: uv run --offline --no-sync --no-python-downloads python 20261299_arXivTrend2026/script/update_top100_table.py -->
+<!-- 表の更新: uv run --offline --no-sync --no-python-downloads python 20261219_arXivTrend2026/script/update_top100_table.py -->
 <!-- top100-table:begin -->
 
 | 順位 | math.OC | cs.DS |
@@ -304,7 +304,7 @@ lower bound、本当にめちゃくちゃ面白いんですよね。というの
 
 続いて、その他のTOP100に関して、重要な用語をいくつかピックアップして記述します。math.OC、cs.DSの順に並べています。ここからはかなり専門的にはなりますが、気になった用語だけでも読んでみて下さい。
 
-<!-- Appendixの同期: uv run --offline --no-sync --no-python-downloads python 20261299_arXivTrend2026/script/sync_optimization_words.py -->
+<!-- Appendixの同期: uv run --offline --no-sync --no-python-downloads python 20261219_arXivTrend2026/script/sync_optimization_words.py -->
 <!-- sourceコメントは「フォルダー | 関連する集計語句」を指定する。複数語句はセミコロンで区切る。順位・件数はtop100.csvから取得し、begin/end間を自動生成する。 -->
 <!-- optimization-words:source AugmentedLagrangianMethod | augmented lagrangian -->
 <!-- optimization-words:source BilevelOptimization | bilevel optimization; lower level -->
