@@ -1,9 +1,11 @@
 # Readme 2 Qiita
 
+from collections import Counter
 import json
 import os
 from pathlib import Path
 import re
+import subprocess
 from urllib.parse import quote, unquote
 
 import pyperclip  # type: ignore[import]
@@ -26,7 +28,23 @@ def get_target_directory(date_str, base_dir):
     return os.path.join(base_dir, matching_dirs[0])
 
 
-def get_latest_modified_directory(base_dir):
+def latest_commit_counts(base_dir: str) -> Counter[str]:
+    # pre-commit can refresh unrelated files' timestamps when restoring edits.
+    try:
+        paths = subprocess.check_output(
+            ["git", "log", "-1", "--first-parent", "--format=", "--name-only", "-z"],
+            cwd=base_dir,
+            encoding="utf-8",
+            errors="replace",
+            stderr=subprocess.DEVNULL,
+        )
+    except (OSError, subprocess.CalledProcessError):
+        return Counter()
+
+    return Counter(path.split("/", 1)[0] for path in paths.split("\0") if "/" in path)
+
+
+def recommend_directory(base_dir: str) -> str:
     ignored_dirs = {
         ".git",
         ".lake",
@@ -39,11 +57,18 @@ def get_latest_modified_directory(base_dir):
     candidates = [
         d
         for d in os.listdir(base_dir)
-        if os.path.isdir(os.path.join(base_dir, d)) and d.startswith("20")
+        if d.startswith("20") and os.path.isfile(os.path.join(base_dir, d, "README.md"))
     ]
     if not candidates:
-        raise ValueError("No directories starting with '20' found.")
+        raise ValueError("No article directories with README.md found.")
 
+    counts = latest_commit_counts(base_dir)
+    highest = max(counts[d] for d in candidates)
+    candidates = [d for d in candidates if counts[d] == highest]
+    if len(candidates) == 1:
+        return os.path.join(base_dir, candidates[0])
+
+    # With no matching changes all counts are zero, so every article is eligible.
     def get_dir_latest_file_mtime(dir_path):
         mtime = os.path.getmtime(dir_path)
         for root, dirs, files in os.walk(dir_path):
@@ -326,7 +351,7 @@ def run_all():
 
 def main():
     base_dir = os.path.dirname(__file__)
-    target_dir = get_latest_modified_directory(base_dir)
+    target_dir = recommend_directory(base_dir)
     target_dir_core = target_dir.split(os.sep)[-1]
     is_data_correct = (
         input(f"Do you want to convert the file {target_dir_core}? (y/n): ")
