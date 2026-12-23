@@ -75,9 +75,11 @@ def test_render_preserves_body_and_rewrites_images(tmp_path, monkeypatch):
     assert result.startswith("#### 用語\n")
     assert "元の説明 $x^2$。" in result
     assert "math.OC第7位の `example term` (42件)に関連する。" in result
-    assert result.index("math.OC第7位") < result.index("元の説明")
-    assert "<details>" not in result and "<summary>" not in result
-    assert "![Glossary_plot]" in result
+    visible, folded = result.split("<details>", 1)
+    assert "math.OC第7位" in visible
+    assert "元の説明" not in visible
+    assert "<summary>文献と解説</summary>\n\n元の説明 $x^2$。" in folded
+    assert "![Glossary_plot]" in folded and folded.endswith("</details>")
     assert (
         "https://raw.githubusercontent.com/owner/repository/main/Glossary/plot.png"
         in result
@@ -233,6 +235,7 @@ def test_unranked_supplement_follows_anchor_without_fabricated_rank(tmp_path):
     assert "Extraの本文。" in result
     extra_section = result.split("#### Extra", 1)[1].split("#### Other", 1)[0]
     assert "math.OC第5位の `anchor term` (50件)に関連して。" in extra_section
-    assert "に関連して。\n\nExtraの本文。" in extra_section
-    assert "<details>" not in result and "<summary>" not in result
+    visible, folded = extra_section.split("<details>", 1)
+    assert "に関連して。" in visible and "Extraの本文。" in folded
+    assert result.count("<details>") == result.count("</details>") == 3
     assert result.count("に関連する。") == 2

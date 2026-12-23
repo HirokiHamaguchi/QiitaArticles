@@ -296,7 +296,7 @@ A. あくまで論文本数で言えば、1位は`lower bound`
 
 https://arxiv.org/abs/2612.32206
 
-lower bound、本当にめちゃくちゃ面白いんですよね。というのも、lower boundがやりたいことは、本質的には最適化アルゴリズムの最適性の証明だからです。最適化が大好きな人間にとって、最適化アルゴリズムの最適性なんて、面白いに決まっていますでしょう? 実際めちゃくちゃ楽しいです。
+ところで、このlower boundの研究、本当にめちゃくちゃ面白いんですよね。というのも、lower boundがやりたいことは、本質的には最適化アルゴリズムの最適性の証明だからです。最適化が大好きな人間にとって、最適化アルゴリズムの最適性なんて、面白いに決まっているでしょう? 実際めちゃくちゃ楽しいです。
 
 特に、私の研究の証明においては、「そもそも問題とは何か」「そもそもアルゴリズムとは何か」「そもそも最適化とはどういう操作を指すか」ということを非常にシビアに問われますし、最適化の本質に触れている感じもしてめちゃくちゃ面白いです。
 
@@ -336,6 +336,9 @@ lower bound、本当にめちゃくちゃ面白いんですよね。というの
 
 math.OC第3位の `mixed integer` (292件)に関連する。
 
+<details>
+<summary>文献と解説</summary>
+
 文献:
 
 https://en.wikipedia.org/wiki/Integer_programming
@@ -346,9 +349,14 @@ https://en.wikipedia.org/wiki/Integer_programming
 目的関数と制約がともに線形なら、混合整数線形計画 (mixed integer linear programming, MILP) と呼ぶ。
 代表的な解法には、整数条件を連続緩和した問題の解を用いて、効率的に整数値に関する場合分けを行う分枝限定法などがある。
 
+</details>
+
 #### Łojasiewicz Inequality
 
 math.OC第28位の `error bound` (132件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -368,9 +376,14 @@ https://en.wikipedia.org/wiki/%C5%81ojasiewicz_inequality
 
 [PL不等式](https://qiita.com/hari64/items/7c9e56817b0e1bcf45c7#polyak-inequality)も参照のこと。
 
+</details>
+
 #### Fixed Point
 
 math.OC第29位の `fixed point` (129件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -402,9 +415,14 @@ https://www.ism.ac.jp/~mirai/sscoke/2021/
 
 ![FixedPoint_rotation](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedPoint/rotation.png)
 
+</details>
+
 #### Optimal Transport
 
 math.OC第34位の `optimal transport` (118件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -427,9 +445,14 @@ https://speakerdeck.com/joisino/ji-jie-xue-xi-nimou-bu-ta-miip-mutameno-zui-shi-
 
 WassersteinDROの節などを参照のこと。
 
+</details>
+
 #### Wasserstein DRO
 
 math.OC第34位の `optimal transport` (118件)に関連して。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -456,9 +479,14 @@ Mohajerin Esfahani, P., Kuhn, D. Data-driven distributionally robust optimizatio
 Wasserstein DROは、経験分布などを中心、Wasserstein距離を半径とする分布の曖昧性集合を考え、その中の最悪分布に対して意思決定を最適化する手法。
 頑健性があって偉い。
 
+</details>
+
 #### Variational Inequality
 
 math.OC第46位の `variational inequality` (102件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -497,9 +525,14 @@ $K$ が凸集合で、$f$ が微分可能な凸関数なら、$F=\nabla f$ と�
 
 最適化の教科書の著者としても目にする、福島雅夫先生や山下信雄先生などがこの分野では有名。
 
+</details>
+
 #### Nash Equilibrium Problem
 
 math.OC第66位の `nash equilibrium` (89件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -529,9 +562,14 @@ https://palomar.home.ece.ust.hk/papers/2010/ScutariPalomaFacchineiPang_SPMag2010
 その最適性条件を全プレイヤーについて同時に満たす点が均衡となる。
 適切な条件下で、その最適性条件をまとめて変分不等式として表せる。
 
+</details>
+
 #### Hilbert Space
 
 math.OC第69位の `hilbert space` (87件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -551,9 +589,14 @@ https://mathlandscape.com/hilbert/
 
 ヒルベルト空間上での最適化も数多く研究されている。
 
+</details>
+
 #### Augmented Lagrangian Method
 
 math.OC第72位の `augmented lagrangian` (84件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -571,9 +614,14 @@ https://en.wikipedia.org/wiki/Augmented_Lagrangian_method
 
 拡張ラグランジュ関数法とも。ADMMはこの亜種。
 
+</details>
+
 #### Saddle-Point Problem
 
 math.OC第74位の `saddle point` (82件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -600,9 +648,14 @@ $$
 が成立しており、いかにもmin-max問題っぽい雰囲気を感じられる。
 そして、zero-sum gameのような設定を考えると、互いに相手の戦略に対して最適戦略を選択した結果が鞍点になり、Nash均衡などとの結びつきも理解できる。
 
+</details>
+
 #### Markov Decision Process
 
 math.OC第77位の `decision process` (79件)、math.OC第79位の `markov decision` (79件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -624,9 +677,14 @@ Markov Processの拡張。行動と報酬が追加されている。
 
 基本的には動的計画法で解くが、線形計画法や混合整数線形計画法で解くこともあるらしく、こちらはより複雑な設定への対処や数学的な理解などが主目的のようである。
 
+</details>
+
 #### Bilevel Optimization
 
 math.OC第83位の `bilevel optimization` (76件)、math.OC第92位の `lower level` (70件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -652,9 +710,14 @@ https://qiita.com/wilier/items/02c1d555fb8f0cb49840
 
 (一見すると検証データで最適化するなんてダメでは? と思うが、通常のグリッドサーチの代替と考えたり、上位でも正則化を入れたり適切に設計したりして過学習を防げば、自然であろう。)
 
+</details>
+
 #### Composite Optimization
 
 math.OC第87位の `composite optimization` (74件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -705,9 +768,14 @@ $$
 
 [Fully composite optimization](https://qiita.com/hari64/items/7c9e56817b0e1bcf45c7#fully-composite)の節も参照のこと。
 
+</details>
+
 #### Proximal Gradient
 
 math.OC第95位の `forward backward` (68件)、math.OC第96位の `proximal gradient` (68件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -732,9 +800,14 @@ $$
 
 と更新する。詳しくは[私の記事](https://qiita.com/hari64/items/f05fea3f9142826c1031)などを見て下さい。
 
+</details>
+
 #### Proximal Point Algorithm
 
 math.OC第99位の `proximal point` (67件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -761,9 +834,14 @@ $$
 
 としていたので、それと比べると分かりやすい。近接勾配法で滑らかな項を0にした場合にあたる。
 
+</details>
+
 #### Competitive Ratio
 
 cs.DS第9位の `competitive ratio` (175件)、cs.DS第51位の `competitive algorithm` (61件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -800,9 +878,14 @@ $$
 
 こういった競合比の考え方は、各種のオンラインアルゴリズムの解析で用いられている。
 
+</details>
+
 #### Fixed-Parameter Tractability
 
 cs.DS第20位の `fixed parameter` (113件)、cs.DS第40位の `parameter tractable` (71件)、cs.DS第55位の `parameterized complexity` (56件)、cs.DS第72位の `fpt algorithm` (45件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -825,9 +908,14 @@ https://en.wikipedia.org/wiki/Parameterized_complexity
 
 特に、[計算可能関数](https://ja.wikipedia.org/wiki/%E8%A8%88%E7%AE%97%E5%8F%AF%E8%83%BD%E9%96%A2%E6%95%B0) $f$ を用いて、$f(k) n^{\mathcal{O}(1)}$ 時間で解けるならFixed Parameter Tractableといい、このようなパラメータ化問題のクラスをFPTと呼ぶ。
 
+</details>
+
 #### PTAS
 
 cs.DS第27位の `approximation scheme` (86件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -851,9 +939,14 @@ Wikiの説明の通りで、任意の $\epsilon > 0$ に対して、近似比 $1
 
 1998年と大分古典的な結果だが、固定次元のユークリッド距離における巡回セールスマン問題は、PTASを持つ。上の引用では、空間を四分木のように分割し、各境界を横切る回数と位置を制限することで、動的計画法で扱う状態数を抑えている。近似誤差と次元を固定すれば、この状態数を抑えた探索が入力サイズの多項式時間で行える。
 
+</details>
+
 #### Exponential Time Hypothesis
 
 cs.DS第49位の `exponential time` (62件)、cs.DS第98位の `time hypothesis` (36件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -873,9 +966,14 @@ $n$ 変数の3-SATについて、ある定数 $c>0$ が存在し、$O(2^{cn})$ �
 2026年現在、反証が主張されており、3-SATを決定論的な $2^{o(n)}$ 時間で解くアルゴリズムを与えられるとされている。
 正しければSETHも偽になるが、$\mathrm P=\mathrm{NP}$ の解決ではないので注意。
 
+</details>
+
 #### Streaming Algorithm
 
 cs.DS第56位の `streaming algorithm` (55件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -892,9 +990,14 @@ https://en.wikipedia.org/wiki/Boyer%E2%80%93Moore_majority_vote_algorithm
 例えば平均値を求める場合、総和と件数だけを保持すればよい。
 競プロ文脈だと、[Boyer–Moore majority vote algorithm](https://en.wikipedia.org/wiki/Boyer%E2%80%93Moore_majority_vote_algorithm)が有名かも(主観)。
 
+</details>
+
 #### Fine-Grained Complexity
 
 cs.DS第65位の `fine grained` (48件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -928,9 +1031,14 @@ Wikipediaでは、
 - 3SUM: $n$ 個の整数から和がゼロとなる3要素を検出する問題は、$\mathcal{O}(n^{2-\varepsilon})$ 時間では解けない。
 - APSP: $n$ 頂点の重み付きグラフにおける全点対最短経路問題は、$\mathcal{O}(n^{3-\varepsilon})$ 時間では解けない。
 
+</details>
+
 #### Submodular Function
 
 cs.DS第67位の `submodular function` (48件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -954,9 +1062,14 @@ https://tasusu.hatenablog.com/entry/2015/12/01/000608
 
 以上は、資料へのリンクは存在しないものの、MATCHA第2回研究会における水谷隆平さんの講演資料を参照させて頂いた。
 
+</details>
+
 #### Differential Privacy
 
 cs.DS第77位の `differential privacy` (41件)に関連する。
+
+<details>
+<summary>文献と解説</summary>
 
 文献:
 
@@ -996,6 +1109,8 @@ $$
 したがって、上記の不等式を満たす最小の $\varepsilon$ は $e^\varepsilon=3$ より $\varepsilon=\log 3$ なので、この方法は $\varepsilon=\log 3$ の局所差分プライバシーを満たす。
 
 これらに基づいた話を、最適化で行う。データに紐づくプライバシーを守りながら、最適化を行う。
+
+</details>
 
 <!-- optimization-words:end -->
 

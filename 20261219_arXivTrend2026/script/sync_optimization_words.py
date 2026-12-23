@@ -177,7 +177,11 @@ def render_appendix(
             body = body.replace(original_reference, linked_reference)
         body = normalize_list_markers(body).strip()
         heading, rest = body.split("\n", 1)
-        return f"#{heading}\n\n{related}{ending}\n\n{rest.lstrip()}"
+        # Keep the heading and ranking visible when the entry is collapsed.
+        return (
+            f"#{heading}\n\n{related}{ending}\n\n"
+            f"<details>\n<summary>文献と解説</summary>\n\n{rest.lstrip()}\n\n</details>"
+        )
 
     for source in sorted(
         sources, key=lambda path: rank_key(matches[path.parent.name][0])
