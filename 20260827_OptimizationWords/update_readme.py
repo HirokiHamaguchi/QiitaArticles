@@ -526,6 +526,8 @@ def load_articles(
         unreplaced.extend(article_unreplaced)
         title = extract_title(path, text)
         body = shift_headings(text, path)
+        # Links to the parent README become same-page links in the compiled glossary.
+        body = body.replace("](../README.md#", "](#")
         body = rewrite_images(body, path, repo_root, repository, branch).strip()
         articles.append(Article(title=title, body=body, source=path))
 
