@@ -39,6 +39,7 @@
     - [Differential Privacy](#differential-privacy)
     - [Dini Derivative](#dini-derivative)
     - [Eckart–Young–Mirsky Theorem](#eckartyoungmirsky-theorem)
+    - [Ekeland's Variational Principle](#ekelands-variational-principle)
     - [Epi-Convergence](#epi-convergence)
     - [Euclidean Bottleneck Steiner Tree Problem](#euclidean-bottleneck-steiner-tree-problem)
     - [Exponential Time Hypothesis](#exponential-time-hypothesis)
@@ -51,6 +52,8 @@
     - [Fredholm Alternative](#fredholm-alternative)
     - [Fully Composite](#fully-composite)
     - [Generalized Cauchy Point](#generalized-cauchy-point)
+    - [Generalized Gradient](#generalized-gradient)
+    - [Generalized Jacobian](#generalized-jacobian)
     - [Generalized Moment Problem](#generalized-moment-problem)
     - [Gradient Checkpointing](#gradient-checkpointing)
     - [Graphical Lasso](#graphical-lasso)
@@ -70,6 +73,7 @@
     - [Landau–Kolmogorov Inequality](#landaukolmogorov-inequality)
     - [Linear Minimization Oracle](#linear-minimization-oracle)
     - [Locus](#locus)
+    - [Luo–Tseng Error Bound](#luotseng-error-bound)
     - [Markov Decision Process](#markov-decision-process)
     - [Master Equation](#master-equation)
     - [Maximum Theorem](#maximum-theorem)
@@ -86,6 +90,7 @@
     - [Neyman–Pearson Classification](#neymanpearson-classification)
     - [Optimal Transport](#optimal-transport)
     - [Ordinal Regression](#ordinal-regression)
+    - [Osgood's Example](#osgoods-example)
     - [Polyak Inequality](#polyak-inequality)
     - [Prioritized Constraints](#prioritized-constraints)
     - [Proximal Gradient](#proximal-gradient)
@@ -95,6 +100,8 @@
     - [Quasar Convexity](#quasar-convexity)
     - [Quasiconvex](#quasiconvex)
     - [R-Convergence](#r-convergence)
+    - [Rademacher Complexity](#rademacher-complexity)
+    - [Rademacher's Theorem](#rademachers-theorem)
     - [Radon's Theorem](#radons-theorem)
     - [Radon–Nikodym Derivative](#radonnikodym-derivative)
     - [ResNet](#resnet)
@@ -102,6 +109,7 @@
     - [Saddle-Point Problem](#saddle-point-problem)
     - [Satisfiability Modulo Theories](#satisfiability-modulo-theories)
     - [Semismooth Newton Method](#semismooth-newton-method)
+    - [Semismoothness](#semismoothness)
     - [Set-Valued Function](#set-valued-function)
     - [Sinkhorn–Knopp Algorithm](#sinkhornknopp-algorithm)
     - [Star Convexity](#star-convexity)
@@ -198,13 +206,30 @@ https://en.wikipedia.org/wiki/Alexandrov_theorem
 
 出典: [Wikipedia contributors](<https://en.wikipedia.org/wiki/Alexandrov_theorem>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
+https://people.math.sc.edu/howard/Notes/alex.pdf
+
+(p.19に主張、p.20から証明)
+
 解説:
 
-凸関数が2階微分を殆ど至る点で持つことを大まかには述べている。
+関数 $f$ が凸であるとき、殆ど至る点で2階微分が存在する。
 
-なお、Rademacher's Theoremは、リプシッツ連続関数が1階微分を殆ど至る点で持つことを大まかには述べている。
+なお、[Rademacher's Theorem](#rademachers-theorem)に密接に関係する。
 
-詳細はRademacher's Theoremにて。
+[上記文献](https://people.math.sc.edu/howard/Notes/alex.pdf)に基づく略証だけ記す。$\nabla f(x)$ を $\partial f(x)$ に置き換えたうえで、まず、
+
+$$
+F(x) \coloneqq x+\partial f(x),\qquad
+G(y) \coloneqq \{x\in\mathbb{R}^n\mid y\in F(x)\}
+$$
+
+とおく。この逆写像 $G$ は一価 (つまり、$G(y)$ が単集合) かつ1-Lipschitz連続である。Rademacherの定理より $G$ は殆ど至る所で微分可能であり、Sard Type Theoremと呼ばれる結果などを用いると
+
+$$
+(\partial f)'(x)=F'(x)-I=G'(y)^{-1}-I
+$$
+
+を得る。
 
 ### Antithetic Variates
 
@@ -828,6 +853,28 @@ https://en.wikipedia.org/wiki/Low-rank_approximation
 
 お三方とも1900年代の数学者らしい。
 
+### Ekeland's Variational Principle
+
+文献:
+
+https://en.wikipedia.org/wiki/Ekeland%27s_variational_principle
+
+![Ekeland'sVariationalPrinciple_Wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/Ekeland%27sVariationalPrinciple/Wiki.png)
+
+出典: [Wikipedia contributors](<https://en.wikipedia.org/wiki/Ekeland%27s_variational_principle>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+https://link.springer.com/book/10.1007/b97543
+
+![Ekeland'sVariationalPrinciple_Finite-Dimensional-Variational-Inequalities-and-Complementarity-Problems](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/Ekeland%27sVariationalPrinciple/Finite-Dimensional-Variational-Inequalities-and-Complementarity-Problems.png)
+
+解説:
+
+後者の画像を基に説明すると、$u$ が $\varepsilon$-近似解であるときに、$u$ の近傍にある $\bar{x}$ が、元の問題でも $\varepsilon$-近似解であり、かつ摂動問題の一意な大域的最小解になる、というのが主張。
+
+厳密な大域的最小解として記述できるのが嬉しい。元の問題に最小解が存在しなくても適用できる。
+
+前者のWikipediaの定理は、その2条件を満たす $v$ の存在を主張しているが、これが後者の $\bar{x}$ に対応する (前者の $\varepsilon$ は後者の $\delta$ に対応する)。
+
 ### Epi-Convergence
 
 文献:
@@ -1129,6 +1176,61 @@ GCPでは、Box制約に沿って折れ曲がりながら伸びていく領域�
 これは私も実験したが、単純な射影よりも優れた反復点を返すので、全体の計算時間で見てもかなり速い。
 また、その為のアルゴリズムとしてL-BFGSの低ランク性を活用しており、そこも偉いポイントである。
 やや複雑なのが難点。
+
+### Generalized Gradient
+
+文献:
+
+https://epubs.siam.org/doi/10.1137/1.9781611971309.ch2
+
+(Optimization and Nonsmooth Analysis)
+
+![GeneralizedGradient_Optimization-and-Nonsmooth-Analysis-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/GeneralizedGradient/Optimization-and-Nonsmooth-Analysis-1.png)
+
+![GeneralizedGradient_Optimization-and-Nonsmooth-Analysis-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/GeneralizedGradient/Optimization-and-Nonsmooth-Analysis-2.png)
+
+解説:
+
+[Clarke subdifferential](https://link.springer.com/article/10.1007/s10208-020-09489-2)とも。
+
+局所Lipschitz連続な $f\colon\mathbb R^n\to\mathbb R$ に対し、一般化方向微分を用いて、
+
+$$
+\partial_C f(x)\coloneqq\left\{v\in\mathbb R^n\mid \langle v,d\rangle\leq f^\circ(x;d)\quad\forall d\in\mathbb R^n\right\}
+$$
+
+と定義される。
+
+例えば、$|x|$ では $\partial_C f(0)=[-1,1]$ であり、凸関数の場合は一般化方向微分と通常の方向微分が一致する為、[通常の劣微分に一致する](https://web.stanford.edu/class/ee364b/lectures/subgradients_slides.pdf#page=33)。
+
+### Generalized Jacobian
+
+文献:
+
+https://en.wikipedia.org/wiki/Clarke's_generalized_Jacobian
+
+https://epubs.siam.org/doi/10.1137/1.9781611971309.ch2
+
+![GeneralizedJacobian_Optimization-and-Nonsmooth-Analysis](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/GeneralizedJacobian/Optimization-and-Nonsmooth-Analysis.png)
+
+(Optimization and Nonsmooth Analysis)
+
+解説:
+
+[Generalized Gradient](#generalized-gradient)のベクトル値関数版。
+
+局所Lipschitz連続な $F\colon\mathbb R^n\to\mathbb R^m$ の微分可能な点 (なお、[Rademacherの定理](#rademachers-theorem)より殆ど至る点で微分可能) 全体を $D_F$ として(なお、上記画像では、$\Omega_F$ が微分不可能な点集合を表している)、
+
+$$
+\begin{align*}
+    \partial_B F(x) &\coloneqq \left\{V\in\mathbb R^{m\times n}\mid \exists (x_k)_{k\geq 1}\subset D_F,\ x_k\to x,\ JF(x_k)\to V\right\},\\
+    \partial_C F(x) &\coloneqq \operatorname{conv}\partial_B F(x)
+\end{align*}
+$$
+
+と定めたとき、前者をB-subdifferential、後者をClarke generalized Jacobianという。
+
+特に $F=\nabla f$ としたものが $f$ のClarke generalized Hessian。
 
 ### Generalized Moment Problem
 
@@ -1484,10 +1586,17 @@ https://doi.org/10.1007/s10107-011-0484-9
 
 ![KLProperty_Convergence-of-descent-methods-for-semi-algebraic-and-tame-problems](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/KLProperty/Convergence-of-descent-methods-for-semi-algebraic-and-tame-problems.png)
 
+https://arxiv.org/abs/2605.02754
+
+![KLProperty_Identifiability-and-Error-Bounds-Metric-and-Geometric-Perspectives](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/KLProperty/Identifiability-and-Error-Bounds-Metric-and-Geometric-Perspectives.png)
+
 解説:
 
 KL Propertyは、臨界点の近傍で関数値の差と劣勾配の大きさをもとに、目的関数が過度に平坦になることを排除する性質。
 非凸非平滑な場合の収束解析などに用いられる。
+上の式(5.2)を KL inequality と呼ぶ。
+
+諸々todo.
 
 なお、
 
@@ -1593,6 +1702,25 @@ https://en.wikipedia.org/wiki/Locus_(mathematics)#History_and_philosophy
 和訳は単に[軌跡](https://ja.wikipedia.org/wiki/%E8%BB%8C%E8%B7%A1_(%E6%95%B0%E5%AD%A6))。
 
 画像にあるように、Zero locusなどで零点集合を指すので、そういった用例を時々見かける。
+
+### Luo–Tseng Error Bound
+
+文献:
+
+https://link.springer.com/article/10.1007/BF02096261
+
+(提案論文)
+<br>
+
+https://arxiv.org/abs/1602.02915
+
+![LuoTsengErrorBound_Calculus-of-the-exponent-of-Kurdyka-Łojasiewicz-inequality-and-its-applications-to-linear-convergence-of-first-order-methods](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/LuoTsengErrorBound/Calculus-of-the-exponent-of-Kurdyka-%C5%81ojasiewicz-inequality-and-its-applications-to-linear-convergence-of-first-order-methods.png)
+
+解説:
+
+First-order error boundとも。
+Error boundは、一般に $\mathrm{dist}(x, \mathcal{X}) \leq c r(x)$ などの形で記述されるが、その $r$ にprox項を用いた形になっている。
+標準的なerror-boundの一種と言える。
 
 ### Markov Decision Process
 
@@ -1939,6 +2067,87 @@ https://en.wikipedia.org/wiki/Ordinal_regression
 順序回帰は順序はあるものの間隔を数量化できない目的変数と、説明変数との関係をモデル化する回帰手法である。
 アンケート、疾患の重症度、信用格付けなどの予測に用いられる。
 
+### Osgood's Example
+
+文献:
+
+https://www.jstor.org/stable/1988823?seq=1
+
+(Osgood, W. F. (1916). On functions of several complex variables. *Transactions of the American Mathematical Society*, **17**(1), 1–8.)
+
+https://en.wikipedia.org/wiki/Subanalytic_set
+
+解説:
+
+前提として、いくつかの集合の分類を整理する。詳しくはWikiなどを参照。
+
+| | 等式のみ | 等式・不等式の有限ブール結合 | 相対コンパクトな半解析集合の射影 |
+| --- | --- | --- | --- |
+| **多項式（大域的）** | algebraic（代数的） | semialgebraic（半代数的） | — |
+| **実解析関数（局所的）** | analytic（実解析） | semianalytic（半解析） | subanalytic（部分解析） |
+
+ここで、現代的に再構築されたOsgood's Exampleの主張は、$u,v\in\mathbb R$ に対して、集合
+$$
+S \coloneqq \{(u,uv,uve^v)\in\mathbb R^3 \;\mid\; |u|\leq1,\ |v|\leq1\}
+$$
+は subanalytic であるが、原点において semianalytic ではないというもの。
+
+その基となる、1916年の結果を示そう。以下、$f\equiv0$ は、考えている定義域上で関数 $f$ が恒等的に0であることを表す。
+示すのは、$\mathbb{R}^3$ の原点近傍で実解析的な関数 $F(x,y,z)$ が原点近傍で $F(u,uv,uve^v)\equiv0$ を満たすならば、原点近傍で $F\equiv0$ であること。
+ここでは略証のみ示す。
+
+まず、実解析性の定義により、ある斉次多項式 $F_n \colon \mathbb{R}^3 \to \mathbb{R}$ ($n=0,1,2,\ldots$) が存在して、
+
+$$
+\begin{align*}
+F(x,y,z) &\coloneqq \sum_{i,j,k\geq0}a_{ijk}x^iy^jz^k = \sum_{n=0}^{\infty}\sum_{i+j+k=n}a_{ijk}x^iy^jz^k\\
+&= \sum_{n=0}^{\infty}F_n(x,y,z)
+\end{align*}
+$$
+
+と展開出来る。斉次性より、原点の十分小さい近傍において、
+
+$$
+0 \equiv F(u,uv,uve^v) =\sum_{n=0}^{\infty}u^nF_n(1,v,ve^v)
+$$
+
+が近傍内の任意の $u \in \mathbb{R}$ で成立するので、各 $F_n$ について、高々 $\ell$ 次の多項式 $P_\ell$ を用いて、
+
+$$
+\begin{align*}
+0 &\equiv F_n(1,v,ve^v) = \sum_{i=0}^{n}\sum_{j+k=n-i} a_{ijk} v^{j+k} e^{kv}\\
+   &= \sum_{\ell=0}^{n}v^\ell P_\ell(e^v).
+\end{align*}
+$$
+
+と更に展開出来、かつこれが近傍内の任意の $v \in \mathbb{R}$ で成立する。
+右辺は複素変数 $v$ に関する整関数でもあるため、[一致の定理](https://ja.wikipedia.org/wiki/一致の定理)より、すべての $v\in\mathbb C$ についても成立する。
+
+近傍内の任意の $v_0\in\mathbb C$ を固定し、$v_\ell\coloneqq v_0+\ell \cdot 2\pi \mathrm{i}$ ($\ell=0,\ldots,n$) に対してこの式を並べると、$e^{v_\ell}=e^{v_0} \cdot e^{\ell \cdot 2\pi \mathrm{i}}=e^{v_0}$ なので、
+
+$$
+\begin{pmatrix}
+1 & v_0 & v_0^2 & \cdots & v_0^n \\
+1 & v_1 & v_1^2 & \cdots & v_1^n \\
+\vdots & \vdots & \vdots & \ddots & \vdots \\
+1 & v_n & v_n^2 & \cdots & v_n^n
+\end{pmatrix}
+\begin{pmatrix}
+P_0(e^{v_0}) \\
+P_1(e^{v_0}) \\
+\vdots \\
+P_n(e^{v_0})
+\end{pmatrix}
+=\begin{pmatrix}
+0 \\
+0 \\ \vdots \\ 0
+\end{pmatrix}
+$$
+
+と書けて、係数行列 は各 $v_0, \dots, v_n$ が相異なる Vandermonde 行列なので正則。よって、$P_0(e^{v_0})=\cdots=P_n(e^{v_0})=0$ を得る。
+
+$v_0$ は任意であるから、各 $P_j$ は無限個の零点を持ち、恒等的に0である。したがって、すべての $n$ について $F_n\equiv0$ となり、$F\equiv0$ を得る。 $\square$
+
 ### Polyak Inequality
 
 文献:
@@ -2143,6 +2352,40 @@ R-convergence（Root convergence）: $e_k\leq\varepsilon_k$ (ただし、$\varep
 
 具体例として、$x_k=4^{-\lfloor k/2\rfloor}$、すなわち、$1$, $1$, $\frac14$, $\frac14$, $\frac1{16}$, $\frac1{16}$, $\ldots$ を考えると、Q線形収束しないが、R線形収束する。
 
+### Rademacher Complexity
+
+文献:
+
+https://en.wikipedia.org/wiki/Rademacher_complexity
+
+https://en.wikipedia.org/wiki/Rademacher_distribution
+
+解説:
+
+$\Pr(\sigma=1)=\Pr(\sigma=-1)=\frac{1}{2}$ を満たす確率変数 $\sigma$ をラデマッハ確率変数という。
+
+二値関数族 $\mathcal{H}\subseteq\{-1,+1\}^{\mathcal{X}}$ の[VC次元](#vc-dimension)を $d<\infty$ とすると、標本サイズ $n$ に対するRademacher複雑度は次を満たす。
+
+$$
+\mathfrak{R}_n(\mathcal{H})=\mathcal{O}\left(\sqrt{\frac{d}{n}}\right)
+$$
+
+諸々todo.
+
+### Rademacher's Theorem
+
+文献:
+
+https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%BC%E3%83%87%E3%83%9E%E3%83%83%E3%83%98%E3%83%AB%E3%81%AE%E5%AE%9A%E7%90%86
+
+http://www.math.jyu.fi/research/reports/rep100.pdf
+
+![Rademacher'sTheorem_LECTURES-ON-LIPSCHITZ-ANALYSIS](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/Rademacher%27sTheorem/LECTURES-ON-LIPSCHITZ-ANALYSIS.png)
+
+解説:
+
+関数 $f$ がリプシッツ連続であるとき、殆ど至る点でフレシェ微分可能。
+
 ### Radon's Theorem
 
 文献:
@@ -2289,6 +2532,37 @@ https://epubs.siam.org/doi/10.1137/1.9781611970692
 解説:
 
 todo.
+
+### Semismoothness
+
+文献:
+
+https://doi.org/10.1007/BF01581275
+
+("A nonsmooth version of Newton's method")
+<br>
+
+https://www.polyu.edu.hk/ama/profile/dfsun/files/A%20QUADRATICALLY%20CONVERGENT%20NEWTON%20METHOD%20FOR_published.pdf
+
+解説:
+
+局所Lipschitz連続な $F\colon\mathbb R^n\to\mathbb R^m$ が $x$ でsemismoothであるとは、そこで任意の方向に方向微分可能であり、
+
+$$
+F(x+h)-F(x)-Vh=o(\|h\|)\quad(h\to 0)
+$$
+
+が任意の $V\in\partial_C F(x+h)$ に対して成立すること。
+(ただし、$\partial_C F(x)$ は[generalized Jacobian](#generalized-jacobian)を表す。)
+右辺を $\mathcal{O}(\|h\|^2)$ にできるとき、strongly semismoothという。
+
+Newton法において、解で $F$ がsemismoothなら局所超一次収束、strongly semismoothなら局所二次収束する。
+
+![Semismoothness_Semismooth-Newton](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/Semismoothness/Semismooth-Newton.png)
+
+(上図は $f(x)=a(x)(|x|-\log(1+|x|))$ の最小化にNewton法を適用したもの。ただし、$a(x)$ は $x<0$ なら $3/2$、それ以外では $1$ とした。)
+
+諸々todo.
 
 ### Set-Valued Function
 
