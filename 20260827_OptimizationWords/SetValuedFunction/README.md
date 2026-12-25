@@ -8,6 +8,8 @@ https://en.wikipedia.org/wiki/Set-valued_function
 
 https://books.google.com.pa/books?id=tiBtC4GmuKcC
 
+(Wriggers, P. and Panagiotopoulos, P. (eds.), New Developments in Contact Problems, Springer, 1999.)
+
 ![New-Developments-in-Contact-Problems](New-Developments-in-Contact-Problems.png)
 
 解説:

@@ -128,7 +128,7 @@
 
 この記事では、自分の知らない用語をまとめるという性質上、非常に多数の引用・スクショが登場します。非営利目的ではあるものの、著作権の侵害にあたる行為をすることは私の本意ではありませんので、その運用ルールを示しておきます。
 
-まず、Wikipediaに関しては、文章は[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)のライセンスで公開されているため、引用元を明示することで引用可能です。また、各画像についても、それぞれのライセンスを確認したうえで、適切な引用を行っています。
+まず、Wikipediaに関しては、文章は[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)のライセンスで公開されているため、[引用元を明示するなどして](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use)引用可能です。また、各画像についても、それぞれのライセンスを確認したうえで、適切な引用を行っています。
 
 一方で、arXivの論文やジャーナルの論文などは、一般には転載を禁じていることが多いです。属地主義の原則に基づき、日本の著作権法において引用として認められる範囲の利用かどうかが適法性の焦点になると理解しています([出典1](https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/chosakukensha_fumei/index.html) [出典2](https://utelecon.adm.u-tokyo.ac.jp/articles/copyright/basic/) [出典3](https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/seminar/2024/pdf/94088901_01.pdf))。
 
@@ -144,10 +144,12 @@
 
 https://www.researchgate.net/profile/Mohammad-Alkousa-2/publication/413568957_First-Order_Methods_for_Optimization_Problems_with_Generalized_Smoothness_and_Generalized_Inexact_Oracle/links/6a8c89c7db725f1be9602a92/First-Order-Methods-for-Optimization-Problems-with-Generalized-Smoothness-and-Generalized-Inexact-Oracle.pdf
 
-(これの[11]が以下の論文)
+(First-Order Methods for Optimization Problems with Generalized Smoothness and Generalized Inexact Oracle. これの[11]が以下の論文)
 <br>
 
 https://arxiv.org/abs/1905.11881
+
+(Zhang, J., He, T., Sra, S. and Jadbabaie, A., Why Gradient Clipping Accelerates Training: A Theoretical Justification for Adaptivity, arXiv:1905.11881, 2019.)
 
 <!-- ![L0L1Smoothness_WHY-GRADIENT-CLIPPING-ACCELERATES-TRAINING](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/L0L1Smoothness/WHY-GRADIENT-CLIPPING-ACCELERATES-TRAINING.png) -->
 
@@ -190,7 +192,7 @@ https://arxiv.org/abs/1910.09529
 
 解説:
 
-勾配の大域的な Lipschitz 定数が未知でも収束する適応的勾配降下法を提案した論文。
+適切な仮定の下、勾配の大域的な Lipschitz 定数が未知でも収束する適応的勾配降下法を提案した論文。
 局所的な曲率を推定し、ステップサイズを自動的に調整し、各反復で目的関数値が単調減少するとは限らないことが特徴。
 実際、上記アルゴリズムの4行目右側に注目すると、L-smoothの定義式に基づく、直接的な推定になっているのが読み取れる。
 
@@ -208,11 +210,11 @@ https://en.wikipedia.org/wiki/Alexandrov_theorem
 
 https://people.math.sc.edu/howard/Notes/alex.pdf
 
-(p.19に主張、p.20から証明)
+(Howard, R., Alexandrov's Theorem on the Second Derivatives of Convex Functions via Rademacher's Theorem on the First Derivatives of Lipschitz Functions, University of South Carolina. p.19に主張、p.20から証明)
 
 解説:
 
-関数 $f$ が凸であるとき、殆ど至る点で2階微分が存在する。
+$U\subseteq\mathbb R^n$ を開凸集合とする。関数 $f\colon U\to\mathbb R$ が凸であるとき、$U$ の殆ど至る点で2階微分が存在する。
 
 なお、[Rademacher's Theorem](#rademachers-theorem)に密接に関係する。
 
@@ -220,10 +222,10 @@ https://people.math.sc.edu/howard/Notes/alex.pdf
 
 $$
 F(x) \coloneqq x+\partial f(x),\qquad
-G(y) \coloneqq \{x\in\mathbb{R}^n\mid y\in F(x)\}
+G(y) \coloneqq \{x\in U\mid y\in F(x)\}
 $$
 
-とおく。この逆写像 $G$ は一価 (つまり、$G(y)$ が単集合) かつ1-Lipschitz連続である。Rademacherの定理より $G$ は殆ど至る所で微分可能であり、Sard Type Theoremと呼ばれる結果などを用いると
+とおく。この逆写像 $G$ は $F(U)$ 上で一価 (つまり、$G(y)$ が単集合) かつ1-Lipschitz連続である。Rademacherの定理より $G$ は殆ど至る所で微分可能であり、Sard Type Theoremと呼ばれる結果などを用いると
 
 $$
 (\partial f)'(x)=F'(x)-I=G'(y)^{-1}-I
@@ -255,6 +257,9 @@ https://en.wikipedia.org/wiki/Antithetic_variates
 文献:
 
 https://arxiv.org/abs/2608.26328
+
+(Mao, W. and Ye, J. J., Directional Optimality Conditions for Optimization Problems in Asplund Spaces, arXiv:2608.26328, 2026.)
+<br>
 
 https://en.wikipedia.org/wiki/Asplund_space
 
@@ -330,10 +335,10 @@ https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%AB%E3%83%9E%E3%83%B3%E6%96%B9%E7%A
 
 | 記号 | 意味 |
 | --- | --- |
-| $V(x)$ | 状態 $x$ における最適な将来価値（価値関数） |
+| $V(x)$ | 状態 $x$ における最適な将来価値(価値関数) |
 | $\Gamma(x)$ | 状態 $x$ で選択可能な行動 $a$ の集合 |
 | $F(x,a)$ | 状態 $x$ で行動 $a$ を取った際の即時報酬 |
-| $\beta$ | 将来価値の割引係数（$0<\beta<1$） |
+| $\beta$ | 将来価値の割引係数($0<\beta<1$) |
 | $V(T(x,a))$ | 次の状態 $T(x,a)$ における最適な将来価値 (再帰的定義) |
 
 ### Bilevel Optimization
@@ -368,11 +373,17 @@ https://qiita.com/wilier/items/02c1d555fb8f0cb49840
 
 https://arxiv.org/html/1512.08161v1
 
+(Karakhanyan, A. L., Blaschke's Rolling Ball Theorem and the Trudinger-Wang Monotone Bending, arXiv:1512.08161v1, 2015.)
+<br>
+
 https://escholarship.org/content/qt4dn4d2z1/qt4dn4d2z1.pdf
+
+(Gasiorek, S., On the Dynamics of Inverse Magnetic Billiards, University of California, Santa Cruz, 2019.)
+<br>
 
 https://link.springer.com/article/10.1007/s12220-026-02436-7
 
-(下画像の出典)
+(Drach, K., The Blaschke Rolling Theorem in Riemannian Manifolds of Bounded Curvature, The Journal of Geometric Analysis, 2026.)
 
 ![Blaschke’sInclusionTheorem_The-Blaschke-Rolling-Theorem-in-Riemannian-Manifolds-of-Bounded-Curvature-Thm](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/Blaschke%E2%80%99sInclusionTheorem/The-Blaschke-Rolling-Theorem-in-Riemannian-Manifolds-of-Bounded-Curvature-Thm.png)
 
@@ -439,6 +450,9 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 
 https://arxiv.org/abs/2611.14829
 
+(Bauschke, H. H. and Tran, T. T., A Family of Alternating Projection Examples Whose Cesàro Means Fail to Converge Strongly, arXiv:2611.14829, 2026.)
+<br>
+
 https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%A7%E3%82%B6%E3%83%AD%E5%92%8C
 
 解説:
@@ -457,7 +471,7 @@ https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%A7%E3%82%B6%E3%83%AD%E5%92%8C
 
 https://arxiv.org/pdf/2609.00337
 
-(Blaschke–Santaló diagramというものの文脈で登場している)
+(Fattah, Z., Blaschke–Santaló Diagram for the Volume, the Diameter, and the Cheeger Constant, arXiv:2609.00337, 2026. Blaschke–Santaló diagramというものの文脈で登場している)
 <br>
 
 https://en.wikipedia.org/wiki/Cheeger_constant_(graph_theory)
@@ -484,15 +498,17 @@ https://en.wikipedia.org/wiki/Cheeger_constant
 
 https://sites.math.washington.edu/~rtr/papers/rtr169-VarAnalysis-RockWets.pdf
 
-(R. T. Rockafellar と R. J-B Wetsによる"Variational Analysis"の著者公開PDF、Definition 6.4が集合におけるClarke regularityの定義)
+(Rockafellar, R. T. and Wets, R. J.-B., Variational Analysis, Springer, 1998. Definition 6.4が集合におけるClarke regularityの定義)
+<br>
 
 https://epubs.siam.org/doi/book/10.1137/1.9781611971309
 
-(Clarke, Frank H.による"Optimization and Nonsmooth Analysis"のSIAM出版物、Definition 2.3.4が関数におけるClarke regularityの定義)
+(Clarke, F. H., Optimization and Nonsmooth Analysis, SIAM, 1990. Definition 2.3.4が関数におけるClarke regularityの定義)
+<br>
 
 https://doi.org/10.1007/s10208-020-09489-2
 
-(同様に関数版の方の出典)
+(Riis, E. S., Ehrhardt, M. J., Quispel, G. R. W. and Schönlieb, C.-B., A Geometric Integration Approach to Nonsmooth, Nonconvex Optimisation, Foundations of Computational Mathematics, 22, 2022. 同様に関数版の方の出典)
 
 解説:
 
@@ -517,8 +533,8 @@ $$
 
 以下の図をじっくり見比べると分かりやすい。
 
-| Clarke regular                                     | Clarke irregular                                    |
-|----------------------------------------------------|----------------------------------------------------|
+| Clarke regular | Clarke irregular |
+| --- | --- |
 | ![ClarkeRegularity_variational_analysis_Fig6-5](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/ClarkeRegularity/variational_analysis_Fig6-5.png) | ![ClarkeRegularity_variational_analysis_Fig6-6](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/ClarkeRegularity/variational_analysis_Fig6-6.png) |
 
 続いて、関数の場合について。
@@ -548,11 +564,11 @@ https://en.wikipedia.org/wiki/Ski_rental_problem
 
 https://www.kurims.kyoto-u.ac.jp/coss/coss2021/kawase-lecture.pdf
 
-(河瀬康志先生の発表資料、以下の説明はこちらに基づく)
+(河瀬康志「オンライン最適化の競合比解析」、組合せ最適化セミナー、2021年。以下の説明はこちらに基づく)
 
 解説:
 
-最小化問題について、個別のインスタンスに対する競合比は、入力列 $\sigma$、オンラインアルゴリズム $\mathrm{ALG}$, 最適オフラインアルゴリズム $\mathrm{OPT}$ に対し、出力の目的関数値の比として定義され、一般的な競合比は、そのsupとして定義される:
+最小化問題について、最適値が正であるとする。個別のインスタンスに対する競合比は、入力列 $\sigma$、オンラインアルゴリズム $\mathrm{ALG}$, 最適オフラインアルゴリズム $\mathrm{OPT}$ に対し、出力の目的関数値の比として定義され、一般的な競合比は、そのsupとして定義される:
 
 $$
 \sup_\sigma \frac{\mathrm{obj}(\mathrm{ALG}(\sigma))}{\mathrm{obj}(\mathrm{OPT}(\sigma))}.
@@ -646,7 +662,7 @@ https://en.wikipedia.org/wiki/Copositive_matrix
 
 https://link.springer.com/chapter/10.1007/978-3-642-02431-3_3
 
-(p.77近辺)
+(Rockafellar, R. T. and Wets, R. J.-B., Variational Analysis, Springer, 1998. p.77付近)
 
 <!-- ![CosmicClosure_Variational-Analysis-Cones-and-Cosmic-Closure-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/CosmicClosure/Variational-Analysis-Cones-and-Cosmic-Closure-1.png)
 ![CosmicClosure_Variational-Analysis-Cones-and-Cosmic-Closure-2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/CosmicClosure/Variational-Analysis-Cones-and-Cosmic-Closure-2.png)
@@ -758,9 +774,12 @@ https://en.wikipedia.org/wiki/Randomized_response
 
 https://arxiv.org/abs/0903.4510
 
+(Gupta, A., Ligett, K., McSherry, F., Roth, A. and Talwar, K., Differentially Private Combinatorial Optimization, arXiv:0903.4510, 2009.)
+<br>
+
 https://www.cs.ucdavis.edu/~franklin/ecs289/2010/dwork_2008.pdf
 
-(Dwork, C., Differential Privacy: A Survey of Results, TAMC 2008, LNCS 4978:1–19.)
+(Dwork, C., Differential Privacy: A Survey of Results, TAMC, LNCS 4978:1–19, 2008.)
 
 ![DifferentialPrivacy_Differential-Privacy-A-Survey-of-Results](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/DifferentialPrivacy/Differential-Privacy-A-Survey-of-Results.png)
 
@@ -773,7 +792,7 @@ Randomized Response (確率的応答法)が代表例。
 回答者は質問者に見えないところで、公平なコインを投げる。
 表なら、正直に答える。裏なら、もう一度公平なコインを投げ、その表裏でYes/Noを選ぶ。
 
-局所差分プライバシーの定義では、任意の真の回答 $x,x'$ と観測される回答 $y$ に対して、
+離散出力の場合、局所差分プライバシーの定義では、任意の真の回答 $x,x'$ と観測される回答 $y$ に対して、
 
 $$
 \Pr[M(x)=y]\leq e^\varepsilon\Pr[M(x')=y]
@@ -865,6 +884,8 @@ https://en.wikipedia.org/wiki/Ekeland%27s_variational_principle
 
 https://link.springer.com/book/10.1007/b97543
 
+(Facchinei, F. and Pang, J.-S., Finite-Dimensional Variational Inequalities and Complementarity Problems, Volume I, Springer, 2003.)
+
 ![Ekeland'sVariationalPrinciple_Finite-Dimensional-Variational-Inequalities-and-Complementarity-Problems](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/Ekeland%27sVariationalPrinciple/Finite-Dimensional-Variational-Inequalities-and-Complementarity-Problems.png)
 
 解説:
@@ -905,7 +926,7 @@ https://en.wikipedia.org/wiki/Epi-convergence
 
 https://arxiv.org/abs/2611.05733
 
-(下画像の出典)
+(Braun, G. P., Fampa, M., Maculan, N. and Pinto, R. V., Mixed-Integer Second-Order Cone Formulations for the Euclidean Bottleneck Steiner Tree Problem in $\mathbb{R}^d$, arXiv:2611.05733, 2026.)
 
 ![EuclideanBottleneckSteinerTreeProblem_Mixed-Integer-Second-Order-Cone-Formulations-for-the-Euclidean-Bottleneck-Steiner-Tree-Problem-in-R-d](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/EuclideanBottleneckSteinerTreeProblem/Mixed-Integer-Second-Order-Cone-Formulations-for-the-Euclidean-Bottleneck-Steiner-Tree-Problem-in-R-d.png)
 
@@ -922,6 +943,8 @@ https://arxiv.org/abs/2611.05733
 https://en.wikipedia.org/wiki/Exponential_time_hypothesis
 
 https://doi.org/10.1006/jcss.2000.1727
+
+(Impagliazzo, R. and Paturi, R., On the Complexity of k-SAT, Journal of Computer and System Sciences, 2001.)
 
 解説:
 
@@ -941,7 +964,12 @@ $n$ 変数の3-SATについて、ある定数 $c>0$ が存在し、$O(2^{cn})$ �
 
 https://arxiv.org/abs/2610.19477
 
+(Chen, Y., Zhang, J. and Zhang, L., Convergence Rates of Factorized Gradient Descent for Overparameterized Asymmetric Matrix Sensing with Balancing Regularization, arXiv:2610.19477, 2026.)
+<br>
+
 https://proceedings.mlr.press/v49/bhojanapalli16.pdf
+
+(Bhojanapalli, S., Kyrillidis, A. and Sanghavi, S., Dropping Convexity for Faster Semi-definite Optimization, PMLR, 49, 2016.)
 
 ![FactoredGradientDescent_Dropping-Convexity-for-Faster-Semi-definite-Optimization](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FactoredGradientDescent/Dropping-Convexity-for-Faster-Semi-definite-Optimization.png)
 
@@ -954,6 +982,8 @@ https://proceedings.mlr.press/v49/bhojanapalli16.pdf
 文献:
 
 https://link.springer.com/article/10.1007/s12532-023-00234-8
+
+(Luteberget, B. and Sartor, G., Feasibility Jump: An LP-Free Lagrangian MIP Heuristic, Mathematical Programming Computation, 2023.)
 
 解説:
 
@@ -1011,7 +1041,8 @@ https://iiduka.net/intro/researches/fixedpoint
 
 https://www.ohmsha.co.jp/book/9784274230066.html
 
-(飯塚先生の著書、7章が不動点近似法で詳しい)
+(飯塚秀明『連続最適化アルゴリズム』、オーム社、2023年。7章が不動点近似法について詳しい)
+<br>
 
 https://www.ism.ac.jp/~mirai/sscoke/2021/
 
@@ -1043,11 +1074,11 @@ https://en.wikipedia.org/wiki/Parameterized_complexity
 
 この問題はNP完全であり、素朴な全探索では $\binom{n}{k}$ 通りの候補を調べる必要がある。青が選択した $k$ 頂点、オレンジが被覆されていない辺、緑が正解を表す。
 
-![FixedParameterTractability_vertex_cover_exhaustive](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedParameterTractability/vertex_cover_exhaustive.png)
+![FixedParameterTractability_Vertex-Cover-Exhaustive](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedParameterTractability/Vertex-Cover-Exhaustive.png)
 
 しかし、$k$ が十分小さい場合は効率的に解ける。未被覆の辺に着目すると、その両端の少なくとも一方は必ず選ぶ必要があるので場合分け出来る。下図では黒く太く描画した辺で場合分けをしている。探索木の深さは高々 $k$ なので、計算量は高々 $\mathcal{O}(2^k n^2)$ となる。
 
-![FixedParameterTractability_vertex_cover_branching](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedParameterTractability/vertex_cover_branching.png)
+![FixedParameterTractability_Vertex-Cover-Branching](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FixedParameterTractability/Vertex-Cover-Branching.png)
 
 この例から、単に問題の入力サイズ $n$ だけに着目すると難しいが、その問題が持つパラメータ $k$ が十分小さい固定値だと、効率的に解ける、特に、$n$ の指数が $k$ に依存しないことがあると分かる。
 このようなパラメータに着目する計算量理論をParameterized Complexityと呼ぶ。
@@ -1060,10 +1091,12 @@ https://en.wikipedia.org/wiki/Parameterized_complexity
 
 https://onlinelibrary.wiley.com/doi/10.1002/nav.3800030109
 
-(東大のシステムからでも結局見られなかったが、これが起源らしい)
+(Frank, M. and Wolfe, P., An Algorithm for Quadratic Programming, Naval Research Logistics Quarterly, 1956. 東大のシステムからでも結局見られなかったが、これが起源らしい)
 <br>
 
 https://pubsonline.informs.org/doi/abs/10.1287/opre.20.1.165
+
+(Blum, E. and Oettli, W., Direct Proof of the Existence Theorem for Quadratic Programming, Operations Research, 1972.)
 
 解説:
 
@@ -1115,9 +1148,7 @@ $y \in \ker(A^\top) \iff A^\top y = 0 \iff y^\top A = 0^\top$ であり、さら
 
 https://epubs.siam.org/doi/abs/10.1137/21M1410063
 
-Doikov, N., & Nesterov, Y. (2022). High-order optimization methods for fully composite problems. SIAM Journal on Optimization, 32(3), 2402-2427.
-
-(この論文はOpen Access、[CC BY 4.0](http://creativecommons.org/licenses/by/4.0/))
+(Doikov, N. and Nesterov, Y., High-Order Optimization Methods for Fully Composite Problems, SIAM Journal on Optimization, 32(3):2402–2427, 2022. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).)
 
 ![FullyComposite_High-Order-Optimization-Methods-for-Fully-Composite-Problems](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/FullyComposite/High-Order-Optimization-Methods-for-Fully-Composite-Problems.png)
 
@@ -1141,13 +1172,13 @@ Doikov, N., & Nesterov, Y. (2022). High-order optimization methods for fully com
 
 https://doi.org/10.1007/978-0-387-40065-5
 
-Wright, Stephen J., and Jorge Nocedal. "Numerical optimization." における説明はAlgorithm 4.4に該当。
+(Nocedal, J. and Wright, S. J., Numerical Optimization, 2nd ed., Springer, 2006. Algorithm 4.4など)
 
 <!-- ![GeneralizedCauchyPoint_Numerical-Optimization](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/GeneralizedCauchyPoint/Numerical-Optimization.png) -->
 
 https://doi.org/10.1137/0916069
 
-Richard H. Byrd, Peihuang Lu, Jorge Nocedal, and Ciyou Zhu. "A Limited Memory Algorithm for Bound Constrained Optimization." における説明は主にSection 2に該当。
+(Byrd, R. H., Lu, P., Nocedal, J. and Zhu, C., A Limited Memory Algorithm for Bound Constrained Optimization, SIAM Journal on Scientific Computing, 1995. Section 2など)
 
 <!-- ![GeneralizedCauchyPoint_A-Limited-Memory-Algorithm-for-Bound-Constrained-Optimization-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/GeneralizedCauchyPoint/A-Limited-Memory-Algorithm-for-Bound-Constrained-Optimization-1.png)
 
@@ -1183,7 +1214,7 @@ GCPでは、Box制約に沿って折れ曲がりながら伸びていく領域�
 
 https://epubs.siam.org/doi/10.1137/1.9781611971309.ch2
 
-(Optimization and Nonsmooth Analysis)
+(Clarke, F. H., Optimization and Nonsmooth Analysis, SIAM, 1990.)
 
 ![GeneralizedGradient_Optimization-and-Nonsmooth-Analysis-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/GeneralizedGradient/Optimization-and-Nonsmooth-Analysis-1.png)
 
@@ -1211,9 +1242,9 @@ https://en.wikipedia.org/wiki/Clarke's_generalized_Jacobian
 
 https://epubs.siam.org/doi/10.1137/1.9781611971309.ch2
 
-![GeneralizedJacobian_Optimization-and-Nonsmooth-Analysis](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/GeneralizedJacobian/Optimization-and-Nonsmooth-Analysis.png)
+(Clarke, F. H., Optimization and Nonsmooth Analysis, SIAM, 1990.)
 
-(Optimization and Nonsmooth Analysis)
+![GeneralizedJacobian_Optimization-and-Nonsmooth-Analysis](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/GeneralizedJacobian/Optimization-and-Nonsmooth-Analysis.png)
 
 解説:
 
@@ -1230,7 +1261,7 @@ $$
 
 と定めたとき、前者をB-subdifferential、後者をClarke generalized Jacobianという。
 
-特に $F=\nabla f$ としたものが $f$ のClarke generalized Hessian。
+特に $\nabla f$ が局所Lipschitz連続なとき、$F=\nabla f$ としたものが $f$ のClarke generalized Hessian。
 
 ### Generalized Moment Problem
 
@@ -1238,10 +1269,12 @@ $$
 
 https://arxiv.org/abs/2608.24184
 
-(この文献の[9]が下にあたる)
+(Tran, H. A. and Soh, Y. S., Quadratic Optimization over Probability Measures with Coupling Constraints, arXiv:2608.24184, 2026. この文献の[9]が下にあたる)
 <br>
 
 https://books.google.co.jp/books?id=lFi7CgAAQBAJ
+
+(Lasserre, J. B., Moments, Positive Polynomials and Their Applications, Imperial College Press, 2010.)
 
 ![GeneralizedMomentProblem_Moments,-Positive-Polynomials-and-Their-Applications](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/GeneralizedMomentProblem/Moments%2C-Positive-Polynomials-and-Their-Applications.png)
 
@@ -1257,6 +1290,8 @@ https://books.google.co.jp/books?id=lFi7CgAAQBAJ
 https://zenn.dev/boh_mouse/articles/b207cf803da960
 
 https://arxiv.org/abs/1604.06174
+
+(Chen, T., Xu, B., Zhang, C. and Guestrin, C., Training Deep Nets with Sublinear Memory Cost, arXiv:1604.06174, 2016.)
 
 解説:
 
@@ -1290,13 +1325,15 @@ https://en.wikipedia.org/wiki/Graphical_lasso
 
 https://hastie.su.domains/Papers/graph.pdf
 
+(Friedman, J., Hastie, T. and Tibshirani, R., Sparse Inverse Covariance Estimation with the Lasso, 2007.)
+
 解説:
 
 Graphical Lassoという名前であるが、グラフ要素は手法自体には出てこない。本質的にやっていることは多変量正規分布の逆共分散行列(精度行列、precision matrixとも)を、$L_1$ 正則化付きの最尤推定によって疎に推定すること。
 
 目的関数は、多変量正規分布の負の対数尤度に $L_1$ 正則化項を加えることで得られる。これで疎性が出てくる。通常の Lasso は回帰係数を疎にするのに対し、Graphical Lasso は精度行列を疎にして条件付き独立構造を推定している。
 
-共分散行列が正定値の多変量正規分布では、精度行列の $(i, j)$ 成分がゼロであること（$i \neq j$）と、変数 $X_i$ と $X_j$ が残りの全ての変数を条件として独立であることが同値になる。
+共分散行列が正定値の多変量正規分布では、精度行列の $(i, j)$ 成分がゼロであること($i \neq j$)と、変数 $X_i$ と $X_j$ が残りの全ての変数を条件として独立であることが同値になる。
 その為、変数を頂点とし、推定した精度行列の非ゼロの非対角成分に対応する辺を結んだ無向グラフは、推定されたガウス分布の条件付き依存構造を表す。
 
 ### Growth Condition
@@ -1305,11 +1342,13 @@ Graphical Lassoという名前であるが、グラフ要素は手法自体に�
 
 https://pubsonline.informs.org/doi/abs/10.1287/moor.2017.0889
 
+(Drusvyatskiy, D. and Lewis, A. S., Error Bounds, Quadratic Growth, and Linear Convergence of Proximal Methods, Mathematics of Operations Research, 2018.)
+
 ![GrowthCondition_Error-Bounds,-Quadratic-Growth,-and-Linear-Convergence-of-Proximal-Methods](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/GrowthCondition/Error-Bounds%2C-Quadratic-Growth%2C-and-Linear-Convergence-of-Proximal-Methods.png)
 
 https://arxiv.org/pdf/2608.20642
 
-([12]が上の文献にあたる)
+(Lewis, A. S. and Pirani, F. M., Strong Growth and Goldstein Subgradients in Piecewise Smooth Optimization, arXiv:2608.20642, 2026. [12]が上の文献にあたる)
 
 ![GrowthCondition_Strong-growth-and-Goldstein-subgradients-in-piecewise-smooth-optimization](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/GrowthCondition/Strong-growth-and-Goldstein-subgradients-in-piecewise-smooth-optimization.png)
 
@@ -1330,7 +1369,7 @@ https://en.wikipedia.org/wiki/Hadamard_manifold
 
 https://arxiv.org/pdf/2609.00540
 
-(Hadamard Manifolds上の射影勾配法が調べられている)
+(Ferreira, O. P., Gonçalves, M. L. N., González, A. M. and Louzeiro, M. S., Projected Gradient Method on Hadamard Manifolds, arXiv:2609.00540, 2026. Hadamard Manifolds上の射影勾配法が調べられている)
 
 解説:
 
@@ -1341,7 +1380,7 @@ https://arxiv.org/pdf/2609.00540
 正定値対称行列の空間が断面曲率負で非一定の例。
 
 [Cartan–Hadamard theorem](https://en.wikipedia.org/wiki/Cartan%E2%80%93Hadamard_theorem)が成立することが重要。
-Hadamard manifoldに対して、指数写像 $\exp_p$ が滑らかな被覆写像（smooth covering map）であり、$M$ の普遍被覆空間は $\mathbb R^n$ と微分同相である。さらに、$M$ が単連結である場合には、$M$ 自身が $\mathbb R^n$ と微分同相になる([Introduction to Riemannian Manifolds](https://link.springer.com/book/10.1007/978-3-319-91755-9), Theorem 12.8)。
+Hadamard manifoldに対して、指数写像 $\exp_p$ が滑らかな被覆写像(smooth covering map)であり、$M$ の普遍被覆空間は $\mathbb R^n$ と微分同相である。さらに、$M$ が単連結である場合には、$M$ 自身が $\mathbb R^n$ と微分同相になる([Introduction to Riemannian Manifolds](https://link.springer.com/book/10.1007/978-3-319-91755-9), Theorem 12.8)。
 
 ### Hausdorff Distance
 
@@ -1365,10 +1404,12 @@ Wikiの定義において、$X$ を地球の表面、$Y$ を陸の表面とす�
 
 https://www.sciencedirect.com/science/article/pii/0041555364901375
 
-(提案論文)
+(Polyak, B. T., Some Methods of Speeding Up the Convergence of Iteration Methods, USSR Computational Mathematics and Mathematical Physics, 1964. 提案論文。)
 <br>
 
 https://ieeexplore.ieee.org/document/7330562
+
+(Ghadimi, E., Feyzmahdavian, H. R. and Johansson, M., Global Convergence of the Heavy-Ball Method for Convex Optimization, ECC, 2015.)
 
 ![HeavyBallMethod_Global-convergence-of-the-Heavy-ball-method-for-convex-optimization-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/HeavyBallMethod/Global-convergence-of-the-Heavy-ball-method-for-convex-optimization-1.png)
 
@@ -1405,16 +1446,18 @@ https://mathlandscape.com/hilbert/
 
 https://arxiv.org/abs/2609.01010
 
-(この論文に登場していた)
+(Baek, J. and Vargas, L. F., Sum-of-Squares Certificates for Copositive Matrices via Recursive Identities: The de Klerk-Pasechnik Conjecture and Hoffman-Pereira Matrices, arXiv:2609.01010, 2026. この論文に登場していた)
 <br>
 
 https://www.sciencedirect.com/science/article/pii/009731657390006X
 
-(1973年の初出論文)
+(Hoffman, A. J. and Pereira, F., On Copositive Matrices with −1, 0, 1 Entries, Journal of Combinatorial Theory, Series A, 1973. 初出論文。)
 
 ![HoffmanPereiraMatrix_On-copositive-matrices-with-−1,-0,-1-entries](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/HoffmanPereiraMatrix/On-copositive-matrices-with-%E2%88%921%2C-0%2C-1-entries.png)
 
 https://www.sciencedirect.com/science/article/pii/S0024379520304171
+
+(Anstreicher, K. M., Testing Copositivity via Mixed–Integer Linear Programming, Linear Algebra and its Applications, 2021.)
 
 <!-- ![HoffmanPereiraMatrix_Testing-copositivity-via-mixed–integer-linear-programming](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/HoffmanPereiraMatrix/Testing-copositivity-via-mixed%E2%80%93integer-linear-programming.png) -->
 
@@ -1526,14 +1569,12 @@ https://en.wikipedia.org/wiki/Invex_function
 
 https://www.sciencedirect.com/science/article/abs/pii/0021999188901325?fr=RR-2&ref=pdf_download&rr=a38d0469ffc3d427
 
-(提案論文)
+(Itoh, T. and Abe, K., Hamiltonian-Conserving Discrete Canonical Equations Based on Variational Difference Quotients, Journal of Computational Physics, 1988. 提案論文。)
 <br>
 
 https://link.springer.com/article/10.1007/s10208-020-09489-2
 
-Riis, E.S., Ehrhardt, M.J., Quispel, G.R.W. et al. A Geometric Integration Approach to Nonsmooth, Nonconvex Optimisation. Found Comput Math 22, 1351–1394 (2022). https://doi.org/10.1007/s10208-020-09489-2
-
-(この論文はOpen Access、[CC BY 4.0](http://creativecommons.org/licenses/by/4.0/))
+(Riis, E. S., Ehrhardt, M. J., Quispel, G. R. W. and Schönlieb, C.-B., A Geometric Integration Approach to Nonsmooth, Nonconvex Optimisation, Foundations of Computational Mathematics, 22:1351–1394, 2022. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).)
 
 ![ItohAbeMethod_A-Geometric-Integration-Approach-to-Nonsmooth,-Nonconvex-Optimisation](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/ItohAbeMethod/A-Geometric-Integration-Approach-to-Nonsmooth%2C-Nonconvex-Optimisation.png)
 
@@ -1556,6 +1597,9 @@ Riis, E.S., Ehrhardt, M.J., Quispel, G.R.W. et al. A Geometric Integration Appro
 文献:
 
 https://arxiv.org/pdf/2609.10888
+
+(Sun, K., The Polarity Process for the Maximum-Volume Inscribed Ellipsoid Problem, arXiv:2609.10888, 2026.)
+<br>
 
 https://en.wikipedia.org/wiki/John_ellipsoid
 
@@ -1584,9 +1628,13 @@ https://en.wikipedia.org/wiki/John_ellipsoid
 
 https://doi.org/10.1007/s10107-011-0484-9
 
+(Attouch, H., Bolte, J. and Svaiter, B. F., Convergence of Descent Methods for Semi-Algebraic and Tame Problems: Proximal Algorithms, Forward-Backward Splitting, and Regularized Gauss-Seidel Methods, Mathematical Programming, 2013.)
+
 ![KLProperty_Convergence-of-descent-methods-for-semi-algebraic-and-tame-problems](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/KLProperty/Convergence-of-descent-methods-for-semi-algebraic-and-tame-problems.png)
 
-https://arxiv.org/abs/2605.02754
+https://arxiv.org/abs/2605.02754v2
+
+(Wu, H. and Xie, Y., Identifiability and Error Bounds: Metric and Geometric Perspectives, arXiv:2605.02754v2, 2026.)
 
 ![KLProperty_Identifiability-and-Error-Bounds-Metric-and-Geometric-Perspectives](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/KLProperty/Identifiability-and-Error-Bounds-Metric-and-Geometric-Perspectives.png)
 
@@ -1677,7 +1725,12 @@ $$
 
 https://arxiv.org/abs/2601.20443
 
+(Takahashi, S., Adaptive Conditional Gradient Sliding: Projection-Free and Line-Search-Free Acceleration, arXiv:2601.20443, 2026.)
+<br>
+
 https://doi.org/10.1016/j.orl.2021.06.005
+
+(Combettes, C. W. and Pokutta, S., Complexity of Linear Minimization and Projection on Some Sets, Operations Research Letters, 2021.)
 
 <!-- ![LinearMinimizationOracle_Complexity-of-linear-minimization-and-projection-on-some-sets](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/LinearMinimizationOracle/Complexity-of-linear-minimization-and-projection-on-some-sets.png) -->
 
@@ -1709,18 +1762,22 @@ https://en.wikipedia.org/wiki/Locus_(mathematics)#History_and_philosophy
 
 https://link.springer.com/article/10.1007/BF02096261
 
-(提案論文)
+(Luo, Z.-Q. and Tseng, P., Error Bounds and Convergence Analysis of Feasible Descent Methods: A General Approach, Annals of Operations Research, 1993. 提案論文。)
 <br>
 
 https://arxiv.org/abs/1602.02915
+
+(Li, G. and Pong, T. K., Calculus of the Exponent of Kurdyka-Łojasiewicz Inequality and Its Applications to Linear Convergence of First-Order Methods, arXiv:1602.02915, 2016.)
 
 ![LuoTsengErrorBound_Calculus-of-the-exponent-of-Kurdyka-Łojasiewicz-inequality-and-its-applications-to-linear-convergence-of-first-order-methods](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/LuoTsengErrorBound/Calculus-of-the-exponent-of-Kurdyka-%C5%81ojasiewicz-inequality-and-its-applications-to-linear-convergence-of-first-order-methods.png)
 
 解説:
 
 First-order error boundとも。
-Error boundは、一般に $\mathrm{dist}(x, \mathcal{X}) \leq c r(x)$ などの形で記述されるが、その $r$ にprox項を用いた形になっている。
-標準的なerror-boundの一種と言える。
+
+Error boundは、一般に $\mathrm{dist}(x, \mathcal{X}) \leq c r(x)$ などの形で記述される。
+Luo–Tseng Error Boundでは、$\mathcal{X}$ を停留点集合とし、$r(x)$ として近接勾配法を1回適用したときの移動距離を用いている。
+つまり、近接勾配法で殆ど動かなくなったとき、実際に停留点の近くにいることを保証している。
 
 ### Markov Decision Process
 
@@ -1728,7 +1785,7 @@ Error boundは、一般に $\mathrm{dist}(x, \mathcal{X}) \leq c r(x)$ などの
 
 https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%B3%E3%83%95%E6%B1%BA%E5%AE%9A%E9%81%8E%E7%A8%8B
 
-![MarkovDecisionProcess_wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/MarkovDecisionProcess/wiki.png)
+![MarkovDecisionProcess_Wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/MarkovDecisionProcess/Wiki.png)
 
 出典: [Wikipedia contributors](<https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%B3%E3%83%95%E6%B1%BA%E5%AE%9A%E9%81%8E%E7%A8%8B>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 画像: [Markov Decision Process.svg](<https://commons.wikimedia.org/wiki/File:Markov_Decision_Process.svg>) / waldoalvarez / [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>)。
 
@@ -1762,6 +1819,8 @@ https://en.wikipedia.org/wiki/Master_equation
 
 https://arxiv.org/abs/2609.16524
 
+(Li, M., Liu, X., Mou, C. and Wu, Z., Master Equations for Mean Field Game of Controls: A Unification of Weak Solution Notions, arXiv:2609.16524, 2026.)
+
 解説:
 
 どちらかというと制御の文脈。
@@ -1786,8 +1845,11 @@ https://en.wikipedia.org/wiki/Maximum_theorem
 出典: [Wikipedia contributors](<https://en.wikipedia.org/wiki/Maximum_theorem>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 (この $f^*(\theta)$ が連続というのが主張の一つ)
+<br>
 
 https://arxiv.org/abs/2608.25789
+
+(Cotrina, J., Fierro, R. and López, R., Sequential Stability of the Value Function and the Solution Mapping in Berge's Maximum Theorem via Variational Convergence, arXiv:2608.25789, 2026.)
 
 <!-- ![MaximumTheorem_Sequential-Stability-of-the-Value-Function-and-the-Solution-Mapping-in-Berge's-Maximum-Theorem-via-Variational-Convergence](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/MaximumTheorem/Sequential-Stability-of-the-Value-Function-and-the-Solution-Mapping-in-Berge%27s-Maximum-Theorem-via-Variational-Convergence.png) -->
 
@@ -1797,7 +1859,7 @@ https://arxiv.org/abs/2608.25789
 
 解説:
 
-(Berge の) Maximum Theoremは、パラメータに依存する最適化問題について、最適値関数の連続性と最適解写像（各パラメータに最適解の集合を対応させる集合値写像）の上半連続性を保証する定理。
+(Berge の) Maximum Theoremは、パラメータに依存する最適化問題について、最適値関数の連続性と最適解写像(各パラメータに最適解の集合を対応させる集合値写像)の上半連続性を保証する定理。
 典型的には、目的関数が連続で、実行可能集合を与える対応が非空・コンパクト値かつ連続であることを仮定する。
 
 各パラメータで最適解が一意なら解写像の連続性も得られるが、一般には連続な最適解の選択が存在するとは限らない。
@@ -1843,9 +1905,9 @@ $rK$ というのがややトリッキーだが、$\frac{1}{r} x \in K$ と考�
 
 https://link.springer.com/book/10.1007/978-3-642-02431-3
 
-(Variational Analysisの3. Cones and Cosmic Closureにて。証明も長いが載っている。)
+(Rockafellar, R. T. and Wets, R. J.-B., Variational Analysis, Springer, 1998. 3. Cones and Cosmic Closureにあたる。証明も長いが載っている。)
 
-(まず、以下がPolyhedralの定義。要は有限個の半空間の交わりで表せる集合。)
+まず、以下がPolyhedralの定義。要は有限個の半空間の交わりで表せる集合。
 
 ![MinkowskiWeylTheorem_Variational-Analysis-polyhedral](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/MinkowskiWeylTheorem/Variational-Analysis-polyhedral.png)
 
@@ -1895,11 +1957,13 @@ https://en.wikipedia.org/wiki/Morse_theory
 
 https://epubs.siam.org/doi/10.1137/1030065
 
-(以下の文献と形式的な差異があるが、証明まで載っている。ただし長い。)
+(Blair, C., Theory of Linear and Integer Programming (Alexander Schrijver), SIAM Review, 1988. Schrijver, A., Theory of Linear and Integer Programming, Wiley, 1986の書評。原著は以下の文献と形式的な差異があるが、証明まで載っている。ただし長い。)
 
 <!-- ![Motzkin'sTranspositionTheorem_THEORY-OF-LINEAR-AND-INTEGER-PROGRAMMING](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/Motzkin%27sTranspositionTheorem/THEORY-OF-LINEAR-AND-INTEGER-PROGRAMMING.png) -->
 
 https://www.researchgate.net/publication/2628560_Motzkin's_Transposition_Theorem_And_The_Related_Theorems_Of_Farkas_Gordan_And_Stiemke
+
+(Ben-Israel, A., Motzkin's Transposition Theorem, and the Related Theorems of Farkas, Gordan and Stiemke, Encyclopaedia of Mathematics, Supplement III, 2001.)
 
 <!-- ![Motzkin'sTranspositionTheorem_MOTZKIN’S-TRANSPOSITION-THEOREM,-AND-THE-RELATED-THEOREMS-OF-FARKAS,-GORDAN-AND-STIEMKE-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/Motzkin%27sTranspositionTheorem/MOTZKIN%E2%80%99S-TRANSPOSITION-THEOREM%2C-AND-THE-RELATED-THEOREMS-OF-FARKAS%2C-GORDAN-AND-STIEMKE-1.png)
 
@@ -1922,10 +1986,12 @@ https://www.ism.ac.jp/~mirai/sscoke/2026/
 
 https://www.cambridge.org/core/journals/canadian-journal-of-mathematics/article/maxima-for-graphs-and-a-new-proof-of-a-theorem-of-turan/AC3CC45896B053B75C856F25829CA95C
 
-(ここでは載せないが、証明が載っている。そこそこ非自明で面白い。完全グラフの場合に帰着するのが要点っぽい。)
+(Motzkin, T. S. and Straus, E. G., Maxima for Graphs and a New Proof of a Theorem of Turán, Canadian Journal of Mathematics, 1965. ここでは載せないが、証明が載っている。そこそこ非自明で面白い。完全グラフの場合に帰着するのが要点っぽい。)
 <br>
 
 https://arxiv.org/pdf/1505.07077
+
+(Belachew, M. T. and Gillis, N., Solving the Maximum Clique Problem with Symmetric Rank-One Nonnegative Matrix Approximation, arXiv:1505.07077, 2015.)
 
 ![MotzkinStrausFormulation_Solving-the-Maximum-Clique-Problem-with-Symmetric-Rank-One-Nonnegative-Matrix-Approximation](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/MotzkinStrausFormulation/Solving-the-Maximum-Clique-Problem-with-Symmetric-Rank-One-Nonnegative-Matrix-Approximation.png)
 
@@ -1944,7 +2010,7 @@ $$
 
 https://epubs.siam.org/doi/abs/10.1137/090763317
 
-(提案論文)
+(Auslender, A., Shefi, R. and Teboulle, M., A Moving Balls Approximation Method for a Class of Smooth Constrained Minimization Problems, SIAM Journal on Optimization, 2010. 提案論文。)
 
 ![MovingBallsApproximation_A-Moving-Balls-Approximation-Method-for-a-Class-of-Smooth-Constrained-Minimization-Problems-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/MovingBallsApproximation/A-Moving-Balls-Approximation-Method-for-a-Class-of-Smooth-Constrained-Minimization-Problems-1.png)
 
@@ -1969,7 +2035,8 @@ https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%83%E3%82%B7%E3%83%A5%E5%9D%87%E8%A
 
 https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf#page=237
 
-(Section 5.2.5: Mixed strategies for matrix gamesあたりなどがやや関連している)
+(Boyd, S. and Vandenberghe, L., Convex Optimization, Cambridge University Press, 2004. Section 5.2.5: Mixed strategies for matrix gamesあたりなどがやや関連している)
+<br>
 
 https://palomar.home.ece.ust.hk/papers/2010/ScutariPalomaFacchineiPang_SPMag2010_VI.pdf
 
@@ -2014,6 +2081,8 @@ Newton–Schulz法は、大雑把には行列向けのNewton法で、適切な�
 
 https://www.science.org/doi/10.1126/sciadv.aao1659
 
+(Tong, X., Feng, Y. and Li, J. J., Neyman-Pearson Classification Algorithms and NP Receiver Operating Characteristics, Science Advances, 2018.)
+
 ![NeymanPearsonClassification_Neyman--Pearson-classification-algorithms-and-NP-receiver-operating-characteristics](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/NeymanPearsonClassification/Neyman--Pearson-classification-algorithms-and-NP-receiver-operating-characteristics.png)
 
 ![NeymanPearsonClassification_Neyman--Pearson-classification-algorithms-and-NP-receiver-operating-characteristics-Fig1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/NeymanPearsonClassification/Neyman--Pearson-classification-algorithms-and-NP-receiver-operating-characteristics-Fig1.png)
@@ -2031,7 +2100,7 @@ https://en.wikipedia.org/wiki/Transportation_theory_(mathematics)
 
 https://www.kspub.co.jp/book/detail/5305140.html
 
-(佐藤竜馬さんの『最適輸送の理論とアルゴリズム』、講談社、2023年、機械学習プロフェッショナルシリーズ)
+(佐藤竜馬『最適輸送の理論とアルゴリズム』、講談社、2023年、機械学習プロフェッショナルシリーズ)
 <br>
 
 https://speakerdeck.com/joisino/ji-jie-xue-xi-nimou-bu-ta-miip-mutameno-zui-shi-shu-song-noli-lun-toarugorizumu
@@ -2051,6 +2120,9 @@ WassersteinDROの節などを参照のこと。
 文献:
 
 https://arxiv.org/abs/2608.06881
+
+(Barbati, M. and Greco, S., Preference-Based Estimation of Achievement Scalarising Function Parameters via Ordinal Regression, arXiv:2608.06881, 2026.)
+<br>
 
 https://en.wikipedia.org/wiki/Ordinal_regression
 
@@ -2073,7 +2145,8 @@ https://en.wikipedia.org/wiki/Ordinal_regression
 
 https://www.jstor.org/stable/1988823?seq=1
 
-(Osgood, W. F. (1916). On functions of several complex variables. *Transactions of the American Mathematical Society*, **17**(1), 1–8.)
+(Osgood, W. F., On Functions of Several Complex Variables, Transactions of the American Mathematical Society, 17(1):1–8, 1916.)
+<br>
 
 https://en.wikipedia.org/wiki/Subanalytic_set
 
@@ -2083,8 +2156,8 @@ https://en.wikipedia.org/wiki/Subanalytic_set
 
 | | 等式のみ | 等式・不等式の有限ブール結合 | 相対コンパクトな半解析集合の射影 |
 | --- | --- | --- | --- |
-| **多項式（大域的）** | algebraic（代数的） | semialgebraic（半代数的） | — |
-| **実解析関数（局所的）** | analytic（実解析） | semianalytic（半解析） | subanalytic（部分解析） |
+| **多項式(大域的)** | algebraic(代数的) | semialgebraic(半代数的) | — |
+| **実解析関数(局所的)** | analytic(実解析) | semianalytic(半解析) | subanalytic(部分解析) |
 
 ここで、現代的に再構築されたOsgood's Exampleの主張は、$u,v\in\mathbb R$ に対して、集合
 $$
@@ -2169,10 +2242,12 @@ https://en.wikipedia.org/wiki/%C5%81ojasiewicz_inequality
 
 https://www.sciencedirect.com/science/article/pii/S1474667017571554
 
-(提案論文)
+(Vada, J. et al., Infeasibility Handling in Linear MPC Subject to Prioritized Constraints, IFAC Proceedings Volumes, 1999. 提案論文。)
 <br>
 
 https://www.sciencedirect.com/science/article/pii/S0005109801001431
+
+(Vada, J. et al., Linear MPC with Optimal Prioritized Infeasibility Handling: Application, Computational Issues and Stability, Automatica, 2001.)
 
 ![PrioritizedConstraints_Linear-MPC-with-optimal-prioritized-infeasibility-handling](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/PrioritizedConstraints/Linear-MPC-with-optimal-prioritized-infeasibility-handling.png)
 
@@ -2190,7 +2265,7 @@ https://en.wikipedia.org/wiki/Proximal_gradient_methods_for_learning
 
 https://doi.org/10.1137/1.9781611974997
 
-(Chapter 10: The Proximal Gradient Method)
+(Beck, A., First-Order Methods in Optimization, SIAM, 2017. Chapter 10: The Proximal Gradient Method)
 <br>
 
 https://qiita.com/hari64/items/f05fea3f9142826c1031
@@ -2199,7 +2274,7 @@ https://qiita.com/hari64/items/f05fea3f9142826c1031
 
 解説:
 
-日本語では近接勾配。微分可能な凸関数 $f$ と、非滑らかでもよい閉凸関数 $g$ の和を最小化するとき、ある $\lambda>0$ に対して
+日本語では近接勾配。微分可能な凸関数 $f$ と、非滑らかでもよい閉凸関数 $g$ の和を最小化するとき、適切なステップサイズ $\lambda>0$ に対して
 
 $$
 x_{k+1}=\operatorname{prox}_{\lambda g}\bigl(x_k-\lambda\nabla f(x_k)\bigr)
@@ -2213,11 +2288,14 @@ $$
 
 https://stanford.edu/~boyd/papers/pdf/prox_algs.pdf
 
+(Parikh, N. and Boyd, S., Proximal Algorithms, Foundations and Trends in Optimization, 2014.)
+<br>
+
 https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ProximalGradientMethod.html
 
 解説:
 
-近接点法。凸関数 $f$ の最小化問題を以下の反復で解く:
+近接点法。凸関数 $f$ の近接作用素が計算できるとき、以下の反復で $f$ の最小化を行う:
 
 $$
 x_{k+1}=\mathop{\mathrm{prox}}_{\lambda_k f}(x_k) =\mathop{\mathrm{argmin}}_x
@@ -2258,6 +2336,12 @@ IEEEの[Low-dimensional linear programming with violations](https://ieeexplore.i
 
 https://en.wikipedia.org/wiki/Polynomial-time_approximation_scheme
 
+https://ja.wikipedia.org/wiki/%E5%A4%9A%E9%A0%85%E5%BC%8F%E6%99%82%E9%96%93%E8%BF%91%E4%BC%BC%E3%82%B9%E3%82%AD%E3%83%BC%E3%83%A0
+
+![PTAS_Wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/PTAS/Wiki.png)
+
+出典: [Wikipedia contributors](<https://ja.wikipedia.org/wiki/%E5%A4%9A%E9%A0%85%E5%BC%8F%E6%99%82%E9%96%93%E8%BF%91%E4%BC%BC%E3%82%B9%E3%82%AD%E3%83%BC%E3%83%A0>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
 https://dl.acm.org/doi/10.1145/290179.290180
 
 (Arora, S., Polynomial Time Approximation Schemes for Euclidean Traveling Salesman and Other Geometric Problems, Journal of the ACM, 45(5):753–782, 1998.)
@@ -2270,7 +2354,7 @@ https://dl.acm.org/doi/10.1145/290179.290180
 
 多項式時間近似スキーム(Polynomial-Time Approximation Scheme)。近似アルゴリズムの一種。
 
-Wikiの説明の通りで、任意の $\epsilon > 0$ に対して、近似比 $1 + \epsilon$ の近似解を多項式時間で求めるアルゴリズムが存在することをいう。
+Wikiの説明の通りで、最小化問題の場合、任意の $\epsilon > 0$ に対して、近似比 $1 + \epsilon$ の近似解を多項式時間で求めるアルゴリズムが存在することをいう。
 
 ただし、PTASは、問題の大きさ $n$ の多項式時間であることが必須だが、その指数に $\epsilon$ が含まれてもよい。なので、$\mathcal{O}(n^{1/\epsilon})$ などでも許される。
 
@@ -2282,7 +2366,7 @@ Wikiの説明の通りで、任意の $\epsilon > 0$ に対して、近似比 $1
 
 https://www.jmlr.org/papers/v19/16-465.html
 
-(Hardt, M., Ma, T. and Recht, B., Gradient Descent Learns Linear Dynamical Systems, JMLR, 19(29):1–44, 2018. Definition 2.1より引用。© 2018 Moritz Hardt, Tengyu Ma, and Benjamin Recht, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).)
+(Hardt, M., Ma, T. and Recht, B., Gradient Descent Learns Linear Dynamical Systems, JMLR, 19(29):1–44, 2018. © 2018 Moritz Hardt, Tengyu Ma, and Benjamin Recht, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Definition 2.1など)
 
 ![QuasarConvexity_Gradient-Descent-Learns-Linear-Dynamical-Systems](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/QuasarConvexity/Gradient-Descent-Learns-Linear-Dynamical-Systems.png)
 
@@ -2342,11 +2426,11 @@ Q-convergenceよりも緩くて扱いやすい収束の概念。
 
 数列 $x_k\to L$ の誤差を $e_k = \| x_k - L \|$ とする。
 
-Q-convergence（Quotient convergence）: $\lim_{k\to\infty} e_{k+1} / e_k^q = \mu$
+Q-convergence(Quotient convergence): $\lim_{k\to\infty} e_{k+1} / e_k^q = \mu$
 
-例えば $q=1$、$0<\mu<1$ なら Q-linear convergence（Q線形収束）。
+例えば $q=1$、$0<\mu<1$ なら Q-linear convergence(Q線形収束)。
 
-R-convergence（Root convergence）: $e_k\leq\varepsilon_k$ (ただし、$\varepsilon_k$ は Q-convergence する数列)
+R-convergence(Root convergence): $e_k\leq\varepsilon_k$ (ただし、$\varepsilon_k$ は Q-convergence する数列)
 
 例えば、R-linear convergenceなら、$\varepsilon_k$ も Q-linear convergence する必要があり、その$k$-th rootを考えると $\limsup_{k\to\infty} e_k^{1/k} \leq \mu < 1$ となる。これがRの由来。
 
@@ -2364,6 +2448,16 @@ https://en.wikipedia.org/wiki/Rademacher_distribution
 
 $\Pr(\sigma=1)=\Pr(\sigma=-1)=\frac{1}{2}$ を満たす確率変数 $\sigma$ をラデマッハ確率変数という。
 
+独立同分布の標本 $X_1,\ldots,X_n$ と、標本とは独立なラデマッハ確率変数 $\sigma_1,\ldots,\sigma_n$ (互いに独立) を取り、
+
+$$
+\mathfrak{R}_n(\mathcal H)
+\coloneqq \mathbb E\left[\sup_{h\in\mathcal H}
+\frac1n\sum_{i=1}^n\sigma_i h(X_i)\right]
+$$
+
+を関数族 $\mathcal H$ のRademacher複雑度という。
+
 二値関数族 $\mathcal{H}\subseteq\{-1,+1\}^{\mathcal{X}}$ の[VC次元](#vc-dimension)を $d<\infty$ とすると、標本サイズ $n$ に対するRademacher複雑度は次を満たす。
 
 $$
@@ -2380,11 +2474,13 @@ https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%BC%E3%83%87%E3%83%9E%E3%83%83%E3%8
 
 http://www.math.jyu.fi/research/reports/rep100.pdf
 
-![Rademacher'sTheorem_LECTURES-ON-LIPSCHITZ-ANALYSIS](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/Rademacher%27sTheorem/LECTURES-ON-LIPSCHITZ-ANALYSIS.png)
+(Heinonen, J., Lectures on Lipschitz Analysis, University of Jyväskylä, 2005.)
+
+![Rademacher'sTheorem_Lectures-on-Lipschitz-Analysis](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/Rademacher%27sTheorem/Lectures-on-Lipschitz-Analysis.png)
 
 解説:
 
-関数 $f$ がリプシッツ連続であるとき、殆ど至る点でフレシェ微分可能。
+$U\subseteq\mathbb R^n$ を開集合とする。関数 $f\colon U\to\mathbb R^m$ がリプシッツ連続であるとき、$U$ の殆ど至る点でフレシェ微分可能。
 
 ### Radon's Theorem
 
@@ -2413,7 +2509,7 @@ Radon–Nikodym Derivativeで知られる[Radon](https://ja.wikipedia.org/wiki/%
 
 https://arxiv.org/abs/2607.26562
 
-(我々の論文)
+(Hamaguchi, H., Hikima, Y., Sawada, H. and Takeda, A., Adaptive Gradient-Based Methods for a Broader Class of Optimization Problems under Performative Prediction, arXiv:2607.26562, 2026. 我々の論文)
 
 ![RadonNikodymDerivative_Adaptive-Gradient-Based-Methods-for-a-Broader-Class-of-Optimization-Problems-under-Performative-Prediction-Sec2](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/RadonNikodymDerivative/Adaptive-Gradient-Based-Methods-for-a-Broader-Class-of-Optimization-Problems-under-Performative-Prediction-Sec2.png)
 
@@ -2431,7 +2527,7 @@ https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%89%E3%83%B3%EF%BC%9D%E3%83%8B%E3%8
 
 https://peng225.hatenablog.com/entry/2025/04/04/124548
 
-ただし、少なくとも最適化の文脈でRadon–Nikodym derivativeを用いる際、確率密度関数や確率質量関数を定義することが多いと思っているので、その点はやや注意が必要。離散分布の場合、確率変数 $X$ の分布を $P_X$ とし、状態空間上の数え上げ測度（counting measure）を $\\\#$ とすると、$p_X(x)=\frac{\mathrm{d}P_X}{\mathrm{d}\\\#}(x)$ と定義できる。
+ただし、少なくとも最適化の文脈でRadon–Nikodym derivativeを用いる際、確率密度関数や確率質量関数を定義することが多いと思っているので、その点はやや注意が必要。離散分布の場合、確率変数 $X$ の分布を $P_X$ とし、状態空間上の数え上げ測度(counting measure)を $\\\#$ とすると、$p_X(x)=\frac{\mathrm{d}P_X}{\mathrm{d}\\\#}(x)$ と定義できる。
 連続分布かつその分布がLebesgue測度に対して絶対連続な場合には、基準測度としてLebesgue測度を用いる。
 <!-- to LLM: ここの $\\\#$ を直すな。これは意図的。 -->
 
@@ -2442,6 +2538,8 @@ https://peng225.hatenablog.com/entry/2025/04/04/124548
 文献:
 
 https://arxiv.org/pdf/1811.12231
+
+(Geirhos, R., Rubisch, P., Michaelis, C., Bethge, M., Wichmann, F. A. and Brendel, W., ImageNet-Trained CNNs Are Biased Towards Texture; Increasing Shape Bias Improves Accuracy and Robustness, arXiv:1811.12231, 2018.)
 
 <!-- ![ResNet_IMAGENET-TRAINED-CNNS-ARE-BIASED-TOWARDS-TEXTURE](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/ResNet/IMAGENET-TRAINED-CNNS-ARE-BIASED-TOWARDS-TEXTURE.png) -->
 
@@ -2456,13 +2554,15 @@ https://ja.wikipedia.org/wiki/%E6%AE%8B%E5%B7%AE%E3%83%8D%E3%83%83%E3%83%88%E3%8
 解説:
 
 現代では古典的手法なのかも知れない。
-2018年には、ImageNetで学習したCNN（ResNet-50を含む）が、大域的な形状よりも局所的な情報(texture)に引っ張られやすい傾向が指摘されている。
+2018年には、ImageNetで学習したCNN(ResNet-50を含む)が、大域的な形状よりも局所的な情報(texture)に引っ張られやすい傾向が指摘されている。
 
 ### Rockafellar's Cyclic Monotonicity Theorem
 
 文献:
 
 https://arxiv.org/abs/2610.20542
+
+(De Pascale, L. and Pegon, P., The Quasi-Convex Rockafellar Theorem, arXiv:2610.20542, 2026.)
 
 解説:
 
@@ -2494,7 +2594,7 @@ https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf
 
 解説:
 
-日本語では鞍点問題。鞍点とは要するに以下のような点のこと。
+日本語では鞍点問題で、ここではmin-max問題における鞍点を扱う。鞍点とは要するに以下のような点のこと。
 
 ![SaddlePointProblem_Saddle-Point](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/SaddlePointProblem/Saddle-Point.png)
 
@@ -2529,6 +2629,8 @@ Leanなどの定理証明支援系と比べると、表現能力は劣るが、�
 
 https://epubs.siam.org/doi/10.1137/1.9781611970692
 
+(Ulbrich, M., Semismooth Newton Methods for Variational Inequalities and Constrained Optimization Problems in Function Spaces, SIAM, 2011.)
+
 解説:
 
 todo.
@@ -2539,10 +2641,17 @@ todo.
 
 https://doi.org/10.1007/BF01581275
 
-("A nonsmooth version of Newton's method")
+(Qi, L. and Sun, J., A Nonsmooth Version of Newton's Method, Mathematical Programming, 1993.)
 <br>
 
 https://www.polyu.edu.hk/ama/profile/dfsun/files/A%20QUADRATICALLY%20CONVERGENT%20NEWTON%20METHOD%20FOR_published.pdf
+
+(Qi, H. and Sun, D., A Quadratically Convergent Newton Method for Computing the Nearest Correlation Matrix, SIAM Journal on Matrix Analysis and Applications, 2006.)
+<br>
+
+https://www.polyu.edu.hk/ama/profile/dfsun/files/qsreview1.pdf#page=3
+
+(Qi, L. and Sun, D., A Survey of Some Nonsmooth Equations and Smoothing Newton Methods, 1998.)
 
 解説:
 
@@ -2556,7 +2665,7 @@ $$
 (ただし、$\partial_C F(x)$ は[generalized Jacobian](#generalized-jacobian)を表す。)
 右辺を $\mathcal{O}(\|h\|^2)$ にできるとき、strongly semismoothという。
 
-Newton法において、解で $F$ がsemismoothなら局所超一次収束、strongly semismoothなら局所二次収束する。
+Semismooth Newton法では、適切な正則性の下、$F$ が解で微分可能でなくても、semismoothなら局所超一次収束、strongly semismoothなら局所二次収束する。
 
 ![Semismoothness_Semismooth-Newton](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/Semismoothness/Semismooth-Newton.png)
 
@@ -2575,6 +2684,8 @@ https://en.wikipedia.org/wiki/Set-valued_function
 出典: [Wikipedia contributors](<https://en.wikipedia.org/wiki/Set-valued_function>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 画像: [Multivalued function.svg](<https://commons.wikimedia.org/wiki/File:Multivalued_function.svg>) / Schapel / Public domain。
 
 https://books.google.com.pa/books?id=tiBtC4GmuKcC
+
+(Wriggers, P. and Panagiotopoulos, P. (eds.), New Developments in Contact Problems, Springer, 1999.)
 
 ![SetValuedFunction_New-Developments-in-Contact-Problems](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/SetValuedFunction/New-Developments-in-Contact-Problems.png)
 
@@ -2609,6 +2720,8 @@ https://en.wikipedia.org/wiki/Sinkhorn%27s_theorem
 
 https://epubs.siam.org/doi/10.1137/060659624
 
+(Knight, P. A., The Sinkhorn–Knopp Algorithm: Convergence and Applications, SIAM Journal on Matrix Analysis and Applications, 2008.)
+
 解説:
 
 全成分が正の正方行列に対し、行の正規化と列の正規化を交互に繰り返すことで、二重確率行列(すべての行和と列和が1)へと収束させる反復アルゴリズム。ゼロ成分を許す一般の非負行列には、追加の条件が必要となる。
@@ -2621,13 +2734,14 @@ preconditionerなどとの関連がある? (todo) <!-- 12/14のleoの発表 -->
 
 https://link.springer.com/article/10.1007/s10107-006-0706-8
 
-(星型凸性の提案論文 Section 4.1 の Definition 1)
+(Nesterov, Y. and Polyak, B. T., Cubic Regularization of Newton Method and Its Global Performance, Mathematical Programming, 2006. 星型凸性の提案論文、Section 4.1 の Definition 1。)
+<br>
 
 https://en.wikipedia.org/wiki/Star_domain
 
 (領域としての星型凸性。ここで扱うのは関数としての星型凸性だが、密接な関係がある。)
 
-![StarConvexity_wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/StarConvexity/wiki.png)
+![StarConvexity_Wiki](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/StarConvexity/Wiki.png)
 
 出典: [Wikipedia contributors](<https://en.wikipedia.org/wiki/Star_domain>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 画像: [Star domain.svg](<https://commons.wikimedia.org/wiki/File:Star_domain.svg>) / Cbuckley / [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>)。 画像: [Annulus.svg](<https://commons.wikimedia.org/wiki/File:Annulus.svg>) / Nandhp / [Public domain (著作者による権利放棄)](<https://commons.wikimedia.org/wiki/Template:PD-self>)。
 
@@ -2668,6 +2782,9 @@ https://en.wikipedia.org/wiki/Boyer%E2%80%93Moore_majority_vote_algorithm
 
 https://izumi-math.jp/F_Yasuda/71_1_yasuda.pdf
 
+(安田富久一「解の個数 (Sturm 問題)」、第71回数学教育実践研究会、2009年)
+<br>
+
 https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%84%E3%83%AB%E3%83%A0%E3%81%AE%E5%AE%9A%E7%90%86
 
 ![Sturm'sTheorem_Wiki-Theorem](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/Sturm%27sTheorem/Wiki-Theorem.png)
@@ -2679,6 +2796,8 @@ https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%84%E3%83%AB%E3%83%A0%E3%81%AE%E5%A
 出典: [Wikipedia contributors](<https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%84%E3%83%AB%E3%83%A0%E3%81%AE%E5%AE%9A%E7%90%86>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 https://www.fit.ac.jp/~h-takeda/conf/files/2015/yotsutani/02.pdf
+
+(「フーリエの定理とスツルムの定理」、2015年)
 
 <!-- ![Sturm'sTheorem_HiroshiTakeda-Slide](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/Sturm%27sTheorem/HiroshiTakeda-Slide.png) -->
 
@@ -2732,7 +2851,7 @@ https://en.wikipedia.org/wiki/Variational_inequality
 
 https://www.kurims.kyoto-u.ac.jp/coss/coss2019/hayashi-lecture1.pdf
 
-(林俊介先生のスライド)
+(林俊介「変分不等式問題と相補性問題の(基礎)理論とその周辺」、組合せ最適化セミナー、2019年)
 <br>
 
 https://doi.org/10.1007/b97543
@@ -2771,7 +2890,9 @@ https://en.wikipedia.org/wiki/Vapnik%E2%80%93Chervonenkis_dimension
 
 https://qiita.com/fuyu_quant/items/f94c51a00630deff2a80
 
-金森敬文: [統計的学習理論](https://www.kspub.co.jp/book/detail/1529052.html), 講談社 (2015) (MLP機械学習プロフェッショナルシリーズ).
+https://www.kspub.co.jp/book/detail/1529052.html
+
+(金森敬文『統計的学習理論』、講談社、2015年、機械学習プロフェッショナルシリーズ)
 
 解説:
 
@@ -2803,15 +2924,13 @@ $$
 
 https://arxiv.org/pdf/2608.18123
 
+(Guo, J., Learning the Center and Radius of Wasserstein Ambiguity Sets for Data-Driven Decision Making, arXiv:2608.18123, 2026.)
+
 ![WassersteinDRO_Learning-the-Center-and-Radius-of-Wasserstein-Ambiguity-Sets-for-Data-Driven-Decision-Making](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Learning-the-Center-and-Radius-of-Wasserstein-Ambiguity-Sets-for-Data-Driven-Decision-Making.png)
 
 https://doi.org/10.1007/s10107-017-1172-1
 
-(上記の Esfahani and Kuhn (2018) にあたる)
-
-Mohajerin Esfahani, P., Kuhn, D. Data-driven distributionally robust optimization using the Wasserstein metric: performance guarantees and tractable reformulations. Math. Program. 171, 115–166 (2018). https://doi.org/10.1007/s10107-017-1172-1
-
-(この論文はOpen Access、[CC BY 4.0](http://creativecommons.org/licenses/by/4.0/))
+(Mohajerin Esfahani, P. and Kuhn, D., Data-Driven Distributionally Robust Optimization Using the Wasserstein Metric: Performance Guarantees and Tractable Reformulations, Mathematical Programming, 171:115–166, 2018. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 上記の Esfahani and Kuhn (2018) にあたる。)
 
 ![WassersteinDRO_Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-1](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WassersteinDRO/Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-1.png)
 
@@ -2835,6 +2954,8 @@ https://en.wikipedia.org/wiki/Weber_problem
 出典: [Wikipedia contributors](<https://en.wikipedia.org/wiki/Weber_problem>), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 https://arxiv.org/abs/2609.16703
+
+(Hai, N. H., Long, V. S. T., Nam, N. M. and Yen, N. D., Stability Analysis of Generalized Multi-Source Weber Problems, arXiv:2609.16703, 2026.)
 
 ![WeberProblem_Stability-Analysis-of-Generalized-Multi-Source-Weber-Problems](https://raw.githubusercontent.com/HirokiHamaguchi/QiitaArticles/main/20260827_OptimizationWords/WeberProblem/Stability-Analysis-of-Generalized-Multi-Source-Weber-Problems.png)
 

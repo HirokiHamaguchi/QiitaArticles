@@ -4,9 +4,7 @@
 
 https://epubs.siam.org/doi/abs/10.1137/21M1410063
 
-Doikov, N., & Nesterov, Y. (2022). High-order optimization methods for fully composite problems. SIAM Journal on Optimization, 32(3), 2402-2427.
-
-(この論文はOpen Access、[CC BY 4.0](http://creativecommons.org/licenses/by/4.0/))
+(Doikov, N. and Nesterov, Y., High-Order Optimization Methods for Fully Composite Problems, SIAM Journal on Optimization, 32(3):2402–2427, 2022. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).)
 
 ![High-Order-Optimization-Methods-for-Fully-Composite-Problems](High-Order-Optimization-Methods-for-Fully-Composite-Problems.png)
 

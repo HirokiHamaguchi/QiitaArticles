@@ -6,7 +6,9 @@ https://en.wikipedia.org/wiki/Vapnik%E2%80%93Chervonenkis_dimension
 
 https://qiita.com/fuyu_quant/items/f94c51a00630deff2a80
 
-金森敬文: [統計的学習理論](https://www.kspub.co.jp/book/detail/1529052.html), 講談社 (2015) (MLP機械学習プロフェッショナルシリーズ).
+https://www.kspub.co.jp/book/detail/1529052.html
+
+(金森敬文『統計的学習理論』、講談社、2015年、機械学習プロフェッショナルシリーズ)
 
 解説:
 

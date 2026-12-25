@@ -4,7 +4,12 @@
 
 https://arxiv.org/abs/2610.19477
 
+(Chen, Y., Zhang, J. and Zhang, L., Convergence Rates of Factorized Gradient Descent for Overparameterized Asymmetric Matrix Sensing with Balancing Regularization, arXiv:2610.19477, 2026.)
+<br>
+
 https://proceedings.mlr.press/v49/bhojanapalli16.pdf
+
+(Bhojanapalli, S., Kyrillidis, A. and Sanghavi, S., Dropping Convexity for Faster Semi-definite Optimization, PMLR, 49, 2016.)
 
 ![Dropping-Convexity-for-Faster-Semi-definite-Optimization](Dropping-Convexity-for-Faster-Semi-definite-Optimization.png)
 

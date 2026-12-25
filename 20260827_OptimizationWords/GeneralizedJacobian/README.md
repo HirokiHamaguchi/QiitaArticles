@@ -6,9 +6,9 @@ https://en.wikipedia.org/wiki/Clarke's_generalized_Jacobian
 
 https://epubs.siam.org/doi/10.1137/1.9781611971309.ch2
 
-![Optimization and Nonsmooth Analysis](Optimization-and-Nonsmooth-Analysis.png)
+(Clarke, F. H., Optimization and Nonsmooth Analysis, SIAM, 1990.)
 
-(Optimization and Nonsmooth Analysis)
+![Optimization and Nonsmooth Analysis](Optimization-and-Nonsmooth-Analysis.png)
 
 解説:
 
@@ -25,4 +25,4 @@ $$
 
 と定めたとき、前者をB-subdifferential、後者をClarke generalized Jacobianという。
 
-特に $F=\nabla f$ としたものが $f$ のClarke generalized Hessian。
+特に $\nabla f$ が局所Lipschitz連続なとき、$F=\nabla f$ としたものが $f$ のClarke generalized Hessian。

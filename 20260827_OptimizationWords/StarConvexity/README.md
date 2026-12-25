@@ -4,13 +4,14 @@
 
 https://link.springer.com/article/10.1007/s10107-006-0706-8
 
-(星型凸性の提案論文 Section 4.1 の Definition 1)
+(Nesterov, Y. and Polyak, B. T., Cubic Regularization of Newton Method and Its Global Performance, Mathematical Programming, 2006. 星型凸性の提案論文、Section 4.1 の Definition 1。)
+<br>
 
 https://en.wikipedia.org/wiki/Star_domain
 
 (領域としての星型凸性。ここで扱うのは関数としての星型凸性だが、密接な関係がある。)
 
-![wiki](wiki.png)
+![Wiki](Wiki.png)
 
 解説:
 

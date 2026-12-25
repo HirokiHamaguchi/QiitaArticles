@@ -6,7 +6,7 @@ https://en.wikipedia.org/wiki/Transportation_theory_(mathematics)
 
 https://www.kspub.co.jp/book/detail/5305140.html
 
-(佐藤竜馬さんの『最適輸送の理論とアルゴリズム』、講談社、2023年、機械学習プロフェッショナルシリーズ)
+(佐藤竜馬『最適輸送の理論とアルゴリズム』、講談社、2023年、機械学習プロフェッショナルシリーズ)
 <br>
 
 https://speakerdeck.com/joisino/ji-jie-xue-xi-nimou-bu-ta-miip-mutameno-zui-shi-shu-song-noli-lun-toarugorizumu

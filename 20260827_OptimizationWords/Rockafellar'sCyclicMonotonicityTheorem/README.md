@@ -4,6 +4,8 @@
 
 https://arxiv.org/abs/2610.20542
 
+(De Pascale, L. and Pegon, P., The Quasi-Convex Rockafellar Theorem, arXiv:2610.20542, 2026.)
+
 解説:
 
 Rockafellarの名を冠する定理は複数あるため、ここでは内容が分かるように「Rockafellar's Cyclic Monotonicity Theorem」と表記する。

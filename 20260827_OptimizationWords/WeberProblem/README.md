@@ -8,6 +8,8 @@ https://en.wikipedia.org/wiki/Weber_problem
 
 https://arxiv.org/abs/2609.16703
 
+(Hai, N. H., Long, V. S. T., Nam, N. M. and Yen, N. D., Stability Analysis of Generalized Multi-Source Weber Problems, arXiv:2609.16703, 2026.)
+
 ![Stability-Analysis-of-Generalized-Multi-Source-Weber-Problems](Stability-Analysis-of-Generalized-Multi-Source-Weber-Problems.png)
 
 解説:

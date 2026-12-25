@@ -8,11 +8,11 @@ https://en.wikipedia.org/wiki/Ski_rental_problem
 
 https://www.kurims.kyoto-u.ac.jp/coss/coss2021/kawase-lecture.pdf
 
-(河瀬康志先生の発表資料、以下の説明はこちらに基づく)
+(河瀬康志「オンライン最適化の競合比解析」、組合せ最適化セミナー、2021年。以下の説明はこちらに基づく)
 
 解説:
 
-最小化問題について、個別のインスタンスに対する競合比は、入力列 $\sigma$、オンラインアルゴリズム $\mathrm{ALG}$, 最適オフラインアルゴリズム $\mathrm{OPT}$ に対し、出力の目的関数値の比として定義され、一般的な競合比は、そのsupとして定義される:
+最小化問題について、最適値が正であるとする。個別のインスタンスに対する競合比は、入力列 $\sigma$、オンラインアルゴリズム $\mathrm{ALG}$, 最適オフラインアルゴリズム $\mathrm{OPT}$ に対し、出力の目的関数値の比として定義され、一般的な競合比は、そのsupとして定義される:
 
 $$
 \sup_\sigma \frac{\mathrm{obj}(\mathrm{ALG}(\sigma))}{\mathrm{obj}(\mathrm{OPT}(\sigma))}.

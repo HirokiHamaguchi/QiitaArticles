@@ -4,6 +4,8 @@
 
 https://link.springer.com/article/10.1007/s12532-023-00234-8
 
+(Luteberget, B. and Sartor, G., Feasibility Jump: An LP-Free Lagrangian MIP Heuristic, Mathematical Programming Computation, 2023.)
+
 解説:
 
 上記提案論文のAbstractからの要約:

@@ -8,7 +8,8 @@ https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%83%E3%82%B7%E3%83%A5%E5%9D%87%E8%A
 
 https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf#page=237
 
-(Section 5.2.5: Mixed strategies for matrix gamesあたりなどがやや関連している)
+(Boyd, S. and Vandenberghe, L., Convex Optimization, Cambridge University Press, 2004. Section 5.2.5: Mixed strategies for matrix gamesあたりなどがやや関連している)
+<br>
 
 https://palomar.home.ece.ust.hk/papers/2010/ScutariPalomaFacchineiPang_SPMag2010_VI.pdf
 

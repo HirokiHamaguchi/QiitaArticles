@@ -4,7 +4,12 @@
 
 https://arxiv.org/abs/2601.20443
 
+(Takahashi, S., Adaptive Conditional Gradient Sliding: Projection-Free and Line-Search-Free Acceleration, arXiv:2601.20443, 2026.)
+<br>
+
 https://doi.org/10.1016/j.orl.2021.06.005
+
+(Combettes, C. W. and Pokutta, S., Complexity of Linear Minimization and Projection on Some Sets, Operations Research Letters, 2021.)
 
 <!-- ![Complexity-of-linear-minimization-and-projection-on-some-sets](Complexity-of-linear-minimization-and-projection-on-some-sets.png) -->
 

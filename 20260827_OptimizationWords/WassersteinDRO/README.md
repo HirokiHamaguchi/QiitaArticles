@@ -4,15 +4,13 @@
 
 https://arxiv.org/pdf/2608.18123
 
+(Guo, J., Learning the Center and Radius of Wasserstein Ambiguity Sets for Data-Driven Decision Making, arXiv:2608.18123, 2026.)
+
 ![Learning-the-Center-and-Radius-of-Wasserstein-Ambiguity-Sets-for-Data-Driven-Decision-Making](Learning-the-Center-and-Radius-of-Wasserstein-Ambiguity-Sets-for-Data-Driven-Decision-Making.png)
 
 https://doi.org/10.1007/s10107-017-1172-1
 
-(上記の Esfahani and Kuhn (2018) にあたる)
-
-Mohajerin Esfahani, P., Kuhn, D. Data-driven distributionally robust optimization using the Wasserstein metric: performance guarantees and tractable reformulations. Math. Program. 171, 115–166 (2018). https://doi.org/10.1007/s10107-017-1172-1
-
-(この論文はOpen Access、[CC BY 4.0](http://creativecommons.org/licenses/by/4.0/))
+(Mohajerin Esfahani, P. and Kuhn, D., Data-Driven Distributionally Robust Optimization Using the Wasserstein Metric: Performance Guarantees and Tractable Reformulations, Mathematical Programming, 171:115–166, 2018. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 上記の Esfahani and Kuhn (2018) にあたる。)
 
 ![Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-1](Data-driven-distributionally-robust-optimization-using-the-Wasserstein-metric-1.png)
 

@@ -4,10 +4,12 @@
 
 https://onlinelibrary.wiley.com/doi/10.1002/nav.3800030109
 
-(東大のシステムからでも結局見られなかったが、これが起源らしい)
+(Frank, M. and Wolfe, P., An Algorithm for Quadratic Programming, Naval Research Logistics Quarterly, 1956. 東大のシステムからでも結局見られなかったが、これが起源らしい)
 <br>
 
 https://pubsonline.informs.org/doi/abs/10.1287/opre.20.1.165
+
+(Blum, E. and Oettli, W., Direct Proof of the Existence Theorem for Quadratic Programming, Operations Research, 1972.)
 
 解説:
 

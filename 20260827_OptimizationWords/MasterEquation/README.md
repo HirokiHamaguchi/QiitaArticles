@@ -12,6 +12,8 @@ https://en.wikipedia.org/wiki/Master_equation
 
 https://arxiv.org/abs/2609.16524
 
+(Li, M., Liu, X., Mou, C. and Wu, Z., Master Equations for Mean Field Game of Controls: A Unification of Weak Solution Notions, arXiv:2609.16524, 2026.)
+
 解説:
 
 どちらかというと制御の文脈。

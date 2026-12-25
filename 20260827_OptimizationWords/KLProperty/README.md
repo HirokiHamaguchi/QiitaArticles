@@ -4,9 +4,13 @@
 
 https://doi.org/10.1007/s10107-011-0484-9
 
+(Attouch, H., Bolte, J. and Svaiter, B. F., Convergence of Descent Methods for Semi-Algebraic and Tame Problems: Proximal Algorithms, Forward-Backward Splitting, and Regularized Gauss-Seidel Methods, Mathematical Programming, 2013.)
+
 ![Convergence-of-descent-methods-for-semi-algebraic-and-tame-problems](Convergence-of-descent-methods-for-semi-algebraic-and-tame-problems.png)
 
-https://arxiv.org/abs/2605.02754
+https://arxiv.org/abs/2605.02754v2
+
+(Wu, H. and Xie, Y., Identifiability and Error Bounds: Metric and Geometric Perspectives, arXiv:2605.02754v2, 2026.)
 
 ![Identifiability-and-Error-Bounds-Metric-and-Geometric-Perspectives](Identifiability-and-Error-Bounds-Metric-and-Geometric-Perspectives.png)
 

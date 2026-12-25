@@ -4,6 +4,9 @@
 
 https://arxiv.org/abs/2608.26328
 
+(Mao, W. and Ye, J. J., Directional Optimality Conditions for Optimization Problems in Asplund Spaces, arXiv:2608.26328, 2026.)
+<br>
+
 https://en.wikipedia.org/wiki/Asplund_space
 
 ![Wiki](Wiki.png)

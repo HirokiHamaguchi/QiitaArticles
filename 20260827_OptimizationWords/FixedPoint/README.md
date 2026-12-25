@@ -10,7 +10,8 @@ https://iiduka.net/intro/researches/fixedpoint
 
 https://www.ohmsha.co.jp/book/9784274230066.html
 
-(飯塚先生の著書、7章が不動点近似法で詳しい)
+(飯塚秀明『連続最適化アルゴリズム』、オーム社、2023年。7章が不動点近似法について詳しい)
+<br>
 
 https://www.ism.ac.jp/~mirai/sscoke/2021/
 

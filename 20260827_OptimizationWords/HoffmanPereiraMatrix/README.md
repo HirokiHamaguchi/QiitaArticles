@@ -4,16 +4,18 @@
 
 https://arxiv.org/abs/2609.01010
 
-(この論文に登場していた)
+(Baek, J. and Vargas, L. F., Sum-of-Squares Certificates for Copositive Matrices via Recursive Identities: The de Klerk-Pasechnik Conjecture and Hoffman-Pereira Matrices, arXiv:2609.01010, 2026. この論文に登場していた)
 <br>
 
 https://www.sciencedirect.com/science/article/pii/009731657390006X
 
-(1973年の初出論文)
+(Hoffman, A. J. and Pereira, F., On Copositive Matrices with −1, 0, 1 Entries, Journal of Combinatorial Theory, Series A, 1973. 初出論文。)
 
 ![On-copositive-matrices-with-−1,-0,-1-entries](On-copositive-matrices-with-−1,-0,-1-entries.png)
 
 https://www.sciencedirect.com/science/article/pii/S0024379520304171
+
+(Anstreicher, K. M., Testing Copositivity via Mixed–Integer Linear Programming, Linear Algebra and its Applications, 2021.)
 
 <!-- ![Testing-copositivity-via-mixed–integer-linear-programming](Testing-copositivity-via-mixed–integer-linear-programming.png) -->
 

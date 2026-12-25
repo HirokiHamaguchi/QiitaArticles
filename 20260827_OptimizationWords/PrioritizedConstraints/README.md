@@ -4,10 +4,12 @@
 
 https://www.sciencedirect.com/science/article/pii/S1474667017571554
 
-(提案論文)
+(Vada, J. et al., Infeasibility Handling in Linear MPC Subject to Prioritized Constraints, IFAC Proceedings Volumes, 1999. 提案論文。)
 <br>
 
 https://www.sciencedirect.com/science/article/pii/S0005109801001431
+
+(Vada, J. et al., Linear MPC with Optimal Prioritized Infeasibility Handling: Application, Computational Issues and Stability, Automatica, 2001.)
 
 ![Linear-MPC-with-optimal-prioritized-infeasibility-handling](Linear-MPC-with-optimal-prioritized-infeasibility-handling.png)
 

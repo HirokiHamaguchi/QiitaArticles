@@ -10,9 +10,12 @@ https://en.wikipedia.org/wiki/Randomized_response
 
 https://arxiv.org/abs/0903.4510
 
+(Gupta, A., Ligett, K., McSherry, F., Roth, A. and Talwar, K., Differentially Private Combinatorial Optimization, arXiv:0903.4510, 2009.)
+<br>
+
 https://www.cs.ucdavis.edu/~franklin/ecs289/2010/dwork_2008.pdf
 
-(Dwork, C., Differential Privacy: A Survey of Results, TAMC 2008, LNCS 4978:1–19.)
+(Dwork, C., Differential Privacy: A Survey of Results, TAMC, LNCS 4978:1–19, 2008.)
 
 ![Differential-Privacy-A-Survey-of-Results](Differential-Privacy-A-Survey-of-Results.png)
 
@@ -25,7 +28,7 @@ Randomized Response (確率的応答法)が代表例。
 回答者は質問者に見えないところで、公平なコインを投げる。
 表なら、正直に答える。裏なら、もう一度公平なコインを投げ、その表裏でYes/Noを選ぶ。
 
-局所差分プライバシーの定義では、任意の真の回答 $x,x'$ と観測される回答 $y$ に対して、
+離散出力の場合、局所差分プライバシーの定義では、任意の真の回答 $x,x'$ と観測される回答 $y$ に対して、
 
 $$
 \Pr[M(x)=y]\leq e^\varepsilon\Pr[M(x')=y]

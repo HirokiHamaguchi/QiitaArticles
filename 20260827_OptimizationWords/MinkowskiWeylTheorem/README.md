@@ -4,9 +4,9 @@
 
 https://link.springer.com/book/10.1007/978-3-642-02431-3
 
-(Variational Analysisの3. Cones and Cosmic Closureにて。証明も長いが載っている。)
+(Rockafellar, R. T. and Wets, R. J.-B., Variational Analysis, Springer, 1998. 3. Cones and Cosmic Closureにあたる。証明も長いが載っている。)
 
-(まず、以下がPolyhedralの定義。要は有限個の半空間の交わりで表せる集合。)
+まず、以下がPolyhedralの定義。要は有限個の半空間の交わりで表せる集合。
 
 ![Variational-Analysis-polyhedral](Variational-Analysis-polyhedral.png)
 

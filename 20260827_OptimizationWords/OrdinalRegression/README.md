@@ -4,6 +4,9 @@
 
 https://arxiv.org/abs/2608.06881
 
+(Barbati, M. and Greco, S., Preference-Based Estimation of Achievement Scalarising Function Parameters via Ordinal Regression, arXiv:2608.06881, 2026.)
+<br>
+
 https://en.wikipedia.org/wiki/Ordinal_regression
 
 ![Wiki-Abstract](Wiki-Abstract.png)

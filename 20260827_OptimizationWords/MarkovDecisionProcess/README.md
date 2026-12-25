@@ -4,7 +4,7 @@
 
 https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AB%E3%82%B3%E3%83%95%E6%B1%BA%E5%AE%9A%E9%81%8E%E7%A8%8B
 
-![wiki](wiki.png)
+![Wiki](Wiki.png)
 
 解説:
 

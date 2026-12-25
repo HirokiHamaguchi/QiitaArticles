@@ -4,11 +4,17 @@
 
 https://arxiv.org/html/1512.08161v1
 
+(Karakhanyan, A. L., Blaschke's Rolling Ball Theorem and the Trudinger-Wang Monotone Bending, arXiv:1512.08161v1, 2015.)
+<br>
+
 https://escholarship.org/content/qt4dn4d2z1/qt4dn4d2z1.pdf
+
+(Gasiorek, S., On the Dynamics of Inverse Magnetic Billiards, University of California, Santa Cruz, 2019.)
+<br>
 
 https://link.springer.com/article/10.1007/s12220-026-02436-7
 
-(下画像の出典)
+(Drach, K., The Blaschke Rolling Theorem in Riemannian Manifolds of Bounded Curvature, The Journal of Geometric Analysis, 2026.)
 
 ![The-Blaschke-Rolling-Theorem-in-Riemannian-Manifolds-of-Bounded-Curvature-Thm](The-Blaschke-Rolling-Theorem-in-Riemannian-Manifolds-of-Bounded-Curvature-Thm.png)
 

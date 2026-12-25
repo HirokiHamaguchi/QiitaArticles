@@ -4,11 +4,14 @@
 
 https://stanford.edu/~boyd/papers/pdf/prox_algs.pdf
 
+(Parikh, N. and Boyd, S., Proximal Algorithms, Foundations and Trends in Optimization, 2014.)
+<br>
+
 https://www.msi.co.jp/solution/nuopt/docs/glossary/articles/ProximalGradientMethod.html
 
 解説:
 
-近接点法。凸関数 $f$ の最小化問題を以下の反復で解く:
+近接点法。凸関数 $f$ の近接作用素が計算できるとき、以下の反復で $f$ の最小化を行う:
 
 $$
 x_{k+1}=\mathop{\mathrm{prox}}_{\lambda_k f}(x_k) =\mathop{\mathrm{argmin}}_x

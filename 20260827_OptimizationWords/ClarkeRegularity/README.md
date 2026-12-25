@@ -4,15 +4,17 @@
 
 https://sites.math.washington.edu/~rtr/papers/rtr169-VarAnalysis-RockWets.pdf
 
-(R. T. Rockafellar と R. J-B Wetsによる"Variational Analysis"の著者公開PDF、Definition 6.4が集合におけるClarke regularityの定義)
+(Rockafellar, R. T. and Wets, R. J.-B., Variational Analysis, Springer, 1998. Definition 6.4が集合におけるClarke regularityの定義)
+<br>
 
 https://epubs.siam.org/doi/book/10.1137/1.9781611971309
 
-(Clarke, Frank H.による"Optimization and Nonsmooth Analysis"のSIAM出版物、Definition 2.3.4が関数におけるClarke regularityの定義)
+(Clarke, F. H., Optimization and Nonsmooth Analysis, SIAM, 1990. Definition 2.3.4が関数におけるClarke regularityの定義)
+<br>
 
 https://doi.org/10.1007/s10208-020-09489-2
 
-(同様に関数版の方の出典)
+(Riis, E. S., Ehrhardt, M. J., Quispel, G. R. W. and Schönlieb, C.-B., A Geometric Integration Approach to Nonsmooth, Nonconvex Optimisation, Foundations of Computational Mathematics, 22, 2022. 同様に関数版の方の出典)
 
 解説:
 
@@ -37,8 +39,8 @@ $$
 
 以下の図をじっくり見比べると分かりやすい。
 
-| Clarke regular                                     | Clarke irregular                                    |
-|----------------------------------------------------|----------------------------------------------------|
+| Clarke regular | Clarke irregular |
+| --- | --- |
 | ![Clarke regular](variational_analysis_Fig6-5.png) | ![Clarke irregular](variational_analysis_Fig6-6.png) |
 
 続いて、関数の場合について。

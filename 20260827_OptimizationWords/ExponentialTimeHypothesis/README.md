@@ -6,6 +6,8 @@ https://en.wikipedia.org/wiki/Exponential_time_hypothesis
 
 https://doi.org/10.1006/jcss.2000.1727
 
+(Impagliazzo, R. and Paturi, R., On the Complexity of k-SAT, Journal of Computer and System Sciences, 2001.)
+
 解説:
 
 指数時間仮説、ETHとも。

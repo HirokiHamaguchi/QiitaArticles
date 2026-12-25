@@ -4,10 +4,17 @@
 
 https://doi.org/10.1007/BF01581275
 
-("A nonsmooth version of Newton's method")
+(Qi, L. and Sun, J., A Nonsmooth Version of Newton's Method, Mathematical Programming, 1993.)
 <br>
 
 https://www.polyu.edu.hk/ama/profile/dfsun/files/A%20QUADRATICALLY%20CONVERGENT%20NEWTON%20METHOD%20FOR_published.pdf
+
+(Qi, H. and Sun, D., A Quadratically Convergent Newton Method for Computing the Nearest Correlation Matrix, SIAM Journal on Matrix Analysis and Applications, 2006.)
+<br>
+
+https://www.polyu.edu.hk/ama/profile/dfsun/files/qsreview1.pdf#page=3
+
+(Qi, L. and Sun, D., A Survey of Some Nonsmooth Equations and Smoothing Newton Methods, 1998.)
 
 解説:
 
@@ -21,7 +28,7 @@ $$
 (ただし、$\partial_C F(x)$ は[generalized Jacobian](../README.md#generalized-jacobian)を表す。)
 右辺を $\mathcal{O}(\|h\|^2)$ にできるとき、strongly semismoothという。
 
-Newton法において、解で $F$ がsemismoothなら局所超一次収束、strongly semismoothなら局所二次収束する。
+Semismooth Newton法では、適切な正則性の下、$F$ が解で微分可能でなくても、semismoothなら局所超一次収束、strongly semismoothなら局所二次収束する。
 
 ![Semismooth Newton](Semismooth-Newton.png)
 

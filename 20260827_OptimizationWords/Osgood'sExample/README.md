@@ -4,7 +4,8 @@
 
 https://www.jstor.org/stable/1988823?seq=1
 
-(Osgood, W. F. (1916). On functions of several complex variables. *Transactions of the American Mathematical Society*, **17**(1), 1–8.)
+(Osgood, W. F., On Functions of Several Complex Variables, Transactions of the American Mathematical Society, 17(1):1–8, 1916.)
+<br>
 
 https://en.wikipedia.org/wiki/Subanalytic_set
 
@@ -14,8 +15,8 @@ https://en.wikipedia.org/wiki/Subanalytic_set
 
 | | 等式のみ | 等式・不等式の有限ブール結合 | 相対コンパクトな半解析集合の射影 |
 | --- | --- | --- | --- |
-| **多項式（大域的）** | algebraic（代数的） | semialgebraic（半代数的） | — |
-| **実解析関数（局所的）** | analytic（実解析） | semianalytic（半解析） | subanalytic（部分解析） |
+| **多項式(大域的)** | algebraic(代数的) | semialgebraic(半代数的) | — |
+| **実解析関数(局所的)** | analytic(実解析) | semianalytic(半解析) | subanalytic(部分解析) |
 
 ここで、現代的に再構築されたOsgood's Exampleの主張は、$u,v\in\mathbb R$ に対して、集合
 $$

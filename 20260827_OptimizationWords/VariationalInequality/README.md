@@ -6,7 +6,7 @@ https://en.wikipedia.org/wiki/Variational_inequality
 
 https://www.kurims.kyoto-u.ac.jp/coss/coss2019/hayashi-lecture1.pdf
 
-(林俊介先生のスライド)
+(林俊介「変分不等式問題と相補性問題の(基礎)理論とその周辺」、組合せ最適化セミナー、2019年)
 <br>
 
 https://doi.org/10.1007/b97543

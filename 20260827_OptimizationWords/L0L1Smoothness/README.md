@@ -4,10 +4,12 @@
 
 https://www.researchgate.net/profile/Mohammad-Alkousa-2/publication/413568957_First-Order_Methods_for_Optimization_Problems_with_Generalized_Smoothness_and_Generalized_Inexact_Oracle/links/6a8c89c7db725f1be9602a92/First-Order-Methods-for-Optimization-Problems-with-Generalized-Smoothness-and-Generalized-Inexact-Oracle.pdf
 
-(これの[11]が以下の論文)
+(First-Order Methods for Optimization Problems with Generalized Smoothness and Generalized Inexact Oracle. これの[11]が以下の論文)
 <br>
 
 https://arxiv.org/abs/1905.11881
+
+(Zhang, J., He, T., Sra, S. and Jadbabaie, A., Why Gradient Clipping Accelerates Training: A Theoretical Justification for Adaptivity, arXiv:1905.11881, 2019.)
 
 <!-- ![WHY-GRADIENT-CLIPPING-ACCELERATES-TRAINING](WHY-GRADIENT-CLIPPING-ACCELERATES-TRAINING.png) -->
 

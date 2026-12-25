@@ -4,6 +4,8 @@
 
 https://www.science.org/doi/10.1126/sciadv.aao1659
 
+(Tong, X., Feng, Y. and Li, J. J., Neyman-Pearson Classification Algorithms and NP Receiver Operating Characteristics, Science Advances, 2018.)
+
 ![Neyman--Pearson-classification-algorithms-and-NP-receiver-operating-characteristics](Neyman--Pearson-classification-algorithms-and-NP-receiver-operating-characteristics.png)
 
 ![Neyman--Pearson-classification-algorithms-and-NP-receiver-operating-characteristics-Fig1](Neyman--Pearson-classification-algorithms-and-NP-receiver-operating-characteristics-Fig1.png)

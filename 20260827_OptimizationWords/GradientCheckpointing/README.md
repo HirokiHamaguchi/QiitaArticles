@@ -6,6 +6,8 @@ https://zenn.dev/boh_mouse/articles/b207cf803da960
 
 https://arxiv.org/abs/1604.06174
 
+(Chen, T., Xu, B., Zhang, C. and Guestrin, C., Training Deep Nets with Sublinear Memory Cost, arXiv:1604.06174, 2016.)
+
 解説:
 
 Gradient Checkpointingは、誤差逆伝播法における勾配計算において、中間出力を一部のみ残して破棄し、逆伝播時に再計算することでメモリコストを削減する手法のこと。

@@ -4,7 +4,7 @@
 
 https://link.springer.com/chapter/10.1007/978-3-642-02431-3_3
 
-(p.77近辺)
+(Rockafellar, R. T. and Wets, R. J.-B., Variational Analysis, Springer, 1998. p.77付近)
 
 <!-- ![Variational-Analysis-Cones-and-Cosmic-Closure-1](Variational-Analysis-Cones-and-Cosmic-Closure-1.png)
 ![Variational-Analysis-Cones-and-Cosmic-Closure-2](Variational-Analysis-Cones-and-Cosmic-Closure-2.png)

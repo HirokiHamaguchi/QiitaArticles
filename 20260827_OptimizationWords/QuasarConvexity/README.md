@@ -4,7 +4,7 @@
 
 https://www.jmlr.org/papers/v19/16-465.html
 
-(Hardt, M., Ma, T. and Recht, B., Gradient Descent Learns Linear Dynamical Systems, JMLR, 19(29):1–44, 2018. Definition 2.1より引用。© 2018 Moritz Hardt, Tengyu Ma, and Benjamin Recht, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).)
+(Hardt, M., Ma, T. and Recht, B., Gradient Descent Learns Linear Dynamical Systems, JMLR, 19(29):1–44, 2018. © 2018 Moritz Hardt, Tengyu Ma, and Benjamin Recht, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Definition 2.1など)
 
 ![Gradient-Descent-Learns-Linear-Dynamical-Systems](Gradient-Descent-Learns-Linear-Dynamical-Systems.png)
 

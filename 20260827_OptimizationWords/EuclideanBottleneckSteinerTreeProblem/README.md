@@ -4,7 +4,7 @@
 
 https://arxiv.org/abs/2611.05733
 
-(下画像の出典)
+(Braun, G. P., Fampa, M., Maculan, N. and Pinto, R. V., Mixed-Integer Second-Order Cone Formulations for the Euclidean Bottleneck Steiner Tree Problem in $\mathbb{R}^d$, arXiv:2611.05733, 2026.)
 
 ![Mixed-Integer-Second-Order-Cone-Formulations-for-the-Euclidean-Bottleneck-Steiner-Tree-Problem-in-R-d](Mixed-Integer-Second-Order-Cone-Formulations-for-the-Euclidean-Bottleneck-Steiner-Tree-Problem-in-R-d.png)
 

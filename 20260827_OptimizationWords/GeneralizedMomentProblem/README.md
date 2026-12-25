@@ -4,10 +4,12 @@
 
 https://arxiv.org/abs/2608.24184
 
-(この文献の[9]が下にあたる)
+(Tran, H. A. and Soh, Y. S., Quadratic Optimization over Probability Measures with Coupling Constraints, arXiv:2608.24184, 2026. この文献の[9]が下にあたる)
 <br>
 
 https://books.google.co.jp/books?id=lFi7CgAAQBAJ
+
+(Lasserre, J. B., Moments, Positive Polynomials and Their Applications, Imperial College Press, 2010.)
 
 ![Moments,-Positive-Polynomials-and-Their-Applications.png](Moments,-Positive-Polynomials-and-Their-Applications.png)
 

@@ -4,6 +4,9 @@
 
 https://arxiv.org/abs/2611.14829
 
+(Bauschke, H. H. and Tran, T. T., A Family of Alternating Projection Examples Whose Cesàro Means Fail to Converge Strongly, arXiv:2611.14829, 2026.)
+<br>
+
 https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%A7%E3%82%B6%E3%83%AD%E5%92%8C
 
 解説:

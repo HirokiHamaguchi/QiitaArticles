@@ -4,6 +4,9 @@
 
 https://arxiv.org/pdf/2609.10888
 
+(Sun, K., The Polarity Process for the Maximum-Volume Inscribed Ellipsoid Problem, arXiv:2609.10888, 2026.)
+<br>
+
 https://en.wikipedia.org/wiki/John_ellipsoid
 
 ![Wiki](Wiki.png)

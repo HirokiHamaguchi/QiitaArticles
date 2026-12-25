@@ -4,6 +4,10 @@
 
 https://en.wikipedia.org/wiki/Polynomial-time_approximation_scheme
 
+https://ja.wikipedia.org/wiki/%E5%A4%9A%E9%A0%85%E5%BC%8F%E6%99%82%E9%96%93%E8%BF%91%E4%BC%BC%E3%82%B9%E3%82%AD%E3%83%BC%E3%83%A0
+
+![Wiki](Wiki.png)
+
 https://dl.acm.org/doi/10.1145/290179.290180
 
 (Arora, S., Polynomial Time Approximation Schemes for Euclidean Traveling Salesman and Other Geometric Problems, Journal of the ACM, 45(5):753–782, 1998.)
@@ -16,7 +20,7 @@ https://dl.acm.org/doi/10.1145/290179.290180
 
 多項式時間近似スキーム(Polynomial-Time Approximation Scheme)。近似アルゴリズムの一種。
 
-Wikiの説明の通りで、任意の $\epsilon > 0$ に対して、近似比 $1 + \epsilon$ の近似解を多項式時間で求めるアルゴリズムが存在することをいう。
+Wikiの説明の通りで、最小化問題の場合、任意の $\epsilon > 0$ に対して、近似比 $1 + \epsilon$ の近似解を多項式時間で求めるアルゴリズムが存在することをいう。
 
 ただし、PTASは、問題の大きさ $n$ の多項式時間であることが必須だが、その指数に $\epsilon$ が含まれてもよい。なので、$\mathcal{O}(n^{1/\epsilon})$ などでも許される。
 

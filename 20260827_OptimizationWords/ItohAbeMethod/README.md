@@ -4,14 +4,12 @@
 
 https://www.sciencedirect.com/science/article/abs/pii/0021999188901325?fr=RR-2&ref=pdf_download&rr=a38d0469ffc3d427
 
-(提案論文)
+(Itoh, T. and Abe, K., Hamiltonian-Conserving Discrete Canonical Equations Based on Variational Difference Quotients, Journal of Computational Physics, 1988. 提案論文。)
 <br>
 
 https://link.springer.com/article/10.1007/s10208-020-09489-2
 
-Riis, E.S., Ehrhardt, M.J., Quispel, G.R.W. et al. A Geometric Integration Approach to Nonsmooth, Nonconvex Optimisation. Found Comput Math 22, 1351–1394 (2022). https://doi.org/10.1007/s10208-020-09489-2
-
-(この論文はOpen Access、[CC BY 4.0](http://creativecommons.org/licenses/by/4.0/))
+(Riis, E. S., Ehrhardt, M. J., Quispel, G. R. W. and Schönlieb, C.-B., A Geometric Integration Approach to Nonsmooth, Nonconvex Optimisation, Foundations of Computational Mathematics, 22:1351–1394, 2022. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).)
 
 ![A-Geometric-Integration-Approach-to-Nonsmooth,-Nonconvex-Optimisation](A-Geometric-Integration-Approach-to-Nonsmooth,-Nonconvex-Optimisation.png)
 

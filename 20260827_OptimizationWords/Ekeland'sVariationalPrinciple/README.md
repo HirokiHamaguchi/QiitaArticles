@@ -8,6 +8,8 @@ https://en.wikipedia.org/wiki/Ekeland%27s_variational_principle
 
 https://link.springer.com/book/10.1007/b97543
 
+(Facchinei, F. and Pang, J.-S., Finite-Dimensional Variational Inequalities and Complementarity Problems, Volume I, Springer, 2003.)
+
 ![Finite-Dimensional-Variational-Inequalities-and-Complementarity-Problems](Finite-Dimensional-Variational-Inequalities-and-Complementarity-Problems.png)
 
 解説:

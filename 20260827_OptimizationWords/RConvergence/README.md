@@ -10,11 +10,11 @@ Q-convergenceよりも緩くて扱いやすい収束の概念。
 
 数列 $x_k\to L$ の誤差を $e_k = \| x_k - L \|$ とする。
 
-Q-convergence（Quotient convergence）: $\lim_{k\to\infty} e_{k+1} / e_k^q = \mu$
+Q-convergence(Quotient convergence): $\lim_{k\to\infty} e_{k+1} / e_k^q = \mu$
 
-例えば $q=1$、$0<\mu<1$ なら Q-linear convergence（Q線形収束）。
+例えば $q=1$、$0<\mu<1$ なら Q-linear convergence(Q線形収束)。
 
-R-convergence（Root convergence）: $e_k\leq\varepsilon_k$ (ただし、$\varepsilon_k$ は Q-convergence する数列)
+R-convergence(Root convergence): $e_k\leq\varepsilon_k$ (ただし、$\varepsilon_k$ は Q-convergence する数列)
 
 例えば、R-linear convergenceなら、$\varepsilon_k$ も Q-linear convergence する必要があり、その$k$-th rootを考えると $\limsup_{k\to\infty} e_k^{1/k} \leq \mu < 1$ となる。これがRの由来。
 

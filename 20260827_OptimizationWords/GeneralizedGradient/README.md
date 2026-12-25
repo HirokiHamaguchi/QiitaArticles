@@ -4,7 +4,7 @@
 
 https://epubs.siam.org/doi/10.1137/1.9781611971309.ch2
 
-(Optimization and Nonsmooth Analysis)
+(Clarke, F. H., Optimization and Nonsmooth Analysis, SIAM, 1990.)
 
 ![Optimization-and-Nonsmooth-Analysis-1](Optimization-and-Nonsmooth-Analysis-1.png)
 

@@ -4,13 +4,13 @@
 
 https://doi.org/10.1007/978-0-387-40065-5
 
-Wright, Stephen J., and Jorge Nocedal. "Numerical optimization." における説明はAlgorithm 4.4に該当。
+(Nocedal, J. and Wright, S. J., Numerical Optimization, 2nd ed., Springer, 2006. Algorithm 4.4など)
 
 <!-- ![Numerical-Optimization.png](Numerical-Optimization.png) -->
 
 https://doi.org/10.1137/0916069
 
-Richard H. Byrd, Peihuang Lu, Jorge Nocedal, and Ciyou Zhu. "A Limited Memory Algorithm for Bound Constrained Optimization." における説明は主にSection 2に該当。
+(Byrd, R. H., Lu, P., Nocedal, J. and Zhu, C., A Limited Memory Algorithm for Bound Constrained Optimization, SIAM Journal on Scientific Computing, 1995. Section 2など)
 
 <!-- ![A-Limited-Memory-Algorithm-for-Bound-Constrained-Optimization-1](A-Limited-Memory-Algorithm-for-Bound-Constrained-Optimization-1.png)
 

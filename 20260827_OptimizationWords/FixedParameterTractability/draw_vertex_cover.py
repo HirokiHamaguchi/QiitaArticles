@@ -87,7 +87,7 @@ for i, cc in enumerate(combinations(range(7), 3)):
     y = 6.3 - r * 1.4
     c = set(cc)
     graph(ax, x, y, 0.51, c)
-save_image(fig, "vertex_cover_exhaustive.png")
+save_image(fig, "Vertex-Cover-Exhaustive.png")
 fig, ax = base(12.8, 7.2)
 nodes = []
 
@@ -117,4 +117,4 @@ for c, d, i, x, y, u in nodes:
         )
 for c, d, i, x, y, u in nodes:
     graph(ax, x, y, 0.52, c, u[0] if u and d < 3 else None)
-save_image(fig, "vertex_cover_branching.png")
+save_image(fig, "Vertex-Cover-Branching.png")

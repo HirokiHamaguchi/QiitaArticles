@@ -4,7 +4,7 @@
 
 https://arxiv.org/pdf/2609.00337
 
-(Blaschke–Santaló diagramというものの文脈で登場している)
+(Fattah, Z., Blaschke–Santaló Diagram for the Volume, the Diameter, and the Cheeger Constant, arXiv:2609.00337, 2026. Blaschke–Santaló diagramというものの文脈で登場している)
 <br>
 
 https://en.wikipedia.org/wiki/Cheeger_constant_(graph_theory)

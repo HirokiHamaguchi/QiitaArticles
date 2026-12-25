@@ -12,7 +12,7 @@ https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf
 
 解説:
 
-日本語では鞍点問題。鞍点とは要するに以下のような点のこと。
+日本語では鞍点問題で、ここではmin-max問題における鞍点を扱う。鞍点とは要するに以下のような点のこと。
 
 ![Saddle-Point](Saddle-Point.png)
 

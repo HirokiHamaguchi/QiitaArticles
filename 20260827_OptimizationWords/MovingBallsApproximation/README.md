@@ -4,7 +4,7 @@
 
 https://epubs.siam.org/doi/abs/10.1137/090763317
 
-(提案論文)
+(Auslender, A., Shefi, R. and Teboulle, M., A Moving Balls Approximation Method for a Class of Smooth Constrained Minimization Problems, SIAM Journal on Optimization, 2010. 提案論文。)
 
 ![A-Moving-Balls-Approximation-Method-for-a-Class-of-Smooth-Constrained-Minimization-Problems-1](A-Moving-Balls-Approximation-Method-for-a-Class-of-Smooth-Constrained-Minimization-Problems-1.png)
 

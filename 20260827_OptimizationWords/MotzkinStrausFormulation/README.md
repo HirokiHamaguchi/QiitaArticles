@@ -4,10 +4,12 @@
 
 https://www.cambridge.org/core/journals/canadian-journal-of-mathematics/article/maxima-for-graphs-and-a-new-proof-of-a-theorem-of-turan/AC3CC45896B053B75C856F25829CA95C
 
-(ここでは載せないが、証明が載っている。そこそこ非自明で面白い。完全グラフの場合に帰着するのが要点っぽい。)
+(Motzkin, T. S. and Straus, E. G., Maxima for Graphs and a New Proof of a Theorem of Turán, Canadian Journal of Mathematics, 1965. ここでは載せないが、証明が載っている。そこそこ非自明で面白い。完全グラフの場合に帰着するのが要点っぽい。)
 <br>
 
 https://arxiv.org/pdf/1505.07077
+
+(Belachew, M. T. and Gillis, N., Solving the Maximum Clique Problem with Symmetric Rank-One Nonnegative Matrix Approximation, arXiv:1505.07077, 2015.)
 
 ![Solving-the-Maximum-Clique-Problem-with-Symmetric-Rank-One-Nonnegative-Matrix-Approximation](Solving-the-Maximum-Clique-Problem-with-Symmetric-Rank-One-Nonnegative-Matrix-Approximation.png)
 
