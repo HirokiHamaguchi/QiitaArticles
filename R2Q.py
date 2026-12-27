@@ -70,10 +70,13 @@ def recommend_directory(base_dir: str) -> str:
 
     # With no matching changes all counts are zero, so every article is eligible.
     def get_dir_latest_file_mtime(dir_path):
-        mtime = os.path.getmtime(dir_path)
+        # Regenerating Qiita.md also updates its parent directory on creation.
+        mtime = os.path.getmtime(os.path.join(dir_path, "README.md"))
         for root, dirs, files in os.walk(dir_path):
             dirs[:] = [d for d in dirs if d not in ignored_dirs]
             for file in files:
+                if file == "Qiita.md":
+                    continue
                 file_path = os.path.join(root, file)
                 mtime = max(mtime, os.path.getmtime(file_path))
         return mtime
@@ -243,6 +246,12 @@ def process_lines(lines, links, target_dir):
     return "\n".join(res) + "\n"
 
 
+def delimiter_command(command: str, match: re.Match[str]) -> str:
+    # A TeX control word needs a separator only before another ASCII letter.
+    following = match.string[match.end() : match.end() + 1]
+    return command + (" " if following.isascii() and following.isalpha() else "")
+
+
 def replace_patterns(res):
     res = (
         res.replace("\n\n\n", "\n\n")
@@ -254,7 +263,8 @@ def replace_patterns(res):
     res = res.replace("\\eqcolon", "=\\mathrel{\\vcenter{:}}")
     res = res.replace("\\eqqcolon", "=\\mathrel{\\vcenter{:}}")
     res = res.replace("{dcases}", "{cases}")
-    res = res.replace("\\{", "\\lbrace ").replace("\\}", "\\rbrace ")
+    braces = {"{": r"\lbrace", "}": r"\rbrace"}
+    res = re.sub(r"\\([{}])", lambda m: delimiter_command(braces[m[1]], m), res)
     if res.count("\\,"):
         print("Warning: \\, found. Use \\ instead.")
     return res
@@ -268,13 +278,14 @@ def replace_vertical_bars(res):
     res2 = ""
     for vertNum, resIdx in enumerate(re.finditer(r"\\\|", res)):
         res2 += res[lastIdx : resIdx.start()]
-        res2 += "\\lVert " if vertNum % 2 == 0 else "\\rVert "
+        command = r"\lVert" if vertNum % 2 == 0 else r"\rVert"
+        res2 += delimiter_command(command, resIdx)
         lastIdx = resIdx.end()
     res2 += res[lastIdx:]
     return res2
 
 
-def convert_readme_to_qiita(target_dir, copy_to_clipboard=False):
+def convert_readme_to_qiita(target_dir):
     content = read_file(os.path.join(target_dir, "README.md"))
 
     images_json_path = os.path.join(target_dir, "images.json")
@@ -296,80 +307,47 @@ def convert_readme_to_qiita(target_dir, copy_to_clipboard=False):
     qiita_path = os.path.join(target_dir, "Qiita.md")
 
     if os.path.exists(qiita_path):
+        if Path(qiita_path).read_bytes() == res.encode("utf-8"):
+            return res
         os.chmod(qiita_path, 0o666)
 
-    with open(qiita_path, "w", encoding="UTF-8") as f:
+    with open(qiita_path, "w", encoding="UTF-8", newline="\n") as f:
         f.write(res)
     os.chmod(qiita_path, 0o444)
-
-    if copy_to_clipboard:
-        pyperclip.copy(res)
 
     return res
 
 
-def convert_directory_to_qiita(target_dir):
-    if not os.path.exists(os.path.join(target_dir, "README.md")):
-        print(f"Skipping {target_dir}: README.md not found")
-        return False
-
-    try:
-        convert_readme_to_qiita(target_dir)
-        print(f"Successfully converted {target_dir}")
-        return True
-    except Exception as e:
-        print(f"Error converting {target_dir}: {e}")
-        return False
-
-
-def run_all():
-    base_dir = os.path.dirname(__file__)
-
-    directories = [
-        d
-        for d in os.listdir(base_dir)
-        if os.path.isdir(os.path.join(base_dir, d)) and d.startswith("20")
-    ]
-
-    if not directories:
-        print("No directories starting with '20' found.")
-        return
-
-    directories.sort()
-    print(f"Found {len(directories)} directories starting with '20'")
-
-    success_count = 0
+def run_all() -> dict[str, str]:
+    directories = sorted(d for d in REPO_ROOT.glob("20*") if d.is_dir())
+    converted = {}
     for directory in directories:
-        target_dir = os.path.join(base_dir, directory)
-        if convert_directory_to_qiita(target_dir):
-            success_count += 1
+        try:
+            converted[directory.name] = convert_readme_to_qiita(directory)
+        except Exception as e:
+            print(f"Error converting {directory.name}: {e}")
 
-    print(
-        f"\nConversion completed. {success_count}/{len(directories)} directories successfully converted."
-    )
+    print(f"Converted {len(converted)}/{len(directories)} articles.")
+    return converted
 
 
 def main():
-    base_dir = os.path.dirname(__file__)
-    target_dir = recommend_directory(base_dir)
-    target_dir_core = target_dir.split(os.sep)[-1]
-    is_data_correct = (
-        input(f"Do you want to convert the file {target_dir_core}? (y/n): ")
-        .strip()
-        .lower()
-    )
-    if is_data_correct not in ("y", ""):
-        date_str = input("Enter the date string (e.g., 20000101): ")
-        target_dir = get_target_directory(date_str, base_dir)
-        print(f"Target directory: {target_dir}")
+    converted = run_all()
+    if not converted:
+        raise SystemExit("No articles converted. Clipboard unchanged.")
 
-    if not os.path.exists(os.path.join(target_dir, "README.md")):
-        raise FileNotFoundError("README.md not found")
+    base_dir = str(REPO_ROOT)
+    article = Path(recommend_directory(base_dir)).name
+    answer = input(f"Copy {article}/Qiita.md to the clipboard? [Y/n] ")
+    if answer.strip().lower() not in ("y", ""):
+        date_str = input("Enter the date string (e.g., 20000101): ").strip()
+        article = Path(get_target_directory(date_str, base_dir)).name
 
-    convert_readme_to_qiita(target_dir, copy_to_clipboard=True)
-    print("Conversion completed successfully. The output is copied to the clipboard.")
+    if article not in converted:
+        raise SystemExit(f"Conversion failed for {article}. Clipboard unchanged.")
+    pyperclip.copy(converted[article])
+    print(f"Copied {article}/Qiita.md to the clipboard.")
 
 
 if __name__ == "__main__":
     main()
-    # run_all()
